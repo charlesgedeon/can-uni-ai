@@ -114,6 +114,7 @@ function home() {
     ${CORE.map(d => {
       const n = instsWith(tagNames(d)).size;
       return `<section class="q">
+        <p class="label">${esc(d.label)}</p>
         <h2>${esc(d.q)}</h2>
         <p>${esc(lines[d.id])}</p>
         <div class="bar" role="img" aria-label="${n} of 98 institutions"><span style="width:${(n / 98 * 100).toFixed(1)}%"></span></div>
@@ -165,9 +166,9 @@ function browse(p) {
   const q = (p.q || "").trim();
   const help = p.help === "1";
   const pills = DIMS.map(d => `<button class="pill" data-dim="${d.id}" aria-pressed="${d === dim}">${esc(d.label)}</button>`).join("");
-  const tagBtns = dim ? `<div class="tags"><p class="quote" style="font-size:20px;margin-bottom:6px">${esc(dim.q)}</p>${
+  const tagBtns = dim ? `<div class="tags"><h3 style="font-size:22px">${esc(dim.label)}</h3><p class="small" style="margin:2px 0 8px">${esc(dim.q)}</p>${
     dim.tags.map(t => `<button class="textbtn" data-tag="${esc(t.name)}" aria-pressed="${t === tag}">${esc(t.name)}<small>${count(t.name)}</small></button>`).join("")}</div>` : "";
-  const helpBox = help ? `<div class="help">${DIMS.map(d => `<h3>${esc(d.q)}</h3>${d.tags.map(t => `<p><strong>${esc(t.name)}</strong>: yes when a page ${esc(t.def)}.</p>`).join("")}`).join("")}</div>` : "";
+  const helpBox = help ? `<div class="help">${DIMS.map(d => `<h3>${esc(d.label)}</h3><p class="small" style="margin:-2px 0 8px">${esc(d.q)}</p>${d.tags.map(t => `<p><strong>${esc(t.name)}</strong>: yes when a page ${esc(t.def)}.</p>`).join("")}`).join("")}</div>` : "";
 
   let body;
   if (tag) {
@@ -292,7 +293,7 @@ function about() {
     <section class="sec"><h2>How this is made</h2>
       <p>This is an experiment: AI reading what universities say about AI. I run it on my own. Claude (Anthropic) finds the pages, reads them, tags them and pulls out the quotes. I set the questions and decide what counts, and I spot-check the results, but I don't review every tag. Expect mistakes. That's why every Yes carries a quote and a link, so you can check it yourself in one click, and <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">tell me</a> when it's wrong.</p>
       <p>The site is organized around four questions that teaching and learning centres ask most. A tag shows <strong>Yes</strong> only when an institution's own public page says so. Otherwise it shows <strong>Not found</strong>, which means it wasn't found on the pages that were read, not that the institution doesn't do it. Nothing is scored or ranked.</p>
-      <details><summary>The 16 tags and what counts as Yes</summary>${DIMS.map(d => `<p style="margin:14px 0 4px;font-weight:600">${esc(d.q)}</p>${d.tags.map(t => `<p style="font-size:15px">${esc(t.name)}: yes when a page ${esc(t.def)}.</p>`).join("")}`).join("")}</details>
+      <details><summary>The 16 tags and what counts as Yes</summary>${DIMS.map(d => `<p style="margin:14px 0 0;font-weight:600">${esc(d.label)}</p><p class="small" style="margin:0 0 4px">${esc(d.q)}</p>${d.tags.map(t => `<p style="font-size:15px">${esc(t.name)}: yes when a page ${esc(t.def)}.</p>`).join("")}`).join("")}</details>
       <details><summary>Frameworks the tags draw on</summary><p style="font-size:15px;margin-top:8px">Québec's 2025 ministry guide; B.C.'s draft model principles (2025); HEQCO's recommendations for Ontario universities (2025); Ho et al. (2026) on Canadian polytechnics and U15 universities; the Russell Group principles (2023); TEQSA (2024); the AI Assessment Scale (Perkins, Roe and Furze, 2024); Suchikova and Omelchuk (2026); Li et al. (2026); Chan (2023).</p></details>
     </section>
     <section class="sec"><h2>How it stays current</h2><p>Every month, an automated scan checks every link and looks for new pages at all 98 institutions, including the ones with nothing published. Those gaps are part of the picture. The data is open on <a href="https://github.com/charlesgedeon/can-uni-ai/tree/main/data" target="_blank" rel="noopener">GitHub</a>.</p></section>

@@ -59,6 +59,7 @@ main{display:block;min-height:70vh;outline:none}
 .q{padding:30px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
 .q:last-of-type{border-bottom:1px solid var(--line)}
 .q h2{font-size:27px}
+.label{font-size:13px;font-weight:600;color:var(--maroon);letter-spacing:.01em;margin-bottom:-4px}
 .q p{color:var(--ink-2)}
 .bar{height:6px;border-radius:3px;background:#E8E2DE;overflow:hidden}
 .bar span{display:block;height:100%;background:var(--maroon)}
@@ -129,3 +130,4 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
   .nav{gap:18px}
   .marks{gap:10px;font-size:12px}
 }
+.help p.small{color:var(--muted);font-size:14px}
