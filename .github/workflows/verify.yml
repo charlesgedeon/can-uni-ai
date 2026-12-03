@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: ["claude/**"]
-    paths: ["tools/verify-review.js", "discovery/review-*.csv", ".github/workflows/verify.yml"]
+    paths: ["tools/verify-review.js", ".github/workflows/verify.yml"]
 
 permissions:
   contents: write
