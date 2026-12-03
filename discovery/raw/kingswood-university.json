@@ -3,11 +3,12 @@
  "province": "New Brunswick",
  "base": "https://www.kingswood.edu/",
  "hosts": [
-  "www.kingswood.edu"
+  "www.kingswood.edu",
+  "tlc.kingswood.edu"
  ],
- "sitemaps": 9,
+ "sitemaps": 12,
  "sitemapUrls": 392,
- "crawled": 55,
+ "crawled": 56,
  "rawMatches": 0,
  "allMatchedUrls": [],
  "candidates": []

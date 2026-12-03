@@ -1,9 +1,9 @@
 # Discovery recall, 2026-12-03
 
-Known URLs for scanned institutions: 61
+Known URLs for scanned institutions: 197
 
-- Found and kept after reading the page: **30** (49%)
-- Matched by URL at all (before the 40-page cap and text filter): **32** (52%)
+- Found and kept after reading the page: **140** (71%)
+- Matched by URL at all (before the 40-page cap and text filter): **146** (74%)
 
 Institutions scanned: 98 · with at least one candidate: 82 · errors: 0
 
@@ -28,17 +28,43 @@ Institutions scanned: 98 · with at least one candidate: 82 · errors: 0
 - Lakehead University: https://www.lakeheadu.ca/teaching-commons/teaching-and-ai
 - Nipissing University: https://www.nipissingu.ca/sites/default/files/2023-07/Generative%20AI%20Guide%20for%20Instructors%20-%20July%207%2C%202023.pdf
 - OCAD University: https://www.ocadu.ca/sites/default/files/WLC/Generative%20AI%20-%20Teaching%20and%20Learning%20Strategies.pdf
-- Queen’s University: https://www.queensu.ca/provost/teaching-and-learning/statements-guidelines-and-resources/teaching-and-learning-statements
+- Queen’s University: https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements
 - Toronto Metropolitan University: https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/
 - University of Ottawa: https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage
-- University of Waterloo: https://uwaterloo.ca/generative-ai/ai-use-principles-and-guidelines
+- University of Waterloo: https://uwaterloo.ca/associate-vice-president-academic/artificial-intelligence-uw
 - University of Windsor: https://www.uwindsor.ca/ai/303/generative-ai-faculty
 - Western University: https://ai.uwo.ca/Guidance/index.html
 - Wilfrid Laurier University: https://researchcentres.wlu.ca/teaching-and-learning/building/generative-ai-in-teaching-and-learning.html
 - University of Prince Edward Island: https://sites.google.com/view/instructional-resources/guidance-on-using-generative-ai-in-teaching-and-learning (host not scanned)
 - Université de Montréal: https://esp.umontreal.ca/fileadmin/esp/documents/PDF/Lignes_directrices_Utilisation_IA_Memoire_et_these_Octobre2024.pdf (host not scanned)
-- Université du Québec à Montréal: https://cpu.umontreal.ca/fileadmin/cpu/documents/enseignement-apprentissage/enseigner-numerique/ia/utiliser-iag/GUI_PIM_Usages-IAg.pdf (host not scanned)
 - Université du Québec à Trois-Rivières: https://oraprdnt.uqtr.uquebec.ca/portail/gscw031?owa_no_site=7759 (host not scanned)
 - Université du Québec en Abitibi-Témiscamingue: https://www.uqat.ca/uqat/ia/
-- Université Laval: https://www.ulaval.ca/en/information-technology/artificial-intelligence-systems
-- University of Regina: https://ctl.uregina.ca/generative-ai-at-the-university-of-regina
+- Université Laval: https://www.ulaval.ca/technologies-de-linformation/systemes-dintelligence-artificielle/ia-etudes (matched, dropped by cap or text filter)
+- Acadia University: https://history.acadiau.ca/departmental-ai-policy.html (host not scanned)
+- Acadia University: https://laws.acadiau.ca/program-info/artificial-intelligence.html (host not scanned)
+- Brandon University: https://brandonu.ca/senate-office/files/2024/12/Academic-Integrity-Policy-20241217.pdf
+- Brandon University: https://www.brandonu.ca/english/acceptable-ai-use
+- Carleton University: https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf
+- Lakehead University: https://lakeheadu.ca/students/student-life/student-conduct/academic-integrity/chatgpt-ai-tools
+- MacEwan University: https://macewan.ca/c/documents/ai-best-practices-guidelines.pdf
+- Memorial University of Newfoundland: https://mun.ca/senate/media/production/memorial/administrative/senate/media-library/reports/Statement on Generative AI.pdf
+- Queen’s University: https://www.queensu.ca/ctl/resources/ai-teaching-and-learning
+- Queen’s University: https://www.queensu.ca/ai/strategic-framework/guiding-principles-responsible-use
+- Toronto Metropolitan University: https://torontomu.ca/academicintegrity/ai
+- Toronto Metropolitan University: https://www.torontomu.ca/artificial-intelligence/task-force-report/policies-and-guidelines/
+- Trinity Western University: https://www.twu.ca/sites/default/files/2026-02/Series%20A%202-30%20Use%20of%20Generative%20AI%20in%20Teaching%20and%20Learning.pdf
+- Trinity Western University: https://libguides.twu.ca/ResearchSkills/AI
+- Université de Moncton: https://www.umoncton.ca/umcm-vraeap/sites/umcm-vraeap.prod.umoncton.ca/files/wf/NDS%2059%20-%20Technologies%20de%20l%27intelligence%20artificielle%20-%203%20avril%202023.pdf
+- Université du Québec à Trois-Rivières: https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC7759/O0006785259_niveaux_IAg_guide_pers_ens.pdf (host not scanned)
+- Université du Québec en Abitibi-Témiscamingue: https://www.uqat.ca/resources/pdf/uqat/ia/balises-utilisation-ia.pdf
+- Université Laval: https://enseigner.ulaval.ca/system/files/public/numerique/intelligence-articielle/principes-directeurs.pdf (host not scanned)
+- University of Alberta: https://www.ualberta.ca/en/artificial-intelligence/artificial-intelligence-framework.html (matched, dropped by cap or text filter)
+- University of British Columbia: https://genai.ubc.ca/guidelines-for-all-uses-of-genai-in-teaching-learning/ (matched, dropped by cap or text filter)
+- University of British Columbia: https://academicintegrity.ubc.ca/chatgpt-faq/ (matched, dropped by cap or text filter)
+- University of New Brunswick: https://www.unb.ca/gradstudies/current/resources/regulations-and-guidelines/ai-guidelines.html
+- University of Prince Edward Island: https://sites.google.com/view/instructional-resources/spotlights/guidance-on-gen-ai (host not scanned)
+- University of the Fraser Valley: https://www.ufv.ca/media/assets/teaching--learning-centre/forms/AI-Guidelines-21-01-2026.pdf
+- University of Waterloo: https://uwaterloo.ca/associate-vice-president-academic/uw-course-outline-suggestions-generative-artificial
+- University of Waterloo: https://uwaterloo.ca/academic-integrity/artificial-intelligence-and-chatgpt
+- University of Windsor: https://www.uwindsor.ca/ai/308/uwindsor-guidance-generative-ai
+- University of Windsor: https://www.uwindsor.ca/ai/305/generative-ai-students

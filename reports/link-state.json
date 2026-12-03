@@ -1138,5 +1138,23 @@
   "len": 22190,
   "title": "Guidance on Gen AI",
   "checked": "2026-12-03"
+ },
+ "https://brocku.ca/teaching-learning/wp-content/uploads/sites/30/TLPC-November-2026-principles-for-assessment-in-the-era-of-AI-Final.pdf?x59734": {
+  "hash": "be8fc668fa80bfb1",
+  "len": 11939,
+  "title": "TLPC-November-2026-principles-for-assessment-in-the-era-of-AI-Final.pdf",
+  "checked": "2026-12-03"
+ },
+ "https://brocku.ca/library/wp-content/uploads/sites/51/Final-ESWG-statement-on-AI-Copy-for-web.pdf?x27594": {
+  "hash": "7aefce077d59e7f6",
+  "len": 4145,
+  "title": "Final-ESWG-statement-on-AI-Copy-for-web.pdf",
+  "checked": "2026-12-03"
+ },
+ "https://genai.ubc.ca/guidelines-for-all-uses-of-genai-in-teaching-learning/": {
+  "hash": "bfaa839e97e02014",
+  "len": 22003,
+  "title": "Guidelines for all uses of GenAI in Teaching & Learning - Generative AI",
+  "checked": "2026-12-03"
  }
 }
