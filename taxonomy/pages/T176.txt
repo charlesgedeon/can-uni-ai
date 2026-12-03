@@ -1,0 +1,182 @@
+URL: https://guides.library.ubc.ca/GenAI/cite
+Final URL: https://guides.library.ubc.ca/GenAI/cite
+Title: How to Cite - Generative AI - Research Guides at University of British Columbia
+Fetched: 2026-12-03
+
+How to Cite - Generative AI - Research Guides at University of British Columbia
+Skip to Main Content
+Search this Guide
+Search
+Generative AI
+Home
+How to Cite
+When and What to Cite from Generative AI
+Citing AI Generated Materials
+AIs and Authorship
+Technical Standards
+Using AI in Library Research and Learning
+Evaluating Information Sources: Generative AI and ChatGPT
+Critical Considerations
+Information Literacy Instruction and GenAI
+Prompt Engineering for Assignment Planning
+Other Resources
+When and What to Cite from Generative AI
+While some citation and referencing styles have published interim direction on how AI generated materials should be cited, many still do not have specific guidelines. In general, though, you should treat AI-generated materials as a non-recoverable source and/or akin to personal communication , and follow guidelines for how to cite those resource types with your chosen reference style.
+Below are some suggestions on citing generative AI materials in some of the major citation styles. Please note that UBC Library has a more comprehensive guide on how (and when) to cite other resources here . As always, please be sure to check with your instructor if in doubt about when to cite AI and what style to use.
+Citing AI Generated Materials
+APA
+MLA
+Chicago
+Vancouver Style
+IEEE
+Canadian Open Access Legal
+Non-Textual Outputs
+In a series of posts from September 9, 2025, the APA Style Blog has updated its previous guidelines on citing Generative AI.
+Reference formats
+For more details, please see:
+McAdoo, T., Denneny, S. & Lee, C. (2025, September 9). Citing generative AI in APA Style: Part 1—Reference formats . APA Style Blog. https://apastyle.apa.org/blog/cite-generative-ai-references
+APA suggests that you should cite specific chats when they are used to generate ideas, content and information. You should cite the tool generally for the following use cases:
+when editing or organizing your own writing. Be sure to disclose in the author note or method section that you used GenAI to help prepare the paper, and cite the tool you used;
+for translation, either for part of a source or of your own work into another language. You should disclose that you have used GenAI for this task and cite the tool generally;
+when creating code, tables, or figures;
+for methodology.
+Please note that it's a best practice to document your prompts for reference. It's not necessary to cite each one, but you should keep them handy as sources of data. You can also put the full text of long responses in an appendix or online supplemental materials.
+APA also suggests that, given that AI-generated content like chats are not created by a person, they cannot be considered personal communication. Instead, treat the content as an algorithm's output, and credit the author of the algorithm with a reference list entry and in-text citation.
+Please use the following templates when citing GenAI. Please note that the author is the name of the AI company, not the tool being used.
+Reference List
+General citation:
+AI company name. (Year). Tool Name/Model in Italics and Title Case [Desciption, e.g. Large language model]. URL of the tool
+Example:
+OpenAI. (2025). ChatGPT (GPT-5) [Large language model]. https://chatgpt.com/
+Citation for a specific chat:
+AI company name. (Year, month day). Title of chat in italics [Description, e.g. Generative AI chat]. Tool name/model. URL of chat
+In-Text Citation
+For a direct quote or paraphrase, or to cite the tool, use the following format:
+(AI company name, year)
+Example:
+Parenthetical citation: (OpenAI, 2025)
+Narrative citation: OpenAI (2025)
+AI as search engine
+For more information, please see:
+McAdoo, T., Denneny, S. & Lee, C. (2025, September 9). Citing generative AI in APA Style: Part 2—AI as a search engine and AI integrated into common software . APA Style Blog. https://apastyle.apa.org/blog/cite-generative-ai-search-software
+In general, you do not need to cite AI if you're using it as a search engine, but do make sure that the AI tool cites its sources! Always verify the sources of information that the AI tool gives you.
+Do not cite AI that is integrated into software (e.g. Copilot within Microsoft Word; this is seen as a similar use case to spellcheck).
+Exception: If you are using GenAI in literature reviews, meta-analyses or metasyntheses, include your search strategy and state that AI was used to search for resources. Name the tools used, and cite as above.
+Is AI "allowed" in APA style?
+For more information, please see:
+McAdoo, T., Denneny, S. & Lee, C. (2025, September 9) .Citing generative AI in APA Style: Part 3—Is AI “allowed” in APA Style? . APA Style Blog. https://apastyle.apa.org/blog/cite-generative-ai-allowed
+Please note that there are no hard and fast rules on permission or prohibition of the use of GenAI in academic or scholarly writing. The best practice is to check the guidelines involved, whether it's an essay for class or an article for publication in a journal. Always confirm with your instructor or check your syllabus for their explicit direction on the use of AI in their class. Remember that GenAI is not an author, and is not accountable for outputs; human authors, however, bear full responsibility for the accuracy or bias in the content of any text or data produced by GenAI.
+On August 13, 2025, MLA published a post on citing generative AI , including ChatGPT, DALL-E, and Copilot, which updates its previous recommendations from March 2023. This is still the most up to date information as of June 2026. MLA's guidelines remain largely the same, with two significant changes:
+providing a stable, shareable URL to the AI conversation you are referring to is preferred, but a general link to the AI tool can be provided if the stable URL feature is not available in the tool you are using
+MLA recommends that the AI tool's model name or number be included in the Version element, e.g. ChatGPT, model GPT-4o.
+In summary, MLA recommends:
+citing a generative AI tool whenever you incorporate any content created by it into your own work
+acknowledging any uses of the tool in a note or other suitable location
+vetting any secondary sources it cites, and then citing those sources directly
+not treating the AI tool as an author
+MLA offers guidance on requirements for each element of the citation:
+author: do not treat the AI tool as the author
+title of source: if the output did not include a title, describe what was generated; can include the prompt you used
+title of container: the name of the AI tool (e.g. Copilot, ChatGPT, etc.)
+version: name the specific model as precisely as possible, e.g. the GPT-4o model of ChatGPT
+publisher: the name of the company that created the AI tool
+date: use the date on which the cited content was generated
+location: use the stable URL for the specific conversation where possible; if not available, you can use the general URL for the tool
+Works Cited
+The works cited entry for AI generated material should follow this format:
+"Description of chat" prompt. Name of AI tool, version of AI tool, Company, Date of chat, URL.
+Example:
+“The Oak Tree” free verse poem. ChatGPT , model GPT-4o, OpenAI, 23 Sept. 2024, chatgpt.com/share/66f1c740-7500-8000-a38b-6d6045c811f5.
+In-Text Citation
+For any quotes, paraphrases or references to the AI generated material, use the following format:
+("Shortened description of chat")
+Example:
+Nature is depicted frequently throughout Mansfield Park , and it “often mirrors the personalities or inner states of the characters” (“Describe the theme”).
+Citing creative visual works
+If you are incorporating an AI-generated image in your work, you must create a caption for it (see section 1.7 of the MLA Handbook). You can also use this information for your reference list by removing the caption title (i.e. Fig.1). To cite, use a the following format:
+"Prompt description", AI Tool , model name or version, date created, stable URL.
+Example:
+Fig. 1. “Create an expressionist-style image of two people standing on a beach looking at the ocean” prompt, DALL-E , version 3, OpenAI, 23 Sept. 2024, chatgpt.com/share/66f1c3a3-3f90-8000-9750-82c57c4a6592.
+For further guidance on the use of generative AI, see the MLA's advice on Beyond Citation: Describing AI Use in Your Work .
+The 18th edition of the Chicago Manual of Style indicates that authors must be transparent about how the tool has been used either in the text, in a preface, or the like (see section 14.112). Any specific content should be cited though the text or in a footnote, regardless of if it's directly quoted or paraphrased.
+For chats that are unrecoverable (i.e., you can't link to the chat), Chicago recommends treating these chats like personal communication, which doesn't require an entry in your bibliography or reference list. However, these references do still need to be cited in-text for Author-Date or in the footnote for Footnote version.
+Many GenAI chats allow you to share URLs to archived chats. These chats can be cited like recoverable webpages in your reference list in addition to in-text. If you're including a reference list entry, cite it under the name of the publisher or developer (ex. OpenAI or Microsoft) rather than the name of the tool (ex. ChatGPT-4 or Copilot).
+Bibliography or Reference List (for recoverable chats)
+OpenAI. Response to “How many copyeditors does it take to fix a book-length manuscript?” ChatGPT-4, February 10, 2024. https://chatgpt.com/share/66fb0ff3-7280-8009-93a9-d956f412390b.
+Footnote Version
+Note number. Description of the communication, name of the AI tool, publisher of the tool, date the text was generated, URL.
+Example:
+1. Text generated by ChatGPT-3.5, OpenAI, December 9, 2023, https://chat.openai.com/share/90b8137d-ff1c-4c0c-b123-2868623c4ae2.
+A prompt, if not included in the text, may be added to the note. Longer prompts or chats may be summarized.
+2. Response to “Explain how to make pizza dough from common household ingredients,” ChatGPT-3.5, Open AI, December 9, 2023, edited for style and accuracy.
+Author-Date Version
+In author-date version, treat the name of the tool as the author of the content.
+Example:
+The following recipe for pizza dough was generated on December 9, 2023, by ChatGPT-3.5.
+Although there is no specific guidance offered by Vancouver Style editors, AI content is generally considered personal communication and/or non-recoverable data, and therefore should not be included as a reference in your reference list according to the Vancouver Style.
+Reference List
+Do not include.
+In-Text Citation
+AI-generated content can be cited in-text using the following format:
+Type of Communication, Communicator, Date (DMY)
+You can also include further information, such as the prompt you offered the AI in type of communication.
+Examples:
+In an online chat with Open AI's Chat GPT (23 March 2023)...
+A chat generated a potentially useful script for dealing with these interactions (ChatGPT response, prompt for "How to resolve conflict with a coworker", 24 March 2023).
+...(Grammerly paraphrase, 22 February 2023).
+As of March 2025, the IEEE Editorial Style Manual indicates the following:
+When submitting to an IEEE publication, authors must disclose any AI generated content used in the article. This includes text, images, figures, and codes.
+Authors must specify which AI system was used and indicate the exact sections of the article where AI was used. This should be accompanied by a brief description of how extensively the AI system was used to generate the content.
+When using AI for editing and grammer, disclosure is recommended.
+There are currently no official instructions from IEEE on citing AI generated content. However, the overall current advice is to treat AI generated content as a private communication or software.
+For in-text citations, IEEE uses bracketed numbers.
+Private Communication
+IEEE uses the following format for private communication:
+[#] Author's name (initials, surname), private communication, Abbrev. Month, year.
+Example:
+In-text Citation
+[1]
+Reference List
+[1] OpenAI's Chat GPT, private communication, November 2025
+Software
+IEEE uses the following format for software:
+&bull; [#] Company or author (initials, surname). Title of Software. Date Repository or Archive. (version or year). Publisher Name. Accessed: Date (when applicable). [Type of Medium]. Global Persistent Identifier. Available: site/path/file
+Example:
+In-text Citation
+[1]
+Reference List
+[1] OpenAI. ChatGPT. (GPT-5.1) OpenAI. Accessed: November 30, 2025. [Online]. Available: https://chat.openai.com/chat
+The Canadian Open Access Legal Citation Guide (the COAL Citation Guide) is designed to meet the needs of Canadian legal writers and researches. The full guide is freely available online. Section 8, AI-Generated Material, gives a detailed description of how to cite GenAI content. The general format is shown below.
+Reference List
+Name of AI, version if available. Prompt. (Translation of prompt if applicable.) (Developer: host if different than developer, date or date range of response). URL if conversation publicly saved (Description of any additional prompts.)
+Full descriptions of each citation component are available in section 8.4 of the COAL Citation Guide.
+Shortened Citations
+To be used in subsequent citations once the full citation has been provided. The COAL Citation Guide recommends using the name of the AI for the shortened citation.
+As each shortened citation must be unique, additional information (such as an abbreviated version of the initial prompt) must be added to differentiate shortened citations from others which use the same AI.
+Example (From COAL Citation Guide: Section 8.5):
+First reference: ChatGPT, 3.5. Response to “when can landlords evict tenants?” (OpenAI, 25 March 2024). (Further prompts to specify jurisdiction and type of tenancy.) [ChatGPT].
+Subsequent references: ChatGPT.
+If the AI is not publicly available:
+Where the AI is not publicly available, the COAL Citation Guide recommends including additional information where possible.
+General Format:
+Name of AI, version if available. Prompt. (Translation of prompt if applicable.) (Developer: host if different than developer, date or date range of response). Description of type of nonpublic (name and version of public upstream version if applicable: developer of public upstream version if applicable, whether updated by public upstream version if applicable). URL if conversation publicly saved (Description of any additional prompts.)
+As with textual outputs, it is important to acknowledge how you have used generative AI in creating non-textual outputs such as images, music, figures, etc.
+As of June 2023, only MLA and Chicago have released some guidelines on how to cite visual and other works generated by AI. See the links below for more information on citing images and other non-textual materials generated by AI, as well as guides created by UBC Library on citing non-textual materials generally.
+Citing Generative AI (MLA)
+Data and Statistics: Citing data (UBC Library Guide)
+How do you cite images generated by DALL·E? (Chicago Manual of Style)
+How Should I Credit Dall·E in my Work? (OpenAI)
+How to Cite Images (UBC Library Guide)
+AIs and Authorship
+As of June 2023, several publishers have offered guidance on how AI tools should be considered for publications
+Cambridge University Press states that AI must be declared and clearly explained, and does not meet the requirements for authorship in terms of accountability ( Link to Cambridge Authorship and Contributorship Guidelines )
+Taylor & Francis states that AI tools cannot be listed as an author, and their use must be acknowledge and documented appropriately ( Link to Taylor and Francis AI Policy )
+Nature and other Springer Journals advise that Large Language Models (LLMs) like ChatGPT will not be accepted as credited authors on research papers. However, researchers using LLM tools should document their use in the methods or acknowledgement section ( Link to Nature statement on use of AI )
+Science has created an Artificial Intelligence (AI) policy which states: “AI-assisted technologies [such as large language models (LLMs), chatbots, and image creators] do not meet the Science journals’ criteria for authorship... authors who use AI-assisted technologies as components of their research study or as aids in the writing or presentation of the manuscript should note this in the cover letter and in the methods section or acknowledgments section of the manuscript” ( Link to Science statement )
+Technical Standards
+The Coalition for Content Provenance and Authenticity is developing an open technical standard for greater transparency in how media or documents have been altered. The MIT Technology Review has described this as a "nutritional label" for AI .
+C2PA Specifications
+OpenAI's description of how C2PA is applied to content produced by DALL-E 3 (eg. via ChatGPT )
+Last Updated: Oct 15, 2026 2:11 PM
+LibApps Login
+Unless otherwise stated

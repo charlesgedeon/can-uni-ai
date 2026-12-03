@@ -1,0 +1,410 @@
+URL: https://library.carleton.ca/guides/subject/artificial-intelligence-ai-tools
+Final URL: https://library.carleton.ca/guides/subject/artificial-intelligence-ai-tools
+Title: Artificial Intelligence (AI) - Tools | MacOdrum Library
+Fetched: 2026-12-03
+
+The aim of this guide is to introduce tools in the AI space, but not to recommend any tool in particular nor to cover the entire landscape of what is possible/available.
+Microsoft Copilot is the only Generative AI platform approved at Carleton meeting Data Protection Risk Assessment (DPRA) requirements , supporting Enterprise Data Protection (more details below under 'Subscription Access')
+Important: Library licensed e-resources such as journal articles, abstracts, e-books and data cannot be uploaded to third-party platforms, including AI tools such as ChatGPT. For more information about using copyrighted material with AI tools, and the use of licensed e-resources, please see Generative AI tools and Copyright Considerations and the Library’s Electronic Resources Acceptable Use Policy .
+Guidance on the Responsible Use of AI
+See Carleton University's page on Artificial Intelligence Getting Started with AI in Teaching
+AI Framework for Carleton University
+i.carleton.ca - Safeguarding Your Research: Use of Artificial Intelligence / Machine Learning
+Artificial Intelligence Regulation (University of Windsor) - updated list of Bills, Laws, Regulations, Policies, and Guidelines
+Academic Publishers (select examples)
+ACM
+Cambridge
+Elsevier
+IEEE
+Oxford (differs by journal)
+PLOS One
+The Royal Society
+Sage
+Springer Nature
+Taylor & Francis
+Wiley + Using AI Tools in Your Research
+Canadian Association of Research Libraries (CARL)
+Advance Teaching & Learning Artificial Intelligence Generative Artificial Intelligence - A Brief Primer for CARL Institutions
+Council of Ontario Universities
+Ontario Council on Graduate Studies Artificial Intelligence: Considerations for Graduate Research (PDF)
+Government of Canada
+Canadian Centre for Cyber Security Generative Artificial Intelligence - ITSAP.00.041
+Canada School of Public Service Working with Artificial Intelligence Series: The Trust Factor in Generative AI (DDN2-A35) (including the FASTER principles)
+Government in a Digital Age Responsible Use of Artificial Intelligence in Government Generative AI in your Daily Work (including the FASTER principles)
+Guide on the Use of Generative Artificial Intelligence
+Innovation, Science and Economic Development Canada Artificial Intelligence Ecosystem
+Science and Innovation Advice from the ad hoc Generative AI Panel of External Experts (high-level advice that supports the Canadian federal research funding agencies)
+Guidance on the Use of Artificial Intelligence in the Development and Review of Research Grant Proposals Frequently Asked Questions: Use of Artificial Intelligence in the Development and Review of Research Grant Proposals
+Government of Ontario
+Responsible Use of Artificial Intelligence Directive
+Information and Privacy Commissioner of Ontario (IPC)
+Principles for the Responsible use of Artificial Intelligence (click "Download PDF")
+Office of the Privacy Commissioner of Canada
+Privacy Topics Principles for Responsible, Trustworthy, and Privacy-Protective Generative AI Technologies
+National Cyber Security Centre (UK)
+Guidelines for secure AI system development
+UNESCO
+Artificial Intelligence & Emerging Technologies Ethics of Artificial Intelligence
+--> Teaching Materials
+Classroom Integration
+Carleton University
+AI for Instructors
+Sample Syllabus Statements for AI Use in Courses
+MacOdrum Library
+GenAI Quickstart course in Brightspace Developed for faculty to address needs expressed by instructors and researchers
+TLS (Teaching and Learning Services)
+AI in Teaching and Learning: Developing an AI Strategy Includes link to GenAI Chatbot Prompts Library for Educators
+Assessment Design, Academic Integrity, and Generative AI
+FUSION Skill Development Program Includes module on AI Literacy ( additional details )
+More from the Library
+Generative AI / ChatGPT and citations
+Generative AI tools and Copyright Considerations
+Outside Carleton
+Artificial Intelligence (AI) Fundamentals Micro-Course Series (eCampusOntario) Partnership between eCampusOntario and Durham College
+7 Modules
+Introduction to AI Literacy (Acadia University) Self-paced, ~2.5 hrs, Certificate of Completion
+MIT's Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training (Report) Includes principles and recommendations
+August 2026
+Subscription Access
+ACM Digital Library
+Focus on computer science, human-computer interaction, data science, and cyber security
+Provides AI-generated article summaries in written and podcast form
+Find out more
+Dimensions (sign in with Carleton email address)
+Research analytics tool that enables researchers to measure and assess research impact, discover new research, and identify collaborators
+Click 'AI Assistant' on left-hand menu
+EBSCO Databases
+AI-assisted search is a search feature that allows users to query using everyday language. Instead of relying on complex keywords or Boolean operators, AI-assisted search enables users to form searches in a more conversational manner. This feature was previously known as Natural Language Search.
+Details | FAQ
+Microsoft Copilot
+Faculty, staff, and students logging in with their MyCarletonOne credentials benefit from Enterprise Data Protection (free version of Copilot, not the subscription version) Request that ITS facilitate a M365 Copilot subscription using either a P-card or departmental FOAPAL (paid version)
+Copilot Training
+O'Reilly
+Focus on computer science, technology, UI/UX, systems engineering, and business
+Click 'Answers' along the top banner
+Find out more
+Oxford Academic's AI Discovery Assistant
+On-campus access ONLY. When clicking the Oxford links below, scroll down to "Access Notes" for instructions on the very first screen that comes up
+Using the AI Discovery Assistant for Oxford Academic
+Using the AI Search Assistant for Oxford English Dictionary Online
+ProQuest
+ProQuest Research Assistant can help users craft better, more targeted searches. On the results page, it will suggest additional related terms that you can add to your initial query in order to reduce the number of results and get only to the most relevant ones. Adding additional terms will narrow the search criteria and number of results even further.
+Find out more
+PubMed
+In a given item record, click "Linked Discoveries" which builds neighbourhoods of up to 200 closely related citations, highlights shared conditions, genes, and chemicals across the neighbourhood, and surfaces context like NIH funding, citation networks, retractions, and reviews.
+Find out more
+SciFinder
+Including natural language searching, AI-generated summaries, enhanced reaction searching, and prior art searching - Webinar
+Also provides access to CAS Newton , a chat bot that understands text-based questions, structure-based questions, or a combination of the two - Webinar
+Scopus AI
+Focus on scientific, technical, medical, and social sciences literature
+Click the "Scopus AI" tab above search bar
+Find out more
+Web of Science Research Assistant
+Click "Research Assistant" above the search bar
+Find out more
+Databases that allow users to interact with the text they are reading
+Ebook Central
+Description here - allows users to review, analyze, and explore ideas contained within the text they are reading
+Note that this feature is not available for all books
+EBSCO Databases
+Ask This Document, available via the AI Ask button, offers users the ability to interact with documents by asking questions and receiving answers that is solely based off of the content within the document. Every answer is found within the information in the document.
+Details
+JSTOR
+Description here - allows user to ask questions about the text they are reading and explore new connections related to their topic
+Note that users must create a free user account to access the AI research tool, within JSTOR accessed via Carleton
+Ovid Journals
+Available from select journals, an AI Article Summary is designed to highlight key elements of each article
+ProQuest (some databases)
+Key takeaways are extracted from the document and are intended to help a user understand what this document is about in a succinct, easy-to-understand way to quickly determine its relevance for their specific research. The information provided is based on the actual document, and ProQuest not using any other documents on the database or from any public LLMs to generate this. If you run a search on ProQuest, the Key Takeaways will be influenced by the search that you run to make them more relevant to you.
+Find out more
+For more information: AI features in Collections (MacOdrum Library)
+Large Language Models (LLMs)
+Note that many of these also have stand-alone apps for your mobile device - check your app store!
+Ai2 - Playground
+Non-profit AI research institute
+About | FAQs
+ChatGPT
+Language model optimized for dialogue
+All things about ChatGPT
+Web browser from ChatGPT: Atlas
+Claude (by Anthropic)
+Capacity to edit, rewrite, summarize, classify, extract structured data, do Q&A based on content, and more
+Can speak a variety of common languages as well as programming languages
+Automate workflows
+(scroll down following Claude link for FAQ)
+Cohere for AI: Aya
+Multilingual generative large language research model (LLM)
+Based on an open science movement of 3,000 collaborators from around the world
+Google Gemini
+Conversational AI
+FAQ
+Grok | (xAI)
+Unfiltered answers with advanced capabilities in reasoning, coding, and visual processing
+Leverages the X platform to understand what's happening in the world in real time
+Inflection
+Conversational AI designed to be kind and helpful
+(scroll down for FAQ)
+Downloadable app or talk via your browser
+Kimi
+Conversational AI
+Meta AI (Llama)
+Conversational AI
+Mistral AI - Le Chat
+A multilingual conversational assistant
+OpenEvidence
+An AI copilot for doctors that helps them make high-stakes decisions at the point of care
+Perplexity
+Interactive chat bot that answers questions and provides hyperlinks to websites that it used as the basis for its response
+FAQ
+Web browser from Perplexity: Comet
+REKA Playground
+Multi-modal language model
+Research Tools
+A note of caution for these tools in particular: consider these as early attempts at refining this technology. As such, their accuracy, reliability, and subject-matter coverage should be weighted carefully, and should not be your primary literature review tools.
+Ai2 Asta
+A scholarly research assistant that combines literature understanding and data-driven discovery
+alphaXiv
+Research assistant searching the preprint server arXiv
+Ask R Discovery
+AI-powered research tool that fetches fact-based answers validated from 250M+ research papers
+FAQ
+Connected Papers
+Provides a visual overview of similar papers to identify trends, popular works, and the dynamics of a given field
+How does it work?
+Consensus
+Search engine that uses language models to surface and synthesize claims from academic research papers
+FAQ
+Elicit
+Assist with literature reviews
+FAQ
+Inciteful
+Develop a network of related academic papers based on relevance
+Find the connection between any two academic papers
+Keenious
+Upload a PDF, provide a link, or input text to discover related articles or explore broader topics touched on by your initial upload
+How it Works | Help
+Litmaps
+Discover research literature through citation networks
+About | Features
+Nested Knowledge
+Evidence synthesis tools for medical researchers - search, screen, extract data, and complete critical appraisal, then visualize, analyze, publish, and share insights
+Docs
+PubMed.ai
+AI-assisted literature search tool that helps users find, review, and extract key insights from biomedical research
+NOT affiliated with the National Library of Medicine - About Us
+Research Rabbit
+Based on papers you have added to your collection, recommends additional works of interest, visualizes results, as well as alerts you to new papers of interest
+Scholar Labs (from Google Scholar)
+Analyzes your question to identify key topics, aspects, and relationships. It then searches Google Scholar and evaluates the results to identify papers that answer your research question
+SciSpace
+Ask a question to identify relevant papers, or upload a PDF
+Then, get simple explanations and answers from AI about a selected paper and discover a network of other connected and relevant articles
+About
+scite_
+See how a publication has been cited by providing the context of the citation and a classification describing whether it provides supporting or contrasting evidence for the cited claim + more
+Help & FAQ
+Semantic Scholar
+For scientific literature, search over 200+ million papers
+Favours natural language and machine learning over traditional search engines focused in indexes and keyword frequency
+Provides TLDR summations (too long; didn't read)
+Draws from these Publishing Partners
+About | FAQ
+Summarify
+Distill lengthy content into concise summaries, including text, PDF, URL, blog, YouTube, and audio
+Undermind
+Use natural language to describe your research question, clarify what Undermind interprets your question to be, and then Undermind will produce a summary of the research along with suggested references to explore
+Features | FAQ | White Paper
+WolframAlpha
+Search engine for factual and objective data
+Tour
+Writing Tools
+Grammarly
+Writing Assistance
+How it works
+Moonbeam
+Helps to organize your notes and ideas into well-written content
+Resources
+QuillBot
+Helps to correct grammar and paraphrase sentences
+Product Information and Guides
+Writefull
+Helps to write, paraphrase, copy-edit, and more
+Help Center | FAQ
+Image and Video Generation
+Adobe Firefly
+Working with images
+FAQ
+Craiyon
+State of the art image creation for everyone
+DALL-E3
+Create realistic images and art from a description in natural language
+Same login credentials as ChatGPT
+Descript
+Write it, record it, then dress it up with automated design. Or just describe what you want, and let Underlord do the rest
+Fliki
+Create videos from scripts or blog posts
+Resources, FAQs, & Guides
+FLUX
+From Black Forest Labs, image generation with top of the line prompt following, visual quality, image detail and output diversity
+Hedra
+Generate video with expressive and controllable human characters
+Studio editor
+HeyGen
+Go from script, image, presentation, or PDF to finished video
+Higgsfield
+Generate images, video, or voice
+Kling AI
+For creating images and videos
+Leonardo
+Content generation with granular control
+FAQ
+LumaLabs - Dream Machine
+High quality, realistic videos from text and images
+Marble
+Create 3D worlds from text, images, video, or course 3D layouts
+MidJourney
+Generate images from prompts
+Documentation
+Nano Banana
+AI image generator powered by Google Gemini's API
+Transform images with natural language commands
+Pika
+Create videos using text prompts with the ability to upload your own images which become part of the video
+About
+Reimagine
+Restore, enhance, and colourize old photos
+Reve
+Allows the user to build a structured layout for an image before rendering it, giving more control over the final image
+Runway
+Generate video from text
+Runway Academy
+Sora
+1080p resolution up to 20 seconds
+From OpenAI (ChatGPT)
+Announcement | Learn More
+Stable Diffusion
+Open source text-to-image AI software
+Easy Diffusion 3.0 | Learn more
+Online
+Stability.ai
+Synthesia
+Create videos with avatars
+Knowledge Base
+VisionFX
+Instantly generate images, videos, music, voice, and more
+X-Pilot
+For generating an animated tutorial video
+Voice Generation + Music
+Dub AI
+Voice cloning and translation into 30+ languages
+FAQs
+ElevenLabs
+Realistic and versatile AI speech software
+Help documentation
+SpeechGen
+Convert text to speech
+FAQ
+Suno
+Create AI-generated songs in any genre about anything
+FAQ
+Udio
+Create music from simple text prompts by specifying topics, genres, and other descriptors
+About | FAQ
+Productivity Tools
+Jenni
+AI-powered academic assistant to help you read, write, and organize research
+Khanmigo
+AI-powered personal tutor and teaching assistant from Khan Academy
+Scroll down for FAQ (currently limited to U.S. users)
+Manus
+General purpose AI agent for planning, executing, and completing complex tasks
+McAnswers
+Help with coding in multiple programming languages
+Mindmap Generator
+Map out ideas or strategies for achieving a goal
+Gemini Notebook
+Upload documents and Gemini Notebook will offer summaries, insights, and even prepare an audio discussion based on your material
+Oboe
+Instantly create courses to learn about any topic
+Introducing Oboe
+Rationale
+For decision making, including pros & cons analysis, SWOT analysis, multi-option analysis, and outcomes analysis
+Taskade
+Automate workflows
+Help Center
+Transkribus
+Scan hand-written documents to transcribe into text
+Coding
+Aider
+AI pair programming in your terminal
+Documentation
+Amazon Q Developer
+Autonomously perform a range of tasks including implementing features, documenting, testing, reviewing, and refactoring code, to performing software upgrades
+Bolt
+In-browser AI web development agent for full stack web application development
+Introduction
+Code Llama
+Download through Github or Meta
+Cursor
+AI code editor
+Features | Documentation
+Devin
+AI Software Engineer
+GitHub Copilot
+Allows users to delegate open issues to GitHub Copilot and let your coding agent write, run, and test code in the background
+Macaly
+Turn ideas into apps instantly. Just describe what you want.
+phind
+Interactive (AI) assistance in coding
+replit
+Create & deploy websites, automations, internal tools, data pipelines and more in any programming language without setup, downloads or extra tools. All in a single cloud workspace with AI built in.
+Guides
+Rocket
+Use natural language to describe a website or app and convert the design into code for deployment
+Introduction
+Supermaven
+Coding copilot
+Windsurf
+Coding with AI
+On the Horizon
+Archetype AI
+"Newton, a first-of-its-kind AI model that understands the physical world. Our proprietary foundation model can perceive and reason about the physical world in real time by fusing multimodal sensor data and natural language. We call this a Large Behavior Model or LBM"
+Google DeepMind
+About
+Google Labs
+Help test early-stage experiments
+Google Research
+Explore their latest research
+KL3M
+Models which have achieved Fairly Trained L Certification
+More to Discover...
+Aaron Tay's Musings about Librarianship
+List of Academic Search Engines that use Large Language Models for Generative Answers
+List of Literature Mapping Tools
+Hugging Face
+The platform where the machine learning community collaborates on models, datasets, and applications
+ITHAKA S+R - Generative AI Product Tracker
+A comprehensive list of "AI products that are either marketed specifically towards postsecondary faculty or students or appear to be actively in use by postsecondary faculty or students"
+Microsoft AI Models
+Thinking, Cyber, Code, Image, Transcribe, Voice, Realtime, Custom Models
+Superhuman
+Daily (Monday to Friday) AI Newsletter
+SuperTools
+List of AI tools
+Subscribe to The Rundown AI for the latest developments in AI
+There's an AI For That
+AI-based search engine for AI tools
+Working with your own LLM
+Research Computing Services
+Have created a Large Language Model server to provide access to the Carleton University community
+Can I Run AI Locally?
+Find out which AI models your machine can actually run
+Interested in building your own Large Language Model (LLM)?
+From Sebastian Raschka (via O'Reilly ): Build a Large Language Model (from Scratch)
+NOTE: log into O'Reilly first to ensure the links below take you to the right place Book
+Audiobook
+Video Edition
+Description from Sebastian's website: In Build a Large Language Model (from Scratch) , you’ll discover how LLMs work from the inside out. In this book, I’ll guide you step by step through creating your own LLM, explaining each stage with clear text, diagrams, and examples.
+The method described in this book for training and developing your own small-but-functional model for educational purposes mirrors the approach used in creating large-scale foundational models such as those behind ChatGPT. The book uses Python and PyTorch for all its coding examples.
+Content last reviewed: May 28, 2026

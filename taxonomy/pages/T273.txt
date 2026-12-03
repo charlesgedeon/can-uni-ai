@@ -1,0 +1,136 @@
+URL: https://www.ulaval.ca/etudes/cours/ift-6501-stage-en-intelligence-artificielle-ii
+Final URL: https://www.ulaval.ca/etudes/cours/ift-6501-stage-en-intelligence-artificielle-ii
+Title: Stage en intelligence artificielle II | Cours
+Fetched: 2026-12-03
+
+Université Laval
+Études
+Cours
+Version: 2025-05-09 09:00:00
+IFT-6501
+Stage en intelligence artificielle II
+Ce stage de fin d'études vise l'intégration des connaissances acquises tout au long du programme. Il doit permettre à l'étudiant de démontrer, dans un rapport, sa capacité à traiter systématiquement et rigoureusement d'un sujet lié à l'intelligence artificielle. L'étudiant doit compléter les analyses entamées lors du Stage 1, implémenter ses algorithmes et interpréter les résultats obtenus. L'étudiant doit produire un rapport de stage comportant une réflexion liée à la problématique du stage démontrant sa capacité de traiter systématiquement et rigoureusement cette problématique, la méthodologie utilisée, les données recueillies et les résultats obtenus.
+Des questions sur ce cours?
+Inscrivez-vous aux cours
+9
+Crédits
+Cycle du cours
+Deuxième cycle
+Modes d'enseignement
+Stage
+Temps complet
+À l'horaire
+Hiver 2027
+Responsables
+Faculté des sciences et de génie
+Département d'informatique et de génie logiciel
+Restrictions à l'inscription
+Cheminement
+Doit être inscrit à:
+Intelligence artificielle
+Certaines sections de cours peuvent comporter des restrictions additionnelles.
+Cette activité est contributoire dans:
+Plus
+Moins
+Maîtrise en informatique - intelligence artificielle
+Cette page constitue la description officielle de cette activité. L'Université Laval se réserve le droit de modifier l'activité sans préavis. Tous les horaires indiqués sont sujets à changement.
+Répartition hebdomadaire
+0h
+Cours
+15h
+Laboratoire ou travaux pratiques
+12h
+Travail personnel
+27h
+Total
+Horaire
+Pour vous inscrire, accédez à monPortail .
+Hiver 2027 –
+1 section offerte
+IFT-6501
+En classe
+|
+Restrictions
+– Sections liées
+Ce cours comporte une section liée, soit une plage horaire supplémentaire obligatoire pour réaliser vos travaux pratiques, de laboratoire, en atelier ou de répétition. Vérifiez les plages horaires offertes plus bas.
+NRC
+11608
+Capacité maximale: 20 étudiants
+Enseignant:
+Pascal Tesson
+Plage horaire
+Type: Stage
+Dates: Du 11 jan. 2027 au 23 avr. 2027
+Restrictions à l'inscription
+Cheminement
+Doit être inscrit à:
+Intelligence artificielle
+Sections liées
+Les sections liées sont réservées aux travaux pratiques, de laboratoire, en atelier ou de répétition. Vous devez obligatoirement en choisir une lors de votre inscription.
+NRC
+11609
+A
+En classe
+– Restrictions
+Capacité maximale: 20 étudiants
+Enseignant:
+Pascal Tesson
+Plage horaire
+Type: Stage
+Dates: Du 11 jan. 2027 au 23 avr. 2027
+Restrictions à l'inscription
+Cheminement
+Doit être inscrit à:
+Intelligence artificielle
+Automne 2026 –
+1 section offerte
+IFT-6501
+En classe
+– Sections liées
+Ce cours comporte une section liée, soit une plage horaire supplémentaire obligatoire pour réaliser vos travaux pratiques, de laboratoire, en atelier ou de répétition. Vérifiez les plages horaires offertes plus bas.
+NRC
+81370
+Capacité maximale: 15 étudiants
+Plages horaires
+Type: Stage
+Dates: Du 31 août 2026 au 11 déc. 2026
+Journée: Vendredi
+Horaire: De 9h30 à 11h20
+Pavillon: Adrien-Pouliot
+Type: Stage
+Dates: Du 31 août 2026 au 11 déc. 2026
+Journée: Vendredi
+Horaire: De 12h30 à 15h20
+Pavillon: Adrien-Pouliot
+Sections liées
+Les sections liées sont réservées aux travaux pratiques, de laboratoire, en atelier ou de répétition. Vous devez obligatoirement en choisir une lors de votre inscription.
+NRC
+81371
+A
+En classe
+Capacité maximale: 15 étudiants
+Plage horaire
+Type: Stage
+Dates: Du 31 août 2026 au 11 déc. 2026
+Été 2026 –
+1 section offerte
+IFT-6501
+En classe
+– Sections liées
+Ce cours comporte une section liée, soit une plage horaire supplémentaire obligatoire pour réaliser vos travaux pratiques, de laboratoire, en atelier ou de répétition. Vérifiez les plages horaires offertes plus bas.
+NRC
+51273
+Capacité maximale: 10 étudiants
+Plage horaire
+Type: Stage
+Dates: Du 4 mai 2026 au 14 août 2026
+Sections liées
+Les sections liées sont réservées aux travaux pratiques, de laboratoire, en atelier ou de répétition. Vous devez obligatoirement en choisir une lors de votre inscription.
+NRC
+51274
+A
+En classe
+Capacité maximale: 10 étudiants
+Plage horaire
+Type: Stage
+Dates: Du 4 mai 2026 au 14 août 2026

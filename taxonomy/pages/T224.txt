@@ -1,0 +1,147 @@
+URL: https://library.uregina.ca/c.php?g=748643&p=5440392
+Final URL: https://library.uregina.ca/c.php?g=748643&p=5440392
+Title: AI Glossary - Artificial Intelligence - Archer Library at University of Regina
+Fetched: 2026-12-03
+
+AI Glossary - Artificial Intelligence - Archer Library at University of Regina
+Skip to Main Content
+Enter Search Words
+Search
+Artificial Intelligence: AI Glossary
+A guide to AI for academic purposes
+Artificial Intelligence at the University of Regina
+AI Training through the Library
+Citing Generative AI
+Toggle Dropdown
+Citation Styles
+Formatting AI Prompts
+AI Tools for Finding Research
+Toggle Dropdown
+Example: Business Administration
+Example: Art History
+Evaluating AI Tools
+Toggle Dropdown
+The ROBOT Method
+ROBOT Worksheet
+The SIFT Method
+AI Risks and Limitations
+Prompt Engineering
+AI Videos/Presentations
+Other Academic AI Resources
+AI Glossary
+Core Foundational Concepts and Ethics
+Core Concepts and Ethics
+Quick Index
+A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z
+A
+Artificial General Intelligence (AGI) : AI matching or exceeding human cognitive capabilities across any domain without needing task-specific training.
+Algorithm : A precise sequence of computational steps or rules used to transform inputs into outputs.
+Algorithmic Bias : Systematic and unfair discrimination embedded in an AI’s outputs, usually caused by historically biased training data or flawed developer assumptions.
+Attention Mechanism : A neural network component enabling models to focus on the most relevant parts of input data.
+Attribution : The ethical or legal requirement to credit the original human creators whose intellectual property was used to train or inform an AI system.
+B
+Backpropagation : The primary algorithm used to train neural networks by passing errors backward to adjust internal weights.
+Bias : Systematic, unfair prejudice in AI outputs caused by unrepresentative training data or flawed algorithmic assumptions.
+Biometric Surveillance : The use of AI and facial recognition technologies by governments or corporations to track individuals without explicit consent.
+Black Box Problem : The ethical dilemma arising from deep learning systems whose internal decision-making processes are too complex for humans to trace or understand.
+C
+Computer Vision : A branch of AI enabling machines to interpret, analyze, and process visual data like images and videos.
+Context Window : The maximum volume of structural data or text an AI model can process during a single interaction.
+Consent : The ethical principle stating that human creators must explicitly agree before their copyrighted material can be scraped for AI training sets.
+Copyright Infringement : The legal dispute arising when an AI model reproduces or closely mimics protected artistic, musical, or written works without authorization.
+D
+Deep Learning : A machine learning subset utilizing multi-layered artificial neural networks to map highly complex patterns.
+Data Scraping : The automated extraction of massive amounts of text, imagery, and code from the internet, which often bypasses traditional copyright boundaries.
+Deepfake : An AI-generated piece of media (video, audio, or image) that realistically depicts a real person saying or doing something they did not do.
+Diffusion Model : A generative AI architecture that synthesizes high-quality images by systematically denoising random patterns.
+E
+Embeddings : Mathematical representations of data transformed into high-dimensional vectors where geometrically closer items share semantic similarity.
+EU AI Act : The world’s first comprehensive legal framework for artificial intelligence, categorizing AI applications by risk and mandating strict transparency for foundation models.
+Explainable AI (XAI) / Explainability : Methodologies designed to make the internal decision-making processes of complex AI systems fully transparent and understandable to humans.
+F
+Few-Shot Learning : A technique allowing a pre-trained model to master a new task using only a handful of contextual examples.
+Fine-Tuning : The optimization process of adapting a generalized pre-trained model to execute specialized niche tasks.
+Fair Use : A legal doctrine currently being tested in courts to determine if training an AI on copyrighted data without permission constitutes a transformative, legally protected act.
+Four Pillars of AI Ethics : The widely accepted framework governing responsible AI development: fairness, accountability, transparency, and privacy.
+G
+Generative AI : Systems trained to synthesize entirely new and original content, including text, imagery, audio, and code.
+Generative Mimicry : The ability of an AI to perfectly replicate the unique style, voice, or artistic brushstrokes of a specific human creator, threatening their livelihood.
+Gradient Descent : An iterative optimization algorithm used to minimize errors by adjusting weights step-by-step during model training.
+Guardrails : Programmed safety layers and constraints built into models to block the generation of toxic, illegal, or harmful content.
+H
+Hallucination : A phenomenon where an AI model generates highly confident but factually incorrect, fabricated, or nonsensical information.
+Hallucination Liability : The legal and ethical responsibility holding developers or companies accountable when an AI fabricates harmful, defamatory, or dangerously false information.
+Human-in-the-Loop (HITL) : A system design that requires a human to review and approve critical AI decisions before they are finalized or deployed.
+Hyperparameters : Explicit external configurations set by engineers prior to training that govern a model's underlying learning process.
+I
+Inference : The operational phase where a fully trained AI model processes new, unseen data to generate a prediction or response.
+Informed Consent : Ensuring users fully understand how their personal data, conversations, or uploaded files will be stored and used to train future AI models.
+Instruction-Tuning : A variant of fine-tuning that optimizes a base model to accurately follow explicit user commands and directives.
+Intellectual Property (IP) : Legal rights protecting creations of the human mind, currently facing unprecedented challenges from AI systems that can generate art, music, and text instantly.
+J
+Joint Embedding : An AI framework that maps different modalities, such as text and images, into a unified vector space to analyze cross-modal relationships.
+K
+Knowledge Cutoff : The definitive calendar date marking the end of the historical dataset used to train an AI model.
+Knowledge Graph : A structured, network-based database that represents real-world entities and maps the explicit relationships between them.
+L
+Large Language Model (LLM) : Deep learning networks trained on massive text corpora to comprehend, predict, and generate human language.
+Laundering (Data Laundering) : The unethical practice of moving copyrighted data through academic or non-profit research channels to bypass commercial copyright restrictions.
+Loss Function : A mathematical formula calculating the exact variance between an AI's predicted output and the ground truth.
+Luddite Fallacy : The economic debate surrounding AI ethics regarding whether automation will permanently destroy human jobs or eventually create entirely new industries.
+M
+Machine Learning : An AI domain centered on developing statistical models that autonomously improve performance by discovering data patterns.
+Misinformation Proliferation : The ethical crisis concerning how cheaply and rapidly generative AI can manufacture highly convincing fake news and political propaganda.
+Model Laundering : Releasing a model that has been fine-tuned on illegally obtained or unethical data, effectively hiding the origin of the training set.
+Multimodal AI : Systems engineered with the capacity to process, blend, and output multiple data types simultaneously, like video and audio.
+N
+Natural Language Processing (NLP) : The interdisciplinary field focused on enabling computer systems to analyze, understand, and synthesize human languages.
+Neural Network : A computational architecture modeled after biological brains, consisting of interconnected node layers that filter data.
+Non-Consensual Intimate Imagery (NCII) : The highly unethical and illegal creation of deepfake pornography using the likeness of individuals without their permission.
+O
+One-Shot Learning : An extreme operational variant of machine learning where an AI correctly recognizes a new category from a single sample.
+Opt-In Mechanism : The creator-friendly framework where AI developers are legally barred from using any data unless the creator explicitly signs a waiver.
+Opt-Out Mechanism : A system allowing creators to tag their digital work with code (like robots.txt directives) to request that AI web crawlers do not scrape it.
+Overfitting : A training error where a model learns training data details too perfectly, failing to generalize to new datasets.
+P
+Plagiarism : The ethical violation of an AI model generating text or code that copies existing human work verbatim without proper citation or transformation.
+Prompt Engineering : The strategic art and science of structuring input text to extract optimal, accurate responses from generative models.
+Pruning : The systematic removal of redundant or unneeded neural connections to make an AI model smaller and faster.
+Public Domain : Works whose intellectual property rights have expired, which AI developers can legally use for training without restriction.
+Q
+Quantization : A model compression process converting internal parameters from high-precision floating points to lower-bit formats for edge deployment.
+R
+Regulatory Capture : The risk that dominant tech monopolies will influence AI legislation to create compliance costs so high that smaller, open-source competitors are pushed out.
+Reinforcement Learning (RL) : A training method where autonomous agents learn optimal behaviors via trial-and-error using reward and penalty functions.
+Retrieval-Augmented Generation (RAG) : An architectural framework optimizing LLMs by fetching verified facts from external databases prior to generating responses.
+Right to Be Forgotten : The legal and technical challenge of completely erasing an individual's personal data or copyrighted work from a model once it has already been trained.
+S
+Semantic Search : An intelligent retrieval process that surfaces documents based on contextual meaning rather than literal keyword matching.
+Stochastic Parrot : A critical term used to describe LLMs, arguing that they do not truly understand language, ethics, or copyright, but merely repeat statistically likely strings of text.
+Supervised Learning : Training an AI model using carefully cataloged inputs explicitly paired with correct ground-truth target outputs.
+Synthetic Identity Theft : Combining real, leaked personal data with AI-generated elements (like deepfake voices) to create entirely fake personas for financial fraud.
+T
+Token : The atomic building block of text (individual characters, syllables, or fractions of words) processed by language models.
+Training Data Transparency : The mandatory ethical and emerging legal requirement for AI companies to disclose exactly what datasets were used to build their models.
+Transformer : The foundational neural network architecture relying heavily on self-attention mechanisms to process sequential data effectively.
+Transformative Use : A key element of Fair Use law, debating whether turning millions of images into abstract mathematical weights creates something entirely new.
+U
+Unsupervised Learning : Training an algorithm to discover hidden organizational structures or patterns within data entirely devoid of human-labeled inputs.
+USCO Decisions (US Copyright Office) : Legal rulings establishing that purely AI-generated works lack human authorship and cannot receive copyright protection.
+V
+Vector Database : A specialized data architecture engineered to store, index, and rapidly search high-dimensional vector embeddings.
+Voice Cloning : The ethical challenge of using minutes of audio to replicate a human voice, leading to scams, unauthorized celebrity songs, and identity theft.
+W
+Watermarking : Digital cryptographic tags embedded invisibly into AI-generated text, images, or audio to prove the content was made by a machine.
+Weights : The adjustable internal numeric parameters within neural networks that dictate the relative strength and impact of data transmissions.
+X
+X-Embedding : High-dimensional mathematical representations applied to specialized or multi-domain data structures.
+Y
+YOLO (You Only Look Once) : A highly efficient, real-time computer vision algorithm designed to perform rapid object detection within single video frames.
+Z
+Zero-Shot Learning : The capability of an advanced AI model to successfully execute a completely novel task without receiving any prior training examples.
+<< Previous: Other Academic AI Resources
+Last Updated: Sep 14, 2026 10:06 AM
+URL: https://library.uregina.ca/ai
+Print Page
+Faculty and Staff Login
+Report a problem

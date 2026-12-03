@@ -1,0 +1,103 @@
+URL: https://libguides.macewan.ca/ai/assess
+Final URL: https://libguides.macewan.ca/ai/assess
+Title: Assessing Generative AI Outputs and Tools - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Fetched: 2026-12-03
+
+Assessing Generative AI Outputs and Tools - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Skip to Main Content
+MacEwan University Library
+Subject Guides
+Artificial Intelligence - Student Guide
+Assessing Generative AI Outputs and Tools
+Artificial Intelligence - Student Guide
+Profiles
+Home
+AI Basics
+Ethical and Legal Considerations
+Toggle Dropdown
+Academic Integrity
+Accessibility
+Bias
+Cognitive Impacts
+Copyright
+Environmental Impacts
+Indigenous Knowledge
+Labour
+Privacy
+Reliability and Accuracy
+Generative AI Tools
+Effective AI Use
+Disclosing AI Use and Citing AI Tools
+Toggle Dropdown
+Citing AI Tools in APA
+Citing AI Tools in Chicago
+Citing AI Tools in MLA
+Assessing Generative AI Outputs and Tools
+AI Literacy & Critical AI Literacy
+Toggle Dropdown
+Critical AI Literacy
+Anthropomorphism and AI Hype
+Critical AI Subcollection
+Turning Off Generative AI Features
+Small, Local, and Open-Weight Models
+AI Agents & Agentic AI
+Assessing Generative AI
+As with any tool used to inform your understanding, further your learning, or assist with content creation, ethical, evaluative, and appropriate use is key. Whether you are considering which AI tool to use or wondering when to trust generative AI outputs, the following can help:
+Assessing GenAI Outputs
+Assessing GenAI Tools: The ROBOT test
+Ethical and Legal Considerations
+Assessing GenAI Outputs
+Accuracy
+Generative AI tools like ChatGPT are able to produce many different types of content, from quick answers to questions, cover letters, poems, short stories, outlines, complete essays, and reports. The generated content created should be carefully checked, however, as it may contain errors (sometimes called "hallucinations" or "fabrications"), false claims, or plausible sounding, but completely incorrect or nonsensical answers.
+Generative AI can also be used to create fake images or videos (known as "deepfakes") so well that they are increasingly difficult to detect, so be careful which images and videos you trust, as they may have been created to spread disinformation.
+Bias
+Generative AI relies on both the information it has been trained on—and also often what it can retrieve on the open internet—to create new output. As information is frequently biased, the newly generated content may reflect a similar kind of bias. Examples of potential bias include gender-bias, racial bias, cultural bias, political bias, religious bias, and so on. Scrutinize AI generated content closely for inherent biases.
+Comprehensiveness
+AI-generated output may be selective as it depends on the algorithm(s) which have been used to create the responses, and although a GenAI tool may access a huge amount of information found on the internet as part of its response generation, it may not be able to access subscription based information that is located behind paywalls.
+AI-generated output may also lack depth, be vague rather than specific, and may be full of clichés, repetitions, and even contradictions.
+Currency
+AI tools may not always use the most current information in the content they create. In some disciplines it is crucial to have the most recent and updated information available. Think, for example, about the COVID-19 pandemic. Research was going at a very fast pace and it was important to have not only the most comprehensive and most reliable data available, but also the most recent. Technology is another area that is constantly changing, and information that is valid one year may not be valid the next. There are many other examples, and it is important that you check the publication dates for any sources of information that are used in AI-generated outputs.
+Sources
+Generative AI tools don't always include citations to the sources of information they use. They are also known to create citations which are incorrect and to simply make up citations to non-existent sources (sometimes referred to as AI "hallucination"). To avoid accidentally relying on an AI hallucination always confirm with a separate reliable source.
+Not crediting sources of information used and creating fake citations are both cases of academic misconduct and breaches of Academic Integrity. See MacEwan's Academic Integrity page .
+Also keep in mind what is sometimes called the "faithfulness" of how a GenAI tool may be representing a source. Even if a source exists and is cited properly by a tool, sometimes GenAI tools misrepresent their sources' conclusions. This is one of the reasons why it remains important to consult the source that has been retrieved: to confirm that the GenAI tool has accurately represented a retrieved source.
+Copyright
+Generative AI tools rely on what they can find in their vast knowledge repository to create new work, and a new work may infringe on copyright if it uses copyrighted work for the new creation.
+For example, there have been many lawsuits against tech companies that use images found on the internet to train their AI tools. One such lawsuit in the United States is by Getty Images which accuses Stable Diffusion of using millions of pictures from Getty's library to train its AI tool. They are claiming damages of US $1.8 trillion.
+There is much debate about the ownership of copyright for AI-generated outputs. Is the copyright owner the person who wrote the code for the AI tool, the person who came up with the prompt, or is it the AI-tool itself? Although currently in Canada, AI-generated content alone (without meaningful human creative input) is not copyright protected, this may change in the future. Also note that laws in other countries may differ from those in Canada.
+Assessing GenAI Tools: The ROBOT test
+There are a number of frameworks for assessing AI tools , including the ROBOT test developed by The LibrAIry .
+Reliability
+How reliable is the information available about the AI technology?
+If produced by another party, what are the author’s credentials? Biases?
+Objective
+What is the goal or objective of the use of AI?
+What is the goal of sharing information about it?
+To inform? To convince?
+Bias
+What could create bias in the AI technology?
+Are there ethical issues associated with this?
+Are bias or ethical issues acknowledged?
+Owner
+Who is the owner or developer of the AI technology?
+Who is responsible for it?
+Who can use it?
+Type
+Which subtype of AI is it?
+What kind of information system does it rely on?
+Does it rely on human intervention?
+The ROBOT test was created by Hervieux & Wheatley, and is made available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License .
+Further Learning/Other Evaluation Tools
+Check, Analyze, Reflect (University of Alberta Libraries, n.d., adapted from Tomaszewski, 2025)
+A quicker/simpler evaluation framework that the University of Alberta Libraries adapted from an article by Robert Tomaszewski .
+Evaluating AI (Digital Inquiry Group, 2026)
+A 7-part series of short videos about evaluating AI outputs from the Digital Inquiry Group (formerly Stanford History Education Group).
+Using AI ACCURATE-LE (University of Saskatchewan Library, n.d.)
+University of Saskatchewan Library's evaluation tool that includes the following criteria: Accuracy; Context; Clarity; Up-to-date; Relevance; Attribution; Thoroughness; Equity (Bias Check); Legal; Ethical.
+VALID-AI (University of Toronto Libraries, n.d.)
+University of Toronto Libraries' evaluation tool that includes the following steps: Validate data; Analyze algorithms; Legal and ethical considerations; Interpret how it works; Diversity and bias; Accuracy check; I.
+Credit
+Artificial Intelligence by Ulrike Kestler at the Kwantlen Polytechnic University Library is licensed under a CC-BY-NC-SA 4.0 licence. Teaching with Generative AI by BCIT Library Services is licensed under a CC-BY-NC 4.0 licence.
+Last Updated: Dec 2, 2026 4:57 PM | Print Page
+Licensed under CC BY-NC | Details and Exceptions
+Login to LibApps

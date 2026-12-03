@@ -1,0 +1,23 @@
+URL: https://www.unbc.ca/university-secretary/privacy-and-access/understanding-artificial-intelligence-ai-privacy-management-and-records-management
+Final URL: https://www.unbc.ca/university-secretary/privacy-and-access/understanding-artificial-intelligence-ai-privacy-management-and-records-management
+Title: Understanding artificial intelligence (AI), privacy management, and records management | UNBC
+Fetched: 2026-12-03
+
+Understanding artificial intelligence (AI), privacy management, and records management
+Generative AI is a field of AI that uses machine learning models to create/generate novel outputs based on user prompts/input data. AI tools are an exciting additional resource that can make some tasks easier or quicker to complete.
+While the UNBC community continues to consider and discuss how such tools will be integrated into data management, the University must maintain its legal and ethical obligations to protect the privacy of individuals whose information it manages. The following principles, taken from the Government of Canada’s Guide on the use of Generative AI , are provided to support UNBC’s faculty and staff in ensuring any use of AI tools when conducting University business is compliant with the BC Freedom of Information and Protection of Privacy Act and UNBC’s Protection of Privacy Policy .
+Principles for deployment of AI tools
+The purpose of these principles is to inform the framework for any deployment of generative AI tools at UNBC. Faculty or staff considering integrating a generative AI tool into their information management workflow must contact UNBC’s Access, Privacy and Records Management Office at privacy@unbc.ca .
+Understand and measure the impact of AI
+- Complete a Privacy Impact Assessment (PIA) prior to deploying the tool.
+- Provide training so that users can understand the tool.
+Be responsible for UNBC records and data
+- Do not enter personal or sensitive information into generative AI tools.
+- Use appropriate records management practices with generated data.
+Be transparent about uses
+- Describe the needs/use case and benefits of the tool.
+- Understand the secondary uses of data entered into the tool.
+Critically engage with generated data
+- Be aware of bias and ethical challenges of generative AI.
+- Fact-check any generated "evidence."
+For any questions about generative AI or the use of AI tools, please contact privacy@unbc.ca .

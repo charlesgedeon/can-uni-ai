@@ -1,0 +1,78 @@
+URL: https://libguides.macewan.ca/ai/ai_literacy
+Final URL: https://libguides.macewan.ca/ai/ai_literacy
+Title: AI Literacy & Critical AI Literacy - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Fetched: 2026-12-03
+
+AI Literacy & Critical AI Literacy - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Skip to Main Content
+MacEwan University Library
+Subject Guides
+Artificial Intelligence - Student Guide
+AI Literacy & Critical AI Literacy
+Artificial Intelligence - Student Guide
+Profiles
+Home
+AI Basics
+Ethical and Legal Considerations
+Toggle Dropdown
+Academic Integrity
+Accessibility
+Bias
+Cognitive Impacts
+Copyright
+Environmental Impacts
+Indigenous Knowledge
+Labour
+Privacy
+Reliability and Accuracy
+Generative AI Tools
+Effective AI Use
+Disclosing AI Use and Citing AI Tools
+Toggle Dropdown
+Citing AI Tools in APA
+Citing AI Tools in Chicago
+Citing AI Tools in MLA
+Assessing Generative AI Outputs and Tools
+AI Literacy & Critical AI Literacy
+Critical AI Literacy
+Anthropomorphism and AI Hype
+Critical AI Subcollection
+Turning Off Generative AI Features
+Small, Local, and Open-Weight Models
+AI Agents & Agentic AI
+AI Literacy
+AI literacy is a nascent domain in education and there are a variety of definitions and frameworks articulating what it means to be “AI literate.”
+Below are three slightly different definitions that capture different dimensions of AI literacy:
+Long & Magerko (2020) provide an early definition of AI literacy: “a set of competencies that enables individuals to critically evaluate AI technologies; communicate and collaborate effectively with AI; and use AI as a tool online, at home, and in the workplace” (p. 2).
+According to Lo (2025) , AI literacy is “the ability to understand, use, and think critically about AI technologies and their impact on society, ethics, and everyday life” (p. 120). Lo goes on to articulate that AI literacy consists of technical knowledge , ethical awareness , critical thinking , practical skills , and an understanding of AI’s societal impact .
+The Alberta Machine Intelligence Institute (AMII) (n.d.)—in its AI for All: Essentials for Students course —outlines AI literacy as “having the basic knowledge and skills to:
+Understand AI’s capabilities and limitations.
+Recognize where AI is being used in your daily life and work.
+Critically evaluate AI's outputs, considering both benefits and risks (such as identifying biases or "hallucinations").
+Make informed decisions about using AI and engaging in discussions about its role in society.”
+Explore the resources below to examine influential AI literacy frameworks and a variety of AI literacy modules and tutorials available from different organizations like AMII and other university libraries.
+AI Literacy Resources
+AI Literacy Articles:
+AI Literacy: A Guide for Academic Libraries (Lo, 2025) [commentary article]
+The AI Literacy Heptagon: A Structured Approach to AI Literacy in Higher Education (Hackl et al., 2026) [journal article]
+Conceptualizing AI Literacy: An Exploratory Review (Ng et al., 2021) [journal article]
+What is AI Literacy? Competencies and Design Consideration (Long & Magerko, 2020) [conference proceedings article]
+AI Literacy Frameworks:
+AI Competency Framework for Students (UNESCO, 2024)
+AI Literacy for All (Digital Education Council, 2025)
+AI Literacy for All: A Universal Framework (Lo, 2025)
+AI Literacy in Teaching and Learning: A Durable Framework for Higher Education (Kassorla et al., 2024)
+Empowering Learners for the Age of AI: An AI Literacy Framework for Primary and Secondary Education (OECD & European Union, 2026)
+A Framework for AI Literacy (Hibbert et al., 2024)
+Program for International Student Assessment (PISA) 2029 Media & Artificial Intelligence Literacy (MAIL) Assessment Framework (First Draft) (OECD, 2026)
+Stanford AI Literacy Framework (Stanford, n.d.)
+AI Literacy Modules/Tutorials:
+AI for All: Essentials for Students (Alberta Machine Intelligence Institute)
+AI Literacy Course Modules (Centre for Artificial Intelligence Ethics, Literacy and Integrity at the University of Calgary)
+Artificial Intelligence (AI) and Information Literacy (University of Maryland Libraries)
+Coursework and GenAI: A Practical Guide for Students (University of Toronto)
+GenAI Quickstart for Students (Concordia and McGill University Libraries)
+Generative AI Tutorials (University of Arizona Libraries)
+Last Updated: Dec 2, 2026 4:57 PM | Print Page
+Licensed under CC BY-NC | Details and Exceptions
+Login to LibApps

@@ -1,0 +1,149 @@
+URL: https://libguides.kpu.ca/genai/definition
+Final URL: https://libguides.kpu.ca/genai/definition
+Title: What is Generative Artificial Intelligence? - Generative Artificial Intelligence - LibGuides at Kwantlen Polytechnic University
+Fetched: 2026-12-03
+
+What is Generative Artificial Intelligence? - Generative Artificial Intelligence - LibGuides at Kwantlen Polytechnic University
+Skip to Main Content
+KPU Library
+Borrowing
+Library Home
+Borrowing from the Library
+Borrowing From
+Other Academic Institutions
+Borrowing and Fine Questions
+Course Reserves
+Equipment & Media Services
+Interlibrary Loans
+KPU Card
+Requesting KPU Material
+Returning Library Items
+Student Laptop Loans
+Research
+Resources
+Academic
+Integrity & Plagiarism
+Archives
+Articles and Databases
+Citation Style Guides
+Collections
+Copyright
+GenAI in Library Research
+Journal Titles
+KORA
+Research Help Guide
+Scholarly Publications
+Subject Guides
+Trades
+Video Tutorials
+Faculty
+Resources
+Data Services
+Library Instruction
+Library Resources to Support Teaching & Learning
+Library Tutorials &
+Activities
+Link.Scan.Open.
+Open Publishing Suite
+Placing Items on Reserve
+Research,
+Scholarship & Publishing at KPU
+Teaching Online
+Space +
+Technology
+Computers & Wifi
+Library
+Accessibility Services
+My Library Account &
+Passwords
+Off Site Access
+Our Facilities
+Printing,
+Photocopy, Scan
+Study Rooms & Bookings
+About
+About the Library
+FAQ
+Indigenization at KPU Library
+Library Accessibility Services
+Library Directory
+KPU Library News
+Welcome to KPU Library
+Contact
+Ask Us
+Contact Your Librarian
+Hours & Locations
+Library Directory
+Library Events
+Hours
+Search this Guide
+Search
+Generative Artificial Intelligence: What is Generative Artificial Intelligence?
+This guide provides documentation about generative artificial intelligence.
+Home
+Library AI workshops
+What is Generative Artificial Intelligence?
+Generative AI in Library Databases
+EBSCO
+JSTOR
+OVID
+Oxford
+Statista Research AI
+Using Generative AI in your Academic Research
+Generative AI Tools for Research and Searching
+Working with Prompts
+Using AI In Your Search Strategy
+Evaluating GenAI Output
+Generative AI and Academic Integrity
+Appropriate Use of GenAI
+Inappropriate Use of GenAI
+Citing GenAI
+Environmental and Social Impacts of GenAI
+Privacy & Security
+What is Artificial Intelligence?
+In order to understand what Generative Artificial Intelligence is, we first need to understand what Artificial Intelligence is.
+Artificial Intelligence (AI) refers to machines, and especially computer systems, doing tasks that typically require human-like intelligence.
+AI-enabled technologies are employed in many different fields, from manufacturing, transportation and medicine to banking, surveillance and entertainment, to name a few. You encounter them in daily life in examples like Alexa, Siri, facial recognition on your phone, voice-to-text messaging and autocorrection, getting directions from Google maps, rideshares like Uber app, recommendations for movies to watch on Netflix, ads that pop up in Facebook that are based on your search histories, online banking, and much more.
+Here are two videos that give an overview of Artificial Intelligence:
+What is Generative Artificial Intelligence?
+GenAI
+Types
+How it works
+What it can do
+What it can't do
+Generative Artificial Intelligence
+Generative artificial intelligence (GenAI) refers to a class of artificial intelligence models that create human-like content, such as text, images, music, or computer code, based on the large data sets they have been trained on.
+GenAI uses algorithms and neural network to learn patterns and relationships in data and generate new outputs based on that learning. This is different from traditional AI, which relies on analysis and prediction.
+Types of generative AI models
+Text Generators:
+These generate human-like text based on a prompt.
+Examples: ChatGPT, Claude, Perplexity, Elicit, Research Rabbit.
+Image Generators:
+These create new images or art based on input descriptions.
+Example: DALL&middot;E.
+Music & Sound Generators:
+These create music compositions or sound effects.
+Example: OpenAI's MuseNet.
+Video Generators:
+These models can create videos from text prompts or manipulate existing video content.
+Example: Synthesia
+How generative AI works
+(Source: Victoria University, AI in Education for Students)
+What generative AI can do:
+always produces something new.
+responds to prompts at very high speed.
+generates responses based on the data it has been trained with.
+is capable of producing coherent, impressive, and diverse content.
+What generative AI can't do:
+is not designed to function as a research database.
+requires a prompt to generate content.
+relies on the datasets it has been trained on and the information it can access.
+cannot tell the difference between fact and fiction.
+is unable to determine what is morally or ethically right or wrong.
+cannot replace human effort or critical thinking skills.
+<< Previous: Library AI workshops
+Next: Generative AI in Library Databases >>
+Last Updated: Dec 3, 2026 12:07 PM
+URL: https://libguides.kpu.ca/genai
+Print Page
+Login to LibApps

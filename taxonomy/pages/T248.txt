@@ -1,0 +1,25 @@
+URL: https://lib.uvic.ca/gen-ai
+Final URL: https://uviclibraries.github.io/gen-ai-research/
+Title: About the Workshop | GenAI - Intro & Prompt Design
+Fetched: 2026-12-03
+
+GenAI Introduction & Prompt Design: A Double-Edged Sword
+Time plan: Pre-work 25 min • Mini-lecture 15 min • Hands-on 65 min
+GenAI can accelerate good work—or amplify weak work. This workshop gives you simple prompts, safety rules, and practice so you can use GenAI productively without undermining judgment or academic integrity.
+You’ll start with prompt design and the ethics/safety basics that matter in student research. In the hands-on segment, you’ll evaluate GenAI outputs for accuracy and bias , and you’ll see how UVic policies shape responsible use.
+What you’ll learn (learning objectives)
+By the end of this introductory workshop, you will be able to:
+Explain GenAI and list where it helps in academic work.
+Write better prompts using audience, format, constraints, and evidence requests.
+Run a basic fact-check loop (ask for claims → verify with two sources → correct errors).
+Adjust privacy settings and read terms and conditions with a safety mindset.
+Use GenAI for practical tasks (brainstorming, outlining, formatting) without breaching integrity.
+Evaluate output quality for accuracy, relevance, bias, and missing context.
+Custom Instructions for Your GenAI Tools to help make them more reliable and less sycophantic.
+Follow UVic expectations for academic integrity and responsible use.
+NEXT STEP: Pre-Workshop Activities
+Generative AI Workshop Pathway
+This workshop is part of our Generative AI Workshop Pathway for students, faculty, and staff. It spans foundational to advanced research and productivity skills:
+GenAI Introductory Workshops
+GenAI Intermediate Workshops
+GenAI Advanced Workshops

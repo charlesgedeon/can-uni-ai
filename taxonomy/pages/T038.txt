@@ -1,0 +1,55 @@
+URL: https://library.concordia.ca/help/ai/index.php
+Final URL: https://library.concordia.ca/help/ai/index.php
+Title: AI Literacy · Help & How-to · Concordia University Library
+Fetched: 2026-12-03
+
+AI Literacy
+As part of our commitment to information literacy, the Library supports AI literacy across campus.
+For Concordia-wide information, see the Concordia AI Resources Hub
+On this page
+AI learning modules
+Acknowledging AI use
+Academic AI tools
+Workshops
+The Concordia Library aims to support our community in making informed and intentional choices about if, when, and how to use artificial intelligence (AI) in evolving information environments. We do not encourage uncritical adoption of AI-powered tools, recognizing the associated academic and societal concerns. We cultivate and develop AI literacy to support responsible engagement and decision-making in teaching, learning, and research, and to uphold the integrity of scholarship and knowledge.
+AI learning modules
+GenAI Quickstart for Students
+These interactive 15-minute modules are a starting point for thinking about when and how to use GenAI in academic contexts—or not! Explore scenarios and dilemmas to think through the role AI tools might have in your academic life.
+GenAI tools - when, which and how
+GenAI and learning
+GenAI and academic integrity
+GenAI and professor expectations
+GenAI and graduate research
+GenAI Quickstart: Foundations for Faculty
+What is GenAI
+Types of GenAI Tools
+Tips for Using GenAI
+Responsible Use Considerations
+Privacy & Security Considerations
+Potential Uses in Teaching | Learning | Research |
+General Workplace Tasks
+Related
+Guidelines for Teaching with Generative Artificial Intelligence
+Concordia's Centre for Teaching and Learning
+Relevant modules from Quick Things for Digital Knowledge
+ChatGPT and Generative AI
+Machine learning
+Relevant modules from Critial Toolkit for Navigating Information
+AI Deepfakes
+Algorithmic Effects
+Acknowledging AI use
+See the Library's recommended practices for acknowledging the use of AI tools in academic assignments, research publications, and general workplace documents.
+Related FAQ
+Are there copyright considerations I need to think about when using generative AI (GenAI) tools?
+Academic AI tools
+Beyond general purpose tools like Copilot or ChatGPT, there are a growing number of academically-focused artificial intelligence (AI) tools to assist with a variety of academic tasks and research processes. The Academic AI tools guide summarizes and provides examples of these tools arranged in broad categories by type. It is intended as a starting point for personal exploration and learning and is not an endorsement .
+Getting started
+Discovery
+Qualitative analysis
+Quantitative analysis
+Hypothesis generation
+Responsible use of academic AI tools
+Generative AI in library databases
+Workshops
+Instructors can contact their subject librarian to request a course-specific workshop for students. All students and staff are welcome to attend the Library's general workshops .
+Updated: September 1, 2026

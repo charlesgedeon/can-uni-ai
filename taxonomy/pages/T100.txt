@@ -1,0 +1,30 @@
+URL: https://www.mtroyal.ca/AI/index.htm
+Final URL: https://www.mtroyal.ca/AI/index.htm
+Title: AI@MRU | MRU
+Fetched: 2026-12-03
+
+Toggle navigation
+AI@MRU
+Framework for Responsible AI
+Guidelines for AI Use in the Classroom
+Guidelines for Everyday Use of AI
+Library Guide to GenAI for Academic Work
+Research and AI at MRU
+Advisory: AI Writing Detection
+AI Literacy
+Artificial intelligence (AI) is increasingly shaping teaching, learning, research and university operations. MRU supports the thoughtful and responsible use of AI in ways that develop human capability, protect privacy and security, and align with our academic and institutional values.
+Framework for Responsible AI
+In Spring 2025, MRU established an AI Steering Group to provide campus-wide strategic advice including a Framework and set of principles for campus-wide AI use and governance. Discover MRU’s Framework for Responsible Artificial Intelligence .
+Using AI at MRU
+AI can support learning, creativity, research and everyday work, but it must be used carefully. Before using AI, consider whether the tool is appropriate for the task, whether the information you are using is sensitive or confidential, and whether AI use is permitted in your course, research or work context.
+Gemini, Gemini Notebook and your mtroyal.ca account
+All students and employees can access Gemini and Gemini Notebook through their mtroyal.ca Google Workspaces. By using your MRU account, your data remains protected within our secure domain and is not used to train public AI models. Users remain responsible for verifying outputs and following MRU guidance on privacy, security, academic integrity and responsible use. Learn more about Guidelines for Everyday Use of AI.
+Resources
+Guidelines for Everyday Use of AI
+Learn how to use MRU-approved AI tools, including Gemini, to support everyday tasks such as drafting, summarizing, organizing and communicating.
+Guidelines for AI Use in the Classroom
+Developed by MRU's Gen AI Teaching and Learning Working Group, this resource provides students and instructors with principles and practical guidance to support ethical, transparent, and informed use of AI in teaching and learning .
+Library Guide to GenAI for Academic Work
+Learn practical and critical skills for using GenAl in ways that support learning, research and academic work.
+Research and AI at MRU
+Provided by the Office of Research, Scholarship and Community Engagement and the AI in Research Working Group of the Research and Scholarship Committee, this page proviodes support for researchers in the responsible use of AI.

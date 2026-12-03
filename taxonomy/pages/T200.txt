@@ -1,0 +1,81 @@
+URL: https://library.ulethbridge.ca/Generative_AI/Tools
+Final URL: https://library.ulethbridge.ca/Generative_AI/Tools
+Title: Generative AI Tools - Generative AI - Resources at ULethbridge Library
+Fetched: 2026-12-03
+
+Generative AI Tools - Generative AI - Resources at ULethbridge Library
+Skip to Main Content
+Generative AI
+Home
+AI Basics
+Generative AI Tools
+Effective AI Prompting
+Evaluating AI
+Acknowledging & Citing
+Help Guides Home
+Are You Ready to Use Generative AI?
+Before using Generative AI for an assignment check with your instructor. Some instructors may not permit AI use for any part of an assignment, while some may ask that you get permission prior to use and that you acknowledge this use.
+Generative AI: Which Tools Should You Use?
+With so many generative AI tools available, deciding which one to use for a particular task can be difficult.
+Key considerations:
+Learn which AI tools are best for specific purposes. See examples below.
+For proprietary or sensitive information, use University-licensed AI tools which require UofL login (see below).
+While many AI tools may have free versions, most have usage limits without a paid subscription.
+Use grounded AI ( Source: MacEwan Library ) tools for information-seeking. Always confirm with reliable sources!
+For Scholarly Research-Oriented Tasks
+Finding scholarly articles
+Synthesizing and summarizing information from scholarly articles
+Asking comprehension questions about a specific scholarly article
+Start by searching library databases and Google Scholar for more comprehensive coverage.
+Examples of semantic search-enabled AI tools for research:
+Consensus [ Create an Account Here ] - Uses the Semantic Scholar database
+Elicit - Uses the Semantic Scholar database
+Assistant by Scite - Uses many sources , including open-source collections
+For your own work
+Ensure your original work is not being used to train AI models
+Useful for original, proprietary, or sensitive information
+Operates within a 'walled garden' where no information leaks to external sources
+Examples of University-licensed AI tools:
+Microsoft 365 Copilot Chat
+Google Gemini
+For Writing and Wordsmithing Tasks:
+Brainstorming ideas or narrowing your topic for a research paper
+Identifying keywords and synonyms for searching in the library databases
+Summarizing and outlining information in preparation for writing tasks ***
+Wordsmithing tasks, grammar checks, etc. ***
+***Check with your instructor before using AI for written assignments***
+Examples of AI tools:
+ChatGPT
+Perplexity AI
+Microsoft Copilot
+For Internet Searching Tasks
+Finding and synthesizing information from webpages that answer your question
+Getting a summary of information from a specific website
+Examples of grounded AI tools that can include web search results:
+Perplexity AI
+Microsoft Copilot
+Google Gemini
+For Creative Design:
+creating videos, images, and multimedia content
+analyzing a variety of music to generate original compositions
+translating text into accurate images
+Examples of AI tools:
+Runway Gen-1 - synthesize new videos
+Soundful - music generator
+DALL&middot;E - image creator
+Credits
+Using Generative AI by University of Alberta Library is licensed under a CC-BY-NC 4.0 licence.
+Artificial Intelligence - Student Guide by MacEwan University Library is licensed under a CC BY-NC-SA licence.
+Ask
+US
+IM - NOW!
+EMAIL
+IN PERSON
+PHONE
+TEXT
+Book a Research Appointment
+Last Updated: Oct 16, 2026 12:45 PM
+URL: https://library.ulethbridge.ca/Generative_AI
+Print Page
+Staff Login
+Report a problem

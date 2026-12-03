@@ -1,0 +1,68 @@
+URL: https://guides.library.queensu.ca/ai/ethics
+Final URL: https://guides.library.queensu.ca/ai/ethics
+Title: Bias in AI Design - Generative AI - Research Guides at Queen's University Library
+Fetched: 2026-12-03
+
+Bias in AI Design - Generative AI - Research Guides at Queen's University Library
+Skip to Main Content
+Queen's University Library
+Research Guides
+3 column
+Generative AI
+Bias in AI Design
+Search this Guide
+Search
+Generative AI
+Generative AI and the research process
+GenAI and the Research Process
+AI Literacy
+Toggle Dropdown
+CARL Digital Literacy Framework
+Generative AI Algorithms
+GenAI Tools and Possible Uses
+Citation and Acknowledgement
+Prompt Engineering
+Evaluating Tools & Output
+Toggle Dropdown
+ROBOT Method
+SIFT Method
+Ethical Considerations
+Bias in AI Design
+Environmental Impact
+Privacy
+Research Integrity
+Academic Integrity
+Data Sources
+Transparency
+Hallucinations
+Guardrails
+Copyright and AI
+Teaching & Learning
+Bias in AI Design
+Bias can be introduced to AI models and technologies at multiple points, including during their "commission, design, development, and deployment" (NIST, 2022, v).​
+Bias can be introduced unintentionally, and can come from various sources, including: ​
+Bias in statistical and computational processes​
+happens in the datasets and algorithms used in AI development​
+Human bias​
+introduced by the people developing, training and testing AI through things like data selection for AI training, data weighting, etc.​
+Systemic bias​
+happens at multiple levels, including institutional, group, and individual level, introducing bias through the datasets, decision-making, planning, practices, and procedures​
+Some common examples of systemic biases which impact AI include racism, sexism, and ableism​
+Hanacek, N. (n.d.) AI bias iceberg [image]. National Institute of Standards and Technology . https://www.nist.gov/image/ai-bias-iceberg
+Increased diversity in the teams that develop, train, test, and deploy AI models can help mitigate these biases.​
+Biases are involved in the decision making and reasoning for developing AI models, and what the purpose of those models is, the application of the models, and how they are deployed.​
+The data that is used to train AI can introduce bias. ​
+This training data is frequently collected from the internet without any assessment for its accuracy, quality, representability, or neutrality. ​
+As a result, the existing inherent, unconscious and conscious biases, systemic racism, stereotypes, and misinformation from that data is reproduced and perpetuated by AI models. ​
+Lack of diversity in training datasets also contributes to the under and over-representation of groups​
+For example: facial recognition algorithms trained on a dataset that over-represent white and male-presenting faces are likely to create errors when analysing faces of people of colour and female-presenting faces.​
+Another example: Image banks used to train AI for image generation can reproduce racial and gendered stereotypes associated with gender, race, and professions, i.e. Images generated of entrepreneurs resulting in images of exclusively white men while images generated of nurses result in images of women
+​
+Related Readings
+Hanacek, N. (n.d.). AI bias iceberg [image]. National Institute of Standards and Technology. https://www.nist.gov/image/ai-bias-iceberg
+Schwartz, R., Vassilev, A., Greene, K., Perine, L., Burt, A., & Hall, P. (2022). Figure 5. How biases contribute to harms. Towards a standard for identifying and managing bias in artificial intelligence. National Institute of Standards and Technology (U.S.), p. 27 https://doi.org/10.6028/NIST.SP.1270
+Shams, R. A., Zowghi, D., & Bano, M. (2023). AI and the quest for diversity and inclusion: a systematic literature review. AI and Ethics , 1-28.
+Last Updated: Jul 15, 2026 1:27 AM
+Have a question or comment? Let us know! Ask Us and we’ll make sure your message is directed to the appropriate contact.
+© Copyright Queen's University Library Kingston, Ontario, Canada
+Queen's University is situated on the territory of the Haudenosaunee and Anishinaabek

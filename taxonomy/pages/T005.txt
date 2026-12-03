@@ -1,0 +1,152 @@
+URL: https://www.bcit.ca/computing-academic-studies/computing/ai-at-bcit-computing/
+Final URL: https://www.bcit.ca/computing-academic-studies/computing/ai-at-bcit-computing/
+Title: AI at BCIT Computing – BCIT
+Fetched: 2026-12-03
+
+School of Computing & Academic Studies
+Computing
+AI at BCIT Computing
+AI at BCIT Computing
+Page Sidebar Navigation
+School of Computing & Academic Studies About the School Contact
+Basic Health Sciences Courses
+Faculty & Staff
+Chemistry Courses
+Analytical Chemistry
+Faculty & Staff
+Communication Programs & Courses Part-time Programs and Courses
+Courses for Full-Time Programs
+Post-Admission Language Support 1-on-1 Help: Language Support
+English Conversation Group
+Online English Exercises
+Language Support Classes
+Research & Publications
+About Us
+Industry Training & Collaboration
+Student Support
+Course Transfer Credits & Make-ups
+English Assessments English Assessments Frequently Asked Questions
+Faculty and Staff
+English Pre-Entry & Upgrading Placement
+Registration
+Courses
+Frequently Asked Questions
+Contacts
+Computing Computing Flexible Learning Not Sure Where to Begin?
+Credentials
+Application Training
+Student Resources
+Frequently Asked Questions
+Course & Program Changes
+Admin Faculty & Staff
+Tech It Out Quarterly
+AI at BCIT Computing
+Student Awards
+Industry Training Services
+Indigenous Student Support
+Join the Instructional Team
+Contacts
+Forensic Science & Technology Digital Forensics and Cybersecurity Cybersecurity at BCIT
+Crime and Intelligence Analysis
+Forensic Science
+Forensic Health Science
+Faculty and Staff
+Forensic DNA Lab
+Microcredentials, Workshops & Events Workshops & Events
+Summer Field School
+Student Research Projects
+Frequently Asked Questions
+Investigator Newsletter
+Liberal Studies Courses
+Past Events Panel 1: Cultural Dimensions of Literacy
+Panel 2: Ethical Dimensions of Literacy
+Panel 3: Reading, Writing, & Technology
+Panel 4: Literacy and Pedagogy
+Frequently Asked Questions
+Bachelor's Degree Requirements
+Faculty & Staff
+Contacts
+Mathematics Math 11/12 Competency Test Frequently Asked Questions
+Math Upgrade Courses
+Flexible Learning Courses
+Day School Courses
+Resources
+Better Math Information for teachers
+Grade 10 printable sample problems
+About our Better Math team
+Help Us Build Our Math Database
+Faculty & Staff
+Contacts
+Physics Pre-entry & Upgrading
+Physics Flexible Learning Courses
+Faculty & Staff
+Contacts
+Technology Professional Programs For Employers - Work-Terms & Projects
+Contacts
+Industry Connections Industry Training
+Student Projects First Year Project Course Eco Apps
+Events Calendar
+Industry Sponsored Student Projects Frequently Asked Questions
+Past Projects
+Submit Your Project
+Contact Us
+Research Mitacs Funding Disaster Resilience Research
+Research Committee & Contacts
+Research Areas
+News
+News about Artificial Intelligence (AI) and Machine Learning (ML) is everywhere now. While some worry about job losses to machines, AI/ML is opening up new opportunities and frontiers through speed and processing capacity.
+At BCIT Computing, our students are learning to use AI tools and also to create them. Industry wants grads who can use AI tools, choose the right AI tool for different tasks, and adapt to emerging roles. Many programs at BCIT touch on related AI tools, and Computing Flexible Learning continually refines and updates its part-time courses to add AI topics where relevant.
+The following full-time BCIT Computing programs offer at least one course with significant AI content. Check them out:
+Toggle expand all/collapse all
+Computer Systems Technology (CST) Diploma
+Computer Systems Technology teaches a progression of mathematics and computing fundamentals, providing students with the required fundamentals for applying, developing, and innovating with AI , and importantly, reviewing and critiquing AI-generated code.
+Students synthesize solutions to novel problems using AI.
+Students can extend deeper in the field and apply for the AIML Option in the second year of the full-time diploma . Applied AIML work focuses on applying different machine learning techniques to data sets, developing AIML systems, as well as evaluating the performance of machine learning systems.
+The CST program is also available in Computing Flexible Learning .
+Take a look at how AIML students are pushing the boundaries of AI with their innovative projects:
+Student Project I Ping Pong Referee
+Student Project II Virtual Piano
+Close
+Computer Information Technology (CIT) Diploma
+Computer Information Technology students are introduced to AI tools, including how Large Language Models (LLMs) work and their limitations, as well as Machine Learning (ML) basics for data analytics.
+IT generalists are using AI to make their jobs easier and to speed up tasks.
+Close
+Bachelor of Science in Applied Computer Science
+AI is interwoven into the B.Sc. in Applied Computer Science , as it applies to the study of data, applications development, application security, game development, and cybersecurity.
+A full required course, COMP 8085: Artificial Intelligence , is devoted to AI, and provides expertise in creating and modifying required AI algorithms and techniques. The course considers real world problems that need to be solved with applications of AI and how to build such applications, such as the techniques to create challenging non player characters (NPC) in games development or password strength classification and intrusion detection in network security.
+Close
+Master of Science in Applied Computing
+The Master of Science (M.Sc.) in Applied Computing includes a heavy focus on ML and AI with multiple courses and project opportunities.
+Students develop the skills required to evaluate, design, develop and improve Artificial Intelligence (AI) algorithms through hands-on projects and problem solving, and develop a portfolio of Al projects.​
+Grads are expert in the underpinnings of leading-edge AI and are positioned to apply predictive model solutions to industry problems.
+Close
+Applied Data Analytics Certificate (ADAC)
+Applied Data Analytics Certificate (ADAC) students in Computing Flexible Learning learn the principles of advanced statistics behind Artificial Intelligence and Machine Learning (AI/ML) for Data Analytics.
+Close
+Technology Support Professional (TSP)
+AI literacy is incorporated throughout the Technology Professional Program as a tool that can augment tech support work.
+Students learn to use AI to help with planning, documentation, time management, critical thinking, troubleshooting and problem-solving as they prepare for an IT career.
+Close
+Front-End Web Developer (FWD)
+The Front-End Web Developer program teaches students how to use Generative AI tools to aid learning and productivity in both design and development.
+During the AI Tools for Web Development course , students will learn about the latest tools and techniques to use in their other courses and in their careers after graduating.
+Close
+Office Administrator with Technology (OAT)
+AI literacy is integrated throughout the Office Administrator with Technology (OAT) program , giving students practical experience with AI tools increasingly used by administrative and office professionals in today’s workplace.
+Students learn practical applications of Generative AI for communication, document creation, research, productivity, and workflow improvement, while developing prompt engineering and responsible AI skills.
+Close
+Computing faculty on AI
+Computing Flexible Learning programming instructor Jason Wilder
+“AI is a tool that augments our capabilities, allowing us to focus on more complex and innovative aspects of our work.”
+Database Option Head Dr. Tejinder Randhawa
+"Data is fuelling a transformational change in society with the growth of AI and the massive data sets available across sectors."
+Program Head Dr. Michal Aibin
+"The ultimate goal of our work is to help build safer, more resilient communities and ecosystems.”
+Students on AI
+AI & Insurance
+The CST 2024 final project worked on Claim Craft, an AI-powered application designed to help automate the insurance adjusting claims process.
+AI & YVR
+Student teams gathered at the Vancouver International Airport (YVR)  to participate in a Hackathon to redefine future airport operations and maintenance.
+AI & Impact
+The 2023 school year for first year CST students wrapped up with an intense five-week team project involving impactful Artificial Intelligence.
+In AI We Trust. But Should We? | Aaron Hunter | TEDxAbbotsford

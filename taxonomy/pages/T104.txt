@@ -1,0 +1,52 @@
+URL: https://library.mtroyal.ca/copyright/ai
+Final URL: https://library.mtroyal.ca/copyright/ai
+Title: Generative AI Tools - Copyright Office - MRU Library Website at Mount Royal University
+Fetched: 2026-12-03
+
+Generative AI Tools - Copyright Office - MRU Library Website at Mount Royal University
+Skip to Main Content
+Enter Search Words
+Search
+Copyright | Generative AI Tools
+Home
+Intro to Copyright
+Getting Help
+Employees
+Students
+Indigenous Knowledge
+Resources & Tools
+Generative AI Tools
+The following resource addresses copyright considerations for faculty, staff, and students at Mount Royal University (MRU) who are using generative AI tools in teaching, learning, and research.
+For quick reference, see the FAQ . For additional support, contact the Copyright Advisor ( mrucopyright@mtroyal.ca ).
+The content of this page is evolving and subject to change. Last updated: May 11, 2026.
+Quick Tip : Some copyright, licensing, privacy, and security risks may be reduced when you use MRU-approved tools (i.e. Google Gemini and NotebookLM using your institutional login), but approval does not remove the need to check permissions and terms of use.
+What is Generative AI?
+Generative AI can create or revise content, including text, images, video, and code. It is usually built by training a model on large amounts of existing content (ex. text, audio, video, etc.), called training data . The model learns patterns from the training data and when prompted by a user (receiving an “input”), the technology uses what it has learned to produce new data (an “output”). Building these tools usually involves making copies of existing material.
+What practical steps can I take to respect and protect copyright when I use generative AI tools?
+Choosing a Tool
+Providing Input to Generative AI Tools; Prompting
+Using Output; What Comes Out
+Training a Model
+Deploying a Model
+What content can I use in generative AI tools?
+Generally Safe Options
+Library-Licensed Resources (such as journal articles or eBooks)
+Additional MRU Resources
+Where does Canadian copyright law fit?
+Our understanding and guidance may change as new legislation, regulations, case law, and policies develop.
+This page was adapted from “ Generative AI Tools and Copyright Considerations ” by the University of Toronto Libraries, licensed under Creative Commons Attribution 4.0.
+Taylor McPeak
+She/Her
+Email Me
+Contact: Email: mrucopyright@mtroyal.ca
+Phone: 403.440.8946
+Office: EL 4423L
+Subjects: Copyright
+Copyright Decision Tool
+Copyright Decision Tool
+MRU employees have the responsibility to abide by Canada’s Copyright Act and by the University’s own copyright policies.
+This decision tool will help you determine whether you can use a copyright protected work in the way you would like to.
+Adapted from "Copyright Decision Tree" by Simon Fraser University Copyright Office, used under CC BY-NC 4.0.
+Close
+Disclaimer
+This content from the MRU Copyright Office is provided to the Mount Royal University community for informational and educational purposes and is not to be construed or relied upon as professional or legal opinion or advice.

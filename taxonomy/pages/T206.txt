@@ -1,0 +1,46 @@
+URL: https://libguides.lib.umanitoba.ca/ai/citing
+Final URL: https://libguides.lib.umanitoba.ca/artificialintelligence
+Title: Artificial Intelligence - Artificial Intelligence - LibGuides at University of Manitoba
+Fetched: 2026-12-03
+
+Artificial Intelligence - Artificial Intelligence - LibGuides at University of Manitoba
+Skip to Main Content
+Search this Group
+Search
+Artificial Intelligence: Artificial Intelligence
+Artificial Intelligence
+About this guide
+What is Generative AI?
+AI Literacy and Critical Thinking
+AI Prompts
+AI Tools
+This link opens in a new window
+Citations & Disclosure
+Copyright
+This link opens in a new window
+Ethics & AI
+Guidelines & Resources
+Upcoming Workshops
+This link opens in a new window
+Glossary
+Learn at the Libraries
+This link opens in a new window
+Artificial
+Intelligence
+About this Guide
+This guide is designed to support members of the UM community as they consider how to engage with AI appropriately in their academic work. Students should look to their instructor to determine if, and in what ways, AI use may be appropriate in their coursework.
+What is Generative AI?
+Artificial Intelligence (AI) is a broad term which refers to the simulation of human intelligence processes by machines, especially computer systems (Oxford English Dictionary, 2023). Generative AI (GenAI) is a kind of AI which generates new text, images, videos, or other content. Large Language Models are a way that language can be represented mathematically by calculating the relationships between words or parts of words. When you "talk to" a genAI chatbot, your sentences are broken down into tokens (numerical representations of words or parts of words), and a statistically likely series of tokens is generated, forming a response.
+AI generated text is
+a plausible imitation of something a human might write;
+nonprobablistic, which means it produces different text each time, even given the same training data and prompts
+See the glossary for more definitions.
+AI Literacy & Critical Thinking
+In addition to learning about the available academic research AI tools and how to use them, learning more about how models work helps users better anticipate and understand their behaviour. For instance, it's not hard to see why mathematically plausible text would occasionally contain inaccuracies or errors. Another issue which is particularly important for academic research is that generated text typically does not follow standard citation practices, including by not citing sources, by generating inaccurate citations (referred to as "hallucinating" citations), or by inaccurately citing sources ("citation faithfulness"). Bias has also been identified in generated text; users should be aware of this and other ethical issues which arise with the training and use of AI tools. GenAI users should always verify information with authoritative sources, and think critically about the information provided.
+Last Updated: Nov 25, 2026 12:38 PM
+URL: https://libguides.lib.umanitoba.ca/artificialintelligence
+Print Page
+Login to LibApps
+Report a problem
+Conditions of Access:
+https://umanitoba.ca/libraries/conditions-access
