@@ -45,6 +45,8 @@ h2{font-size:1.75rem;line-height:1.15;margin-bottom:6px}
 ul.fix{margin:0;padding-left:1.2em;max-width:74ch;color:var(--ink2)}
 ul.fix li{margin:8px 0}
 ul.fix b{color:var(--ink)}
+.combo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.combo a.shot{border-bottom:0;border-right:1px solid var(--line);aspect-ratio:auto}
+@media(max-width:900px){.combo{grid-template-columns:minmax(0,1fr)}.combo a.shot{border-right:0;border-bottom:1px solid var(--line)}}
 .foot{color:var(--muted);font-size:.875rem;padding-bottom:40px}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -97,10 +99,15 @@ ul.fix b{color:var(--ink)}
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <div class="rec">
-    <h2>My recommendation: A, with B's lookup behind its button</h2>
-    <p>A explains why the project matters in about five seconds, and it works for every kind of visitor. Its "What does your university say?" button would open B's lookup instead of just scrolling to the directory, so a visitor goes from "universities disagree" to "here's where mine stands" in one step. C's numbers are better used in LinkedIn posts, on the About page, and as a press page for journalists.</p>
-  </div>
+  <article class="opt combo">
+    <a class="shot" href="explore-ab.html"><img src="assets/explore-shots/ab.png" alt="Combined prototype: the York and TMU quotes, then 'So where does your university stand?' with a search box"></a>
+    <div class="body">
+      <h3>My recommendation: A and B combined</h3>
+      <p>The first screen is A's contradiction. Directly under it, "So where does your university stand?" puts B's lookup in place of A's button, so there's no extra click. Picking an institution opens its report card with its documents and its stance on the five questions. The directory still sits underneath for anyone who wants to browse.</p>
+      <p>It works on phones too: the quotes stack, and the page scrolls to the report card when you pick an institution. C's numbers are better used in LinkedIn posts, on the About page, and as a press page for journalists.</p>
+      <p class="go"><a href="explore-ab.html">Open the combined prototype</a></p>
+    </div>
+  </article>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">

@@ -96,6 +96,8 @@
           ? `Takes a position on ${answered} of the ${QUESTIONS.length} questions where Canadian universities disagree.`
           : `Its published guidance doesn't take a position on any of the ${QUESTIONS.length} questions where Canadian universities disagree.`}
           <a href="insights.html">How other universities answer →</a></div>` : ""}`;
+      if (out.getBoundingClientRect().top > innerHeight * 0.6)
+        out.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
     };
 
     const paint = () => {
@@ -135,5 +137,5 @@
     set("n-date", new Date(S.generated + "T12:00:00").toLocaleDateString("en-CA", { day: "numeric", month: "long", year: "numeric" }));
   }
 
-  ({ a: heroA, b: heroB, c: heroC })[document.body.dataset.hero]();
+  ({ a: heroA, b: heroB, c: heroC, ab: () => { heroA(); heroB(); } })[document.body.dataset.hero]();
 }
