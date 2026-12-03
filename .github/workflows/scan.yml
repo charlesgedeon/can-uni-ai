@@ -4,7 +4,7 @@ name: Scan university AI pages
 # AI guidance pages. Results are committed back to the branch it ran on:
 #   reports/    link check (dead, moved, changed pages)
 #   discovery/  candidate pages to review, and recall against known URLs
-# Nothing here edits the Google Sheet or the live site.
+# Nothing here edits data/*.csv or the live site.
 
 on:
   workflow_dispatch:

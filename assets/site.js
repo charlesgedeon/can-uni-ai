@@ -2,68 +2,27 @@
    site.js — shared configuration, data loading, and helpers
    ==================================================================
 
-   ┌────────────────────────────────────────────────────────────────┐
-   │  THE ONLY THING YOU NORMALLY NEED TO EDIT IS THE SHEET CONFIG  │
-   │  DIRECTLY BELOW. Everything else reads from your Google Sheet. │
-   └────────────────────────────────────────────────────────────────┘
-
-   HOW TO CONNECT YOUR SHEET
-   -------------------------
-   Put the four CSVs in one Google Sheet, one per tab, named exactly:
-   institutions, resources, insights, prompts. Then, for EACH tab:
-
-     File ▸ Share ▸ Publish to web
-       ▸ pick that one tab (not "Entire document")
-       ▸ pick Comma-separated values (.csv)
-       ▸ Publish
-
-   Paste the four URLs it hands you into SHEET.urls below. Leave
-   "Automatically republish when changes are made" ticked and your
-   edits go live on their own within a few minutes.
-
-   Publishing one tab at a time is deliberate: only the tabs you
-   publish can be read. Anything else in the workbook — scratch notes,
-   contacts, institutions you're still unsure about — stays private.
-   That is NOT true of the link-sharing option further down, which
-   exposes the whole spreadsheet to anyone who reads this file.
+   WHERE THE DATA LIVES
+   --------------------
+   Four CSV files in this repo's data/ folder are the only source:
+   institutions.csv, resources.csv, insights.csv, prompts.csv.
+   Edit them (by hand, in a spreadsheet app, or with an agent) and
+   commit. Nothing else needs connecting.
 
    HOW THE DATA LOADS
    ------------------
-   The page paints immediately from assets/data-snapshot.js (a frozen
-   copy of the sheet), then fetches the live sheet in the background and
-   re-renders if it succeeds. So the directory is instant on mobile,
-   works with no network, and can never show a blank page — but it still
-   picks up your edits within one reload.
+   The page paints immediately from assets/data-snapshot.js (a copy of
+   the CSVs built by tools/build-snapshot.js), then fetches the CSVs
+   themselves and re-renders if they arrive. So the directory is instant
+   on mobile and works offline, and a CSV edit shows up on the next
+   reload even before the snapshot is rebuilt.
    ================================================================== */
 
-const SHEET = {
-  /* RECOMMENDED — paste the four "Publish to web" CSV URLs here.
-     Each looks like:
-       https://docs.google.com/spreadsheets/d/e/2PACX-…/pub?gid=123&single=true&output=csv
-     Copy them from the Publish to web dialog itself. Do NOT use a URL
-     copied from a browser "Download CSV" button — those point at
-     googleusercontent.com, expire, and start returning 400s. */
-  urls: {
-    institutions: "",
-    resources:    "",
-    insights:     "",
-    prompts:      "",
-  },
-
-  /* FALLBACK — only used when the urls above are blank.
-     Share ▸ Anyone with the link ▸ Viewer, then paste the ID from the
-     sheet's address bar. Quicker to set up and picks up edits
-     instantly, which makes it handy while you're building. But it
-     publishes your whole workbook to anyone who views this file, and
-     it leans on an undocumented Google endpoint, so move to the
-     published URLs above before the site is public. */
-  id: "",
-  tabs: {
-    institutions: "institutions",
-    resources:    "resources",
-    insights:     "insights",
-    prompts:      "prompts",
-  },
+const DATA = {
+  /* Paths are relative to the page, so this works on GitHub Pages and
+     on a local server alike. */
+  base: "data/",
+  tabs: ["institutions", "resources", "insights", "prompts"],
 };
 
 /* ------------------------------------------------------------------
@@ -81,37 +40,6 @@ const SITE = {
 /* ==================================================================
    CSV loading
    ================================================================== */
-
-/** A published URL wins; otherwise fall back to the link-shared sheet. */
-function csvUrl(tab) {
-  const published = String((SHEET.urls && SHEET.urls[tab]) || "").trim();
-
-  if (published) {
-    if (published.includes("googleusercontent.com")) {
-      console.error(
-        `[directory] The URL for "${tab}" points at googleusercontent.com. ` +
-        `Those links are temporary and will start failing. Copy the URL from ` +
-        `the Publish to web dialog instead — it should begin ` +
-        `https://docs.google.com/spreadsheets/d/e/2PACX-`
-      );
-    } else if (!published.includes("output=csv")) {
-      console.warn(
-        `[directory] The URL for "${tab}" doesn't end in output=csv, so it's ` +
-        `probably publishing as a web page rather than CSV. Re-check the ` +
-        `format dropdown in the Publish to web dialog.`
-      );
-    }
-    return published;
-  }
-
-  if (!SHEET.id) return null;
-  return `https://docs.google.com/spreadsheets/d/${SHEET.id}` +
-         `/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(SHEET.tabs[tab])}`;
-}
-
-/** True when the site has any live source configured at all. */
-const sheetConfigured = () =>
-  Boolean(SHEET.id) || Object.values(SHEET.urls || {}).some(u => String(u).trim());
 
 /* A small RFC-4180 CSV parser. Handles quoted fields, embedded commas,
    embedded newlines, and doubled quotes — which the Markdown insight
@@ -143,42 +71,33 @@ function parseCsv(text) {
 }
 
 async function fetchTab(tab) {
-  const url = csvUrl(tab);
-  if (!url) throw new Error(`No URL configured for tab "${tab}"`);
-  const res = await fetch(url, { cache: "no-store" });
-  if (!res.ok) throw new Error(`${tab}: HTTP ${res.status}`);
+  const res = await fetch(DATA.base + tab + ".csv", { cache: "no-cache" });
+  if (!res.ok) throw new Error(`${tab}.csv: HTTP ${res.status}`);
   const rows = parseCsv(await res.text());
-  if (!rows.length) throw new Error(`${tab}: sheet returned no rows`);
+  if (!rows.length) throw new Error(`${tab}.csv has no rows`);
   return rows;
 }
 
 /**
- * Render from the snapshot right away, then upgrade to live sheet data.
+ * Render from the snapshot right away, then upgrade to the CSVs.
  * @param {(data, meta) => void} render  called once or twice
  */
 async function loadData(render) {
   const snap = window.SNAPSHOT || {};
   render(snap, { source: "cached", date: snap.generated });
 
-  if (!sheetConfigured()) {
-    setSourceNote("cached", snap.generated,
-      "No Google Sheet connected yet — see SHEET.urls in assets/site.js.");
-    return;
-  }
-
   try {
-    const [institutions, resources, insights, prompts] = await Promise.all([
-      fetchTab("institutions"), fetchTab("resources"),
-      fetchTab("insights"),     fetchTab("prompts"),
-    ]);
+    const [institutions, resources, insights, prompts] =
+      await Promise.all(DATA.tabs.map(fetchTab));
     const live = { institutions, resources, insights, prompts };
     render(live, { source: "live" });
     setSourceNote("live");
     reportJoinProblems(live);
   } catch (err) {
-    console.warn("[directory] Live sheet unavailable, showing the cached snapshot.", err);
+    // Expected when the page is opened straight from disk (file://).
+    console.warn("[directory] Couldn't load data/*.csv, showing the snapshot.", err);
     setSourceNote("cached", snap.generated,
-      "Live sheet unreachable — check that it's shared with anyone who has the link.");
+      "The data files didn't load; this is the copy bundled with the page.");
   }
 }
 
@@ -190,8 +109,8 @@ function reportJoinProblems(data) {
   )];
   if (orphans.length) {
     console.warn(
-      "[directory] These names appear in the resources tab but not in the " +
-      "institutions tab, so their documents will not show up. Usually a typo " +
+      "[directory] These names appear in resources.csv but not in " +
+      "institutions.csv, so their documents will not show up. Usually a typo " +
       "or a curly-vs-straight apostrophe:", orphans
     );
   }
@@ -201,7 +120,7 @@ function setSourceNote(source, date, hint) {
   const el = document.getElementById("source-note");
   if (!el) return;
   const label = source === "live"
-    ? "Live from Google Sheets"
+    ? "Latest data"
     : `Cached copy${date ? " from " + fmtDate(date) : ""}`;
   el.innerHTML =
     `<span class="dot dot--${source}"></span><span>${esc(label)}</span>`;

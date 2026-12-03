@@ -1,99 +1,45 @@
 # canuniai.ca — Canadian University AI Approaches
 
 A static directory of generative-AI policies, guidelines, and teaching resources
-published by Canadian post-secondary institutions. Content lives in a Google
-Sheet; the site is plain HTML/CSS/JS with no build step and no server, so it
-runs on GitHub Pages as-is.
+published by Canadian post-secondary institutions. The content is four CSV
+files in `data/`; the site is plain HTML/CSS/JS with no build step and no
+server, so it runs on GitHub Pages as-is.
 
 ---
 
-## Connecting your Google Sheet
+## Editing the data
 
-**1. Build the sheet.** Create one Google Sheet with four tabs, named exactly:
-
-```
-institutions    resources    insights    prompts
-```
-
-Import the CSVs in `/data` into the matching tabs (File ▸ Import ▸ Upload ▸
-*Insert new sheet*, then rename the tab).
-
-**2. Publish each tab.** For each of the four tabs:
-
-> File ▸ Share ▸ **Publish to web** ▸ pick that **one tab** (not "Entire
-> document") ▸ pick **Comma-separated values (.csv)** ▸ **Publish**
-
-Leave *Automatically republish when changes are made* ticked. Copy the URL it
-gives you — it looks like:
+Everything the site shows comes from four files:
 
 ```
-https://docs.google.com/spreadsheets/d/e/2PACX-…/pub?gid=123&single=true&output=csv
+data/institutions.csv   one row per institution
+data/resources.csv      one row per document
+data/insights.csv       the Insights page
+data/prompts.csv        the rotating line above the directory
 ```
 
-**3. Paste the four URLs** into `assets/site.js`:
+Edit them however you like (a text editor, Excel or Numbers, or an agent),
+keep the header row as it is, and commit. The change is live on the next page
+load once GitHub Pages has published it.
 
-```js
-const SHEET = {
-  urls: {
-    institutions: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQzSb79dEu_wTilttEy7pAe4-yjMNYncQ36jgW_YIAu1tdVndQMfS0bUuvGCJwHYmCyK8XoAXw5f4ct/pubhtml#gid=0&output=csv",
-    resources:    "https://docs.google.com/spreadsheets/d/e/2PACX-1vQzSb79dEu_wTilttEy7pAe4-yjMNYncQ36jgW_YIAu1tdVndQMfS0bUuvGCJwHYmCyK8XoAXw5f4ct/pubhtml#gid=2143168976&output=csv",
-    insights:     "https://docs.google.com/spreadsheets/d/e/2PACX-1vQzSb79dEu_wTilttEy7pAe4-yjMNYncQ36jgW_YIAu1tdVndQMfS0bUuvGCJwHYmCyK8XoAXw5f4ct/pubhtml#gid=306385816&output=csv",
-    prompts:      "https://docs.google.com/spreadsheets/d/e/2PACX-1vQzSb79dEu_wTilttEy7pAe4-yjMNYncQ36jgW_YIAu1tdVndQMfS0bUuvGCJwHYmCyK8XoAXw5f4ct/pubhtml#gid=841758503&output=csv",
-  },
-  ...
-};
-```
-
-That's the whole setup. Edit a cell and the change reaches the site on its own,
-usually within a few minutes.
-
-> **Copy the URL from the Publish dialog, not from a browser "Download CSV"
-> button.** The latter gives you a `googleusercontent.com` address that's
-> session-based and starts returning `400 Bad Request` later. The site logs a
-> clear console error if it spots one.
-
-### Why publish one tab at a time
-
-Only the tabs you publish can be read. Everything else in the workbook — scratch
-notes, contacts, institutions you're still weighing up, anything you'd rather not
-have quoted back at you — stays private.
-
-### The quicker alternative, and why it isn't the default
-
-You can instead do Share ▸ **Anyone with the link** ▸ Viewer and put just the
-sheet ID in `SHEET.id`. It's less setup and picks up edits instantly, which makes
-it useful while you're building. Two reasons not to ship it:
-
-- The ID sits in public JavaScript. Anyone can paste it into
-  `docs.google.com/spreadsheets/d/{ID}/edit` and read **every tab** in the
-  workbook, not just the four.
-- It relies on an undocumented Google endpoint (`/gviz/tq`) that infers a data
-  type per column. Mostly-empty date columns are exactly the case where that
-  misbehaves.
-
-Both methods are supported in the code; a published URL always wins over the ID,
-so you can develop with one and ship with the other.
+If you use a spreadsheet app, save as **CSV UTF-8** so accents and curly
+apostrophes survive.
 
 ## How the page loads
 
-The site paints instantly from `assets/data-snapshot.js` — a frozen copy of the
-sheet — then fetches the live sheet in the background and re-renders if it
-arrives. This means:
+The site paints instantly from `assets/data-snapshot.js`, a copy of the CSVs,
+then fetches `data/*.csv` and re-renders if they arrive. This means:
 
 - the directory is fast on mobile and works with no network,
-- a slow or unreachable Google never leaves a visitor staring at a blank page,
-- your edits still show up on the next reload.
+- a CSV edit shows up on the next reload, even before the snapshot is rebuilt.
 
-The footer says which one you're looking at: a green dot for live data, an amber
-dot for the cached copy. If you see amber on the live site, open the browser
-console — the reason is logged there.
+The footer says which one you're looking at: a green dot for the CSVs, an amber
+dot for the bundled copy. Amber is normal if you open `index.html` straight from
+disk; serve the folder instead (`python3 -m http.server`).
 
-Refresh the snapshot occasionally so it doesn't drift:
-
-```bash
-# download each tab as CSV into /data first
-node tools/build-snapshot.js
-```
+The snapshot rebuilds itself: `.github/workflows/snapshot.yml` runs
+`node tools/build-snapshot.js` whenever `data/*.csv` changes on `main`. To do
+it by hand, run that command and commit `assets/data-snapshot.js`.
 
 ---
 
@@ -111,10 +57,10 @@ on the 1st of each month. Results are committed back to the branch it ran on.
 GitHub turns off scheduled runs after 60 days without a commit, so check now
 and then that it's still running.
 
-**Then:** the candidates are sorted by hand into a review sheet (for example
-`discovery/review-2026-12.csv`). Approved rows go into the Google Sheet, the
-four tabs are downloaded into `data/`, and `node tools/build-snapshot.js`
-refreshes the offline copy.
+**Then:** the candidates are sorted by hand into a review file (for example
+`discovery/review-2026-12.csv`). `tools/verify-review.js` (or the *Verify
+review sheet* action) opens every row and suggests Approve = Y / N / ?.
+Approved rows are added to `data/resources.csv`.
 
 The crawl can't see everything. Pages on other domains (Google Sites, a
 WordPress blog on a different host) and sites that block bots are missed, so
@@ -122,7 +68,7 @@ a web search per institution is still worth doing for the gaps.
 
 ---
 
-## The sheet, tab by tab
+## The data files, column by column
 
 ### `institutions` — one row per institution
 
@@ -132,7 +78,7 @@ what the directory is for.
 
 | Column | Notes |
 |---|---|
-| `Institution` | The join key. Must match the `resources` tab **exactly**. |
+| `Institution` | The join key. Must match `resources.csv` **exactly**. |
 | `Province` | Groups the results. |
 | `City` | Shown on the card. |
 | `Institution Type` | University, Polytechnic, College, Research Institute… |
@@ -149,7 +95,7 @@ and a faculty-level policy are three rows, not a fight over one link.
 
 | Column | Notes |
 |---|---|
-| `Institution` | Must match the `institutions` tab exactly. |
+| `Institution` | Must match `institutions.csv` exactly. |
 | `Resource Title` | The document's real title. Blank falls back to the type. |
 | `URL` | |
 | `Document Type` | Policy · Principles · Guidelines · Guidance · Statement · Library Guide · Toolkit · Syllabus Language · Resource Hub |
@@ -168,7 +114,7 @@ and a faculty-level policy are three rows, not a fight over one link.
 | `Publish` | `No` hides the row. |
 
 The values in the filter dropdowns are generated from whatever is actually in
-the sheet, so adding a new `Document Type` needs no code change — but keeping
+the data, so adding a new `Document Type` needs no code change — but keeping
 the vocabulary tight keeps the filters useful.
 
 **Blank cells are fine.** Every field except `Institution` and `URL` degrades
