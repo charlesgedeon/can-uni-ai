@@ -36,11 +36,13 @@ const AI_TERM = /(^|[^a-z])(ai|ia|iag|genai|gen-ai|llms?|chatgpt|copilot|gpt)([^
 const ACADEMIC = /teach|learn|course|syllab|instruct|facult|student|academic|integrity|assess|pedagog|enseign|apprentiss|[eé]tudiant|cours|int[eé]grit|plagiar|librar|libguide|guide|polic|politique|principle|principe|ctl|tlc|senate|s[eé]nat|provost|registrar|r[eè]glement|regulation|use-of|usage|utilisation|toolkit|resource|ressource|faq/i;
 const INTEGRITY = /academic[-_ ]?integrity|academic[-_ ]?misconduct|int[eé]grit[eé][-_ ]?(acad|intellect)|plagiar/i;
 const EXCLUDE = /news|nouvelles|actualit|events?\b|[eé]v[eé]nement|\/20\d\d\/\d\d\/|stories|press|media-release|communiqu|careers?|jobs|emploi|\/people\/|\/profiles?\/|\/directory\/|alumni|dipl[oô]m[eé]s|magazine|podcast|\/tag\/|\/category\/|\/author\/|\/research\/(labs?|groups?)\/|\.(jpe?g|png|gif|svg|webp|mp4|mp3|zip|docx?|pptx?|xlsx?)$/i;
-const FOLLOW = /teach|learn|enseign|p[eé]dagog|librar|biblioth|integrity|int[eé]grit|student|[eé]tudiant|faculty|instruct|academic|acad[eé]mique|provost|vice-recteur|ctl|tlc|guides?|resources|ressources|policies|politiques|r[eè]glements|ai|ia/i;
+const FOLLOW = /teach|learn|enseign|p[eé]dagog|librar|biblioth|integrity|int[eé]grit|student|[eé]tudiant|faculty|instruct|academic|acad[eé]mique|provost|vice-recteur|\b(ctl|tlc|cte|citl|ctlt|cat|tls)\b|guides?|resources|ressources|policies|politiques|r[eè]glements|(^|[^a-z])(ai|ia|genai)([^a-z]|$)|artificial|artificielle|generative/i;
 
-const SUBDOMAINS = ["libguides", "guides", "ai", "genai", "ia", "teaching", "ctl", "tlc", "library", "lib",
-  "biblio", "bibliotheque", "learningcentre", "academicintegrity", "policies", "secretariat"];
-const MAX_SITEMAPS = 80, MAX_URLS = 300000, MAX_CRAWL = 35, MAX_FETCH = 40, EXCERPT = 3500;
+const SUBDOMAINS = ["libguides", "guides", "ai", "genai", "ia", "teaching", "ctl", "tlc", "cte", "citl", "ctlt",
+  "teachingcommons", "library", "lib", "biblio", "bibliotheque", "learningcentre", "academicintegrity",
+  "integrity", "policies", "secretariat", "wordpress", "blogs", "sites", "researchcentres", "pedagogie"];
+const MAX_SITEMAPS = 150, MAX_URLS = 400000, MAX_CRAWL = 120, MAX_FETCH = 60, EXCERPT = 3500;
+const SUBHOST = /teach|learn|enseign|p[eé]dagog|librar|biblio|integrit|ctl|tlc|cte|citl|ctlt|^ai$|^genai$|^ia$|wordpress|blogs|sites|researchcentres|polic|secretariat|provost|academic/i;
 
 const pathOf = u => { try { const x = new URL(u); return decodeURIComponent(x.pathname + x.search); } catch { return u; } };
 
@@ -115,9 +117,9 @@ async function discover(inst) {
   if (home.html) {
     for (const l of L.links(home.html, home.finalUrl)) {
       const h = new URL(l.url).hostname;
-      if (!hosts.has(h) && L.rootDomain(h) === root && FOLLOW.test(h.split(".")[0])) {
+      if (!hosts.has(h) && L.rootDomain(h) === root && SUBHOST.test(h.split(".")[0])) {
         const a = await hostAlive(h);
-        if (a) hosts.set(a.finalHost, a);
+        if (a && L.rootDomain(a.finalHost) === root) hosts.set(a.finalHost, a);
       }
       if (hosts.size > 14) break;
     }
@@ -137,24 +139,47 @@ async function discover(inst) {
   const queue = [...hosts.keys()].map(h => ({ url: `https://${h}/`, depth: 0 }));
   if (!hosts.has(base.hostname)) queue.unshift({ url: base.href, depth: 0 });
   const visited = new Set();
+  const newHosts = new Set();
   while (queue.length && log.crawled < MAX_CRAWL) {
-    const { url, depth } = queue.shift();
-    const k = L.normUrl(url);
-    if (visited.has(k)) continue;
-    visited.add(k);
-    const p = (k === L.normUrl(base.href) && home.html) ? home : await L.fetchPage(url, { timeout: 15000 });
-    log.crawled++;
-    if (!p.html) continue;
-    for (const l of L.links(p.html, p.finalUrl)) {
-      add(l.url, "crawl", l.text);
-      const h = new URL(l.url).hostname;
-      if (depth < 2 && L.rootDomain(h) === root && !EXCLUDE.test(l.url) &&
-          (FOLLOW.test(pathOf(l.url)) || FOLLOW.test(l.text)) && !/\.pdf$/i.test(l.url))
-        queue.push({ url: l.url, depth: depth + 1 });
+    const batch = [];
+    while (queue.length && batch.length < 4) {
+      const item = queue.shift();
+      const k = L.normUrl(item.url);
+      if (visited.has(k)) continue;
+      visited.add(k);
+      batch.push(item);
     }
-    // Prioritise links that already look AI-related.
+    const pages = await Promise.all(batch.map(({ url }) =>
+      (L.normUrl(url) === L.normUrl(base.href) && home.html) ? home : L.fetchPage(url, { timeout: 15000 })));
+    log.crawled += batch.length;
+    pages.forEach((p, i) => {
+      if (!p.html) return;
+      for (const l of L.links(p.html, p.finalUrl)) {
+        add(l.url, "crawl", l.text);
+        const h = new URL(l.url).hostname;
+        if (L.rootDomain(h) !== root) continue;
+        if (!hosts.has(h) && SUBHOST.test(h.split(".")[0])) newHosts.add(h);
+        if (batch[i].depth < 2 && !EXCLUDE.test(l.url) &&
+            (FOLLOW.test(pathOf(l.url)) || FOLLOW.test(l.text) || FOLLOW.test(h.split(".")[0])) && !/\.pdf$/i.test(l.url))
+          queue.push({ url: l.url, depth: batch[i].depth + 1 });
+      }
+    });
+    // Prioritise links that already look AI-related, then shallow ones.
     queue.sort((a, b) => (AI_TERM.test(b.url) ? 1 : 0) - (AI_TERM.test(a.url) ? 1 : 0) || a.depth - b.depth);
   }
+
+  // Sitemaps of subdomains first seen while crawling (e.g. cte.example.ca).
+  for (const h of [...newHosts].slice(0, 6)) {
+    const a = await hostAlive(h);
+    if (!a || hosts.has(a.finalHost) || L.rootDomain(a.finalHost) !== root) continue;
+    hosts.set(a.finalHost, a);
+    let starts = [...a.robots.matchAll(/^\s*sitemap:\s*(\S+)/gim)].map(m => m[1]);
+    if (!starts.length) starts = [`https://${h}/sitemap.xml`, `https://${h}/wp-sitemap.xml`];
+    const urls = await readSitemaps(starts, log);
+    log.sitemapUrls += urls.size;
+    for (const u of urls) add(u, "sitemap");
+  }
+  log.hosts = [...hosts.keys()];
 
   // 4. shortlist
   const rank = { strong: 0, weak: 1, context: 2 };
