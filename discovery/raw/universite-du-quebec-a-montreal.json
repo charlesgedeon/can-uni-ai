@@ -1,0 +1,50 @@
+{
+ "institution": "Université du Québec à Montréal",
+ "province": "Quebec",
+ "base": "https://uqam.ca/",
+ "hosts": [
+  "uqam.ca",
+  "francais.uqam.ca",
+  "srve.uqam.ca",
+  "servicesalimentaires.uqam.ca",
+  "bibliotheques.uqam.ca",
+  "registrariat.info.uqam.ca",
+  "portailetudiant.uqam.ca"
+ ],
+ "sitemaps": 37,
+ "sitemapUrls": 1257,
+ "crawled": 35,
+ "rawMatches": 2,
+ "allMatchedUrls": [
+  "https://etudier.uqam.ca/programme?code=4768",
+  "https://recherche.uqam.ca/unites_de_recherche/chaire-de-recherche-du-quebec-sur-lintelligence-artificielle-et-le-numerique-francophones/"
+ ],
+ "candidates": [
+  {
+   "url": "https://etudier.uqam.ca/programme?code=4768",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Marketing numérique et intelligence artificielle intégrée au marketing",
+   "status": 200,
+   "finalUrl": "https://etudier.uqam.ca/programme?code=4768",
+   "kind": "html",
+   "title": "Diplôme d'études supérieures spécialisées en marketing numérique et intelligence artificielle intégrée au marketing (4768) | UQAM | Université du Québec à Montréal",
+   "textLength": 13174,
+   "aiMentions": 14,
+   "text": "Présentation du programme\nDans cette page...\nConditions d'admission\nDans cette page...\nCours à suivre et horaires\nGrille de cheminement\nParticularités\nDans cette page...\nPerspectives professionnelles\nÉtudes de 2 e et 3 e cycles\nChamps de recherche\nRemarques et règlements\nFaire une demande d'admission\nVidéo\nPlus d'information\nCode Titre Grade Crédits\n4768 Diplôme d'études supérieures spécialisées en marketing numérique et intelligence artificielle intégrée au marketing Diplôme d'études supérieures spécialisées, DESS 30\nTrimestres d'admission\nContingent\nRégime et durée des études\nCampus\nAutomne\nHiver\nDates limites d'admission\nProgramme non contingenté\noffert sous un régime d'études à temps partiel\nMontréal\nNouvelles UQAM\nTrois nouveaux programmes en marketing numérique et intelligence artificielle\nCours à suivre et horaires\nLégende des symboles\net\nA26\nH27\nE27\nLégende des symboles\nTrimestres\nCes boîtes indiquent les trimestres auxquels se donnera le cours.\nCours offert à l’ Automne 2026 (A26) et à l’ Hiver 2027 (H27)\nA26\nH27\nE27\nCours non offert à l’ Été 2027 (E27)\nPréalables\nLe symbole indique que le cours a des préalables. Consultez la description du cours pour les connaître.\nEnseignement en ligne\nDans certains programmes, des cours sont marqués de l’icône d’écran* qui signifie qu’un ou plusieurs groupes du cours est offert en ligne (à distance, hybride ou comodal). L'encadré de chaque groupe contient des informations pertinentes concernant les modalités d'enseignement.\n* Il est possible qu’un cours marqué de l’icône d’écran ne soit pas offert en ligne à tous les trimestres.\nPlus d’informations : Modalités d’enseignement en ligne\nTrimestres\nCes boîtes indiquent les trimestres auxquels se donnera le cours.\nCours offert à l’ Automne 2026 (A26) et à l’ Hiver 2027 (H27)\nA26\nH27\nE27\nCours non offert à l’ Été 2027 (E27)\nPréalables\nLe symbole suivant indique que le cours a des préalables. Consultez la description du cours pour les connaître.\nEnseignement en ligne\nDans certains programmes, des cours sont marqués de l’icône d’écran* qui signifie qu’un ou plusieurs groupes du cours est offert en ligne (à distance, hybride ou comodal). L'encadré de chaque groupe contient des informations pertinentes concernant les modalités d'enseignement.\n* Il est possible qu’un cours marqué de l’icône d’écran ne soit pas offert en ligne à tous les trimestres.\nPlus d’informations : Modalités d’enseignement en ligne\nMes cours favoris\nCe système permet de sélectionner vos cours favoris en prévision de votre inscription qui se fait sur le portail étudiant .\nTrimestre\nCours\nGroupe\n(Sauf indication contraire, les cours comportent 3 crédits.)\nLes cours obligatoires suivants (21 crédits) :\nINF7190 - Essentiels des technologies web pour la gestion et le marketing\nA26\nH27\nE27\nDétails du cours\nDescription\nHoraire - Automne 2026\nHoraire - Hiver 2027\nHoraire - Été 2027\nMGT8115 - Considérations éthiques, règlementation et protection des données sur Internet et par l'IA dans le contexte du marketing numérique\nA26\nH27\nE27\nDétails du cours\nDescription\nHoraire - Automne 2026\nHoraire - Hiver 2027\nHoraire - Été 2027\nMKG8101 - Introduction à l'application de l'IA en marketing numérique\nA26\nH27\nE27\nDétails du cours\nDescription\nHoraire - Automne 2026\nHoraire - Hiver 2027\nHoraire - Été 2027\nMKG8102 - Veille marketing (1 cr.)\nA26\nH27\nE27\nDétails du cours\nDescription\nHoraire - Automne 2026\nHoraire - Hiver 2027\nHoraire - Été 2027\nMKG8103 - Compétences en gestion des affaires en marketing ("
+  },
+  {
+   "url": "https://recherche.uqam.ca/unites_de_recherche/chaire-de-recherche-du-quebec-sur-lintelligence-artificielle-et-le-numerique-francophones/",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Visitez le site de la chaire.",
+   "status": 200,
+   "finalUrl": "https://recherche.uqam.ca/unites_de_recherche/chaire-de-recherche-du-quebec-sur-lintelligence-artificielle-et-le-numerique-francophones/",
+   "kind": "html",
+   "title": "Chaire de recherche du Québec sur l’intelligence artificielle et le numérique francophones | Portail de la recherche et de la création",
+   "textLength": 1599,
+   "aiMentions": 2,
+   "text": "Chaire de recherche du Québec sur l’intelligence artificielle et le numérique francophones\nChaires FRQ\nFaculté de communication\nCotitulaire\nDestiny Tchehouali\nDépartement de communication sociale et publique\nCotitulaire\nJonathan Roberge\nCentre Urbanisation Culture Société (INRS)\nPrésentation\nFinancée par le Fonds de recherche du Québec (FRQ), la création de la Chaire survient dans un contexte marqué par de nombreux questionnements sur l’avenir de la culture et des savoirs de langue française dans une ère de transformations numériques. Les travaux de la Chaire s’appuient sur le constat selon lequel l’avenir de la langue française dépend de sa capacité à être présente, utilisée et transmise à travers une multitude de ressources et de contenus qu’il importe de rendre accessibles et découvrables dans l’environnement numérique.\nLa programmation de recherche de la Chaire comporte trois axes :\nLe premier axe étudie l’écosystème techno-scientifique de l’IA d’ici et cherche à comprendre autant les dynamiques d’innovation que les attentes des chercheurs et de la population ;\nLe second s’intéresse aux enjeux socio-culturels autour de la découvrabilité des contenus francophones de leur production et distribution jusqu’à leur consommation ;\nLe troisième axe porte sur la gouvernance, la réglementation et le devenir des politiques publiques.\nLa Chaire est ancrée au sein d’un large réseau de plus d’une vingtaine de partenaires qui lui permettront de coconstruire et de mobiliser des connaissances à forte valeur ajoutée pour le Québec et sa capacité à se projeter dans un avenir en français."
+  }
+ ]
+}

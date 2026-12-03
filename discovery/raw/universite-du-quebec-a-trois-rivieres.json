@@ -1,0 +1,31 @@
+{
+ "institution": "Université du Québec à Trois-Rivières",
+ "province": "Quebec",
+ "base": "https://www.uqtr.ca/",
+ "hosts": [
+  "www.uqtr.ca",
+  "uqtr.libguides.com"
+ ],
+ "sitemaps": 4,
+ "sitemapUrls": 166,
+ "crawled": 25,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://uqtr.libguides.com/ia"
+ ],
+ "candidates": [
+  {
+   "url": "https://uqtr.libguides.com/ia",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://uqtr.libguides.com/ia",
+   "kind": "html",
+   "title": "Accueil - IA générative - LibGuides at Université du Québec à Trois-Rivières",
+   "textLength": 4811,
+   "aiMentions": 58,
+   "text": "Accueil - IA générative - LibGuides at Université du Québec à Trois-Rivières\nAller au contenu principal\nRessources complémentaires\nChercher ce guide\nRechercher\nIA générative : Accueil\nAccueil\nUsage de l'IA à l'UQTR\nChatGPT et autres outils\nBien utiliser les outils\nCiter le contenu généré\nEnjeux éthiques et biais\nDocumentation\nIntelligence artificielle (IA)\nL’intelligence artificielle (IA) repose sur des théories et techniques permettant aux machines de simuler l’intelligence humaine, c’est-à-dire de raisonner, d’apprendre et d’agir d’une manière dite humaine.\nL’IA peut aussi traiter des données dépassant les capacités humaines d’analyse. Elle utilise des algorithmes pour extraire des informations, détecter des modèles et prendre des décisions automatisées.\nElle se base sur deux systèmes :\nl’apprentissage automatique (machine learning)\nutilisation d’algorithmes pour extraire des informations, détecter des modèles et prendre des décisions automatisées\nles données lui sont fournies\nl’apprentissage profond (deep learning)\nutilisation de réseaux de neurones artificiels inspirés du cerveau humain\nle système apprend et s’adapte, le rendant capable d’effectuer des tâches particulières comme la reconnaissance visuelle\nil génère de nouveaux contenus\nIntelligence artificielle générative (IAG)\nL'Intelligence artificielle générative (IAg) est un domaine qui utilise l’apprentissage profond pour créer du contenu original. Voici une explication simplifiée :\nIAg et prompt engineering : L’IAg génère du texte, des sons ou des images en fonction d’un message-guide (ou prompt ) fourni par l’utilisateur. La requête peut être affinée lors d’une conversation, connue sous l’appellation technique prompt engineering .\nModèles de langage : Les outils d’IAg, comme ChatGPT, reposent sur de grands modèles de langage. L’un des plus connus est le transformateur génératif préentraîné ( generative pretrained transformers ou GPT), qui prédit le mot suivant dans une séquence de mots.\nÉvolution vers le multimodal : Au départ, les requêtes étaient uniquement textuelles. Mais maintenant, les grands modèles de langage peuvent également comprendre d’autres formes d’expression, comme des images, des vidéos ou de l'audio. Ce sont alors des modèles de langage multimodal.\nAttention, l’IA générative n’a rien d’humain. Elle est programmée pour répondre en langage naturel, qu’elle ne comprend pas, et les réponses elles-mêmes sont basées sur une probabilité statistique.\nRéférences\nConseil supérieur de l’éducation et Commission de l’éthique en science et en technologie. (2024). Intelligence artificielle générative en enseignement supérieur : enjeux pédagogiques et éthiques. Le Conseil; La Comission. https://www.cse.gouv.qc.ca/wp-content/uploads/2024/04/50-0566-RP-IA-generative-enseignement-superieur-enjeux-ethiques.pdf\nGoogle Cloud Tech. (s. d.). Qu'est-ce que l'intelligence artificielle (IA) ?. cloud.google.com/learn/what-is-artificial-intelligence?hl=fr\nCommission nationale de l'informatique et des libertés. (2023, 16 mai). Intelligence artificielle : le plan d'action de la CNIL. https://www.cnil.fr/fr/intelligence-artificielle-le-plan-daction-de-la-cnil\nUQAM. (s. d.). Quelques bases pour débuter avec les outils d’intelligence artificielle. Enseigner à l'UQ&Agrave;M . https://enseigner.uqam.ca/ia/bases/\nÉcole de technologie supérieure. (2024). Accueil . IA Générative : concepts de base, ChatGPT et plus. https://etsmtl.libguides.com/IAgenerative/accueil\nGouvernement du Canada. (2024). "
+  }
+ ]
+}

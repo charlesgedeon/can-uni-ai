@@ -1,0 +1,89 @@
+{
+ "institution": "École Polytechnique de Montréal",
+ "province": "Quebec",
+ "base": "https://www.polymtl.ca/",
+ "hosts": [
+  "www.polymtl.ca",
+  "etudiant.polymtl.ca"
+ ],
+ "sitemaps": 6,
+ "sitemapUrls": 0,
+ "crawled": 35,
+ "rawMatches": 7,
+ "allMatchedUrls": [
+  "https://www.polymtl.ca/uneiapourlereel/polytechnique-et-lia",
+  "https://www.polymtl.ca/uneiapourlereel/lia-dans-notre-formation",
+  "https://www.polymtl.ca/uneiapourlereel/notre-vision",
+  "https://www.polymtl.ca/expertises/chaire-cifar-en-intelligence-artificielle",
+  "https://www.polymtl.ca/expertises/en/cifai-chair-artificial-intelligence",
+  "https://www.polymtl.ca/expertises/recherche/expertises/?f%5B0%5D=bundle%3Aunite&f%5B1%5D=im_field_expertises_type_exp%3A625",
+  "https://www.polymtl.ca/futur/es/recherche/poles/modelisation-intelligence-artificielle"
+ ],
+ "candidates": [
+  {
+   "url": "https://www.polymtl.ca/uneiapourlereel/polytechnique-et-lia",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Polytechnique et l'IA",
+   "status": 200,
+   "finalUrl": "https://www.polymtl.ca/uneiapourlereel/polytechnique-et-lia",
+   "kind": "html",
+   "title": "Polytechnique et l'IA | Une IA pour le réel",
+   "textLength": 1448,
+   "aiMentions": 6,
+   "text": "À Polytechnique, l’IA traverse tous les grands domaines du génie : aérospatial, biomédical, civil, chimique, électrique, informatique, logiciel, mécanique, etc. Elle croise aussi la photonique, les matériaux avancés, les technologies quantiques et la cybersécurité. Nous travaillons aux côtés de Mila et d'IVADO et de l’Institut multidisciplinaire en cybersécurité et cyberrésilience (IMC2). Nous collaborons avec des entreprises qui vivent ces enjeux au quotidien. Cette diversité, c'est notre force.\nPour en savoir plus : des exemples de nos projets en IA\nLa percée en photonique de l'équipe du P r Stéphane Kéna‑Cohen pour freiner la facture énergétique de l’IA\nL'étude menée par l'équipe du P r Thibaut Vidal, de la Chaire SCALE-AI , sur les enjeux de sécurité liés à l'IA entraînée sur des données personnelles anonymisées\nLe Laboratoire des systèmes cyber-physiques intelligents (SCP-I) qui aide les PME québécoises à moderniser et automatiser leurs opérations industrielles en temps réel\nLes essaims de robots explorateurs de grottes lunaires et martienne s de l'équipe du P r Giovanni Beltrame\nLa neuroprothèse développée par l’équipe du P r Marco Bonizzato\nLes solutions de cybersécurité alliant IA et informatique quantique développées par la P re Soumaya Cherkaoui et son équipe\nLes travaux sur le développement d’un outil pour mieux cibler la sclérose en plaques menés par le Pr Julien Cohen-Adad\nNous joindre\npartenariats-RD@polymtl.ca"
+  },
+  {
+   "url": "https://www.polymtl.ca/uneiapourlereel/lia-dans-notre-formation",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "L'IA dans notre formation",
+   "status": 200,
+   "finalUrl": "https://www.polymtl.ca/uneiapourlereel/lia-dans-notre-formation",
+   "kind": "html",
+   "title": "L'IA dans notre formation | Une IA pour le réel",
+   "textLength": 3307,
+   "aiMentions": 13,
+   "text": "À Polytechnique Montréal, tous les départements de génie, à tous les grades, intègrent l'intelligence artificielle dans la formation.\nCertains programmes sont également consacrés plus spécifiquement à l'IA :\nAu baccalauréat\nEn fin de parcours, les étudiantes et étudiants de baccalauréat en génie informatique et en génie logiciel peuvent choisir une concentration en intelligence artificielle et science des données.\nAux cycles supérieurs\nAux côtés de parcours de recherche à la maîtrise et au doctorat, deux options de maîtrise professionnelle (ou D.E.S.S.) modulaire en génie informatique proposent un profil axé sur l'IA : IA et divertissement numérique interactif et Ingénierie et analytique des données . Ces formations approfondissent l'enseignement transversal et forment les spécialistes qui concevront et déploieront l'IA de demain.\nSoucieuse d'encadrer les usages de l'IA dans ses activités de recherche, Polytechnique Montréal développe également un nouveau cours sur l'éthique en recherche, qui aborde l'utilisation responsable de l'IA. Destiné à l'ensemble des étudiantes et étudiants au doctorat, il existera aussi en version adaptée pour la maîtrise recherche.\nEn savoir plus sur la formation liée à la cybersécurité et l'IA\nFormation continue\nPolytechnique propose des programmes courts aux professionnelles et professionnels souhaitant acquérir rapidement des compétences de pointe recherchées par les employeurs, tout en favorisant l’adaptation des organisations publiques et privées québécoises aux transformations numériques.\nCertificats\nCes programmes font écho aux efforts du gouvernement québécois de faire évoluer l’offre de formation universitaire pour mieux répondre aux besoins du marché du travail et aux priorités économiques du Québec. Polytechnique Montréal a ainsi reçu l’appui du ministère de l’Enseignement supérieur pour mettre en place deux certificats :\nLe certificat en cryptomonnaies et chaîne de blocs permet de structurer l'expertise dans un domaine en forte évolution, entre enquête pour fraude et analyse de chaînes de blocs.\nLe certificat en systèmes intelligents et sécurisés , offert à partir de l'automne 2027, couvre la sécurisation de l'IA, des systèmes connectés et des technologies quantiques.\nCette expertise s'appuie aussi sur une offre de sept certificats en cybersécurité et en cyberenquête, des domaines où Polytechnique répond depuis plusieurs années à une demande croissante dans les secteurs public et privé.\nMicroprogramme\nDans la continuité de cette approche résolument ancrée dans la pratique, Polytechnique a mis en place le microprogramme en opérationnalisation des systèmes intelligents (MLOps) afin de répondre aux défis grandissants des organisations à intégrer l’IA dans leurs milieux de travail. Ce microprogramme fournit les outils pour pour maitriser le développement, l’intégration, le déploiement et la gestion de l’IA de façon fiable en production.\nFormation sur mesure aux entreprises\nPolytechnique offre également des formations sur mesure, conçues avec les entreprises pour répondre à leurs besoins spécifiques en IA.\nNous joindre\nPour demander des informations et des conseils sur nos programmes à tous les cycles : futur@polymtl.ca\nPour demander des informations sur l'offre en formation continue : formationcontinue@polymtl.ca"
+  },
+  {
+   "url": "https://www.polymtl.ca/uneiapourlereel/notre-vision",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Une IA pour le réel",
+   "status": 200,
+   "finalUrl": "https://www.polymtl.ca/uneiapourlereel/notre-vision",
+   "kind": "html",
+   "title": "Notre vision en recherche | Une IA pour le réel",
+   "textLength": 3409,
+   "aiMentions": 18,
+   "text": "Pourquoi Une IA pour le réel ?\nL'IA telle que nous la connaissons a jusqu’ici vécu dans le monde numérique. Aujourd'hui, une nouvelle étape s'amorce : celle où l'IA agit directement sur le monde physique.\nCette action dans le monde réel change tout. L'IA doit maintenant composer avec la gravité, les vibrations d'un pont, les turbulences d'un avion, ou le poids d'une décision sur la vie d'une personne. Elle doit donc prouver qu'elle est fiable, qu'elle s'intègre bien aux systèmes en place, qu'elle est sécuritaire, qu'elle ne consomme pas trop d'énergie, et que ses usages sont bien encadrés.\nUne réponse collective à une question d'ingénierie\nPour Polytechnique Montréal, cette question est avant tout une question d'ingénierie, et c'est précisément là que notre université de génie joue un rôle distinctif. Elle aborde l’IA comme un système complet, à concevoir, à intégrer, à valider, à déployer.\nDe là est née Une IA pour le réel : une initiative qui appelle tout un écosystème, réunissant les chercheuses, chercheurs, équipes et projets de Polytechnique, mais aussi les entreprises, les gouvernements, les partenaires industriels, les étudiantes et étudiants, et les ingénieures et ingénieurs qui, chacun à sa façon, font entrer l'IA dans le monde réel.\nNos trois axes d'action\nFaire entrer l'intelligence artificielle dans le monde réel demande trois révolutions indissociables.\nL'IA entre dans le monde physique\nL'IA ne se contente plus de comprendre ou de représenter le monde : elle agit sur lui. Elle entre dans les robots, les drones, les véhicules autonomes, les infrastructures intelligentes, les systèmes énergétiques, les procédés industriels et les environnements de soins. Cet axe porte sur la capacité de ces systèmes à percevoir leur environnement, à prendre des décisions, à s'adapter et à agir de manière fiable et sécuritaire.\nL'IA transforme la pratique du génie\nL'IA n'assiste plus seulement les ingénieures et les ingénieurs dans leurs tâches : elle leur donne de nouveaux moyens de concevoir, de simuler, d'explorer et d'innover. Elle transforme les méthodes du génie et ouvre de nouvelles possibilités : explorer un plus grand nombre de solutions, accélérer les cycles de conception, ou imaginer des matériaux, des systèmes et des procédés auparavant difficiles à envisager.\nL’IA exige de nouvelles architectures de calcul\nPlus l'IA agit, conçoit et se déploie, plus ses besoins en calcul augmentent. Il devient nécessaire de repenser la manière dont elle calcule, ainsi que les infrastructures matérielles et technologiques sur lesquelles elle repose. Cet axe porte sur le développement d'approches de calcul plus performantes et plus efficaces, et sur notre capacité à maîtriser les infrastructures essentielles à son développement.\nNos engagements pour l'IA de demain\nL'IA de demain reposera sur tout un écosystème : les algorithmes, les systèmes physiques, les infrastructures de calcul, les données, les talents et la gouvernance.\nNos engagements en découlent.\nRepousser l’état de l’art et développer de nouveaux systèmes, méthodes et architectures.\nTester, évaluer, sécuriser et renforcer la robustesse des systèmes d'IA.\nAccompagner l’intégration de l'IA, son passage à l’échelle et son adoption dans les organisations.\nDévelopper les compétences, la culture et la littératie nécessaires.\nÉclairer les décisions et encadrer les risques, les responsabilités et les usages."
+  },
+  {
+   "url": "https://www.polymtl.ca/expertises/chaire-cifar-en-intelligence-artificielle",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Chaire CIFAR en intelligence artificielle",
+   "status": 200,
+   "finalUrl": "https://www.polymtl.ca/expertises/chaire-cifar-en-intelligence-artificielle",
+   "kind": "html",
+   "title": "Chaire CIFAR en intelligence artificielle | Répertoire des expertises",
+   "textLength": 806,
+   "aiMentions": 6,
+   "text": "Retour aux résultats de recherche\nChaire CIFAR en intelligence artificielle\nChaire\nDépartement de génie informatique et génie logiciel\nTél. : (514) 340-4711 poste 3245\nLocal : M-3406\nPavillons Lassonde\nsarath-chandar.anbil-parthipan@polymtl.ca\nDomaines d'expertise\nIntelligence artificielle\nPôle d'excellence principal\nModélisation et intelligence artificielle\nPersonnel de recherche\nProfesseurs / chercheurs (1)\nSarath Chandar Anbil Parthipan | Titulaire\nNouvelle(s) concernant Chaire CIFAR en intelligence artificielle\nNOUVELLES\n|\n16 octobre 2026\nRenouvellement de la chaire en IA Canada-CIFAR du professeur Amir-Massoud Farahmand |\nLire\nNOUVELLES\n|\n19 décembre 2025\nLe Pr Matthew J. Kusner obtient une chaire en IA Canada-CIFAR |\nLire\nMAGAZINE POLY\n|\n2 mars 2023\nFaire sa marque avec intelligence |\nLire"
+  },
+  {
+   "url": "https://www.polymtl.ca/futur/es/recherche/poles/modelisation-intelligence-artificielle",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Modélisation et intelligence artificielle",
+   "status": 200,
+   "finalUrl": "https://www.polymtl.ca/futur/es/recherche/poles/modelisation-intelligence-artificielle",
+   "kind": "html",
+   "title": "Modélisation et intelligence artificielle | DESS, maîtrises, doctorats",
+   "textLength": 6453,
+   "aiMentions": 13,
+   "text": "Modélisation et intelligence artificielle | DESS, maîtrises, doctorats\nAller au contenu principal\n­« Retour à la page Pôles d'excellence en recherche\nPôle d’excellence en recherche\nmodélisation et intelligence artificielle\nSi la faculté de penser semble réservée à l’humain, l’ordinateur est aujourd’hui capable d’apprendre à voir, à dialoguer, à prédire et à créer par lui-même. Cette forme d’intelligence artificielle est liée à la croissance exponentielle des données, qui, en soi, alimente les recherches réalisées à Polytechnique Montréal.\nLes chercheuses et chercheurs utilisent ces données pour créer des algorithmes utilisés notamment dans les domaines de la santé, des transports et des communications. Leurs travaux augmentent la sécurité des systèmes d’information, améliorent le diagnostic et le pronostic chez les personnes atteintes de maladies neurodégénératives, optimisent les chaînes d’approvisionnement et aident à la prise de décisions.\nGrâce aux outils de modélisation au cœur de leurs projets, les chercheuses et chercheurs tentent également de prédire le comportement des fluides, de planifier et de mesurer l’impact des projets de mobilité urbaine ou d’anticiper les enjeux de production et de distribution de biens de consommation.\nEN LIEN AVEC CE PÔLE\nCORPS PROFESSORAL\nConsultez les fiches d'information de nos professeures et professeurs et les détails entourant leurs travaux de recherche en consultant le répertoire des expertises de Polytechnique Montréal.\nInvestissements en infrastructures de recherche\nDepuis 1999, Polytechnique a investi 20 663 641$ dans son pôle Modélisation et intelligence artificielle grâce au soutien de la Fondation canadienne pour l’innovation, du gouvernement du Québec et de ses partenaires.\nUnités de recherche et regroupements stratégiques\nInstitut de valorisation des données (IVADO) *\nInstitut québécois d’intelligence artificielle (MILA) *\nGroupe d'études et de recherche en analyse des décisions (GERAD) *\nUnion Neurosciences et Intelligence Artificielle Québec (UNIQUE) *\nSoftware Engineering for Machine Learning Applications (SEMLA)\n*Unités de recherche interuniversitaires\nChaires de recherche\nChaire de recherche en analyse de forme en imagerie médicale ( Herve Lombaert )\nChaire CIFAR en assurance qualité des logiciels d'apprentissage automatique ( Foutse Khomh )\nChaire CIFAR en intelligence artificielle ( Sarath Chandar Anbil Parthipan )\nChaire CIFAR en intelligence artificielle ( C hristopher J. Pal )\nChaire de recherche FRQ-IVADO en assurance qualité des logiciels d’apprentissage automatique ( Foutse Khomh )\nChaire de recherche institutionnelle sur l'apprentissage automatique appliqué au suivi des infrastructures civiles ( James Goulet )\nChaire double en intelligence artificielle / sciences des données et sciences de la vie ( Amal Zouaq )\nChaire industrielle Jarislowsky/SNC Lavalin en gestion des projets internationaux ( Robert Pellerin )\nChaire SCALE-AI sur les chaînes d’approvisionnements pilotées par les données ( Vidal Thibaut )\nCRC 1 en analytique et logistique des soins de santé ( Louis-Martin Rousseau )\nCRC 1 sur les systèmes logiciels intelligents et fiables ( Foutse Khomh )\nCRC 2 en apprentissage automatique continu ( Sarath Chandar )\nInitiatives majeures en recherche\nInstitut IVADO\nL’ Institut IVADO est une initiative conjointe de plus de 240 M$ de l’Université de Montréal, HEC Montréal, Polytechnique Montréal et plusieurs autres partenaires qui vise à exploiter les données massives à leur "
+  }
+ ]
+}

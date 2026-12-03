@@ -1,0 +1,45 @@
+{
+ "institution": "Université du Québec en Abitibi-Témiscamingue",
+ "province": "Quebec",
+ "base": "https://www.uqat.ca/",
+ "hosts": [
+  "www.uqat.ca",
+  "bib.uqat.ca"
+ ],
+ "sitemaps": 4,
+ "sitemapUrls": 0,
+ "crawled": 35,
+ "rawMatches": 2,
+ "allMatchedUrls": [
+  "https://cdn.uqat.ca/cms/monsymbiose/documents/services/decanat-aux-etudes/plagiat-et-integrite-intellectuelle/Outil-verification-requetes-IAG_modele-FLUF.pdf",
+  "https://monsymbiose.uqat.ca/en/students/resources/ethics-plagiarism-fraud/"
+ ],
+ "candidates": [
+  {
+   "url": "https://cdn.uqat.ca/cms/monsymbiose/documents/services/decanat-aux-etudes/plagiat-et-integrite-intellectuelle/Outil-verification-requetes-IAG_modele-FLUF.pdf",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "Ingénierie des requêtes avec l'IA – Vérification avec le modèle FLUF",
+   "status": 200,
+   "finalUrl": "https://cdn.uqat.ca/cms/monsymbiose/documents/services/decanat-aux-etudes/plagiat-et-integrite-intellectuelle/Outil-verification-requetes-IAG_modele-FLUF.pdf",
+   "kind": "pdf",
+   "title": "Outil-verification-requetes-IAG_modele-FLUF.pdf",
+   "textLength": 811,
+   "aiMentions": 0,
+   "text": "Rédaction de INGÉNIERIE DES REQUÊTES\n la requête\n VÉRIFICATION AVEC LE MODÈLE FLUF\n Ma requête contient-elle\n les éléments suivants?\nQui? Contexte Afin de faire une utilisation intègre des\n contenus générés, n’oubliez pas\nQuoi? Requête finale\n Objectif de vérifier toutes les informations avec des\n satisfaisante sources externes fiables et soyez transparent\nOù? Marges dans votre utilisation.\nQuand? Prototype\nComment? Aspect\nPourquoi? Spécifications\n Soumettre la\n r\n FORMAT\n Mise en page - Présentation -\n requête. Longueur des résultats\n SOUMETTRE LA NOUVELLE\n LANGAGE REQUÊTE\n Ton - Phrasé - Répétition\n VALIDATION\n Identifiez le UTILISABILITÉ\n nombre Cohérence - Crédibilité des propos\n VALIDATION\n d’erreurs afin de\n préciser la FUTILITÉ DE LA RÉPONSE\n requête. Évaluation globale - Caractère superficiel"
+  },
+  {
+   "url": "https://monsymbiose.uqat.ca/en/students/resources/ethics-plagiarism-fraud/",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Ethics, plagiarism and fraud at UQAT",
+   "status": 200,
+   "finalUrl": "https://monsymbiose.uqat.ca/en/students/resources/ethics-plagiarism-fraud/",
+   "kind": "html",
+   "title": "Mon Symbiose",
+   "textLength": 750,
+   "aiMentions": 0,
+   "text": "Mon Symbiose\nMon Symbiose\nUne erreur s'est produite\nDésolé, en raison d'une erreur d'exécution non gérée, le contenu de la page ne\npeut être rendue correctement.\nRafraichir la page\nVous rencontrez toujours des problèmes ?\nContactez le support technique avec les détails de l'erreur :\nVotre navigateur n'est pas supporté\nRaccourcis\nMoodle\nMes cours, mes examens, mes devoirs\nOutlook\nMes courriels, mon calendrier\nDossier\nMon dossier académique\nSAFIRH\nMa feuille de temps, mes banques de temps\nBottin\nLe bottin du personnel, des campus, etc.\nLocalis\nLa recherche des locaux\nGesta\nLa gestion du dossier étudiant\nSV APP\nLe serveur d'application\nPour plus de détails ou pour des questions, veuillez contacter le soutien technique\nau\nprojetsymbiose@uqat.ca"
+  }
+ ]
+}

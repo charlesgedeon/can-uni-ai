@@ -1,0 +1,166 @@
+URL: https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/
+Final URL: https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/
+Title: Generative Artificial Intelligence in Learning and Teaching at TMU - Centre for Excellence in Learning and Teaching - Toronto Metropolitan University (TMU)
+Fetched: 2026-12-03
+
+Generative Artificial Intelligence in Learning and Teaching at TMU
+Principles and Guidelines on Generative Artificial Intelligence in Learning and Teaching
+Principles
+Foster AI literacy and encourage equitable access at TMU
+In order to effectively integrate AI into educational settings, it is crucial to prioritize AI literacy. This involves preparing students to engage with AI technologies in an ethical and responsible manner. It's important to establish clear guidelines and limitations that promote informed and ethical use and application of AI. The emphasis should be on fostering an environment conducive to learning and experimentation, and on creating equitable opportunities for all students to access, utilize, and benefit from AI tools. This approach ensures that the integration of AI into the educational realm is both responsible and beneficial for all involved.
+Prioritize the ethical and responsible application of GenAI
+Educators should conscientiously align the use and impact of GenAI with an awareness of potential limitations and biases, particularly those that tend to reinforce dominant perspectives and ideologies. This approach requires a respect for and valuing of diverse ways of knowing and being, and an inclusive approach that ensures that AI serves as a tool for enriching the educational experience, rather than diminishing it. It is crucial to emphasize the importance of human relationships, reciprocity, and the social dynamics inherent in learning, feedback, and assessments. These human elements should remain at the forefront of educational experiences.
+Encourage authentic, transformative learner-centered experiences
+In designing assessments and learning experiences, instructors are encouraged to prioritize principles of inquiry, connection, critical analysis, voice, and contextualization. This approach emphasizes the development of deeper understanding and engagement in learning. Educators should aim to design learning experiences that not only impart knowledge but also facilitate processes of experimentation and reflection. This method enhances the students' ability to think critically and creatively. Additionally, if GenAI is integrated into the learning experience, it is beneficial to frame its use as a tool for students to become 'expert learners.' This involves leveraging AI to tackle complex problems that push the boundaries of traditional learning methods. Authentic, transformative learner-centred experiences create more dynamic, engaging, and effective learning environments that prepare students for the challenges of the modern world.
+Protect academic rigor and the integrity of learning at the University
+Instructors are advised to establish and nurture a culture that emphasizes the ethical and transparent use of GenAI at TMU. This includes the development of assessments that effectively mitigate the misuse of GenAI while maintaining academic rigor. When integrating GenAI into assessments, ensure that its use supports meaningful and rigorous learning experiences. In designing assessments and learning experiences, it is important to begin with clear learning outcomes that specify the essential skills and knowledge graduates are expected to acquire, while also identifying areas where there is scope for experimentation and innovation. Educators should ensure that the integration of GenAI into the curriculum is beneficial, responsible, and aligned with overarching educational objectives.
+Connect learning and uses of GenAI beyond the classroom
+Prepare students for the challenges and opportunities of GenAI in their disciplines by educating them to be critical users, understanding its applications and implications. Prioritize human experience, skills, and development in assessments and activities, as these competencies are valued by employers and crucial for the future success of graduates. Where possible, foster collaboration with employers, community partners, and industry leaders to align educational outcomes with emerging social, economic and career needs. This approach ensures students gain both theoretical knowledge and practical skills for success in a GenAI-influenced landscape.
+Guidelines
+Preamble
+The emergence of new generative artificial intelligence (GenAI) technologies presents both opportunities and challenges to the way we learn and teach at Toronto Metropolitan University. As with any new technology, students and instructors will need to approach GenAI technologies with openness, curiosity, and caution as we strive to adapt to the changing conditions in our classrooms and the world beyond TMU.
+These guidelines are intended to support educators and students as they explore the opportunities and challenges these technologies bring to teaching and learning.
+Please note: GenAI is not limited to Gemini or ChatGPT, and that many applications leverage GenAI. A few examples include Grammarly, Perplexity, Claude, Research Rabbit, DeepL and Google Translate.
+General Guidelines
+GenAI/AI literacy is an important skill for educators and students
+The permissible uses of GenAI tools in learning and teaching should be determined by an academic program and/or course instructors (faculty and contract lecturers)
+Unless explicitly communicated by the course instructor, the use of GenAI for coursework is not permitted
+GenAI should be engaged with in ways that advance and improve learning and teaching
+Use of GenAI in learning and teaching should be disclosed and transparent and can include:
+Statements explaining methods
+Notes indicating text or images that were created using GenAI
+Acknowledgements or citations to the use of GenAI (See TMU Library guide to citing artificial intelligence )
+Do not submit anyone’s personal information into GenAI models without consent or ability to opt out and be aware that, in many cases, material uploaded or entered into GenAI tools is used to train future models.
+Authorship is ownership. You are responsible for the integrity and accuracy of work with your name on it. This includes work created with GenAI tools. GenAI models are known to fabricate facts; they are also known to perpetuate biases captured in their datasets and/or created through the developers’ algorithms. Verify facts and examine the output for missing perspectives.
+Academic Integrity Considerations
+GenAI technologies pose a significant risk to academic integrity
+Use of GenAI can constitute a breach of Policy 60: Academic Integrity in several instances:
+Plagiarism, including but not limited to:
+“claiming, submitting, or presenting the words, ideas, artistry, drawings, images, or data of another person, including information found on the Internet and unpublished materials, as if they are one’s own, without appropriate referencing” (1.1)
+“claiming, submitting, or presenting someone else’s work, ideas, opinions, or theories as if they are one’s own, without proper referencing” (1.2)
+“claiming, submitting, or presenting another person’s substantial compositional contributions, assistance, edits, or changes to an assignment as one’s own” (1.3)
+“claiming, submitting, or presenting collaborative work as if it were created solely by oneself or one’s group” (1.4)
+“minimally paraphrasing someone else’s work by changing only a few words, and/or not citing the original source” (1.5)
+Misrepresentation of personal performance
+“impersonating someone or having someone impersonate you in person, in writing, or electronically” (5.2)
+“submitting work created in whole or in part by artificial intelligence tools unless expressly permitted by the Faculty/Contract Lecturer” (5.5)
+“submitting work that does not reasonably demonstrate your own knowledge, understanding and performance” (5.6)
+Contract Cheating
+occurs when a third party completes work, with or without payment, for a student, who then submits the work as their own, where such input is not permitted (4)
+Cheating
+“having ready access to and/or using aids or devices (including wireless communication devices) not expressly allowed by the instructor during an examination, test, quiz, or other evaluation” (3.1)
+AI detectors are not currently endorsed by TMU. If you have concerns about unauthorized use of GenAI by students, contact the Academic Integrity Office for recommendations on how to investigate the concern.
+Instructors who suspect that a student has used GenAI tools in a manner that constitutes academic misconduct should follow the formal process for academic misconduct concerns. The heart of this process is a non-adversarial conversation between the student and the instructor where the instructor will be able to assess the student’s understanding of their work and educate the student on appropriate and inappropriate uses of GenAI.
+Any assessment that is completed outside of a live proctored environment is vulnerable to academic misconduct involving GenAI. As well, GenAI is integrated into our authoring tools (eg. Google Docs, Microsoft Word). Instructors should consider mitigative measures for assessments that are vulnerable to academic misconduct involving GenAI.
+Raise the expectations for the assignment
+Assess students on originality of thought and analysis, and creative applications of course perspectives and materials rather than simply factual knowledge (e.g. Choice of sources, originality of research questions, and synthesis and analysis of scholarship).
+Create scaffolded assignments that are authentic (i.e. capture real-world challenges that students will face in their field)
+Build rubrics that heavily reward authentic student voice and that require students to demonstrate direct engagement with lecture materials and class discussions
+When feasible, require that students author their work in Google Docs / Slides / Sheets using their TMU email account (These tools maintain version history and help students document their process)
+Pair a brief oral assessment with out-of-class assignments
+Pair out-of-class writing assignments with in-class précis/abstract writing
+Require students to attach source material to their submission highlighting referenced passages
+Proctored examinations
+For faculty and contract lecturers
+Statements on Permissible Uses of Generative Artificial Intelligence in Courses
+Always include an explicit statement on the course outline and in assignment instructions regarding permissible uses of GenAI.
+Many students with disabilities use assistive technology that incorporates AI features, including tools for transcription, text-to-speech, captioning, reading support, and writing assistance. The use of these tools is distinct from discretionary GenAI use and should not be treated as equivalent. AAS Education Developers are available to consult.
+Options for course outline statements include (but are not limited to):
+Prohibited - Use of GenAI is not permitted to develop or assist with the submission of coursework
+Sample course outline statement suggestion:
+“Use of Generative AI to develop or assist with any ideas or material submitted for coursework is expressly prohibited in this course. Use of Generative AI in this manner will be considered a breach of Policy 60.”
+Assistive - Use of GenAI is permitted for assistance and support
+Sample course outline statement suggestion:
+“Generative AI may only be used for [approved task(s)], but not for the creation of submitted work.”
+Integral - Use of GenAI is essential or required for completion and submission of course work and assignments
+Sample course outline statement suggestion:
+“Use of Generative AI tools is essential to course learning outcomes and students are expected to engage with these tools and utilize them for the completion of specific course work indicated in this course outline.”
+Sample caveat regarding students with disabilities:
+"Students registered with Academic Accommodation Support should be aware that their accommodations take precedence over course-level GenAI restrictions where the two are in conflict. Students who use assistive technology that incorporates AI features as part of their accommodation should not be penalized for that use. If you are uncertain whether your assistive technology use is permissible under this course's GenAI policy, contact Academic Accommodation Support before submitting your work."
+Integrating GenAI into assignments
+Instructors are not required to integrate GenAI into assignments.
+Instructional consideration of the use of GenAI may also involve informed abstention from the use of GenAI.
+If Instructors choose to integrate GenAI in an assignment, student instruction should include basic GenAI literacy
+Discuss the strengths, limitations and risks of GenAI technologies, including factual inaccuracies, biases in training data, and privacy concerns
+Integration of GenAI should not compromise program or course learning outcomes and students’ attainment of these outcomes must be validated
+Any additional costs associated with the use or integration of GenAI in a course should be communicated to students in the course outline
+Instructors should consider equity of access to GenAI tools when designing assignments
+Instructors may permit students optionally to use GenAI to generate formative feedback on their assignment in advance of submitting for grading. If so, students should be given clear guidance on:
+The extent to which GenAI can be used
+How to critically evaluate GenAI feedback
+How to make decisions on integration of GenAI recommendations
+Authorial responsibility
+Marking/grading
+Instructors are advised not to use GenAI tools to generate formative or summative feedback directly on student assessments or to generate quantitative grades. This ensures that feedback remains personal, tailored, and free from potential biases or errors introduced by GenAI technologies.
+Instructors who wish to explore uses of GenAI in formative or summative feedback can pursue this through pedagogical research, and can reach out to CELT for support with research design and ethics approval.
+The use of GenAI tools in marking/grading can create risks and challenges including:
+The erosion of trust between faculty/contract lecturers and students
+Inaccuracies and biases in GenAI outputs
+Undermining the learning environment by encouraging ethical fading among students regarding academic integrity
+If applicable, provide your Academic Assistants with explicit instructions on appropriate GenAI use in their work as well as explicit instructions on how to guide student use of GenAI in the course
+Transparency and Disclosure
+Instructors should be transparent about their own use of GenAI, if any, to help students understand whether and how they integrate it into their work.
+Model integrity in course materials and actions by citing any use of GenAI and creating expectations for students to do the same.
+Utilize transparency and disclosure of the use of GenAI as an opportunity to engage with students about ethics and academic integrity.
+Book a Consultation:
+Faculty and Contract Lecturers are encouraged to reach out to the Centre for Excellence in Learning and Teaching for personalized guidance and support about addressing Generative Artificial Intelligence in course design and assessments.
+Other resources include:
+Academic Integrity Office
+Academic Accommodation Support
+Library’s Research Help Services
+For students
+Always consult the course outline to determine permissible uses of GenAI for submitting evaluated work.
+GenAI tools must be used in a manner that is consistent with Policy 60: Academic Integrity
+Use of GenAI tools may constitute academic misconduct:
+Plagiarism includes but is not limited to:
+Uncited facts that are not common knowledge (If GenAI gives you the fact, you need to find the original source and cite it.)
+Falsified quotations, erroneous information and/or incorrect citations (If GenAI gives you a source, you need to find it, read it, and ensure that it is accurately represented in the model’s output)
+Misrepresentation of personal performance
+Work you submit must be representative of your knowledge and ability
+Cheating
+Instructors define the rules for assessments based on the learning outcomes they’re trying to validate. Unauthorized aids undermine the instructor’s ability to evaluate your knowledge and skills
+It's particularly important to develop all group projects using Google Docs, Sheets, and Slides in order to document your specific contributions to the project. If you're concerned that a group mate is completing their portion of the assignment in a way that does not adhere to academic integrity standards, first talk to the group mate and encourage them to correct or redo their portion. If the group mate is unwilling to correct the issue, contact your professor to explain the concern and the steps you took to address it directly before reaching out.
+With instructor permission, GenAI tools can be used to support and enhance student learning. This can include:
+Brainstorming and ideation
+To get recommendations for improvement
+Study preparation
+Data analysis
+Research support
+While GenAI can be a helpful tool for learning, it comes with several risks and limitations
+GenAI cannot help you understand a particular instructor’s perspective on a subject. Take advantage of your instructor’s expertise.
+Engagement with lecture materials, readings, and class discussions are essential for success in your courses.
+Over-reliance on GenAI tools can undermine skills development, including writing, critical thinking, deep reading, synthesis, analysis, numeracy, and others.
+Academic Accommodation Support can help students with disabilities navigate situations where course or institutional GenAI policies intersect with their accommodation needs, including the use of AI-embedded assistive technology. Contact AAS if you are uncertain about your rights or need support communicating with your instructor.
+Students are encouraged to take advantage of the many human resources in place to support their success including:
+Academic Integrity Office
+Student Life and Learning Support
+Academic Accommodation Support
+Library’s Research Help Services
+Centre for Student Development and Counselling
+Supports and Resources
+Resource Documents
+Google Gemini Help Centre
+Information and support resources regarding use of Google Gemini at TMU, offered by Computing and Communications Services
+(google doc) Managing Generative AI (GenAI) in the Classroom (external link)
+A guide outlining the opportunities and risks of GenAI in higher education, and offering a range of tools and practices to support active and ethical approaches.
+(google doc) GenAI Literacy Guide (external link)
+Encourages a base level of genAI literacy, introducing key concepts and terminology
+Generative AI Syllabus Statement Generator
+Use this tool to build Generative AI Policies for your course
+(google doc) Generative AI (GenAI) Syllabus Statement Examples (external link)
+Sample syllabus statements for the spectrum of course policies on genAI
+(google doc) First Steps for Teaching with GenAI (external link)
+Aims to help instructors:
+Take a more informed approach to using genAI tools like Gemini
+Tailor student use of Gemini to their specific instructional context
+(google doc) GenAI Prompt Design for Teaching (external link)
+Aims to help instructors:
+Comprehend the basics of prompt engineering
+Experiment with different prompting techniques and use cases
+Identify technical and legal limitations that could impact decisions to use Gemini
+(google doc) Assessment Strategies for Academic Integrity in the Age of Generative AI (external link)
+Strategies for validating learning and securing assessments regardless of course policies on genAI
+(google doc) Ethical Considerations for Teaching with GenAI (external link)
+This guide focuses on outlining principles for teaching in an age of genAI that emphasize care for students and instructors
+Generative AI LibGuide
+Part of the library's Research Guide series with new information on Gemini citations, critically evaluating Gemini o

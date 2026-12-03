@@ -1,0 +1,104 @@
+URL: https://www.ocadu.ca/sites/default/files/WLC/Generative%20AI%20-%20Teaching%20and%20Learning%20Strategies.pdf
+Final URL: https://www.ocadu.ca/sites/default/files/WLC/Generative%20AI%20-%20Teaching%20and%20Learning%20Strategies.pdf
+Title: Generative AI - Teaching and Learning Strategies.pdf
+Fetched: 2026-12-03
+
+GENERATIVE ARTIFICIAL INTELLIGENCE:
+TEACHING & LEARNING STRATEGIES TO
+SUPPORT CRITICAL AI LITERACY
+This resource summarizes some practical teaching and learning strategies related to
+the use of generative Artificial Intelligence (AI). They were originally shared during
+the roundtable event on March 23, 2023, AI Meets AI: Teaching in the Era of
+Generative AI.
+Building Our Collective Critical AI Literacy
+Developing AI literacy is critical in building a society that can harness the power of AI
+for good while mitigating the risks and potentially negative impacts it may bring.
+Critical AI literacy may include understanding how AI tools work, their affordances
+and limitations, and the ethical and social implications of their use. Another important
+aspect of AI literacy is ensuring equitable access to generative AI apps and literacy,
+particularly for IBPOC, neurodivergent, and marginalized faculty, staff, and students.
+By centering questions of access and equity, we contribute to emerging as a yet
+more diverse and inclusive community of learners, who are both informed about the
+tools available and can potentially engage in research and creative production that
+directly addresses AI. The strategies below reflect promising practices in teaching
+and learning and support our goal of fostering critical AI literacy across our
+community of learners.
+Recommended Practices to Develop Critical AI Literacy
+The following pedagogical practices can help your students develop a more nuanced
+understanding of AI technology and its role in their field while ensuring that they are
+using generative AI apps ethically and responsibly. Consider the following:
+ ♦ Talking explicitly in class about developing critical AI literacy, including
+ discussions on generative AI apps as tools, their affordances and limitations
+ and ethical considerations.
+ ♦ Creating assignments that allow students to explore generative AI apps for
+ themselves, enabling them to experiment with the technology and develop
+ their understanding of it.
+Writing & Learning Centre, OCAD University
+MCC 510, 113 McCaul St. Toronto
+Email: wlc@ocadu.ca
+Instagram: ocadu_writingandlearning
+ ♦ Clarifying expectations about the use of generative AI apps in course outlines
+ and assignments, providing clear guidelines for how students can use them.
+ For example, allowing generative AI applications to be used with proper
+ attribution and documentation in process work, but not in the final product.
+ ♦ Having students submit attribution statements when they use generative AI.
+ This could include documenting which application they used, at what point in
+ the process, what prompts were used, and where and how AI generated
+ material is integrated into their writing or creative output.
+Recommended Strategies for Assignment Design and Assessment
+As the use of Generative AI tools gains popularity, it is critical that we continue
+carefully designing our assignments and assessments. Consider using a combination
+of the following strategies to engage students and promote critical thinking skills.
+ ♦ Valuing student voice, ideolect, and style, especially in the final work. By
+ encouraging students to express their individuality and creativity in their work,
+ we help them develop their own unique approach to using generative AI apps.
+ ♦ Valuing process work over product in assignment design and assessment
+ criteria. This helps students to focus on developing their skills and knowledge
+ throughout the learning process, rather than just completing a task and
+ handing in an assignment.
+ ♦ Focusing assignments on synthesis, application (re-contextualization), and
+ analysis. By designing assignments that encourage students to apply their
+ critical thinking and creativity, you can help them develop deeper learning and
+ critical creativity.
+ ♦ Asking students to recognize, draw on, and integrate their personal
+ knowledge and experiences as context, evidence, and a key part of the
+ learning process. By connecting their personal experiences to their learning,
+ students can develop a more meaningful and authentic understanding of the
+ technology.
+ ♦ Considering multimodal assignments by providing students with opportunities
+ to explore concepts iteratively in a variety of forms (text, visuals, mind maps).
+ Through multimodal iteration of practices, students will develop a more
+ holistic and versatile understanding of the learning goals and practices.
+Writing & Learning Centre, OCAD University
+MCC 510, 113 McCaul St. Toronto
+Email: wlc@ocadu.ca
+Instagram: ocadu_writingandlearning
+ ♦ Developing more scaffolded assignments that support students incrementally
+ as they explore assignments and learning. By breaking down complex tasks
+ into smaller, manageable steps, students can develop their understanding of
+ the assignment in a structured and guided way and may not need to draw on
+ AI technology to support their learning process.
+Reservations About the Use of AI Detectors
+While some online tools claim to identify work created by generative AI, these tools
+raise significant concerns in a teaching and learning environment. Detector tools are
+currently not very accurate and have high false positive rates. There are also
+significant privacy concerns as they may share information with third parties. As with
+all technology, our use needs to be ethical, equitable, accessible and follow a review
+process to ensure it addresses our responsibilities to students.
+Further Readings and Resources
+Anselmo, L., Kendon, T., & Moya, B. (2023, January). A First Response to Assessment
+and ChatGPT in your Courses.
+Armstrong, K. (2023, January 25). What horror awaits the art institution? AI Futures
+of Art and Design.
+Eaton, S. E. (2023, January 12). Teaching and Learning with Artificial Intelligence
+Apps.
+Eaton, S. E. (2023, February 21). Academic integrity: Aligning curriculum, teaching,
+and learning for the changing world [PowerPoint slides]. Teaching Practices
+Colloquium Thompson Rivers University Kamloops, BC.
+Fyfe, P. (2022, March 10). How to cheat on your final paper: Assigning AI for student
+writing. AI & Society.
+Weil, E. (2023). You are not a parrot. Intelligencer.
+Writing & Learning Centre, OCAD University
+MCC 510, 113 McCaul St. Toronto
+Email: wlc@ocadu.ca
+Instagram: ocadu_writingandlearning

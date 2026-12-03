@@ -1,0 +1,15 @@
+{
+ "institution": "Kingswood University",
+ "province": "New Brunswick",
+ "base": "https://www.kingswood.edu/",
+ "hosts": [
+  "www.kingswood.edu",
+  "tlc.kingswood.edu"
+ ],
+ "sitemaps": 12,
+ "sitemapUrls": 392,
+ "crawled": 35,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

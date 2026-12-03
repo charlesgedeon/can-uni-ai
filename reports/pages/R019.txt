@@ -1,0 +1,116 @@
+URL: https://libraryguides.mta.ca/genai
+Final URL: https://libraryguides.mta.ca/genai
+Title: Home - Artificial Intelligence (AI) - Mount A Libraries at Mount Allison University Libraries & Archives
+Fetched: 2026-12-03
+
+Home - Artificial Intelligence (AI) - Mount A Libraries at Mount Allison University Libraries & Archives
+Skip to Main Content
+Hours |
+Libraries Home |
+Music Library |
+University Archives
+Search this Guide
+Search
+Artificial Intelligence (AI): Home
+Home
+AI Trust, Risks, and Harms
+Workshops and Training
+Key AI Terms
+Included here are basic definitions of some key AI terms. For more complete and/or technical definitions, please refer to one of the sources listed on this page!
+Algorithm: A series of instructions on how to execute a task or solve a problem.
+Algorithmic Bias: The propensity of complex algorithms to inherit and reflect the biases (implicit and explicit) of their creators.
+Deep Learning: A form of Machine Learning (ML) that uses neural networks to execute complex tasks.
+Generative Artificial Intelligence (GenAI): Technological systems that produce content in the form of text, images, or other outputs based on user inputs.
+Generative Pre-trained Transformer (GPT): The basis of OpenAI's popular ChatGPT, a generative pre-trained transformer is a neural network trained to produce outputs mimicking human speech.
+Hallucination: A phenomenon in which a generative AI system presents a falsehood or nonsensical response as fact with no evidence or apparent cause.
+Intellectual Property: Novel creations that may take a number of forms, including artistic expressions, texts, designs, inventions, and more. The idea of intellectual property forms the basis of copyright law.
+Large Language Model (LLM): A network that analyzes large amounts of training data in the form of text to learn how to produce output by predicting the statistical likelihood that one word will follow another.
+Machine Learning (ML): The area of study concerned with how to train programs to improve their outputs with minimal human intervention. Encompasses supervised, semi-supervised, and unsupervised learning, depending on the type and level of human input.
+Natural Language Processing (NLP): Complex algorithms designed to allow machines to process and produce texts that mimic human language patterns.
+Neural Network: A complex series of algorithms designed to mimic the human brain and enable machines to process complex inputs and solve complex problems.
+Prompt: The input a user provides a generative AI tool to achieve the desired output. The technique of refining and improving prompts is called "prompt engineering."
+Definitions prepared with Pasick's AI Glossary and Mehan's Artificial Intelligence .
+Popular AI Tools
+Remember: ALWAYS check with your instructor before using genAI on an assignment!
+ChatGPT - Online Generative Pre-trained Transformer that returns text-based responses based on user prompts. There is a free version, 3.5, and a higher-tier paid version, 4. An account is required for both versions.
+Deep Dream Generator - Free online image generator. Accepts text and/or visual prompts. Some features require a paid subscription.
+Elicit - Online AI tool trained to summarize research papers and provide responses with references to research questions (based on summaries of abstracts). Limited free trial or paid subscription.
+Google Gemini - Formerly Bard. Can provide text responses and generate images using Adobe Firefly. Requires a free account.
+Grammarly - Spelling and grammar checker with integrated AI. Requires a free or paid account with different levels of service.
+Microsoft Copilot - Microsoft's AI assistant, built on their Azure platform with integration for some OpenAI products (including DALL-E 3). Limited access available with Mt. A login.
+Midjourney - Discord-integrated image generator. Requires a paid subscription to access.
+Reports and FAQs
+Resources for Everyone
+Resources for Students
+Resources for Faculty
+"Artificial Intelligence Glossary: Neural Networks and Other Terms Explained" from the New York Times - This article by Adam Pasick provides simple definitions of some key terms related to generative artificial Intelligence.
+Stanford University's AI Index - This annual report tracks trends and progress within the field of AI with a goal of informing policy decisions. Read the 2023 report here .
+Stanford University's 100 Year Study on AI - Stanford has assembled a team of researchers working with the goal to produce a report on the state of AI every five years over the next century. The report looks at global impacts and trends over the five years since the previous report. Check out the most recent report from 2021 here .
+University of Victoria Guide to the Scholarly Use of AI Tools - This comprehensive subject guide has been but together by librarians at the University of Victoria and features extensive resources. Remember that their policies may not match your instructor's, and ask a librarian for help accessing specific resources!
+"FAQ: How do you recommend citing content developed or generated by artificial intelligence, such as ChatGPT?" from the Chicago Manual of Style Q&A - CMOS editors provide some basic guidance for citing generative AI in this FAQ from their website. Note that best practice when including a ChatGPT or other genAI reference in your bibliography is to include a publicly available link, such as through tools like ShareGPT or AI Archives
+"How Do I Cite Generative AI in MLA Style?" from the MLA Style Center - This article runs down when and how to cite generative AI tools in MLA style, including instructions for paraphrasing, quoting, and referring to visual or other outputs. Note that citations usually include the prompt used to generate the response!
+"How to Cite ChatGPT" from the APA Style Blog - This blog post by Timothy McAdoo provides guidelines on how to use and cite ChatGPT in APA style, as well as a breakdown of some of the issues with using ChatGPT (or other generative AI tools) for research.
+University of Waterloo GenAI Documentation and Citation Guide - Check out this guide from the University of Waterloo for advice on how to properly document your interactions with and use of generative AI as well as basic recommendations on citing GenAI in scholarly works.
+"What to Do When You're Accused of AI Cheating" from The Washington Post - This article by Geoffrey A. Fowler provides some basic advice on how to avoid being falsely accused of misusing AI and how to address accusations if they happen. Remember that it's always best to ask first!
+Carnegie Mellon University Sample AI Policies for Instructors - CMU provides sample AI policies for their instructors to include in their syllabi. Options include encouraging use of AI tools (wholeheartedly or selectively), discouraging use, or outright prohibiting use.
+Report of MIT's Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training (August 2026) - This report, based on a landscape review and guiding principles, recommends strategies for adapting educational processes for an AI-aware world, centering people and community, and building processes, teams, and tools for reflections, iteration, and improvement.
+Selected AI Institutes
+Ethics of AI Institute
+An interdisciplinary research institute advancing scholarship, public engagement, and honest discussion on the ethical, philosophical, social, and political implications of artificial intelligence. Regular meetings are held online, and in 2026, in-person at Mount Allison University.
+Distributed AI Research Institute (DAIR)
+The Distributed AI Research Institute is an independent organization conducting community-rooted research. They are a globally distributed group of academics, activists, and engineers who believe in technology that benefits everyone. Their works range from building sovereign language technologies to documenting the lives of data workers.
+Artistic and Creative Responses to AI
+Abundant Intelligences
+Abundant Intelligences is an Indigenous-led research program that conceptualizes, designs, develops, and deploys Artificial Intelligence based on Indigenous Knowledge systems.
+This research program is part of Otekhnòtshera Ratirihwisaks Etho:onhwentsyáke (OTEKH), an Indigenous research-creation production lab & teaching environment directed by Jackson 2bears.
+Featured Books
+Artificial Intelligence and Work
+by
+John Bratton (Editor); Laura Steele (Editor)
+Call Number: Q 335 .A78 2025
+ISBN: 9781529667257
+Publication Date: 2025-01-31
+This critical text explores who truly benefits from AI's development and deployment, offering a comprehensive overview of AI's nature, history, and applications. It delves into crucial themes such as the future of work, digitalization, neoliberalism's impact, power dynamics, ethics, inequality, gender, race, intersectional discrimination, and environmental sustainability.
+Atlas of AI: Power, politics, and the planetary costs of artificial intelligence
+by
+Crawford, Kate
+ISBN: 9780300252392
+Publication Date: 2021
+In this book Kate Crawford reveals how this planetary network is fueling a shift toward undemocratic governance and increased inequality. Drawing on more than a decade of research, award-winning science, and technology, Crawford reveals how AI is a technology of extraction: from the energy and minerals needed to build and sustain its infrastructure, to the exploited workers behind "automated" services, to the data AI collects from us.
+Empire of AI
+by
+Karen Hao
+Call Number: Q 334.7 .H366 2025
+ISBN: 9780593657508
+Publication Date: 2025-05-20
+From a brilliant longtime AI insider with intimate access to the world of Sam Altman's OpenAI from the beginning, an eye-opening account of the tech arms race in history that is reshaping the planet in real time. When AI expert and investigative journalist Karen Hao first began covering OpenAI, she thought they were the good guys. Founded as a nonprofit with safety enshrined, the organization was meant to act as a check against more purely mercantile forces. What could go wrong? Over time, Hao wrestled with that question. Increasingly, she realized that this disruptive sector's vision of success requires an unprecedented amount of resources: the "compute" power of high-end chips and the processing capacity to create massive large language models, the sheer volume of data that needs to be amassed at scale, the humans "cleaning up" that data for sweatshop wages throughout the Global South, and a truly alarming spike in the usage of energy and water underlying it all. We have entered a new age of empire where only a handful of globally scaled companies can enter the field of play. Armed with billions, pushing on trillions, OpenAI is setting a breakneck pace--toward what end, not even they can define. All this time, Hao has maintained deep sourcing within the company and the industry, keeping in intimate contact with the story that shocked the entire tech industry--Altman's sudden firing and triumphant return. The behind-the-scenes of what happened is revelatory of who the people controlling this technology really are. But this isn't just the story of a single company. As Hao shows through intrepid global reporting, the enormous wheels of extraction grind on. An astonishing eyewitness view from both the command capsule of the new economy and where the real suffering happens, Empire of AI pierces the veil of the industry defining our era.
+Using Generative AI Effectively in Higher Education
+by
+Sue Beckingham (Editor); Jenny Lawrence (Editor); Stephen Powell (Editor); Peter Hartley (Editor)
+Call Number: LB 1028.43 .U79 2024
+ISBN: 9781032773988
+Publication Date: 2024
+Using Generative AI Effectively in Higher Education explores how higher education providers can realise their role and responsibility in harnessing the power of generative artificial intelligence (GenAI) ethically and sustainably. This rich collection of established and evaluated practices from across global higher education offers a practical guide to leading an agile institutional response to emerging technologies, building critical digital literacy across an entire institution, and embedding the ethical and sustainable use of GenAI in teaching, learning, and assessment. Including reflections from stakeholders testifying to the value of the approaches outlined, the book examines how higher education can equip staff and students with the critical-digital literacy necessary to use GenAI in work, study, and social life responsibly and with integrity.
+The AI Turn in Academic Research: A Practical Guide to Research Tools and Methods
+Critical AI Research redefines how scholars engage with artificial intelligence in academic work. Written by Mohamed Kharbach and Johanathan Woodworth, this book provides a critical yet pragmatic roadmap for researchers who want to use AI tools while maintaining intellectual autonomy and ethical integrity.
+Submit a Question
+Have a question about generative AI? Submit it using the form below! You may request a follow-up from a librarian or submit your question anonymously.
+People to Follow
+Check out some of these people doing important work with/about AI and give them a follow on social media!
+Dr. Casey Fiesler - Dr. Fiesler is a professor of information science at Colorado University Boulder. She curates an online list of AI-related news stories and resources and is active on social media talking about AI news and ethics. Check out her website and follow her on TikTok ( @professorcasey )!
+Dr. Nettrice Gaskins - Dr. Gaskins is an artist and scholar who creates digital artwork using AI tools. Her art and scholarly research explore popular technology and Afrofuturism. Check out her website and follow her on Instagram ( @nettiebeatrice )!
+Dr. Safiya Umoja Noble - Dr. Noble is the author of the best-selling book Algorithms of Oppression: How Search Engines Reinforce Racism , which examines the ways algorithms are shaped by and perpetuate racist ideologies. Her research takes a broad view of society and the internet. Check our her website and find Algorithms of Oppression in our library !
+Next: AI Trust, Risks, and Harms >>
+Last Updated: Sep 3, 2026 1:22 PM
+URL: https://libraryguides.mta.ca/genai
+Print Page
+Login to LibApps
+Subjects: Multidisciplinary
+Tags: artificial intelligence
+information literacy
+Report a problem.
+Find Information | Research Help | Services & Facilities | About the Libraries | Contact Us
+Mount Allison University Libraries and Archives
+49 York Street, Sackville NB, E4L 1C6 Canada
+Hours | About the Libraries | Contact Us
+Music Library | University Archives | Mount Allison University

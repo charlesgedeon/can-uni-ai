@@ -1,0 +1,259 @@
+URL: https://cpu.umontreal.ca/fileadmin/cpu/documents/enseignement-apprentissage/enseigner-numerique/ia/utiliser-iag/GUI_PIM_Usages-IAg.pdf
+Final URL: https://cpu.umontreal.ca/fileadmin/cpu/documents/enseignement-apprentissage/enseigner-numerique/ia/utiliser-iag/GUI_PIM_Usages-IAg.pdf
+Title: GUI_PIM_Usages-IAg.pdf
+Fetched: 2026-12-03
+
+Guide d’usages de l’intelligence
+ artificielle générative (IAg)
+pour des tâches pédagogiques en
+ enseignement supérieur
+Remerciements
+Ce projet a été financé par le
+Partenaires du PIM concertés
+Isaac Laplante, Conseiller pédagogique au Collège Ahunstic
+Stéphane Alarie, Conseiller pédagogique au Cégep de Rosemont
+Florent Michelot, Professeur adjoint à l’Université Concordia
+Reginald Fleury, Chargé de cours à l’Université du Québec à Montréal (UQAM)
+Yves Munn, Chargé de projets pédagonumériques à l’UQAM
+David di Pietro, Concepteur pédagogique à l’école des Hautes Études Commerciales (HEC)
+Bruno Poellhuber, Professeur à l’Université de Montréal (UdeM)
+ Coordination Conception Médiatisation Collaboration
+ Claude Martel Marie Seye Félix Labbé Chabbot Gabrielle Girard
+ Mohamed A. Ali Benali Yuniel Travieso Gonzalez
+ Guylaine Gauthier Maude Belleville
+ Charles Lambert
+ Nancy Chaput
+ Vincent Laberge
+Contributions
+Karine Joly, Joëlle Varin, Robert David, Karine Rolland, Simon Blais Longtin, Fabien Brinjean, Francis Brosseau,
+Fernando Calderon, Alexandre Gingras, Josée Paradis, Juan Carlos Mildenberger, Thien Sa Hoang, Monique
+Vasseur, Pierre Mailhot, Sébastien Lemieux, Francis Fortin, Guillermo R Aureano, Martin Gagnon, David Buetti,
+Luc Panneton, Quentin Devaux, Olivier Fontaine, Benjamin Albouy
+L’intelligence artificielle a été utilisée pour de l’idéation, pour reformuler certaines phrases et pour
+générer certains exemples de requêtes.
+ C’est dans un esprit de partage et de collaboration que nous rendons cette ressource disponible à la
+ communauté de l’enseignement supérieur. Vous pouvez l’adapter ou la modifier selon vos besoins, à
+ condition de ne pas en faire un usage commercial, en indiquant que votre œuvre est une version adaptée
+ ou modifiée de celle-ci, et en la diffusant sous la même licence CC BY-NC-SA.
+TABLE DES MATIÈRES
+INTRODUCTION....................................................................................................................................... 5
+ Contexte ............................................................................................................................................................... 6
+ Pourquoi ce guide sur l’intelligence artificielle générative (IAg)? ...................................................................... 6
+ Présentation du guide ....................................................................................................................................... 6
+ Qu’est-ce qu’un usage « judicieux » de l’IAg? .................................................................................................. 6
+ Démarche de conception du guide ................................................................................................................... 8
+ Identification des exemples judicieux d’utilisation de l’IAg ............................................................................... 8
+ Organisation des usages de l’IAg selon la pratique pédagogique.................................................................... 8
+CLÉS DE LECTURE DES USAGES ..................................................................................................... 10
+ Présentation des fiches d’usage ..................................................................................................................... 11
+ Structure des fiches d’usage ........................................................................................................................... 11
+ Types d’utilisation de l’IAg ............................................................................................................................... 13
+ Fonctionnalités ................................................................................................................................................ 14
+ Démarche d’intégration des usages ............................................................................................................... 15
+ La démarche en trois étapes........................................................................................................................... 15
+ Tableau synthétique des usages..................................................................................................................... 18
+ Glossaire des termes de l’IAg à comprendre ................................................................................................ 19
+USAGES DE L’IAG OBSERVÉS EN ENSEIGNEMENT SUPÉRIEUR ................................................ 21
+ Rédiger des objectifs d’apprentissage ........................................................................................................... 22
+ Situer son cours dans le programme ............................................................................................................. 24
+ Adapter son cours à son public ...................................................................................................................... 26
+ Planifier des activités d’apprentissage actif .................................................................................................. 28
+ Élaborer un plan de cours ............................................................................................................................... 30
+ Mettre en place une évaluation diagnostique ................................................................................................ 32
+ Concevoir des questions d’examen ............................................................................................................... 34
+ Concevoir des simulations professionnelles ................................................................................................ 36
+ Produire des études de cas spécialisées....................................................................................................... 38
+ Illustrer son propos pédagogique avec du contenu fictif ............................................................................ 40
+ Concevoir des activités interactives .............................................................................................................. 42
+ Produire des présentations visuelles ............................................................................................................. 44
+ Illustrer ses ressources d’enseignement et d’apprentissage ...................................................................... 46
+ Concevoir des formats de ressources d’apprentissage engageants ......................................................... 48
+ Produire un scénarimage pour clarifier ses attentes ................................................................................... 50
+ Produire des vidéos pédagogiques ................................................................................................................ 52
+ Améliorer la qualité d’une ressource ............................................................................................................. 54
+ Rendre ses ressources plus inclusives et accessibles ............................................................................... 56
+ i
+Développer l’esprit critique et une littératie de l’IAg .................................................................................... 59
+Favoriser la rétention des concepts ............................................................................................................... 61
+Développer les compétences professionnelles et interpersonnelles ......................................................... 63
+Développer les compétences langagières et culturelles.............................................................................. 65
+Développer les compétences réflexives et argumentatives ........................................................................ 67
+Proposer du tutorat de cours .......................................................................................................................... 69
+Répondre aux questionnements non disciplinaires ..................................................................................... 71
+Créer une grille d’évaluation à échelle descriptive ....................................................................................... 74
+Corriger des travaux à réponse ouverte ........................................................................................................ 76
+Formuler des rétroactions ............................................................................................................................... 78
+Rédiger des rapports d’évaluation ................................................................................................................. 80
+Références ............................................................................................................................. 82
+ ii
+INTRODUCTION
+ 5
+Introduction
+Contexte
+Pourquoi ce guide sur l’intelligence artificielle générative (IAg)?
+L’intelligence artificielle générative (IAg) transforme rapidement le contexte éducatif par son impact
+sur la façon de produire des contenus pédagogiques, d’enseigner, d’apprendre et d’évaluer, et même
+sur la réflexion pédagogique. Dans l’enseignement supérieur, cette technologie suscite à la fois des
+attentes liées à l’innovation pédagogique et des préoccupations éthiques, méthodologiques et
+institutionnelles (Conseil supérieur de l’éducation et Commission de l’éthique en science et en
+technologie, 2024).
+Présentation du guide
+Dans une perspective de partage et de mutualisation, le Centre de pédagogie universitaire (CPU) de
+l’Université de Montréal a produit ce guide à destination de la communauté de l'enseignement
+supérieur, et particulièrement aux établissements universitaires et collégiaux membres du Pôle
+interordres de Montréal (PIM) qui a soutenu cette réalisation. Il vise à fournir des exemples concrets et
+responsables d’intégration de l’IAg dans les tâches pédagogiques en enseignement supérieur. Ces
+exemples, nommés « usages », doivent être envisagés comme des pistes à tester, puis à adopter s’ils
+respectent les balises institutionnelles de l’établissement concerné:
+ • D’améliorer la qualité de l’enseignement;
+ • D’adapter les activités et les ressources pour mieux répondre à la diversité des besoins
+ d’apprentissage des étudiants et étudiantes;
+ • De faciliter la mise en œuvre de pratiques pédagogiques complexes.
+Le présent guide est composé d’une introduction pour contextualiser et expliciter l’orientation prise.
+Celle-ci est suivie d’une section d’aide à la lecture qui présente la façon de lire et d’intégrer les
+usages. Un glossaire des termes de l’IAg présents dans ce guide est proposé dans cette section, ainsi
+qu’un tableau synthétique des usages pour en faciliter la consultation. Ces usages sont regroupés
+dans la dernière section sous forme de fiches.
+Qu’est-ce qu’un usage « judicieux » de l’IAg?
+Dans ce guide, un usage renvoie à l’utilisation d’un outil d’IAg en soutien à la réalisation de tâches
+pédagogiques.
+Un usage de l’IAg est jugé judicieux lorsqu’il est perçu par la personne utilisatrice comme un levier et
+non comme un substitut à l’expertise humaine. Cela signifie qu’elle reste consciente de la manière
+dont l’outil d’IAg est utilisé : elle est capable de déterminer les tâches réalisées par l’outil et celles
+ 6
+accomplies par un être humain. Cette conscience lui permet de garder le contrôle sur la production et
+de choisir de déléguer certaines tâches à l’outil. Le produit généré par l’IAg fait systématiquement
+l’objet d’une validation, cela demeure central pour assurer la pertinence et la qualité des contenus
+générés. On parle ici d’agentivité humaine.
+L’IAg, utilisée comme outil, soutient la personne enseignante dans sa réflexion pédagogique et
+peut également réduire la charge liée aux tâches complexes telles que rédiger des objectifs
+d’apprentissage ou créer une grille d’évaluation à échelle descriptive. L’IAg peut permettre un gain de
+temps qui sera réinvesti dans d’autres tâches, comme le développement de la relation entre les
+personnes enseignantes et étudiantes, notamment en contexte de grandes cohortes.
+Utiliser l’IAg pendant le cours avec ou par les personnes étudiantes peut être judicieux si cela s’inscrit
+dans une démarche d’alignement entre les choix pédagogiques, les objectifs d’apprentissage et les
+contextes spécifiques d’enseignement (UNESCO, 2025). L’IAg peut offrir de nombreuses possibilités
+pour l’apprentissage, à condition que son utilisation maintienne l’effort d’apprentissage requis et
+permette le développement des processus cognitifs. En d’autres mots, l’outil ne doit pas accomplir
+une tâche à la place de la personne étudiante si cette tâche permet de développer une compétence
+visée.
+Un usage judicieux implique aussi une vigilance éthique. Même si les usages présentés ne détaillent
+pas toujours les mécanismes mis en place, leur sélection repose sur les principes suivants :
+ • Une utilisation transparente et responsable de l’IAg;
+ • Une sobriété numérique, en limitant l’usage aux étapes les plus pertinentes;
+ • Une attention au respect des droits d’auteur et à la protection des données.
+Par exemple, lorsque des outils d’IAg permettant la génération augmentée par récupération (RAG)
+sont utilisés, les ressources fournies doivent appartenir à la personne ou être libres de droits. Sinon,
+elles doivent être accompagnées du consentement des auteurs ou autrices et ne contenir ni données
+sensibles ni informations permettant d’identifier un individu.
+Finalement, le terme judicieux impliquait aussi que les usages sélectionnés aient un potentiel de
+transférabilité dans un contexte autre que le contexte original de sa mise en œuvre.
+ 7
+Introduction
+Démarche de conception du guide
+Identification des exemples judicieux d’utilisation de l’IAg
+Pour fournir des exemples judicieux d’utilisation de l’IAg dans la production de ressources
+pédagogiques, le CPU s’est appuyé sur:
+ • Les projets d’accompagnement menés à l’Université de Montréal;
+ • Une enquête auprès de la communauté de pratique « IAg et pédagogie » de l’UdeM;
+ • Des travaux de recherche récents sur les outils d’IAg.
+De plus, des personnes enseignantes et conseillères pédagogiques de HEC, du Collège Ahunstic, de
+l’Université Concordia, du Cégep de Rosemont et de l’UQAM ont également été consultées afin de
+mettre en perspective les usages à l’UdeM et d’enrichir les tâches pédagogiques concernées. Chaque
+usage retenu repose sur des témoignages croisés et s’accompagne d’une réflexion critique sur sa
+valeur pédagogique.
+Des entretiens de groupe focalisés organisés avec des personnes de l’Université de Montréal utilisant
+l’IAg dans leur pratique pédagogique ont permis de dégager les éléments nécessaires au succès de
+ces usages. Différentes personnes intervenantes ont ainsi collaboré pour la conception de ce guide :
+personnes enseignantes, orthopédagogues, professionnelles de la médiatisation, coordonnatrices de
+stages, bibliothécaires et conseillères pédagogiques.
+Organisation des usages de l’IAg selon la pratique pédagogique
+Une fois collectés, les usages ont été analysés au regard de la pratique pédagogique. Les tâches
+pédagogiques liées aux usages mobilisent en effet les compétences et apprentissages
+incontournables du Référentiel de compétences pédagogiques à l’intention du personnel enseignant
+universitaire (Centre de pédagogie universitaire, 2025). À ce titre, les usages ont été classés en
+quatre composantes complémentaires et interdépendantes de la pratique pédagogique dans
+l’enseignement supérieur, définies par le schéma ci-après. Certains usages peuvent néanmoins
+relever de plusieurs composantes.
+ 8
+ Composante de la pratique pédagogique
+ Planification Conception Intervention Évaluation
+La planification d’un La conception L’intervention L’évaluation des
+cours consiste pédagogique inclut pédagogique comprend apprentissages
+notamment à l’élaboration des activités l’action d’enseigner, concerne le fait de
+déterminer les et ressources d’évaluation que ce soit en classe ou statuer et de faire des
+intentions et les et d’apprentissage. à distance (en temps rétroactions sur le
+objectifs réel ou en mode niveau d’acquisition des
+d’apprentissages du asynchrone), ainsi que objectifs
+cours, les moyens l’encadrement et la d’apprentissage visés,
+d’évaluation qui communication avec les ou des compétences
+permettront d’en valider personnes étudiantes. attendues.
+l’atteinte et les
+méthodes
+pédagogiques utilisées
+à chaque séance.
+ 9
+CLÉS DE LECTURE
+ DES USAGES
+ 10
+Clés de lecture des usages
+Présentation des fiches d’usage
+Structure des fiches d’usage
+Les usages sont présentés sous forme de fiches, avec des éléments récurrents pour se repérer. Certains
+éléments sont détaillés dans les sections suivantes. Les fiches font généralement deux pages. Sur ces deux
+pages, on retrouve le titre de la tâche pédagogique pour laquelle un outil d’IAg peut être utilisé et la composante
+de la pratique enseignante reliée.
+La première page d’une fiche présente :
+ 1 : le type d’utilisation de l’IAg, illustré au moyen
+ d’une icône (voir ci-dessous Types d’utilisation de
+ l’IAg) ;
+ 2 : la catégorie de l’IAg, illustrée au moyen d’une
+ icône (voir ci-dessous Catégories d’IAg).
+ 3 : le contexte d’application, qui désigne le
+ contexte de réalisation de la tâche et d’utilisation
+ de l’IAg pour mener cette tâche à bien ;
+ 4 : les conditions de succès, soit les éléments à
+ considérer pour faire un usage judicieux de l’IAg
+ dans ce contexte ;
+ 5 : des exemples d’avantages et de limites de
+ l’utilisation de l’IAg ;
+ 6 : Une section de bonnes pratiques, colorée,
+ peut se trouver sur l’une des pages, pour
+ concrétiser l’usage proposé par une illustration
+ issue des témoignages collectés, par un exemple
+ de requête à bonifier et adapter selon le besoin,
+ ou encore un modèle de rédactique pour bien
+ formuler des requêtes.
+ 11
+La ou les pages suivantes d’une fiche présentent :
+ 7 : En noir, les fonctionnalités nécessaires de
+ l’outil d’IAg choisi pour réaliser la tâche, sous
+ forme de barre d’icônes latérale, sur la marge de
+ gauche.
+ 8 : Une procédure pour bien utiliser l’IAg dans la
+ réalisation de la tâche.
+ 12
+Types d’utilisation de l’IAg
+Afin d’accompagner les personnes enseignantes et professionnelles de l’enseignement supérieur à
+prendre conscience de leur manière d’utiliser l’IAg, et ainsi à garder une forme d’agentivité, le tableau
+suivant présente trois types d’utilisation de l’IAg. Chaque type reflète une posture différente vis-à-vis
+de l’outil d’IAg, selon qu’elle est utilisée pour exécuter une tâche purement formelle, pour soutenir un
+processus réflexif ou pour concevoir du contenu pédagogique de façon collaborative. Ces distinctions
+permettent de situer le niveau d’intégration de l’IAg et de garder le contrôle sur les choix
+pédagogiques.
+Les types d’utilisation sont suivis d’une courte définition et d’exemples. Il est pertinent de clarifier que
+ces trois éléments reposent sur l’expérience vécue par les personnes consultées. Ainsi, une utilisation
+peut correspondre à un type d’utilisation pour une tâche pédagogique, et relever d’un autre type
+d’utilisation pour une tâche différente. C’est le rôle de l’IAg dans l’exécution de la tâche globale qui
+permet d’identifier son type d’usage.
+ Type d’utilisation Définition Exemple
+ L’IA est utilisée pour améliorer une Dans l’usage « Illustrer ses ressources d’enseignement et
+ production existante, uniquement d’apprentissage », l’IAg génère des images qui illustrent le
+ sur la forme ou la présentation. propos pédagogique, la personne enseignante développe le
+ propos pédagogique sous un autre format.
+ Utilisation formelle
+ L’IAg est utilisée pour soutenir la Dans l’usage « Planifier des activités d’apprentissage actif »,
+ réflexivité sans produire l’IAg génère des idées d’activités, la personne enseignante
+ directement le livrable final. Elle les sélectionne et les développe.
+ sert à explorer, clarifier ou
+ S

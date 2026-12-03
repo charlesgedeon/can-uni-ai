@@ -1,0 +1,20 @@
+{
+ "institution": "Vancouver Island University",
+ "province": "British Columbia",
+ "base": "https://www.viu.ca/",
+ "hosts": [
+  "www.viu.ca",
+  "libguides.viu.ca",
+  "library.viu.ca",
+  "studenthousing.viu.ca",
+  "learningmatters.viu.ca",
+  "students.viu.ca",
+  "learn.viu.ca"
+ ],
+ "sitemaps": 19,
+ "sitemapUrls": 274,
+ "crawled": 35,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

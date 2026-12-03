@@ -1,0 +1,14 @@
+{
+ "institution": "Crandall University",
+ "province": "New Brunswick",
+ "base": "https://www.crandallu.ca/",
+ "hosts": [
+  "crandallu.libguides.com"
+ ],
+ "sitemaps": 1,
+ "sitemapUrls": 2,
+ "crawled": 2,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

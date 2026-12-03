@@ -1,0 +1,116 @@
+{
+ "institution": "Dalhousie University",
+ "province": "Nova Scotia",
+ "base": "https://www.dal.ca/",
+ "hosts": [
+  "www.dal.ca",
+  "libraries.dal.ca",
+  "dal.ca.libguides.com"
+ ],
+ "sitemaps": 86,
+ "sitemapUrls": 7290,
+ "crawled": 35,
+ "rawMatches": 8,
+ "allMatchedUrls": [
+  "https://dal.ca.libguides.com/genai",
+  "https://www.dal.ca/research-and-innovation/research-clusters/ai-and-digital-innovation.html",
+  "https://www.dal.ca/about/leadership-governance/academic-integrity.html",
+  "https://www.dal.ca/faculty/health/faculty-and-staff/academic-integrity.html",
+  "https://www.dal.ca/faculty/health/current-students/academic-integrity.html",
+  "https://www.dal.ca/faculty/health/faculty-and-staff/academic-integrity/information-for-faculty.html",
+  "https://www.dal.ca/faculty/health/faculty-and-staff/academic-integrity/information-for-students.html"
+ ],
+ "candidates": [
+  {
+   "url": "https://dal.ca.libguides.com/genai",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://dal.ca.libguides.com/genai",
+   "kind": "html",
+   "title": "Home - Generative AI: A Guide for Dalhousie Students, Staff, and Faculty - LibGuides at Dalhousie University",
+   "textLength": 2991,
+   "aiMentions": 48,
+   "text": "Home - Generative AI: A Guide for Dalhousie Students, Staff, and Faculty - LibGuides at Dalhousie University\nSkip to Main Content\nDalhousie University Libraries\nLibGuides\nGenerative AI: A Guide for Dalhousie Students, Staff, and Faculty\nHome\nSearch this Guide\nSearch\nGenerative AI: A Guide for Dalhousie Students, Staff, and Faculty\nHome\nWelcome to Dalhousie's Libraries Guide on Generative Artificial Intelligence!\nOn this guide\nOverview of GenAI\nGenAI @ Dal\nEthics of GenAI\nBefore you use GenAI\nUsing GenAI\nCiting GenAI\nInformation for teaching\nAuthorship & scholarly publishing\nModules, training & toolkits\nGuide Authors\nThis guide was originally created by Abigail Boorsma and Taylor Brown as part of the Dalhousie Libraries Master of Information internship in summer 2025. Under the supervision of Dalhousie Copyright Librarian, Jaclyn Chambers Page.\nQuestions?\nContact your home library for more information on this topic:\nDunn Law Library\nKellogg Health Sciences Library\nKillam Memorial Library (Arts & Humanities, Social Sciences, Computer Science, Management, Sciences)\nMacRae Library (Agricultural campus)\nSexton Library (Architecture, Planning & Engineering)\nor visit during service hours .\nGenerative AI: A Guide for Dalhousie Students, Faculty, & Staff is licensed under Deed - Attribution-ShareAlike 4.0 International - Creative Commons , unless otherwise noted.\nWelcome to Dalhousie's Libraries Guide on Generative Artificial Intelligence!\nA s Generative Artificial Intelligence (GenAI) is rapidly transforming our daily lives, this guide is designed to help Dalhousie's students, staff, and faculty explore resources that go over how to effectively, efficiently, and responsibly, navigate GenAI in their work, teaching, learning, and research.\nWhile we're happy to answer questions about citing GenAI - and to consider adding any additional links you might want to suggest to this guide - please contact the Centre for Learning and Teaching with any other questions about using GenAI in learning and teaching.\nOn this guide\nOverview of GenAI\nDefining GenAI; types of GenAI; GenAI glossaries.\nGenAI @ Dal\nEmployee guidelines; Microsoft Copilot; academic integrity; learn & research.\nEthics of GenAI\nConsiderations; impacts; ethical AI assessment tool.\nBefore you use GenAI\nDatasets; hallucinations; cognitive function; when to use GenAI.\nUsing GenAI\nGenAI tools; evaluating AI; running a LLM locally; prompt engineering.\nCiting GenAI\nGenAI citing; citation managers; APA; MLA; Chicago; Vancouver; CSE.\nInformation for teaching\nSyllabus statements; GenAI assessment design; AI detection tools.\nAuthorship & scholarly publishing\nAcademic integrity; copyright & IP; publisher policies.\nModules, training & toolkits\nLinks to further in-depth resources and information on AI.\nLast Updated: Sep 29, 2026 12:46 PM\nURL: https://dal.ca.libguides.com/genai\nPrint Page\nLogin to LibApps\nSubjects: Artificial Intelligence\nGenerative AI\nTags: artificial intelligence\nGAI\ngenAI\ngenerative AI"
+  },
+  {
+   "url": "https://www.dal.ca/research-and-innovation/research-clusters/ai-and-digital-innovation.html",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "AI and digital innovation",
+   "status": 200,
+   "finalUrl": "https://www.dal.ca/research-and-innovation/research-clusters/ai-and-digital-innovation.html",
+   "kind": "html",
+   "title": "AI and digital innovation | Welcome to Dalhousie University",
+   "textLength": 1789,
+   "aiMentions": 11,
+   "text": "AI and digital innovation\nAdvancing AI and digital innovation\nArtificial intelligence (AI) is set to revolutionize our world, and Dalhousie is well-positioned to help meet the challenge.\nWith established and emerging scholars in the areas of AI and digital innovation, Dalhousie scientists are contributing their expertise to find solutions to pressing local and global challenges, including climate change, health care, food production, cyber security and much more. Our researchers are collaborating across disciplines to push the boundaries of knowledge and make unprecedented discoveries that help define the future of our world.\nOur impact\nBuilding the human‑AI teams that will defend Canada’s sovereignty together\nDal researcher appointed to UN’s new scientific panel on artificial intelligence\nDalSolutions: Mapping the data that quietly threatens Canada’s national security\nDalhousie’s new Killam Memorial Chair plans to put AI to work for Nova Scotians\nResearch areas\nAI and machine learning\nBioinformatics and digital technologies for health\nDigital/precision/smart agriculture\nOcean data\nSustainable software and computing\nTechnology and society\nCentres and institutes\nDeepSense\nDeepSense delivers advanced AI solutions for industry partners while training students through real-world projects, strengthening workforce readiness, business innovation and long-term collaboration.\nMicroelectronics Innovation, Design and Integration Hub (MINDI)\nThe MINDI hub explores a range of semiconductor innovation opportunities to make more efficient and powerful microelectronics for autonomous devices, ocean sensing, biomedicine, IoT and other advanced technology applications.\nView all centres and institutes\nMore to explore\nInnovation and industry partnerships\nCore research facilities"
+  },
+  {
+   "url": "https://www.dal.ca/about/leadership-governance/academic-integrity.html",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Academic integrity",
+   "status": 200,
+   "finalUrl": "https://www.dal.ca/about/leadership-governance/academic-integrity.html",
+   "kind": "html",
+   "title": "Academic integrity | Welcome to Dalhousie University",
+   "textLength": 2791,
+   "aiMentions": 0,
+   "text": "Academic integrity\nDalhousie University expects all students to be responsible learners, demonstrating honesty, trust, fairness, and respect.\nWhat is academic integrity?\nAcademic integrity is:\n‘The expectation that teachers, students, researchers, and all members of the academic community act with:  honesty, trust, fairness, respect and responsibility.’\nInternational Centre for Academic Integrity\nWhat does academic integrity mean for students?\nEach class you take, exam you write and assignment you complete will have different rules depending on the instructor.\nBut no matter what you are required to do to earn your degree, Dalhousie University expects all students to be responsible learners , which means that you will complete assignments yourself and acknowledge sources of information and ideas when they are not your own, among other things.\nThe Statement on Intellectual Honesty is Dalhousie's main academic integrity policy for students and includes definitions of types of academic offences and penalties.\nVisit the Academic Calendar to view the Statement on Intellectual Honesty\nStudent support and resources\nFind out what Dal considers to be plagiarism and cheating\nGet support with your citations and paraphrasing\nLearn about resources available on campus\nFind out what happens if you are suspected of cheating\nWhat does academic integrity mean for faculty?\nFaculty members can promote a culture of academic integrity at Dalhousie by setting clear expectations for students, creating an environment where academic integrity is encouraged, and reporting suspected academic integrity offences.\nFaculty support and resources\nLearn more about Dal's discipline process and penalties\nContact an academic integrity officer\nDetect and prevent plagiarism\nThe academic integrity process at Dalhousie\nThe University Senate is responsible for setting academic regulations, including those that govern academic integrity.\nEach faculty has an academic integrity officer that reviews allegations according to the Faculty Discipline Procedures Concerning Allegations of Academic Offences Allegations that cannot be resolved at the faculty-level are heard by the Senate Discipline Committee .\nLearn more about Dalhousie’s academic integrity process\nVisit the Senate Discipline Committee page\nView Senate Discipline Committee Annual Reports\nGet more information on our discipline process and penalties\nContact us\nFor information regarding the academic integrity process, policy and senate discipline procedures, contact us at discipline.appeals@dal.ca .\nMore to explore\n\"}}\" id=\"accordion-f481f6e978-item-7c21ff3d44\">\nIn this section >\nPlagiarism and cheating\nDiscipline process and penalties\nStudent resources\nFaculty resources\nLeadership and governance\nGoverning bodies\nUniversity policies"
+  },
+  {
+   "url": "https://www.dal.ca/faculty/health/faculty-and-staff/academic-integrity.html",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.dal.ca/faculty/health/faculty-and-staff/academic-integrity.html",
+   "kind": "html",
+   "title": "Academic Integrity - Faculty of Health - Dalhousie University",
+   "textLength": 1743,
+   "aiMentions": 0,
+   "text": "Academic Integrity - Faculty of Health - Dalhousie University\nSupport Dal\nCurrent Students\nFaculty & Staff\nFamily & Friends\nCampuses\nAgricultural Campus (Truro)\nHalifax Campuses\nDirectory\nCampus Maps\nmy Dal\nDal Online\nBrightspace\nOpenDal\nmy Dal\nDirectory\nMaps\nOpenDal\nBrightspace\nDal Online\nStudents\nFaculty & Staff\nFamily & Friends\nSupport Dal\nOpenDal\nBrightspace\nDal Online\nStudents\nFaculty & Staff\nFamily & Friends\nSupport Dal\nDalhousie University\nStudy\nAdmissions\nLife at Dal\nResearch and Innovation\nAlumni\nAbout Dal\nFaculty of Health\nFor Current Students\nFor Faculty & Staff\nHome\nAbout\nPrograms\nResearch\nPractice Education\nFaculty & Staff\nNews\nAlumni & Friends\nAcademic Integrity\nFor Faculty & Staff\nAcademic Integrity Information for Faculty\nInformation for Students\nContact\nAcademic Review Committee\nCommittees\nFaculty Council\nPolicies and Procedures\nSenate Self-Study\nThe values of academic integrity are paramount in the Faculty of Health. As future health care professionals, students are expected to uphold the highest standards of personal, ethical and moral conduct. Academic integrity allegations are serious matters, and the allegation process provides an opportunity for students and faculty members to work together to learn, evolve and improve.\nVisit Academic Integrity - Information for Faculty\nVisit Academic Integrity - Information for Students\nFaculty of Health\nRoom 312, 5968 College Street\nPO BOX 15000 Halifax, Nova Scotia, Canada B3H 4R2\n1.902.494.3327\nContact Us\nCampus Directory\nStudent Career Services\nLibraries\nCareers\nFor Parents\nFor Employers\nMedia Centre\nPrivacy Statement\nTerms of Use\nFaculty of Health Professions\nRoom 316, 5968 College Street\nPO BOX 15000 Halifax, Nova Scotia, Canada B3H 4R2\n1.902.494.3327"
+  },
+  {
+   "url": "https://www.dal.ca/faculty/health/current-students/academic-integrity.html",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.dal.ca/faculty/health/current-students/academic-integrity.html",
+   "kind": "html",
+   "title": "Academic Integrity - Faculty of Health - Dalhousie University",
+   "textLength": 1642,
+   "aiMentions": 0,
+   "text": "Academic Integrity - Faculty of Health - Dalhousie University\nSupport Dal\nCurrent Students\nFaculty & Staff\nFamily & Friends\nCampuses\nAgricultural Campus (Truro)\nHalifax Campuses\nDirectory\nCampus Maps\nmy Dal\nDal Online\nBrightspace\nOpenDal\nmy Dal\nDirectory\nMaps\nOpenDal\nBrightspace\nDal Online\nStudents\nFaculty & Staff\nFamily & Friends\nSupport Dal\nOpenDal\nBrightspace\nDal Online\nStudents\nFaculty & Staff\nFamily & Friends\nSupport Dal\nDalhousie University\nStudy\nAdmissions\nLife at Dal\nResearch and Innovation\nAlumni\nAbout Dal\nFaculty of Health\nFor Current Students\nFor Faculty & Staff\nHome\nAbout\nPrograms\nResearch\nPractice Education\nFaculty & Staff\nNews\nAlumni & Friends\nAcademic Integrity\nFor Current Students\nAcademic Integrity\nStudent Policies and Procedures\nStudent Resources\nThe values of academic integrity are paramount in the Faculty of Health. As future health care professionals, students are expected to uphold the highest standards of personal, ethical and moral conduct. Academic integrity allegations are serious matters, and the allegation process provides an opportunity for students and faculty members to work together to learn, evolve and improve.\nVisit Academic Integrity - Information for Faculty\nVisit Academic Integrity - Information for Students\nFaculty of Health\nRoom 312, 5968 College Street\nPO BOX 15000 Halifax, Nova Scotia, Canada B3H 4R2\n1.902.494.3327\nContact Us\nCampus Directory\nStudent Career Services\nLibraries\nCareers\nFor Parents\nFor Employers\nMedia Centre\nPrivacy Statement\nTerms of Use\nFaculty of Health Professions\nRoom 316, 5968 College Street\nPO BOX 15000 Halifax, Nova Scotia, Canada B3H 4R2\n1.902.494.3327"
+  },
+  {
+   "url": "https://www.dal.ca/faculty/health/faculty-and-staff/academic-integrity/information-for-faculty.html",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.dal.ca/faculty/health/faculty-and-staff/academic-integrity/information-for-faculty.html",
+   "kind": "html",
+   "title": "Information for Faculty - Faculty of Health - Dalhousie University",
+   "textLength": 5771,
+   "aiMentions": 1,
+   "text": "Information for Faculty - Faculty of Health - Dalhousie University\nSupport Dal\nCurrent Students\nFaculty & Staff\nFamily & Friends\nCampuses\nAgricultural Campus (Truro)\nHalifax Campuses\nDirectory\nCampus Maps\nmy Dal\nDal Online\nBrightspace\nOpenDal\nmy Dal\nDirectory\nMaps\nOpenDal\nBrightspace\nDal Online\nStudents\nFaculty & Staff\nFamily & Friends\nSupport Dal\nOpenDal\nBrightspace\nDal Online\nStudents\nFaculty & Staff\nFamily & Friends\nSupport Dal\nDalhousie University\nStudy\nAdmissions\nLife at Dal\nResearch and Innovation\nAlumni\nAbout Dal\nFaculty of Health\nFor Current Students\nFor Faculty & Staff\nHome\nAbout\nPrograms\nResearch\nPractice Education\nFaculty & Staff\nNews\nAlumni & Friends\nInformation for Faculty\nFor Faculty & Staff\nAcademic Integrity Information for Faculty\nInformation for Students\nContact\nAcademic Review Committee\nCommittees\nFaculty Council\nPolicies and Procedures\nSenate Self-Study\nFaculty members are expected to report all suspected lapses in academic integrity so that they may be handled in accordance with Faculty Discipline Procedures Concerning Allegations of Academic Offence [PDF].\nPlease visit the Dalhousie Academic Integrity Website and review information at University Discipline Process and Penalties .\nI suspect a student has committed an academic integrity offence. What should I do?\nDon't try to resolve the matter yourself. It is University policy that all suspected academic integrity offences be reported to the Academic Integrity Officer.\nReport the suspected offence to the Academic Integrity Officer by filling out Form A - Instructor Allegation of Academic Offence. Provide the materials outlined in the form including the work in which the offence occurred, the class syllabus, and any supporting materials you think may be relevant.\nSubmit the completed form and materials either by -\nEmail : healthaio@dal.ca\nFax : (902) 494-1966\nIn person/courier:\nc/o Academic Integrity Officer\nOffice of the Dean\nFaculty of Health\nRoom 316, Burbidge Building\n5968 College Street\nHalifax, Nova Scotia\nB3H 4R2\nWhat happens after I've submitted all the paperwork?\nThe Academic Integrity Officer will review the submission and determine if there is enough evidence to move forward with the case.\nIf so, the AIO will contact the student to inform them of the matter, and a meeting will be arranged between the student, yourself and the AIO.\nThe Registrar's Office will be notified of the matter, and the student will be assigned a grade of PENDING until the matter has been resolved.\nAfter the meeting, the AIO has five working days to make a decision on the matter, and will notify the student. You will be copied on this correspondence.\nThe student has two working days to either accept or reject the decision.\nIf the student accepts the decision, the matter is submitted to the Senate Disciplinary Committee (SDC) for ratification. Once you have received notice the matter has been ratified, you can submit marks for the student to the Registrar.\nIf the student does not respond, or rejects the decision, the matter will be heard by the Senate Discipline Committee. You will be advised by the SDC when a hearing is scheduled, and will attend with the Academic Integrity Officer handling the case.\nThe student is asking me why they haven't received a mark on their paper/assignment/exam. What should I tell them?\nYou may tell the student that they are suspected of an academic integrity offence, but don't engage in any discussion or commentary. Advise them that they should contact the"
+  },
+  {
+   "url": "https://www.dal.ca/faculty/health/faculty-and-staff/academic-integrity/information-for-students.html",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.dal.ca/faculty/health/faculty-and-staff/academic-integrity/information-for-students.html",
+   "kind": "html",
+   "title": "Information for Students - Faculty of Health - Dalhousie University",
+   "textLength": 4534,
+   "aiMentions": 0,
+   "text": "Information for Students - Faculty of Health - Dalhousie University\nSupport Dal\nCurrent Students\nFaculty & Staff\nFamily & Friends\nCampuses\nAgricultural Campus (Truro)\nHalifax Campuses\nDirectory\nCampus Maps\nmy Dal\nDal Online\nBrightspace\nOpenDal\nmy Dal\nDirectory\nMaps\nOpenDal\nBrightspace\nDal Online\nStudents\nFaculty & Staff\nFamily & Friends\nSupport Dal\nOpenDal\nBrightspace\nDal Online\nStudents\nFaculty & Staff\nFamily & Friends\nSupport Dal\nDalhousie University\nStudy\nAdmissions\nLife at Dal\nResearch and Innovation\nAlumni\nAbout Dal\nFaculty of Health\nFor Current Students\nFor Faculty & Staff\nHome\nAbout\nPrograms\nResearch\nPractice Education\nFaculty & Staff\nNews\nAlumni & Friends\nInformation for Students\nFor Faculty & Staff\nAcademic Integrity Information for Faculty\nInformation for Students\nContact\nAcademic Review Committee\nCommittees\nFaculty Council\nPolicies and Procedures\nSenate Self-Study\nA university should be a model of intellectual honesty. Failure to meet the university's standards in this regard can result in an academic offence. Violations of intellectual honesty are offensive to the entire academic community, not just to the individual faculty members and students in whose class an offence occurs.\" Dalhousie's Policy on Intellectual Honesty\nStudents at Dalhousie have a responsiblity to themselves, their professors and their classmates to meet the university standards of academic integrity. There are many resources available to help you understand academic integrity, and how to adhere to it's principles in your work.\nI have been notified that I am suspected of an academic integrity offence. What should I do?\nRespond promptly to any emails from the Academic Integrity Officer (AIO).\nThe Dalhousie Student Advocacy Service (DSAS) is available to provide support and advice.\nAttend any scheduled meetings related to the matter. You may bring a DSAS representive, friend or family member with you for support.\nWhat are the steps involved in the academic integrity process? How long will it take for the issue to be resolved?\nOnce you receive official notification from the AIO that you are suspected of a lapse in academic integrity, a meeting will be held between you, your professor and the AIO within ten working days.\nThe AIO will make a decision on your case within 5 working days of the meeting. You will be notified of this decision in writing, and will have 2 working days to either accept or reject it.\nWhat happens if I accept the decision?\nIf you accept the decision, you must notify the AIO in writing by signing a form that will be provided to you.\nYou must complete any recommendations set out by the AIO as part of their decision.\nOnce the Senate Discipline Committee (SDC) has ratified your case, your Professor will submit your grade for the course to the registrar.\nThe allegation will be recorded on the SDC database.\nWhat happens if I reject the decision?\nIf you decide to reject the AIO's decision, your case will be forwarded to the Senate Discipline Committee (SDC) for a hearing.\nThe case will be heard before a panel of five SDC members – three faculty and two students\nThe AIO will present the case – with your professor in attendance - and the SDC will decide whether you have committed this offence, and – if so, what the penalty will be.\nThe SDC will base their decision on the evidence presented to them, not on the AIO's decision or anything that was discussed in your meetings with the AIO.\nThere is no guarantee that the SDC, if it finds you guilty of"
+  }
+ ]
+}

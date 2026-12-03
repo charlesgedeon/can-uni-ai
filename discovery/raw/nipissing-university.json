@@ -1,0 +1,31 @@
+{
+ "institution": "Nipissing University",
+ "province": "Ontario",
+ "base": "https://www.nipissingu.ca/",
+ "hosts": [
+  "www.nipissingu.ca",
+  "nipissingu.libguides.com"
+ ],
+ "sitemaps": 4,
+ "sitemapUrls": 32,
+ "crawled": 3,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://nipissingu.libguides.com/AI_In_The_Learning_Library"
+ ],
+ "candidates": [
+  {
+   "url": "https://nipissingu.libguides.com/AI_In_The_Learning_Library",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://nipissingu.libguides.com/AI_In_The_Learning_Library",
+   "kind": "html",
+   "title": "Home - Artificial Intelligence (AI) in the Library - LibGuides at Nipissing University",
+   "textLength": 4289,
+   "aiMentions": 49,
+   "text": "Home - Artificial Intelligence (AI) in the Library - LibGuides at Nipissing University\nSkip to Main Content\nSearch this Guide\nSearch\nArtificial Intelligence (AI) in the Library: Home\nThis Guide provides basic guidance for Artificial Intelligence at Nipissing University & Canadore College Libraries\nHome\nArtificial Intelligence in the Library\nAI Literacy Day in Canada\nLibrary Associations Statements, Reports, & Briefs on AI\nCampus Statements & Briefs on AI\nLibrary Resources\nLibGuides & Other Sources of Information\nWebinars & Other Sources of Information\nAI Myths vs. Realities for Libraries\nPitfalls & Challenges In Using AI Tools\nExamples of Widely Used General Tools\nNEWS - AI In Libraries & Beyond\nCONTACT US\nLand Acknowledgment\nThe shared Nipissing University and Canadore College campus sits on the territory of Nipissing First Nation, the territory of the Anishnabek, within lands protected by the Robinson Huron Treaty of 1850. We are grateful to be able to live and learn on these lands with all our relations.\nCreative Commons License\nArtificial Intelligence (AI) in the Library Resource Guide is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License .\nGuide Credits\nCreator: Gail Driedger\nAny inquiries: Gail Driedger\nFollow Us\nFollow us!\nSelect the link below to discover all the ways you can connect with your library:\nLearning Library LinkTree\nArtificial Intelligence in the Library\nAccording to the Canadian Association of Research Libraries (CARL), \"Traditional forms of AI are already in use in many task-specific library applications as well as in everyday life; the affordances of generative AI have distinct implications. Traditional AI and generative AI differ in their respective capabilities and applications. Whereas traditional AI systems are primarily applied to analyze data and make predictions, generative AI uses its training data to create new content. Though generative AI is a powerful tool that will only grow in importance, both forms of AI, with their different capabilities and applications, can work in tandem and are not mutually exclusive.\" (CARL, 2023).\nGenerative artificial intelligence (GAI) is an ever-changing and adapting world we all encounter every day. GAI relies on models that can create new content in the form of text, media, code, etc. and is used in a variety of globally popular tools such as ChatGPT, DallE2, or Gemini/Bard.\nThis Guide is intended to help students, faculty, and staff at Nipissing University and Canadore College to navigate the quickly evolving terrain of generative AI. It provides an overview of popular AI research tools, offers guidance on crafting prompts in these tools, and points out key library databases and e-books on AI. It also supplies resources related to core AI ethical issues. As with AI itself, this Guide will continue to change as we move forward into the future.\nReferences\nCARL. (2023, Dec 19). Generative artificial intellegence: A brief primer for CARL institutions. https://www.carl-abrc.ca/wp-content/uploads/2023/12/Generative-Artificial-Intelligence-A-Brief-Primer-EN.pdf\nAI Literacy Day in Canada\nJ oin us for Canada's first AI Literacy Day\nArtificial Intelligence (AI) is transforming the way information is created, shared and consumed. Tools that generate text, images and videos blur the boundaries between what is authentic and what is artificially produced. How do they know what to trust and how can they recognize when bias, error or manipulation migh"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+URL: https://studio.smu.ca/ai-in-teaching-and-learning
+Final URL: https://studio.smu.ca/ai-in-teaching-and-learning
+Title: Artificial Intelligence in Teaching and Learning — Centre for Excellence in Teaching and Learning
+Fetched: 2026-12-03
+
+Artificial Intelligence
+Artificial Intelligence in Teaching and Learning
+External Resources on Generative AI in Higher Education
+2026 Teaching Symposium
+This page serves as a hub for guidance, resources, and support on the use of generative artificial intelligence (AI) in teaching, learning, and research at Saint Mary’s University. It brings together institutional guidelines, practical strategies, and curated materials to help faculty and staff engage with AI responsibly and effectively.
+At Saint Mary's University, we encourage faculty, students, and staff to engage with generative AI tools responsibly and productively in teaching, learning, and research. As AI continues to evolve, institutional guidelines will support the SMU community in using AI ethically and effectively.
+If you are using generative AI as part of your academic work, there are several key practical and ethical considerations you must follow. These guidelines will be routinely updated to reflect the latest developments in AI technologies.
+Download the SMU Faculty Guidelines on the Use of Generative AI in Courses (PDF)
+For additional context and sector-wide developments, you can also explore
+External Resources on Generative AI in Higher Education.
+This page includes reports, policies, and examples from institutions and organizations around the world.
+Faculty and staff are also invited to join the
+SMU Faculty & Staff PLC 2025 | General
+on Microsoft Teams, where ongoing discussions and updates about generative AI are shared.
+To explore each section of this guide, use the quick links below:
+Introduction
+Teaching Guide
+Introduction to Generative AI
+Overview of Generative AI
+What is AI and How is It Used in Higher Education?
++
+Artificial Intelligence (AI) refers to computer systems that analyze data, recognize patterns, and generate outputs such as predictions, content, or recommendations. A subset of AI, Generative AI (GenAI), can create text, code, images, and videos, significantly impacting teaching, learning, and assessment.
+In higher education around the world, AI is being used in various ways, including:
+Academic advising through chatbots and AI-powered platforms that provide personalized guidance
+Course design and instruction where AI-driven tools help educators create customized learning experiences
+Assessment and feedback by automating grading, detecting plagiarism, and offering real-time insights
+What is AI Literacy?
++
+Looking Ahead
++
+As AI continues to evolve, Saint Mary’s University will remain proactive in balancing innovation with ethical considerations. By implementing thoughtful policies, promoting AI literacy, and ensuring equitable access, we will strive to use AI to improve education while upholding academic standards.
+Responsible Use of AI at SMU
+Saint Mary's University Guidelines for the Use of Generative AI in Learning & Assessment
++
+If you are using generative AI as part of your academic work, there are several key practical and ethical considerations you must follow. SMU has established a set of guidelines to support the responsible use of generative AI in academic work. Developed by the Joint Subcommittee of Academic Integrity, the document is intended to help faculty and students engage with AI ethically, securely, and transparently while maintaining academic integrity.
+As a living document, it will be updated regularly to reflect new developments in AI technologies.
+📄 Download the SMU Faculty Guidelines on the Use of Generative AI in Courses (PDF)
+We welcome your input. To provide feedback on the guidelines, please email
+Academic.Regulations@smu.ca .
+Key Considerations:
+AI tools should be used to enhance rather than replace critical thinking and learning.
+Faculty members determine AI use policies for their courses and must communicate them clearly in course outlines.
+Students must acknowledge and cite AI-generated content appropriately.
+Any misuse of AI in assessments or coursework will be subject to SMU’s academic integrity policies.
+General Principles for Ethical AI Use
++
+AI tools offer valuable opportunities for learning and efficiency, but they also come with ethical responsibilities.
+When using AI, consider the following principles:
+Transparency – Clearly disclose when and how AI was used in academic work.
+Integrity – Do not use AI to fabricate data, plagiarize content, or bypass critical thinking.
+Fairness – Be aware of bias in AI outputs and verify information before relying on it.
+Respect for Others – Avoid using AI tools in ways that infringe on privacy, intellectual property, or consent.
+Learn more: Ethics of AI Tools (resource coming soon)
+Copyright & Intellectual Property Considerations
++
+AI tools rely on vast datasets, some of which may include copyrighted materials. At SMU:
+University-provided eResources (e.g., databases, journals, audiovisual materials) should not be fed into generative AI tools—even for study or research.
+Faculty and students should review licensing agreements before using third-party content with AI tools.
+Be mindful of intellectual property rights:
+Entering unpublished research data, exam questions, or proprietary university content into AI tools could lead to unauthorized disclosure.
+AI platforms may store and reuse prompts to improve their models—review each tool’s privacy settings before use.
+Link to Library eResources
+Privacy & Security Guidelines
++
+Do not input:
+Personal data (e.g., names, addresses, biometric or medical information).
+Unpublished research or confidential material.
+Commercially sensitive data or intellectual property.
+Culturally significant Indigenous knowledge or restricted materials.
+Data Protection Best Practices:
+Opt out of data collection when possible (e.g., turning off chat history in ChatGPT).
+Use university-approved AI tools with enterprise security protections.
+Patrick Power Library – Privacy & Data Security Guidelines
+Acknowledging AI in Academic Work
++
+Proper citation and attribution of AI-generated content is essential.
+Course-specific AI use policies: Faculty will outline expectations for AI use in coursework.
+Referencing AI in research: Follow publisher and university guidelines for acknowledging AI-assisted writing or analysis.
+Patrick Power Library – Citing AI Resources
+Evaluating AI Output for Accuracy & Bias
++
+AI-generated content is not always reliable and may produce inaccurate, biased, or misleading information. Before using AI-generated material:
+Verify sources: AI tools may provide hallucinated citations or outdated data.
+Cross-check with academic resources: Always consult peer-reviewed research, official data sources, and faculty guidance.
+Recognize bias: AI models reflect the biases in their training data; critically evaluate responses.
+Patrick Power Library Content
+Academic Integrity & AI Detection
++
+SMU discourages reliance on AI detection tools due to privacy concerns, bias, and inconsistent accuracy.
+Faculty are encouraged to design AI-resilient assessments such as:
+In-class exams & discussions
+Process-based assignments with drafts & reflections
+Authentic assessments requiring human reasoning
+HESA Recommendations
+This external resource is not affiliated with SMU policy. It is provided for reference and broader context.
+Support and Resources at SMU
++
+SMU supports the responsible and ethical use of AI as a tool for enhancing learning, creativity, and efficiency. However, it is each student’s responsibility to use AI transparently, ethically, and in line with academic policies.
+Faculty Support: SMU provides training and resources to help navigate AI integration into courses. Contact:
+CETL@smu.ca.
+Explore more external resources here:
+External Resources On Generative AI In Higher Education
+Teaching with Generative AI
+The Benefits of AI in Education
++
+AI enhances learning and institutional efficiency by providing personalized learning experiences, automating administrative tasks, and transforming assessment methods.
+It has the potential to adapt coursework to meet individual student needs, boosting engagement and outcomes (Liu & Bates, 2025). AI can also streamline administrative functions such as grading and scheduling, freeing educators to focus on teaching (Pratschke, 2024).
+Moreover, AI supports competency-based assessments that measure deeper learning and move beyond traditional exams (TEQSA, 2024).
+This external resource is not affiliated with SMU policy. It is provided for reference and broader context.
+How Can Generative AI Help Faculty and Staff?
++
+Generative AI tools—like ChatGPT, Microsoft Copilot, Gemini, or Claude—can help make your work more efficient and creative. Here are some practical ways faculty and staff can benefit:
+For Faculty:
+Save time on planning: AI can help draft lesson plans, create quizzes, or suggest learning activities.
+Give better feedback: AI tools can help you provide personalized comments on student work.
+Design better courses: Use AI to brainstorm new teaching ideas, examples, or ways to explain difficult topics.
+Support diverse learners: AI can help create accessible materials for students with different needs or learning styles.
+For Staff:
+Speed up admin tasks: Draft emails, reports, or meeting summaries quickly.
+Help with data: Use AI to analyze data for student support, scheduling, or operations.
+Improve communication: Create clearer messages and FAQs for students or staff.
+Brainstorm solutions: Use AI as a creative partner to solve everyday challenges.
+Why Use It?
+It saves time and reduces repetitive work.
+It opens up space for more creative and meaningful tasks.
+It can improve the quality of teaching and support services.
+Getting started can be as simple as trying out a tool or exploring how it could support your daily work.
+Remember: Always use generative AI tools ethically and responsibly, and in line with SMU’s guidelines on academic integrity and data privacy.
+How Universities Are Responding to AI
++
+Universities are implementing various strategies to integrate AI while upholding academic integrity.
+Many are launching AI literacy programs to educate students and faculty on ethical and effective AI usage (Russell Group, 2024). Institutions are also developing clear policies on AI use in coursework and research to establish guidelines and best practices (U15 Canada, 2024).
+Furthermore, universities are rethinking traditional assessments by introducing innovative evaluation methods that emphasize critical thinking and problem-solving over rote memorization (TEQSA, 2024).
+This external resource is not affiliated with SMU policy. It is provided for reference and broader context.
+Saint Mary’s University Guidelines for Use of Generative AI in Learning, Teaching, & Assessment
++
+The following guidelines, created by the Joint Subcommittee of Academic Integrity, which consists of student representatives, faculty, and staff, are meant to help faculty make informed decisions about the allowed use of generative artificial intelligence in their courses and communicate their policy to their students.
+We welcome and encourage feedback to help shape and improve these evolving guidelines.
+📄 Download the SMU Faculty Guidelines on the Use of Generative AI in Courses (PDF)
+To provide feedback on these guidelines, please email
+Academic.Regulations@smu.ca .
+Guiding Questions for Faculty on Generative AI Use in Teaching and Assessment
++
+Use of generative AI in your teaching and assessment design should be ethical, intentional, and support student learning while maintaining academic integrity. Below are some key questions to consider:
+Are your AI usage policies clear and aligned with institutional guidelines?
+Have you communicated specific rules on AI use for your course, unit, or assessments?
+Do students understand the permitted and prohibited ways they can engage with AI?
+How should students document their use of generative AI?
+Are you encouraging students to track and reflect on how they use AI in their learning process?
+Should students include an AI usage statement in their assignments?
+How can you ensure that student work remains authentic and not overly reliant on AI?
+Have you designed assignments that require original thought, critical analysis, and process-based engagement?
+Are there clear expectations on how AI-generated content should be used, cited, or modified?
+How can you help students develop critical thinking when working with AI-generated content?
+Are students being taught to evaluate AI outputs using disciplinary knowledge and academic rigor?
+Do students understand AI’s limitations and the risks of misinformation?
+How can you mitigate biases in generative AI tools?
+Are students aware of how AI models can reinforce societal biases in their responses?
+Have you provided strategies for cross-checking AI-generated information with reliable academic sources?
+Syllabi Policies for AI Generative Tools
++
+This resource was created by
+Lance Eaton for the purposes of sharing and helping other instructors see the range of policies available by other educators to help in the development of their own for navigating AI-Generative Tools (such as ChatGPT, MidJourney, Dall-E, etc.).
+View Document: Syllabi Policies for AI Generative Tools
+This external resource is not affiliated with SMU policy. It is provided for reference and broader context.
+Challenges and Risks of AI Adoption
++
+Despite its benefits, AI in education presents several challenges. Bias and fairness concerns arise as AI models may reflect societal biases from their training data, potentially affecting equitable outcomes (Russell Group, 2024).
+Academic integrity is another issue, with AI-generated content raising concerns about plagiarism and the authenticity of student work (U15 Canada, 2024).
+While on one hand, AI has been described as a way of democratizing education, the digital divide remains a significant challenge, as unequal access to AI tools may widen gaps in learning opportunities (Liu & Bates, 2025).
+Privacy and ethical concerns also persist, requiring institutions to ensure responsible data use and compliance with ethical guidelines (Russell Group, 2024).
+This external resource is not affiliated with SMU policy. It is provided for reference and broader context.
+AI Detection Software
++
+Why We Don’t Recommend AI Detectors for Student Work
+AI detection tools may seem like a simple way to check if a student used generative AI—but they don’t actually work very well. Here’s what you need to know:
+They’re unreliable. AI detectors frequently make mistakes in both directions. They may flag original student work as AI-generated, and they can fail to catch work that was heavily AI-assisted. Even small rewordings or paraphrasing can fool these tools.
+They’re biased. Studies have shown that AI detectors are more likely to falsely accuse students who are non-native English speakers, have disabilities, or come from under-resourced backgrounds. This raises serious equity and inclusion concerns.
+They damage trust. Using AI detectors creates an environment of suspicion. Instead of fostering open conversations about learning and digital literacy, they can lead to punitive responses based on flawed technology.
+There are better approaches. Research suggests moving away from policing and toward thoughtful assessment design, open dialogue, and teaching students how to use AI responsibly and ethically.
+Bottom line: We advise faculty not to rely on AI detection software. Instead, let’s focus on meaningful learning, transparent communication, and inclusive academic integrity practices.
+A Note on Privacy and AI Detectors
+Faculty are strongly discouraged from uploading student work to AI detection tools. Here's why:
+Privacy Risks: Uploading student assignments to third-party AI detectors may violate privacy policies or laws, especially if the platforms collect, store, or reuse the data for training AI models. This could breach your institution’s academic and data governance rules.
+Consent Concerns: Students are often unaware their work is being used in this way. Using their intellectual property without consent can undermine trust and contravene academic ethics.
+Legal Uncertainty: Many AI detection tools operate in legal grey areas when it comes to how they handle uploaded content. Faculty are advised to consult with your university’s Privacy Office or legal counsel before using these tools.
+Better Alternatives Exist: If academic misconduct is suspected, a more educational and fair approach involves open conversations with students, transparent course policies, and thoughtfully designed assessments.
+Remember: AI detection tools are not only unreliable—they can also raise serious ethical and legal issues when used carelessly.
+An Educator’s Guide to Generative AI and Multimodal Learning
++
+The Educator’s Guide to Generative AI and Multimodal Learning is the main output of the ongoing Generative AI and Multimodality Project , published via SEDA.
+This guide is designed for educators and educational developers to help embed Generative AI into multimodal teaching, learning, and assessment.
+It includes practical steps, case studies, and examples based on empirical research through surveys and focus groups.
+Access the Educator’s Guide to Generative AI and Multimodal Learning
+If you have questions or would like to share how you’ve used this resource, the authors welcome your feedback and ideas.
+This external resource is not affiliated with SMU policy. It is provided for reference and broader context.
+Need Help or Have Questions?
+Not sure who to ask? Just email CETL@smu.ca —we’ll make sure you get connected to the right person!

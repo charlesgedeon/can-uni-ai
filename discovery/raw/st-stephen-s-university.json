@@ -1,0 +1,14 @@
+{
+ "institution": "St. Stephen’s University",
+ "province": "New Brunswick",
+ "base": "https://www.ssu.ca/",
+ "hosts": [
+  "www.ssu.ca"
+ ],
+ "sitemaps": 7,
+ "sitemapUrls": 205,
+ "crawled": 31,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

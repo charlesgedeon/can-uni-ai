@@ -1,0 +1,15 @@
+{
+ "institution": "St. Thomas University",
+ "province": "New Brunswick",
+ "base": "https://www.stu.ca/",
+ "hosts": [
+  "www.stu.ca",
+  "learninginaction.stu.ca"
+ ],
+ "sitemaps": 6,
+ "sitemapUrls": 0,
+ "crawled": 35,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

@@ -1,0 +1,16 @@
+{
+ "institution": "Canadian Mennonite University",
+ "province": "Manitoba",
+ "base": "https://www.cmu.ca/",
+ "hosts": [
+  "www.cmu.ca",
+  "studentcmu.sharepoint.com",
+  "media.cmu.ca"
+ ],
+ "sitemaps": 9,
+ "sitemapUrls": 4318,
+ "crawled": 35,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

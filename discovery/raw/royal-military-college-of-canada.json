@@ -1,0 +1,14 @@
+{
+ "institution": "Royal Military College of Canada",
+ "province": "Ontario",
+ "base": "https://www.rmc-cmr.ca/",
+ "hosts": [
+  "www.rmc-cmr.ca"
+ ],
+ "sitemaps": 3,
+ "sitemapUrls": 1236,
+ "crawled": 35,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

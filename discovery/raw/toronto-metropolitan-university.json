@@ -1,0 +1,59 @@
+{
+ "institution": "Toronto Metropolitan University",
+ "province": "Ontario",
+ "base": "https://www.torontomu.ca/",
+ "hosts": [
+  "www.torontomu.ca",
+  "library.torontomu.ca"
+ ],
+ "sitemaps": 6,
+ "sitemapUrls": 740,
+ "crawled": 35,
+ "rawMatches": 3,
+ "allMatchedUrls": [
+  "https://experts.torontomu.ca/search?query=Artificial+intelligence",
+  "https://www.torontomu.ca/content/ryerson/academicintegrity/",
+  "https://www.torontomu.ca/content/ryerson/senate/policies/academic-integrity-policy-60/"
+ ],
+ "candidates": [
+  {
+   "url": "https://experts.torontomu.ca/search?query=Artificial+intelligence",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Artificial Intelligence",
+   "status": 200,
+   "finalUrl": "https://experts.torontomu.ca/search?query=Artificial+intelligence",
+   "kind": "html",
+   "title": "22 Experts In \"Artificial intelligence\" &bull; Toronto Metropolitan University Faculty Experts",
+   "textLength": 2771,
+   "aiMentions": 35,
+   "text": "22 Experts In \"Artificial intelligence\" &bull; Toronto Metropolitan University Faculty Experts\nLimit to French speakers\n22 results for \"Artificial intelligence\":\nNorah Lorway\nExpert In:\nArtificial intelligence\nDigital health\nElectronic music\nHuman-computer interaction\nView Profile\nApril Khademi\nExpert In:\nArtificial intelligence\nMachine learning\nMachine learning in medicine\nAI for Healthcare\nView Profile\nOzgur Turetken\nExpert In:\nArtificial intelligence applications\nAnalytics\nEveryday use of technology\nHuman computer interaction\nView Profile\nMichael Bergmann\nExpert In:\nAI \"hallucination\" and machine creativity\nArtificial intelligence in the arts and creative industries\nRobots and AI in live performance\nProjection mapping and immersive media (AR/VR)\nView Profile\nAfsoon Soudi\nExpert In:\nArtificial Intelligence\nResponsible Machine Learning\nEntrepreneurship\nMedia Analytics\nView Profile\nTamer Abdou\nExpert In:\nArtificial Intelligence\nMachine Learning\nBig Data\nData Analytics\nView Profile\nCeni Babaoglu\nExpert In:\nArtificial Intelligence\nMachine Learning\nBig Data\nData Analytics\nView Profile\nJake Okechukwu Effoduh\nExpert In:\nArtificial Intelligence\nDevelopment\nHuman Rights\nInternational Law\nView Profile\nOwais Lightwala\nExpert In:\nArtificial Intelligence in Creative Industries\nCreative Entrepreneurship\nCultural Leadership\nInnovation\nView Profile\nNaimul Khan\nExpert In:\nArtificial Intelligence\nAugmented Reality\nBiomedical Signal Processing\nMedical Imaging\nView Profile\nLaurel Walzak\nExpert In:\nSport and Artificial Intelligence\nGlobal Sport Media\nSport Technology\nSports Audiences\nView Profile\nReza Samavi\nExpert In:\nAI\nMachine Learning\nView Profile\nAngela Misri\nExpert In:\nAI and ethics\nAI and journalism\nChatGPT\nFiction writing\nView Profile\nRobert Hudyma\nExpert In:\nDeep learning\nAlgorithms\nInformation security\nWireless communications system\nView Profile\nXavier Fernando\nExpert In:\nMachine Learning\nInternet of Things\nVehicular Networks\nWireless Communications\nView Profile\nAnatoliy Gruzd\nExpert In:\nGenerative AI\nInformation Privacy\nMisinformation\nRussian Propaganda\nView Profile\nPhilip Mai\nExpert In:\nAI Misinformation\nDisinformation\nPropaganda\nSocial Media\nView Profile\nAJ Cordeiro\nExpert In:\nAI\nEducation\nJournalism\nMedia production\nView Profile\nDafna Sussman\nExpert In:\nMachine Learning\nDisease Prognostication\nMaternal-Fetal Diagnostics\nMRI\nView Profile\nRichard Lachman\nExpert In:\nAI and ethics\nDigital media and culture\nGaming\nInternet startups and businesses\nView Profile\nFinlay Braithwaite\nExpert In:\nAI in audio production\nAccessibility in media\nFuture of radio\nHow we listen (listening speed / playback speed)\nView Profile\nLing Guan\nExpert In:\nMachine learning\nAugmented reality\nDigital media over Internet\nHuman-computer interaction\nView Profile"
+  },
+  {
+   "url": "https://www.torontomu.ca/content/ryerson/academicintegrity/",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Academic Integrity Office website",
+   "status": 200,
+   "finalUrl": "https://www.torontomu.ca/academicintegrity/",
+   "kind": "html",
+   "title": "Academic Integrity Office - Toronto Metropolitan University (TMU)",
+   "textLength": 1415,
+   "aiMentions": 4,
+   "text": "Want to know more about generative AI in the classroom?\nView the Community Update and Guidance on the Use of Generative Artificial Intelligence in Learning and Teaching at TMU\nDefinitions of academic misconduct\nSuspected of academic misconduct?\nReport academic misconduct\n(opens in new window)\nAcademic Integrity: Our Shared Responsibility\nAcademic integrity is achieved through honesty, trust, fairness, respect, and courage. These values are central to the development and sharing of knowledge, and each of us has a responsibility to foster and uphold the highest standards of academic integrity at Toronto Metropolitan University.\nSome ways that we can protect the integrity of our institution and our degrees are:\nFocus on education and prevention--On our \"Students\" and \"Faculty\" pages you'll find valuable resources to that effect.\nUnderstand and apply the definition of academic misconduct under Policy 60: Academic Integrity .\nUnderstand that each of us has a responsibility to report academic misconduct if we believe it may have occurred.\nKeep the lines of communication open between instructors and students.\nTake advantage of the resources (opens in new window) available to you.\nGet involved with the Academic Integrity Office by joining the Academic Integrity Council (faculty & students), the Designated Decision Makers Council (faculty), and/or the Academic Integrity Ambassadors Program (students)."
+  },
+  {
+   "url": "https://www.torontomu.ca/content/ryerson/senate/policies/academic-integrity-policy-60/",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Policy 60: Academic Integrity",
+   "status": 200,
+   "finalUrl": "https://www.torontomu.ca/senate/policies/academic-integrity-policy-60/",
+   "kind": "html",
+   "title": "Policy 60: Academic Integrity - Senate - Toronto Metropolitan University (TMU)",
+   "textLength": 51510,
+   "aiMentions": 2,
+   "text": "Policy 60: Academic Integrity\nTable of Contents\nPurpose of Policy\nApplication and Scope\nDefinitions\nPrinciples\nUniversity Resources\nSuspicions of Academic Misconduct\nPenalties\nProgressive Discipline\nRepresentation, Support, and Witnesses at Discussions and Hearings\nAppeals Committees\nAppeals and Penalty Hearings\nAppeals - General Regulations\nAppeals to The AIC, RAC, or GAAC\nAppeals to The SAC\nPenalty Hearings\nConflict of Interest and Perception of Bias\nVerification\nProtection of Privacy\nAllegations of Prejudice, Discrimination, or Harassment\nCommunications\nStatistics\nAppendix A\nPlagiarism includes\nSelf-plagiarism\nCheating\nContract Cheating\nMisrepresentation of Personal Identity or Performance\nSubmission of False Information\nContributing to Academic Misconduct\nDamaging, Tampering, or Interfering with the Scholarly Environment\nUnauthorized Use of Intellectual Property\nMisconduct of Re-graded/Re-submitted Work\nViolations of Specific Departmental of Course Requirements\nAppendix B\nSwipe to see more\nPolicy Information\nDetails\nPolicy Number:\n60\nCurrent Senate approval Date:\nJune 2, 2026\nRevision Dates:\nJune 2, 2020, November 3, 2020, May. 28, 2024, June 3, 2025.\nRevision effective:\nFall 2026\nNext Policy Review Date\nFall 2031\nResponsible Office:\nProvost and Vice President Academic\nContact Office:\nAcademic Integrity Office\nRelated Documents:\nAcademic Integrity Procedures\n1. Purpose of Policy\nThe purpose of this policy is to guide the Toronto Metropolitan University (the “University”) community in understanding: i) what academic integrity and misconduct are for students; ii) the processes the University will follow when there is a suspicion of student academic misconduct; and iii) the academic penalties and other consequences that may be imposed if students are suspected of engaging in or found to have engaged in academic misconduct.\n2. Application and Scope\n2.1. This policy applies to all current and former University students (undergraduate, including law and doctor of medicine (MD), graduate, post doctoral, and continuing education) and applies to all academic activities, whether on or off campuses, whether within or outside of a course.\n2.2. Suspicions of research misconduct that may have occurred under the auspices of the University but are in no way directed towards academic advantage or benefit, are to be addressed under Policy 118: Scholarly, Research and Creative Activity (SRC) Integrity rather than this policy.\n2.3. In some programs, students may be required to abide by the standards of a professional code of ethics or code of conduct as a condition of successful completion of a practicum or field placement. Where such professional codes substantively differ from or impose requirements at variance with this policy, violations of such codes are not to be pursued under this policy.\n3. Definitions\n3.1. Academic Misconduct\nAny behaviour that undermines the University’s ability to fairly evaluate students’ academic achievements, or any behaviour that a student knew, or reasonably ought to have known, could gain them or others unearned academic advantage or benefit, counts as academic misconduct.\nExamples of academic misconduct include but are not limited to: plagiarism, including self-plagiarism; contract cheating; cheating; misrepresentation of personal identity or performance; submission of false information; contributing to academic misconduct; damaging, tampering, or interfering with the scholarly environment; unauthorized use of intelle"
+  }
+ ]
+}

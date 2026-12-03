@@ -1,0 +1,44 @@
+{
+ "institution": "Université de Moncton",
+ "province": "New Brunswick",
+ "base": "https://www.umoncton.ca/",
+ "hosts": [
+  "www.umoncton.ca"
+ ],
+ "sitemaps": 3,
+ "sitemapUrls": 0,
+ "crawled": 35,
+ "rawMatches": 2,
+ "allMatchedUrls": [
+  "https://www.umoncton.ca/umcm-etudiants/node/56",
+  "https://www.umoncton.ca/umcs-etudiants/node/87"
+ ],
+ "candidates": [
+  {
+   "url": "https://www.umoncton.ca/umcm-etudiants/node/56",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "J’ai déjà étudié à l’Université de Moncton",
+   "status": 200,
+   "finalUrl": "https://www.umoncton.ca/umcm-etudiants/node/56",
+   "kind": "html",
+   "title": "J’ai déjà étudié à l’Université de Moncton | Campus de Moncton",
+   "textLength": 6304,
+   "aiMentions": 4,
+   "text": "Menu\nMonUMoncton\nMes études\nMon parcours\nInscription\nC'est ma première année à l'Université de Moncton\nJ’ai déjà étudié à l’Université de Moncton\nObtenir des transferts et équivalences\nProgrammes\nListe des cours\nRèglements universitaires\nPolitiques\nCalendrier universitaire\nConditions financières\nArchives\nRelevé de notes et autres documents\nComment utiliser MesCertif\nDates importantes\nVie étudiante\nAssociations étudiantes\nFonds UNI DiversiT\nCoûts et financement\nBourses de l’UMoncton\nConcours de bourses actuels\nBourses d’organismes externes\nPrêts et bourses gouvernementaux\nBien comprendre le prêt étudiant\nDemande d’information sur le programme d’études\nStage non rémunéré aux sessions printemps et été\nÉtudier aux sessions printemps et été\nRembourser son prêt étudiant\nGérer et diminuer la dette d’études\nAutres sources de financement\nGestion du budget\nEn route vers l'autonomie alimentaire\nTrucs pour économiser\nAteliers\nNous joindre\nFacultés\nServices\nServices d’aide et d’appui à la réussite\nInternational\nPréparer votre départ\nLogement\nFaciliter votre intégration\nBranchez-vous!\nProgramme jumelage\nAssurance maladie et hospitalisation Cowan\nImmigration\nEmployabilité\nAteliers et activités\nRecherche\nFormulaire d’inscription pour les sports\nJ’ai déjà étudié à l’Université de Moncton\nJ’ai déjà étudié à l’Université de Moncton\nJ’ai déjà étudié à l’Université de Moncton\nPour les personnes étudiantes du 1 er cycle qui ne sont pas en 1re année à l'Université de Moncton, l’inscription débute selon les dates suivantes:\nle 3 novembre dès 7 h 30 pour les personnes étudiantes des campus d’Edmundston et de Shippagan.\nle 4 novembre dès 7 heures pour les personnes finissantes de mai 2026 du campus de Moncton qui auront complété leur inscription au diplôme avant le 3 novembre.\nle 4 novembre dès midi pour les personnes étudiantes des programmes du 1 er cycle du campus de Moncton (y compris celles admises à la Formation continue) qui ne sont pas en première année.\nle 5 novembre dès midi pour les personnes étudiantes des programmes de cycles supérieurs (incluant celles admises à la Formation continue) et de la Faculté et de droit.\nPour être prêt à vous inscrire, assurez-vous de suivre les étapes ci-dessous. Cela vous facilitera grandement la tâche!\nConseil : Faites la mise à jour de vos renseignements personnels et réalisez les étapes A à D du guide pour l'inscription aux cours au moins 48 heures avant la date d'inscription afin de vous assurer que tout se déroule bien le jour même.\nIl est fortement recommandé de réaliser votre inscription aux cours depuis un ordinateur, car l'écran des téléphones est trop réduit pour garantir une expérience optimale.\nMise à jour de vos renseignements personnels\nAssurez-vous que vos informations sont exactes et complètes. Indiquez votre adresse temporaire (pendant vos études) ainsi que votre adresse permanente (résidence familiale, pays d’origine, etc.). Vérifiez également votre numéro de téléphone et les coordonnées des personnes à contacter en cas d’urgence , puis corrigez-les au besoin.\nConnectez-vous à Mon UMoncton .\nSi vous avez oublié votre mot de passe ou si vous désirez le modifier, veuillez cliquer ici .\nOuvrez la carte Libre-service Général .\nCliquez sur Informations personnelles .\nVos données s’afficheront à l’écran. Vérifiez-les attentivement. Pour corriger ou ajouter des informations, utilisez les boutons suivants :.\nPour obtenir de l'aide\navec la planification de votre horaire :\nCommuniquez avec la faculté ou l’école "
+  },
+  {
+   "url": "https://www.umoncton.ca/umcs-etudiants/node/87",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "J’ai déjà étudié à l’Université de Moncton",
+   "status": 200,
+   "finalUrl": "https://www.umoncton.ca/umcs-etudiants/node/87",
+   "kind": "html",
+   "title": "J’ai déjà étudié à l’Université de Moncton | Campus de Shippagan",
+   "textLength": 14302,
+   "aiMentions": 4,
+   "text": "Menu\nMonUMoncton\nServices d’aide\nServices d'aide et d'appui à la réussite\nMes études\nDécanat des études\nMon parcours\nTrousses d'inscription\nC'est ma première année à l'Université de Moncton\nJ’ai déjà étudié à l’Université de Moncton\nObtenir des transferts et équivalences\nFinissantes et finissants\nListe des finissantes et finissants\nReconnaissances honorifiques\nProgrammes\nListe des cours\nRèglements universitaires\nPolitiques\nCalendrier universitaire\nConditions financières\nArchives\nRelevé de notes et autres documents\nComment utiliser MesCertif\nDates importantes\nVie étudiante\nActivités\nActualités et événements\nJournée d'accueil 2024\nFestival de la rentrée 2024\nAssociation étudiante\nFonds UNI DiversiT\nFormulaire\nCoûts et financement\nBourses de l’UMoncton\nPrêts et bourses gouvernementaux\nBien comprendre le prêt étudiant\nGérer et diminuer la dette d’études\nRembourser son prêt étudiant\nAutres sources de financement\nAutres ressources\nNous joindre\nSecteurs\nServices\nInternational\nPréparer votre départ\nItinéraire de voyage\nPréparez votre arrivée au Canada\nFaciliter votre intégration\nAssurance maladie et hospitalisation\nImmigration\nRecherche\nJ’ai déjà étudié à l’Université de Moncton\nJ’ai déjà étudié à l’Université de Moncton\nJ’ai déjà étudié à l’Université de Moncton\nMaintenant que vous êtes admis à l’Université, la prochaine étape consiste à vous inscrire à vos cours. L’inscription pour la session d'automne 2024 commence le 6 avril 2024 dès 7 h 30 pour les étudiantes et étudiants de première année. Cependant, nous vous recommandons de vous y préparer en suivant les étapes énumérées ci-dessous.\nConseil : Réalisez toutes ces étapes (à l’exception de la dernière) au moins 48 heures avant la date d’inscription.\nPour obtenir de l'aide\navec la planification de votre horaire :\nCommuniquez avec votre conseiller ou conseillère académique de votre programme d'études:\nSecteur Science, BGI et BDDZC\nJessica Andriamasinoro : jessica.andriamasinoro@umoncton.ca\nArts et sciences humaines\nMélanie Basque : melanie.basque@umoncton.ca\nAdministration\nAlexandre Savoie-Comeau : alexandre.savoie-comeau@umoncton.ca\nScience infirmière (Shippagan et Bathurst)\nNatacha Lebreton : natacha.lebreton@umoncton.ca\npendant votre inscription :\nService de l’admission : 506 336-3400, poste 3452\numcs.info@umoncton.ca\nA. Activez votre compte ManiWeb\nCe dont vous aurez besoin :\nVotre NI : Le numéro d’identification que vous utilisez pour accéder à ManiWeb. Il est inscrit dans votre lettre d’admission et commence par A00 suivi de six autres chiffres.\nVotre NIP temporaire : Votre mot de passe ManiWeb. Il est inscrit dans votre lettre d’admission et est composé de la lettre T suivie de votre date de naissance (TAAAAMMJJ).\nSi vous ne retrouvez pas ces renseignements, communiquez avec le Service de l’admission au 506 336-3400, poste 3452 ou à umcs.info@umoncton.ca .\nAccédez à socrate.umoncton.ca , entrez votre NI et votre NIP temporaire dans les cases prévues à cet effet et cliquez sur Connexion .\nEntrez votre NIP temporaire dans la première case. Entrez ensuite votre nouveau NIP à deux reprises dans les deux prochaines cases. Cliquez sur Connexion .\nVotre nouveau NIP doit comprendre entre 9 à 20 caractères et être composé de chiffres et de lettres (aucun caractère spécial).\nPour demander une réinitialisation du mot de passe, communiquez avec le Service de l’admission au 506 336-3400, poste 3452.\nChoisissez une question et une réponse de sécurité.\nSaisissez votre nouveau NIP dans la première ca"
+  }
+ ]
+}

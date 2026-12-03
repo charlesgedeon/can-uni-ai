@@ -1,0 +1,118 @@
+URL: https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage
+Final URL: https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage
+Title: Policy on Artificial Intelligence (AI) and Large Language Model (LLM) Usage - GradStudies | Faculty of Medicine
+Fetched: 2026-12-03
+
+home Faculty of Medicine
+Graduate and Postdoctoral Studies - GradStudies
+Research and Writing Guidelines - GradStudies
+Policy on Artificial Intelligence (AI) and Large Language Model (LLM) Usage
+Overview
+About us
+Events
+Why Graduate Studies?
+Admission
+Admission Process
+Admission FAQ
+Non-degree students (Special Students)
+International Candidates
+Admission equivalencies
+Language Requirements
+International and Francophonie
+Research and Writing Guidelines
+Student Hub
+Awards and Financial Support
+Courses and Enrolment
+Thesis Advisory Committee and Annual Reports
+Transfer from the MSc to the PhD
+Comprehensive Examination
+MD./PhD
+Graduate Studies Prizes
+Thesis
+Program Information
+Postdoctoral Fellows
+Professors Hub
+Mentorship Matters
+Student Support
+Report mistreatment
+This policy governs all uses of Artificial Intelligence (AI) including Large Language Models (LLM) within the undergraduate science, graduate and postdoctoral programs in the Faculty of Medicine (FoM).
+Scope
+This policy applies to:
+Trainees enrolled in undergraduate and graduate programs as well as postdoctoral fellows within the FoM, working on any degree-related requirements or research activities.
+This policy does not apply to trainees in the undergraduate medical education program as well as to students in the undergraduate Doctor of Pharmacy program (PharmD).
+Course coordinators and instructors responsible for setting and enforcing AI policies in syllabi and Brightspace sites.
+Thesis Supervisors, Thesis Advisory Committee (TAC) members, Comprehensive and Transfer Examination Evaluators and Internal Thesis Examiners who oversee or evaluate thesis-related requirements.
+All trainees who conduct their academic work (e.g., thesis, research projects, coursework, or fellowships) at affiliated hospitals and research institutes. Note that these trainees may also have additional AI/LLM guidelines established by those centers or institutes. If it is the case, both sets of guidelines should be respected.
+The term “AI/LLM” in this policy includes any software or online service that uses AI technologies to generate, create, transform, or analyse content, such as but not limited to text (e.g., ChatGPT, Bard, Claude, Copilot), code (e.g., ChatGPT, GitHub Copilot), images (e.g., DALL·E, Midjourney), audio (e.g., ElevenLabs, Murf.ai), video (e.g., Veo 3, descriptive transcript generators), slides (e.g., Copilot), data-mining and statistical analysis tools, or domain-specific AI applications based on LLM architectures.
+Context
+The utilization of AI/LLM tools such as ChatGPT and Copilot have gained popularity in academic and non-academic settings. 1-5 These tools have many benefits, including enhancing the learning experience, boosting productivity, increasing accessibility, and supporting scholarly activities, including research. 2,4,6 It is also well known that these tools have serious risks, including concerns with regard to academic integrity, learning and skill development, policy and oversight challenges, data privacy, and ethical and social impact. 7,8
+This policy is a broad guideline for AI/LLM use to promote its benefits while also highlighting and raising awareness of its risks and ensuring consistent enforcement.
+Proactive and transparent approach
+It is crucial that the use of AI/LLM tools does not breach the University of Ottawa (UofO) academic integrity policies and guidelines, as well as any other related policies. These tools should be used to support, not replace, a person’s skills and ideas.
+Graduate students and faculty supervisors must uphold the highest standards of academic quality and research integrity. This requires two‐fold transparency:
+A pre-approval process that guarantees stakeholders understand how the AI/LLM tool will be utilised.
+Provide clear disclosure to audiences, including a full description and proper citation of any use of an AI/LLM tool.
+Pre-Approval Authorities
+Use of AI/LLM tools may be pre-approved by one or more of the following:
+Trainee supervisor(s) (and, when appropriate, faculty collaborators) when using AI/LLM tools to design, create, or present research components (e.g. code, audio, images, videos) and outputs required for the degree (e.g., TAC reports, research project reports, posters, oral presentations, honours theses, graduate theses, annual progress reports).
+Research Ethics Board (REB) for AI/LLM use involving animal or human research, including the storage, analysis, or processing of related data.
+It is recommended that AI/LLM policies be included in course syllabi, Brightspace sites, or via written approval from course coordinators, faculty, or instructors. These policies will be created by course coordinators in collaboration with all instructors involved. If no specific policy exists for class work, the use of generative AI or consultation will be considered similar to peer assistance.
+Approval from the course coordinator is required for the use of AI/LLMsupport in grading coursework, assignments, or exams by teaching assistants, grading assistants, or instructors. It is recommended to use uOttawa approved AI platforms such as Copilot .
+Supervisors and TAC members, specifically for research output (e.g. code, audio, images, video) and thesis writing and editing. Students must request permission at the time they receive approval to write their thesis. This request—and any subsequent requests during writing—must align with the University of Ottawa’s Academic Regulation C-7 and Ontario’s graduate-thesis requirements,10 which emphasize original research and independent capabilities. The student’s request and approval should include a summary of: AI tool(s) name/version (e.g., ChatGPT 4.0)
+Intended uses (e.g., grammar edits; idea generation; drafting text; figure creation)
+Approximate AI-like generated content (e.g., “5–10% of draft text or editing”)
+Note: Supervisors, course coordinators, instructors, members of the Thesis Advisory Committee (TAC), and other academic stakeholders are authorized to prohibit, in whole or in part, the use AI/LLM technologies for any course requirements or for any research activities associated with a thesis or dissertation.
+AI Acknowledgment and Appropriate Citations
+Trainees must acknowledge and cite any generative AI assistance in all coursework and research activities. When in doubt, default to full disclosure using one or more of these methods:
+Include an AI Acknowledgments section with a heading such as “Use of Generative AI” or “AI Usage” in areas like the Preface, Acknowledgments, Methods section, or after your reference list. Briefly describe which tool(s) and version you used, when, and for what purpose.
+In-Text Citations Treat AI output as personal communication or software. Example (APA-style): “…as refined through AI-assisted phrasing (ChatGPT, “prompt”, June 15, 2025).” If quoting AI verbatim, use quotation marks and cite similarly.
+Reference-List Entry Follow your discipline’s conventions. Example (APA): OpenAI. (2025, June 15). ChatGPT (Version 4.0) [Large language model] .
+In the case of using generative AI such as ChatGPT for producing written content, the entered prompt must be included.
+Practical examples
+Example #1
+Student-A has been struggling with lab work for their thesis, so they have had no time to do an extensive literature search on one of their main projects. Student-A’s thesis supervisor has requested a concise introductory page for the project within 10 days. Student-A knows that there is no way they can deliver something in that timeframe.
+In violation of responsible use of AI
+arrow_drop_down
+Student-A requested generative AI to run a literature search on the topic, which they have downloaded and reworded to maximize the chances that AI use is not detectable. Student-A did not corroborate the sources cited by the AI tool. The supervisor was impressed by the work and has decided to incorporate it into a manuscript.
+What is wrong in this scenario
+arrow_drop_down
+Student-A did not seek permission to use AI in the literature search.
+Student-A appropriated the content without acknowledging it was generated by AI.
+Student-A and the supervisor failed to verify the cited literature for accuracy or the claims.
+Following responsible use of AI
+arrow_drop_down
+Student-A requested permission from their supervisor to use generative AI to kickstart their literature search, which was granted. Student-A requested generative AI to run a literature search on the topic, which was downloaded and revised for content and accuracy. Student-A found several of the sources to be inaccurate. Student-A also sought help from a UofO librarian to discuss options on how to adequately conduct a literature search using the sound portions of the framework provided by the AI content. Proactively, Student-A informed their supervisor that the literature search will take longer, but in the meantime, they have openly shared the findings they generated in AI post-corroboration for source accuracy. Student-A will acknowledge the use of AI as an initial screening tool for the literature search.
+Why this scenario is acceptable?
+arrow_drop_down
+Student-A asked for permission and disclosed the use of AI to their supervisor and expert advisor.
+Student-A used generative AI for running a literature search and corroborated for content accuracy.
+Student-A sought for expert help to conduct an in-depth literature search using the AI search as a framework.
+Student-A is planning on acknowledging the use of AI in their thesis work.
+Example #2
+Student-B has just completed a comprehensive set of Western Blot experiments using blood samples from a 4-month-long experiment. However, in several of the gels, the control group did not run properly, and there seems to be a problem with protein loading consistency. Student-B knows that without these controls, the entire 4-month experiment is in jeopardy.
+In violation of responsible use of AI
+arrow_drop_down
+Student-B requested generative AI to render some Western Blots that includes the control groups and expected molecular weights for the experiments. Student-B prepared a collage of blot panels that combines AI-generated and experimental data. The reported findings agree with what was expected by Student-B’s supervisor. The data is now part of a peer-reviewed publication.
+What is wrong in this scenario
+arrow_drop_down
+Student-B did not ask for permission to use AI and further used it to create data, which was combined with experimental data, misleading the drawn conclusions. AI use was not acknowledged in the publication, which constitutes a fraudulent representation of the Western Blots.
+Student-B’s supervisor did not pre-approve depositing original raw data and clear labelling for each of the panel components. Each peer-reviewed manuscript must have all raw data available and verifiable.
+Following responsible use of AI
+arrow_drop_down
+Student-B requested a meeting with their supervisor and one of the research technicians in the team to discuss the challenges. Upon approval from the supervisor, Student-B AI-generated some western blots to illustrate the bands they should be seeing. Student-B brought the raw scans and processed images for all the gels to the meeting. As a team, they have decided that additional gels are to be run and to use a different loading control.
+Why this scenario is acceptable?
+arrow_drop_down
+Student-B requested a meeting with their supervisor to discuss the challenges in their experiments and secured permission to AI-generate blots for the discussion.
+AI-generated blots were used as a theoretical reference, not as solid scientific evidence.
+The team decided the next steps based on experimental data that included access to raw files.
+References
+Should researchers use AI to write papers? Group aims for community-driven standards , (2024).
+Buriak, J. M. et al. Best Practices for Using AI When Writing Scientific Manuscripts. ACS Nano 17, 4091-4093 (2023).
+Chetwynd, E. Ethical Use of Artificial Intelligence for Scientific Writing: Current Trends. Journal of Human Lactation 40, 211-215, (2024).
+Cooperman, S. R. & Brandão, R. A. AI assistance with scientific writing: Possibilities, pitfalls, and ethical considerations. Foot & Ankle Surgery: Techniques, Reports & Cases4, 100350, (2024).5 Khalifa, M. & Albadawy, M. Using artificial intelligence in academic writing and research: An essential productivity tool. Computer Methods and Programs in Biomedicine Update
+Using artificial intelligence in academic writing and research: An essential productivity tool 100145, (2024).
+Peters, U. & Chin-Yee, B. Generalization bias in large language model summarization of scientific research. Royal Society Open Science 12, 241776, (2025).
+Wang, J. & Fan, W. The effect of ChatGPT on students’ learning performance, learning perception, and higher-order thinking: insights from a meta-analysis. Humanities and Social Sciences Communications 12, 621, (2025).
+Is it OK for AI to write science papers? Nature survey shows researchers are split, (2025).
+Academic integrity for students
+Academic Regulation C-7

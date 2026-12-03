@@ -1,0 +1,61 @@
+{
+ "institution": "Lakehead University",
+ "province": "Ontario",
+ "base": "https://www.lakeheadu.ca/",
+ "hosts": [
+  "www.lakeheadu.ca",
+  "libguides.lakeheadu.ca",
+  "library.lakeheadu.ca",
+  "idp.lakeheadu.ca"
+ ],
+ "sitemaps": 10,
+ "sitemapUrls": 1162,
+ "crawled": 35,
+ "rawMatches": 3,
+ "allMatchedUrls": [
+  "https://libguides.lakeheadu.ca/ai",
+  "https://libguides.lakeheadu.ca/legal_ai",
+  "https://www.lakeheadu.ca/faculty-and-staff/departments/services/provost-vice-president-academic/academic-integrity-plans-policies"
+ ],
+ "candidates": [
+  {
+   "url": "https://libguides.lakeheadu.ca/ai",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://libguides.lakeheadu.ca/ai",
+   "kind": "html",
+   "title": "Artificial Intelligence - What is it? - AI Tools - Research Guides at Lakehead University",
+   "textLength": 3668,
+   "aiMentions": 44,
+   "text": "Artificial Intelligence - What is it? - AI Tools - Research Guides at Lakehead University\nSkip to Main Content\nLibrary\nResearch Guides\nAI Tools\nArtificial Intelligence - What is it?\nAI Tools\nArtificial Intelligence - What is it?\nAbout this Guide\nArtificial Intelligence Defined\nGenerative AI by Type\nAI Literacy\nAcademic Integrity / Syllabi\nCopyright\nCitations\nFurther Reading\nFAQs\nAI in Library Databases\nSuggestions\nIs there an article/book or other piece of information you would like to share with us for possible inclusion in this guide? Let us know!\nAbout this Guide\nThis guide is for informational purposes only . It provides a (by no means exhaustive) collection of links and other resources about AI tools but does not advocate or advise against any particular tool.\nFOR STUDENTS: please consult with your instructor/professor before using any of these tools and for questions about responsible class use.\nArtificial Intelligence Defined\nTraditional AI vs Generative AI\nGrounded vs Non-Grounded\n\" Traditional AI , often called Narrow or Weak AI, focuses on performing a specific task intelligently. It refers to systems designed to respond to a particular set of inputs. These systems have the capability to learn from data and make decisions or predictions based on that data. Imagine you're playing computer chess. The computer knows all the rules; it can predict your moves and make its own based on a pre-defined strategy. It's not inventing new ways to play chess but selecting from strategies it was programmed with. That's traditional AI - it's like a master strategist who can make smart decisions within a specific set of rules. Other examples of traditional AIs are voice assistants like Siri or Alexa, recommendation engines on Netflix or Amazon, or Google's search algorithm. These AIs have been trained to follow specific rules, do a particular job, and do it well, but they don’t create anything new.\"\n\" Generative AI , on the other hand, can be thought of as the next generation of artificial intelligence. It's a form of AI that can create something new. Suppose you have a friend who loves telling stories. But instead of a human friend, you have an AI. You give this AI a starting line, say, 'Once upon a time, in a galaxy far away...'. The AI takes that line and generates a whole space adventure story, complete with characters, plot twists, and a thrilling conclusion. The AI creates something new from the piece of information you gave it. This is a basic example of Generative AI. It's like an imaginative friend who can come up with original, creative content. What’s more, today’s generative AI can not only create text outputs, but also images, music and even computer code. Generative AI models are trained on a set of data and learn the underlying patterns to generate new data that mirrors the training set.\"\nFrom: Marr, B. (2023, July 22). The Difference Between Generative AI And Traditional AI: An Easy Explanation For AnyoneThe Difference Between Generative AI And Traditional AI: An Easy Explanation For Anyone. Forbes. https://www.forbes.com/sites/bernardmarr/2023/07/24/the-difference-between-generative-ai-and-traditional-ai-an-easy-explanation-for-anyone/\nGrounded Tools\nThese tools combine training data with real-time, external information, providing more accurate and up-to-date responses. They are ideal for tasks that require real-time data, research, or fact-checking.\nNon-Grounded Tools\nThese tools generate responses based only on their training"
+  },
+  {
+   "url": "https://libguides.lakeheadu.ca/legal_ai",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://libguides.lakeheadu.ca/legal_ai",
+   "kind": "html",
+   "title": "Introduction to Generative AI - Artificial Intelligence in Legal Practice - Research Guides at Lakehead University",
+   "textLength": 932,
+   "aiMentions": 13,
+   "text": "Introduction to Generative AI - Artificial Intelligence in Legal Practice - Research Guides at Lakehead University\nSkip to Main Content\nLibrary\nResearch Guides\nArtificial Intelligence in Legal Practice\nIntroduction to Generative AI\nArtificial Intelligence in Legal Practice\nIntroduction to Generative AI\nWhat it is\nHow Gen AI Works\nLegal Use Cases\nHallucination Problem\nPrompt Engineering & Optimization\nLegal Professional Duties\nCritical Evaluation of GenAI Content\nSelect Books and eBooks\nLaw Society and CJC Guidance\nJudicial Practice Directions & Related Guidance\nSelect Articles\nSelect Journals\nSelect Databases\nVendor Demos & Tutorials\nSelect Blog Posts\nOther Resources\nLibrarian\nMichael Giglio\nhe/him\nEmail Me\nBook a Research Consultation\nContact: Bora Laskin Faculty of Law\n(807) 343-8010 ext. 7965\nSubjects: Law , Philosophy , Social Justice\nIntroduction to Generative AI\nImage: Immo Wegmann on Unsplash\nNext: What it is >>"
+  },
+  {
+   "url": "https://www.lakeheadu.ca/faculty-and-staff/departments/services/provost-vice-president-academic/academic-integrity-plans-policies",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Academic Integrity and Policies",
+   "status": 200,
+   "finalUrl": "https://www.lakeheadu.ca/faculty-and-staff/departments/services/provost-vice-president-academic/academic-integrity-plans-policies",
+   "kind": "html",
+   "title": "Academic Integrity, Policies and Reports | Lakehead University",
+   "textLength": 808,
+   "aiMentions": 0,
+   "text": "Academic Integrity and Policies\nHelping students and instructors understand the plans and policies that affect academics is an important part of what we do. The following resources will help you to understand the plans, policies, and regulations that guide academia at Lakehead.\nStudent Code of Conduct Academic Integrity\nAppeal Procedures\nAcademic Policies and Procedure\nAcademic Dishonesty Regulations\nFree Expression Policy\nThe Lakehead University Free Expression Policy has governed speech on campus since its implementation on December 18, 2018. Within the confines of the University’s protection of privacy obligations, below is a report on events or incidents that took place between August 1, 2025 and July 31, 2026.\nLakehead University Free Speech Annual Report August 1, 2025 to July 31, 2026 (pdf)"
+  }
+ ]
+}

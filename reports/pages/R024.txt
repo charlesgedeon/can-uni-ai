@@ -1,0 +1,139 @@
+URL: https://dal.ca.libguides.com/genai/teaching
+Final URL: https://dal.ca.libguides.com/genai/teaching
+Title: Information for teaching - Generative AI: A Guide for Dalhousie Students, Staff, and Faculty - LibGuides at Dalhousie University
+Fetched: 2026-12-03
+
+Information for teaching - Generative AI: A Guide for Dalhousie Students, Staff, and Faculty - LibGuides at Dalhousie University
+Skip to Main Content
+Dalhousie University Libraries
+LibGuides
+Generative AI: A Guide for Dalhousie Students, Staff, and Faculty
+Information for teaching
+Search this Guide
+Search
+Generative AI: A Guide for Dalhousie Students, Staff, and Faculty
+Home
+Overview of GenAI
+GenAI @ Dal
+Ethics of GenAI
+Before you use GenAI
+Using GenAI
+Citing GenAI
+Information for teaching
+Syllabus statements
+Designing assignments with GenAI in mind
+AI detection tools
+Further reading on AI in teaching
+Further resources
+References
+Attribution
+Authorship & scholarly publishing
+Modules, training & toolkits
+Guide Authors
+This guide was originally created by Abigail Boorsma and Taylor Brown as part of the Dalhousie Libraries Master of Information internship in summer 2025. Under the supervision of Dalhousie Copyright Librarian, Jaclyn Chambers Page.
+Questions?
+Contact your home library for more information on this topic:
+Dunn Law Library
+Kellogg Health Sciences Library
+Killam Memorial Library (Arts & Humanities, Social Sciences, Computer Science, Management, Sciences)
+MacRae Library (Agricultural campus)
+Sexton Library (Architecture, Planning & Engineering)
+or visit during service hours .
+Syllabus statements
+The GenAI policy of a classroom is left to instructors and should be communicated to students through the use of syllabus statements.
+When creating a syllabus statement, consider including:
+List of learning activities where students are allowed and not allowed to use GenAI.
+Specifics about how students should reference and cite their AI use (citation format, include prompts or full transcript, explanation of methodology, etc.).
+Note about AI limitations, biases, and misinformation or hallucinations (and how they are accountable for ensuring accuracy).
+Links to any resources or policies that supports students’ understanding around AI use.
+@ Dalhousie
+Dalhousie's Centre for Learning and Teaching (Internal Dalhousie Users Only has developed a before-start-of-term checklist for instructors to prepare for expectations surrounding the use of AI and "academic integrity" in their specific courses. It also aids in facilitating transparency, trust, and dialogue around A.I. use in classroom and assessments. Be prepared before the semester starts!
+Dalhousie has also developed Guiding Principles for Course Delivery (Internal Dalhousie Users Only) with respect to Artificial Intelligence driven tools. These principles include general approaches to consider for a course syllabus. These approaches are:
+Required use for learning and assessment.
+Acceptable use for learning and assessment.
+Acceptable use for learning only.
+Restricted use.
+Each of these approaches includes example syllabus statements, implications for grading, and what constitutes an academic integrity offence/improper use.
+Examples
+Use Prohibited: "Students may not use AI tools (e.g., Grammarly, ChatGPT) to assist with their coursework. Using AI when it has been prohibited will be considered a violation of academic integrity. Please contact me if you have any questions about this policy."
+Use with Permission: "The use of AI tools for assignments in this class is permitted only with prior approval. If you wish to use AI for any part of your work, please consult with me first to discuss appropriate guidelines. Unauthorized use of AI will be treated as an academic integrity violation."
+Use with Acknowledgment: "Students may use AI tools (e.g., Grammarly, ChatGPT) to assist with their coursework, but any use must be clearly acknowledged. In your assignments, please indicate where and how AI was used. Failure to disclose the use of AI will be considered a violation of academic integrity. Please contact me if you have any questions about this policy."
+Use Freely Permitted: "Students are encouraged to use AI tools as part of their learning and assignments in this class. AI can be a valuable resource for enhancing creativity, improving writing, or generating ideas. However, it is essential that AI use complements your learning, rather than replacing it. Please use these tools ethically and responsibly to support your own understanding and skills development."
+An ever-growing, collaborative document of classroom policies for AI generative tools can give you ideas for messages to include in your syllabus.
+Designing assignments with GenAI in mind
+Quick, Short-Term Redesign
+Invigilated/observed in-class work
+In-class discussions and reflections.
+Group case studies.
+Presentations and debates.
+In-class work that integrates AI
+Including AI generated answers to class questions and/or topics and invite the class to critique and revise - either independently or in small groups.
+"Humans vs AI" debate - pitting student answers to topic prompts against those generated by AI.
+Working in groups to evaluate AI-generated output to a course topic prompt for factors like factual accuracy, artificial empathy, or bias.
+Emphasizing tasks that AI cannot perform well.
+Demonstrating learning through links to local context, current events, which may not be well represented in LLMs.
+Revising grading schemes and rubrics.
+Reweighing and emphasizing the less-mechanical (aka easily AI created) competencies.
+For example:
+In a writing assignment, focus on creating a good argument, evaluating evidence, and critical analysis, rather than grammar and essay structure. Require rough planning notes in assignment submission to indicate assessment of the process rather than the finished product.
+Assessment Design Strategies
+Relational and transparent pedagogies
+Emphasize transparency and trust.
+When education feels like a transaction, students will respond in kind by making transactionally motivated decisions, like trying to use A.I. to reduce time spent on required assessments, especially if they cannot understand the rationale behind the assessment in the first place.
+For example:
+Offering a one-paragraph explanation of the purpose behind the assignment in the directions. Explain that why the things that might seem tedious or redundant are, in fact, important and important to do without outside help (i.e., with AI).
+Authenticity, flexibility, and variety
+Get creative with assessment structure, environments, and load.
+For example:
+Break down the assignments by scaffolding; multi-staging; embedding an abundance of ways to get formative feedback along the way and/or including detailed, step-by-step instructions that include estimated time to spend on each step.
+Assignment end-products, or parts of the assignment process, might be better matched with a media other than writing.
+Emphasis on learning and reflection
+Focus on process over product.
+The road to those intellectual actions is rocky and winding; students need to brainstorm, figure out how , play, edit, revise, start over, collaborate, discuss, debate, and have their minds changed. So, why do we so often solely require—and reward—a polished essay, prioritizing product over process?
+For example:
+Discuss the benefits of marginalia and have them turn in screenshots or scans of their own notes and highlights. Similarly, students might turn in their notes, concept maps, and other artifacts of thinking and learning.
+Use labour-based grading schemes.
+The AI Assessment Scale &copy; 2024 by Mike Perkins, Leon Furze, Jasper Roe, and Jason MacVaugh is licensed under CC BY-NC-SA 4.0 .
+The AI Assessment Scale offers a framework to integrate AI into assessments and communicate this with students.
+Rethinking traditional essays: The VOICE framework
+Matthew Brophy, an associate professor of philosophy at High Point University, wrote an article in 2025 entitled Assigning traditional essays is unethical in the age of AI . The piece was published in " The Edge" newsletter, from the Chronicle for Higher Education , and it introduces the VOICE framework, an approach to rethinking the traditional essay model that you may find helpful:
+V: Verification of Process: Tools like Google Docs version history and Draftback allow me to watch my students’ writing unfold like a stop-motion video of a flower blooming — each thoughtful pause, revision, and rephrasing part of the paper’s cultivation. This not only deters undetectable cheating but also affirms writing as iterative and evolving.
+O: Ownership Through Reflection: Asking students to explain their writing decisions helps them develop their own voice and take responsibility for their writing choices, and serves to motivate them. Brief oral presentations can advance this sense of ownership as well as tie accountability to both their instructor and peers.
+I: Iterative Stages: Breaking writing into progressive stages — low-stakes reading-analysis papers, proposals, drafts, and revisions — serves to scaffold learning and makes last-minute outsourcing to ChatGPT less likely. I grade my students on their process as well as the product. This disincentivizes procrastinating on writing the paper until the night before.
+C: Collaborative Engagement: Peer reviews make writing social and accountable. When students explain their ideas to each other, they clarify those ideas for themselves. This also adds to motivation by looping peers into their process and helps lighten the burden on the professor. Further, it cultivates a classroom community based on trust and sharing of ideas.
+E: Emphasis on Ideas (Over Mechanics): Instructors must confront the startling truth that never again will college graduates need to write a polished essay entirely on their own. They’ll always have AI as their co-author. In the age of AI, the value of writing lies less in grammar and polish than in grappling with comprehension, synthesis, and original insight. (Brophy, 2025, Pedagogical Overhaul section)
+AI detection tools
+As quickly as LLMs like ChatGPT gained popularity, so did AI tools that claim to be able to detect AI writing. As an AI tool itself, the detectors are subject to the accuracy issues inherent in all AI technologies. Detection tools often produce false positives, such as misidentifying non-native English writing as AI-generated, as demonstrated by Liang et al. (2023). False negatives are also prevalent as it is relatively easy to prompt AI in ways that produce writing that can bypass detection. At this time, Nova Scotia privacy law and Dalhousie’s Protection of Personal Information Policy do not allow you to submit or upload students’ work to any tool, whether driven by AI or not, for AI detection. (Currently, Dalhousie does not have a technology or tool that can detect AI use in students’ work).
+Further reading on AI in teaching
+Teaching with AI: A Practical Guide to a New Era of Human Learning
+The AI Classroom: The Ultimate Guide to Artificial Intelligence in Education
+A Beginner's Guide to Introduce Artificial Intelligence in Teaching and Learning
+The Opposite of Cheating: Teaching With Integrity in the Age of AI
+Generative AI in Higher Education: The ChatGPT Effect
+AI in Learning: Designing the Future
+Artificial Intelligence in the Capitalist University
+Further resources
+How faculty can use Generative AI in their teaching - University Affairs This link opens in a new window
+Focusing on GenAI detection is a no-win approach for instructors - University Affairs This link opens in a new window
+Practical ways to deal with AI in your courses - University Affairs This link opens in a new window
+Fyfe, P. (2023). How to cheat on your final paper: Assigning AI for student writing. AI & SOCIETY, 38(4) This link opens in a new window
+Luo, J. (2024). A critical review of GenAI policies in higher education assessment: a call to reconsider the “originality” of students’ work. Assessment and Evaluation in Higher Education, 49(5), 651–664. This link opens in a new window
+Cotton, D. R. E., Cotton, P. A., & Shipway, J. R. (2024). Chatting and cheating: Ensuring academic integrity in the era of ChatGPT. Innovations in Education and Teaching International, 61(2), 228–239. This link opens in a new window
+Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns (New York, N.Y.), 4(7), Article 100779. This link opens in a new window
+References
+Brophy, M. (2025, October 16). Assigning traditional essays is unethical in the age of AI. Chronical of Higher Education: The Edge. https://www.chronicle.com/newsletter/the-edge/2025-10-16 This link opens in a new window
+Attribution
+Components of the "Syllabus statements" section of this page are adapted from " Classroom Policies and Syllabus Statements " from " Generative Artificial Intelligence in Teaching and Learning " by Dalhousie University Centre for Learning and Teaching , licensed under CC BY-NC-SA 4.0, except where otherwise noted, which was originally published as " Generative Artificial Intelligence in Teaching and Learning at McMaster University " Copyright &copy; 2023 by Paul R MacPherson Institute for Leadership, Innovation and Excellence in Teaching , licensed under CC BY 4.0 . Only a segment from "Classroom Policy for Gen AI Use was used.
+Examples from the "Syllabus statements" section of this page are adapted from " Ethically Using Artificial Intelligence " with permission from Arkansas State University Dean B. Ellis Library.
+The "Designing assignments with GenAI in mind" section of this page was adapted from from " Quick, Short-Term Redesign Ideas " and " Assessment Design Strategies " by Dalhousie University Centre for Learning and Teaching , licensed under CC BY-NC-SA 4.0, except where otherwise noted, which was originally published as " Generative Artificial Intelligence in Teaching and Learning at McMaster University " Copyright &copy; 2023 by Paul R MacPherson Institute for Leadership, Innovation and Excellence in Teaching , licensed under CC BY 4.0 . Changes were made to shorten the text.
+The "AI detection tools" section of this page was adapted from " Academic Integrity and GenA.I. " from " Generative Artificial Intelligence in Teaching and Learning " by Dalhousie University Centre for Learning and Teaching , licensed under CC BY-NC-SA 4.0, except where otherwise noted. This resource was originally published as " Generative Artificial Intelligence in Teaching and Learning at McMaster University " Copyright &copy; 2023 by Paul R MacPherson Institute for Leadership, Innovation and Excellence in Teaching , licensed under CC BY 4.0 .
+Last Updated: Sep 29, 2026 12:46 PM
+URL: https://dal.ca.libguides.com/genai
+Print Page
+Login to LibApps
+Subjects: Artificial Intelligence
+Generative AI
+Tags: artificial intelligence
+GAI
+genAI
+generative AI

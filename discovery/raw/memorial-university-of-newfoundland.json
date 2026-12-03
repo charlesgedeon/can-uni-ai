@@ -1,0 +1,73 @@
+{
+ "institution": "Memorial University of Newfoundland",
+ "province": "Newfoundland and Labrador",
+ "base": "https://www.mun.ca/",
+ "hosts": [
+  "www.mun.ca",
+  "library.mun.ca"
+ ],
+ "sitemaps": 6,
+ "sitemapUrls": 0,
+ "crawled": 35,
+ "rawMatches": 4,
+ "allMatchedUrls": [
+  "https://www.mun.ca/cio/it-services/artificial-intelligence/guidance-for-genai-usage-/",
+  "https://www.mun.ca/cio/it-services/artificial-intelligence/",
+  "https://www.mun.ca/cio/it-services/communication-and-collaboration/microsoft-365/microsoft-copilot-basic/",
+  "https://www.mun.ca/cio/it-services/communication-and-collaboration/microsoft-365/microsoft-copilot-premium/"
+ ],
+ "candidates": [
+  {
+   "url": "https://www.mun.ca/cio/it-services/artificial-intelligence/guidance-for-genai-usage-/",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "Guidance for GenAI Usage",
+   "status": 200,
+   "finalUrl": "https://www.mun.ca/cio/it-services/artificial-intelligence/guidance-for-genai-usage-/",
+   "kind": "html",
+   "title": "Guidance for GenAI Usage | Office of the Chief Information Officer | Memorial University of Newfoundland",
+   "textLength": 8165,
+   "aiMentions": 76,
+   "text": "Artificial intelligence (AI) offers significant opportunities to enhance administrative processes and create efficiencies in the way we work. The innovative use of generative AI can better support the mission and business operations of the university. Members of the Memorial community should consider security, privacy, risk, responsibility and ethics in the use of AI. This guidance aims to provide a framework for the responsible and ethical use of AI. Important tips to remember include:\nAI is a powerful technology that can transform the way we work.\nUsing AI tools ethically and responsibility means being aware of, avoiding and mitigating the risks.\nAI is a tool for assistance in tasks but is not a replacement for human creativity and judgement.\nArtificial Intelligence (AI) Awareness Training Course\nTake the AI Awareness Training course  to familiarize yourself with the risks, benefits and best practices of using AI.\nWhat is Generative AI (GenAI)?\nGenerative AI is a type of artificial intelligence that can learn from and mimic large amounts of data to generate content at the request of a user including audio, code, images, text, music, videos and more, based on the data in which it has been trained.\nGenerative AI tools generate new content by analyzing and processing vast amounts of data from diverse sources. As the outputs of generative AI tools are probabilistic, they are guesses about what comes next based on the data set being analyzed and may contain errors or biases. Therefore, the quality and diversity of the data significantly impacts the performance of generative AI tools.\nGenerative AI is an evolving technology with many unknowns regarding its reliability, accuracy and best use. Ethical concerns arise as AI can perpetuate existing biases and reinforce inequalities and barriers to equity, diversity, inclusion and anti-racism. Due to the evolving nature of this technology, key stakeholder groups will be engaged, and emergent knowledge will be reviewed on an ongoing basis to revisit and/or revise principles regarding the ethical and responsible use of generative AI as necessary.\nGenAI Tools\nMicrosoft 365 Copilot Basic\nMicrosoft 365 Copilot Basic is currently available in Memorial’s Microsoft 365 environment.\nUniversity accounts can be used to log in to  Microsoft Copilot Basic .\nResponsible and ethical use can boost productivity and efficiency.\nAccessing this service with your MUN Login account will automatically provide you with  enterprise data protection .\nPersonal accounts for accessing Microsoft 365 Copilot Basic should not be used when using the tool with university data.\nMicrosoft 365 Copilot Premium (add-on license)\nCopilot Premium is an add-on service for which Memorial does not yet provide licenses. Its potential for use at Memorial is under investigation.\nGoogle Gemini\nThe university does not provide licenses for Google Gemini to employees and university data should not be entered into this system .\nChatGPT\nThe university does not provide licenses for ChatGPT and university data should not be entered into this system .\nAnthropic Claude\nThe university does not provide licenses for Anthropic's Claude to employees and university data should not be entered into this system .\nDeepSeek\nThe university does not provide access to DeepSeek and university data should not be entered into this system .\nResponsible and Ethical Use of AI\nExperimentation and use of AI tools should be conducted within the boundaries of responsible and e"
+  },
+  {
+   "url": "https://www.mun.ca/cio/it-services/artificial-intelligence/",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Artificial Intelligence",
+   "status": 200,
+   "finalUrl": "https://www.mun.ca/cio/it-services/artificial-intelligence/",
+   "kind": "html",
+   "title": "Artificial Intelligence | Office of the Chief Information Officer | Memorial University of Newfoundland",
+   "textLength": 1184,
+   "aiMentions": 16,
+   "text": "Guidance for GenAI Usage\nArtificial intelligence (AI) offers significant opportunities to enhance administrative processes and create efficiencies in the way we work. The innovative use of generative AI can better support the mission and business operations of the university. Members of the Memorial community should consider security, privacy, risk, responsibility and ethics in the use of AI. This guidance aims to provide a framework for the responsible and ethical use of AI.\nMicrosoft Copilot Basic\nCopilot Basic is a generative AI tool available in Memorial’s Microsoft 365 environment. When signed in to Copilot Basic with your MUN Login account, the data you submit is automatically protected by Microsoft’s enterprise data protection . This means the data stays within Memorial’s Microsoft 365 environment.\nMicrosoft Copilot Premium\nCopilot Premium is an advanced, AI-powered productivity tool available as an add-on to Memorial’s Microsoft 365 environment. It builds on the Copilot Basic experience by securely integrating with your university data in Microsoft 365 —including emails, files, meetings, and Teams conversations—to provide contextual, work-focused assistance."
+  },
+  {
+   "url": "https://www.mun.ca/cio/it-services/communication-and-collaboration/microsoft-365/microsoft-copilot-basic/",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Microsoft Copilot Basic",
+   "status": 200,
+   "finalUrl": "https://www.mun.ca/cio/it-services/communication-and-collaboration/microsoft-365/microsoft-copilot-basic/",
+   "kind": "html",
+   "title": "Microsoft Copilot Basic | Office of the Chief Information Officer | Memorial University of Newfoundland",
+   "textLength": 3112,
+   "aiMentions": 24,
+   "text": "Copilot Basic is a generative AI tool available in Memorial’s Microsoft 365 environment. When signed in to Copilot Basic with your MUN Login account, the data you submit is automatically protected by Microsoft’s enterprise data protection . This means the data stays within Memorial’s Microsoft 365 environment.\nYou must login to Copilot Basic with your MUN Login account when using Copilot Basic with university data. To confirm that you are logged in, verify that you see a shield symbol in the top-right corner of your screen. This means that prompts and responses are not saved, and Microsoft does not access the data for the purposes of training the language model. It’s a secure way to use Copilot while protecting your data and the university’s data.\nWhen using Copilot Basic, ensure data privacy and personal information are protected by adhering to all applicable university policies and procedures regarding privacy and protection of data.\nGetting Started\nRead the Guidance for GenAI for more information and the responsible use of AI tools at Memorial.\nCopilot prompts are instructions or questions you use to tell Copilot what you want. Learn about Copilot prompts.\nAccess Microsoft Copilot by going to https://copilot.microsoft.com/ . (Note that you can also access Copilot in a variety of other ways through the Microsoft tools.)\nMicrosoft 365 Copilot help & learning\nWhat can I do with Copilot Basic?\nCopilot is designed to help with a wide range of tasks across productivity, creativity, learning, and analysis:\nInformation & Research\nAnswer questions across many subjects\nSummarize articles, documents, or websites\nProvide citations and up-to-date info via web search\nData & File Analysis\nAnalyze spreadsheets, CSVs, PDFs, and text files (see supported file types )\nGenerate charts, graphs, and visualizations\nExtract, clean, and transform data\nHandle up to 10 files at once, each up to 100 MB\nWriting & Editing\nDraft emails, presentations, reports, and creative writing\nEdit and improve grammar, tone, and clarity\nSummarize key points from lengthy email threads\nTranslate between languages\nCoding & Development\nWrite, debug, and explain code in many languages\nAnalyze and visualize code files\nHelp with algorithms, data structures, and automation\nCreativity & Design\nGenerate AI art from text prompts\nBrainstorm answers to questions, ideas for stories, branding, etc.\nProductivity Support Help plan projects, schedules, and to-do lists\nManage project tasks, timelines, and collaborative documents\nCreate templates, summaries, and presentations\nGenerate meeting summaries, action items, and follow up communications\nSource: Microsoft. Copilot. 28 May 2025, https://copilot.microsoft.com/\nService information\nMulti-factor authentication is required. Set up Microsoft 365 sign-in for multi-factor authentication .\nUpload file size limit is 100MB and you can upload up to 10 files for analysis at one time.\nAccess to Copilot Basic will end when a user no longer meets the eligibility requirements .\nMemorial’s Microsoft 365 Terms and Conditions of Use apply to all services including Copilot Basic."
+  },
+  {
+   "url": "https://www.mun.ca/cio/it-services/communication-and-collaboration/microsoft-365/microsoft-copilot-premium/",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Microsoft Copilot Premium",
+   "status": 200,
+   "finalUrl": "https://www.mun.ca/cio/it-services/communication-and-collaboration/microsoft-365/microsoft-copilot-premium/",
+   "kind": "html",
+   "title": "Microsoft Copilot Premium | Office of the Chief Information Officer | Memorial University of Newfoundland",
+   "textLength": 2993,
+   "aiMentions": 22,
+   "text": "Microsoft Copilot Premium is an advanced, AI-powered productivity tool available as an add-on to Memorial’s Microsoft 365 environment. It builds on the Copilot Basic experience by securely integrating with your university data in Microsoft 365 —including emails, files, meetings, and Teams conversations—to provide contextual, work-focused assistance.\nCopilot Premium enables faculty and staff to work more efficiently, automate routine tasks, and generate high-quality content directly within the Microsoft 365 applications they already use.\nYou must sign in to Copilot Premium with your MUN Login account. The data you submit is automatically protected by Microsoft’s enterprise data protection . This means the data stays within Memorial’s Microsoft 365 environment. To confirm that you are logged in, verify that you see a shield symbol in the top-right corner of your screen.\nGetting Started\nCopilot Premium is available as a paid add-on license to your existing Microsoft 365 account. Copilot Premium licenses can be purchased by units for employees eligible for Microsoft 365 through IT Procurement. Contact itprocurement@mun.ca to learn more.\nCopilot Premium licenses will be automatically renewed yearly unless the unit contacts IT Procurement by June 30 to indicate they no longer wish to renew the license.\nOnce a license is assigned to your Microsoft 365 account, you can access Copilot Premium by signing into the Microsoft 365 Copilot desktop app with your MUN Login account . Copilot Premium is also available directly within Microsoft 365 applications.\nWhat can I do with Copilot Premium?\nIn addition to all features available in Copilot Basic, Copilot Premium unlocks deeper capabilities across Microsoft 365 services:\nWork-Integrated AI Assistance\nAccess and summarize emails, documents, and Teams conversations\nGenerate responses and content grounded in organizational data\nSurface relevant insights from across Microsoft 365 (based on your access permissions)\nIn-App Productivity Enhancements\nCopilot Premium is embedded directly in core Microsoft 365 applications:\nWord – Draft, edit, and summarize documents\nExcel – Analyze data, build formulas, and generate insights\nPowerPoint – Create presentations from prompts or existing content\nOutlook – Draft emails and summarize threads\nTeams – Summarize meetings and identify action items\nAdvanced Intelligence and Automation\nAI-powered meeting recaps, summaries, and follow-ups\nSemantic search across emails, files, and conversations\nAdvanced agents for research, analysis, and workflow automation\nPriority access to AI features and improved performance during peak times\nSource: Microsoft. Copilot. 19 May 2026, https://copilot.microsoft.com/\nService information\nAccess to Copilot Premium will end when a user no longer meets the eligibility requirements or when your unit stops paying the subscription fee for the license.\nMemorial’s Microsoft 365 Terms and Conditions of Use apply to all services including Copilot Premium."
+  }
+ ]
+}

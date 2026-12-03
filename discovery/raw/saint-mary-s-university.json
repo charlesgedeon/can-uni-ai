@@ -1,0 +1,60 @@
+{
+ "institution": "Saint Mary’s University",
+ "province": "Nova Scotia",
+ "base": "https://www.smu.ca/",
+ "hosts": [
+  "www.smu.ca",
+  "libguides.smu.ca"
+ ],
+ "sitemaps": 4,
+ "sitemapUrls": 63,
+ "crawled": 35,
+ "rawMatches": 4,
+ "allMatchedUrls": [
+  "https://libguides.smu.ca/artificialintelligence",
+  "https://studio.smu.ca/ai-in-teaching-and-learning",
+  "https://www.smu.ca/ainexus/",
+  "https://studio.smu.ca/remote-academic-integrity"
+ ],
+ "candidates": [
+  {
+   "url": "https://studio.smu.ca/ai-in-teaching-and-learning",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "Artificial Intelligence",
+   "status": 200,
+   "finalUrl": "https://studio.smu.ca/ai-in-teaching-and-learning",
+   "kind": "html",
+   "title": "Artificial Intelligence in Teaching and Learning — Centre for Excellence in Teaching and Learning",
+   "textLength": 17592,
+   "aiMentions": 182,
+   "text": "Artificial Intelligence\nArtificial Intelligence in Teaching and Learning\nExternal Resources on Generative AI in Higher Education\n2026 Teaching Symposium\nThis page serves as a hub for guidance, resources, and support on the use of generative artificial intelligence (AI) in teaching, learning, and research at Saint Mary’s University. It brings together institutional guidelines, practical strategies, and curated materials to help faculty and staff engage with AI responsibly and effectively.\nAt Saint Mary's University, we encourage faculty, students, and staff to engage with generative AI tools responsibly and productively in teaching, learning, and research. As AI continues to evolve, institutional guidelines will support the SMU community in using AI ethically and effectively.\nIf you are using generative AI as part of your academic work, there are several key practical and ethical considerations you must follow. These guidelines will be routinely updated to reflect the latest developments in AI technologies.\nDownload the SMU Faculty Guidelines on the Use of Generative AI in Courses (PDF)\nFor additional context and sector-wide developments, you can also explore\nExternal Resources on Generative AI in Higher Education.\nThis page includes reports, policies, and examples from institutions and organizations around the world.\nFaculty and staff are also invited to join the\nSMU Faculty & Staff PLC 2025 | General\non Microsoft Teams, where ongoing discussions and updates about generative AI are shared.\nTo explore each section of this guide, use the quick links below:\nIntroduction\nTeaching Guide\nIntroduction to Generative AI\nOverview of Generative AI\nWhat is AI and How is It Used in Higher Education?\n+\nArtificial Intelligence (AI) refers to computer systems that analyze data, recognize patterns, and generate outputs such as predictions, content, or recommendations. A subset of AI, Generative AI (GenAI), can create text, code, images, and videos, significantly impacting teaching, learning, and assessment.\nIn higher education around the world, AI is being used in various ways, including:\nAcademic advising through chatbots and AI-powered platforms that provide personalized guidance\nCourse design and instruction where AI-driven tools help educators create customized learning experiences\nAssessment and feedback by automating grading, detecting plagiarism, and offering real-time insights\nWhat is AI Literacy?\n+\nLooking Ahead\n+\nAs AI continues to evolve, Saint Mary’s University will remain proactive in balancing innovation with ethical considerations. By implementing thoughtful policies, promoting AI literacy, and ensuring equitable access, we will strive to use AI to improve education while upholding academic standards.\nResponsible Use of AI at SMU\nSaint Mary's University Guidelines for the Use of Generative AI in Learning & Assessment\n+\nIf you are using generative AI as part of your academic work, there are several key practical and ethical considerations you must follow. SMU has established a set of guidelines to support the responsible use of generative AI in academic work. Developed by the Joint Subcommittee of Academic Integrity, the document is intended to help faculty and students engage with AI ethically, securely, and transparently while maintaining academic integrity.\nAs a living document, it will be updated regularly to reflect new developments in AI technologies.\n📄 Download the SMU Faculty Guidelines on the Use of Generative AI in Courses (PDF)"
+  },
+  {
+   "url": "https://www.smu.ca/ainexus/",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "Artificial Intelligence Nexus",
+   "status": 200,
+   "finalUrl": "https://www.smu.ca/ainexus/",
+   "kind": "html",
+   "title": "Artificial Intelligence Nexus | Saint Mary's University",
+   "textLength": 1496,
+   "aiMentions": 17,
+   "text": "Advancing Education in the Age of AI\nSupporting students, faculty and staff with tools, guidance, policy, and expertise.\nSaint Mary's University is dedicated to education, research and our global community. We recognize the need for a thoughtful approach to AI and its transformative potential, along with the need for risk awareness to ensure safety and success. Find information here about using artificial intelligence responsibly and effectively in education, research, and the workplace.\nSMU AI Steering Committee\nThe role of the Artificial Intelligence (AI) Steering Committee is to inform and support leadership in the instantiation and governance of AI solutions and services for the Saint Mary’s community, promoting a secure and ethical approach to their adoption.\nAI Adoption Strategy\nDraft AI Governance document\nAI Steering Committee Terms of Reference\nContact the Committee\nLearn more about the work of the Committee\nSMU AI Steering Committee\nThe role of the Artificial Intelligence (AI) Steering Committee is to inform and support leadership in the instantiation and governance of AI solutions and services for the Saint Mary’s community, promoting a secure and ethical approach to their adoption.\nAI Adoption Strategy\nDraft AI Governance document\nAI Steering Committee Terms of Reference\nContact the Committee\nLearn more about the work of the Committee\nStudent Resources\nFaculty and Staff Resources\nPolicies and Guidelines\nTools and Training\nResearch and Expertise\nNews and Events"
+  },
+  {
+   "url": "https://studio.smu.ca/remote-academic-integrity",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Academic Integrity",
+   "status": 200,
+   "finalUrl": "https://studio.smu.ca/remote-academic-integrity",
+   "kind": "html",
+   "title": "Academic Integrity — Centre for Excellence in Teaching and Learning",
+   "textLength": 8918,
+   "aiMentions": 1,
+   "text": "Faculty Support\nAcademic Integrity\nAccessibility\nArtificial Intelligence Nexus\nAwards & Grants\nBeginning of Term Prep on Brightspace\nCourse Design and Assessment\nCourse Development\nExams and Proctors\nNew Faculty PLC\nProfessional Learning\nStudent Course Perception Survey\nTeaching with WHO\nConsiderations for Academic Integrity When Designing Remote Assessments\nWhen assessments such as exams, transition to a remote administration, options for direct supervision are affected. Faculty members are often concerned that this means students have an increased opportunity to assist or share information with each other, resulting in an unfair advantage or violation of academic integrity expectations. A compounding factor is the myriad of online platforms that provide (for a fee) services to students ranging from sample exam questions to facilitating contract cheating (having someone complete assessments on your behalf).\nCheating is not a new phenomenon, but due to the increased complexity involved, no single strategy or solution can guarantee academic integrity or prevent cheating. It is recommended that faculty or assessment designers consider a breadth of approaches that cover the following:\nClearly define academic integrity and the values which support it\nInstilling a culture and norms of ethical and honest academic conduct among students\nAnticipate, improve and/or remove factors that can lead to cheating among students, and\nDesign your assessment to make cheating more difficult or more intentional on the part of students.\n1. Clearly outline expectations on Academic Integrity\nStudents may not always be aware of what constitutes cheating or a breach of academic integrity and may take advantage of situations where a lack of clarity occurs. Summarise institutional expectations highlighting how they apply to the specific context of your course, program, and discipline. Identify at what juncture, or in which contexts, collaboration constitutes a breach of academic integrity. Set out course expectations and refer to this consistently throughout the term, particularly in the lead-up to administering the assessment.\n• Outline all information on how students will meet assessment criteria, including Academic Integrity. While this will be a section within your course syllabus it's recommended to also provide this information in a location students can easily reference during the term. For example, create a course file on assessment within your Brightspace course (review example provided in Studio Shared Resources)\n• Provide direct links to Academic Reg. 18. Academic Integrity & Student Responsibility .\n• Provide examples of work demonstrating academic integrity, discuss common academic misconduct examples.\n• Provide opportunities to discuss issues surrounding academic integrity with students and outline values behind it concerning your discipline, your teaching philosophy, and research activity\n• Provide an academic integrity checklist for your assessments. [e.g. Academic Integrity checklist & agreement available in Studio Shared Resources – Brightspace Course Resource\n2. Create norms for academic integrity within your course\nStudents are much more likely to breach academic integrity if they believe that others are cheating. There may be assumptions that cheating is culturally acceptable or feel pressure to follow suit to keep abreast with peers. Students are important stakeholders when it comes to the impact of academic integrity, and can be important all"
+  }
+ ]
+}

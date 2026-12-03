@@ -1,0 +1,73 @@
+{
+ "institution": "NSCAD University",
+ "province": "Nova Scotia",
+ "base": "https://nscad.ca/",
+ "hosts": [
+  "nscad.ca",
+  "library.nscad.ca"
+ ],
+ "sitemaps": 6,
+ "sitemapUrls": 575,
+ "crawled": 35,
+ "rawMatches": 4,
+ "allMatchedUrls": [
+  "https://library.nscad.ca/AI",
+  "https://library.nscad.ca/AI/start",
+  "https://library.nscad.ca/AI/countermeasures",
+  "https://library.nscad.ca/AI/developments"
+ ],
+ "candidates": [
+  {
+   "url": "https://library.nscad.ca/AI",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://library.nscad.ca/AI",
+   "kind": "html",
+   "title": "Home - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)",
+   "textLength": 7261,
+   "aiMentions": 66,
+   "text": "Home - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)\nSkip to Main Content\nGo!\nAdvanced Search\nCourse Reserves\nMy Library Account\nSearch this Guide\nSearch\nGenerative Artificial Intellegence (AI) Launchpad: Home\nHome\nGetting Started\nCountermeasures\nNews and Developments\nWhat do we want from AI?\nI want AI to do my laundry and dishes so that I can do art and writing, not for AI to do my art and writing so that I can do my laundry and dishes.\n~ Joanna Maciejewska @AuthorJMac\neBooks\nAtlas of AI : power, politics, and the planetary costs of artificial intelligence\nCrawford, K. (2021). Yale University Press. https://doi.org/10.12987/9780300252392\nAvailable via the NSCAD Library\nArt Intelligence: How Generative AI Relates to Human Art-Making\nSvenungsson, J. (2024). transcript Verlag. https://doi.org/10.14361/9783839474723\nOpen Access\nAI Art: Machine Visions and Warped Dreams\nZylinska, J. (2020). Open Humanities Press.\nOpen Access\nArtificial Intelligence - Intelligent Art?: Human-Machine Interaction and Creative Practice\nVoigts, E., Kunas, S., Seelinger, C., Auer, R. M., R&ouml;hnert, J., & Elflein, D. (2024). transcript Verlag. https://doi.org/10.14361/9783839469224\nOpen Access\nTactical Entanglements: AI Art, Creative Agency, and the Limits of Intellectual Property\nZeilinger, M. (2021). meson press. https://doi.org/10.14619/1839\nOpen Access\nAI in Museums: Reflections, Perspectives and Applications\nBernhardt, J. C., & Thiel, S. (2023). transcript Verlag. https://doi.org/10.14361/9783839467107\nOpen Access\nGenerative Artificial Intelligence in Teaching and Learning\nDalhousie University Centre for Learning and Teaching. (2025). https://caul-cbua.pressbooks.pub/genaiandteaching/\nOpen Access\nWhat is AI?\nCanadian Landscape\nGovernmental Information\nInnovation, Science and Economic Development Canada: Artificial intelligence ecosystem\nThis websites gives an overview of the Canadian Govement position on AI. It includes infomation, news and resources about the Goverment of Canada's work on AI including the Artificial Intelligence and Data Act, international declariations and research.\nThis site is created and maintained by Innovation, Science and Economic Development Canada, a part of the Governement of Canada.\nCanadian IP Voices: Understanding artificial intelligence\nPrimer on AI and IP from the Canadian IP Voices, a production of the Canadian Intellectual Property Office.\nGovernemnt of Canada: Guide on the use of generative artificial intelligence\n[Podcast] Canadian IP Voices - Episode 26: Who owns AI-generated creations (and why you should care)\nCanadian IP Voices is a podcast from the Canadian Intellectual Property Office.\nEpisode description from their website; \"Guillaume Lavoie Ste-Marie, copyright, patent and trademark litigator and principal at Smart & Biggar in Montreal, talks about ChatGPT, intellectual property (IP) tips and traps that artificial intelligence (AI) users should be aware of before creating works with AI—and if using AI to answer IP questions is a good idea.\"\nDate and length of podcast: March 1, 2023 31:53 min\n[Podcast] Canadian IP Voices - Episode 15: Understanding artificial intelligence\nCanadian IP Voices is a podcast from the Canadian Intellectual Property Office.\nEpisode description from their website;\n\"In episode 15 of Canadian IP Voices, we were joined by Paul Gagnon and Misha Benjamin, experts on how to protect data and artificial intelligence (AI). In the"
+  },
+  {
+   "url": "https://library.nscad.ca/AI/start",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "Getting Started",
+   "status": 200,
+   "finalUrl": "https://library.nscad.ca/AI/start",
+   "kind": "html",
+   "title": "Getting Started - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)",
+   "textLength": 1719,
+   "aiMentions": 21,
+   "text": "Getting Started - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)\nSkip to Main Content\nGo!\nAdvanced Search\nCourse Reserves\nMy Library Account\nSearch this Guide\nSearch\nGenerative Artificial Intellegence (AI) Launchpad: Getting Started\nHome\nGetting Started\nCountermeasures\nNews and Developments\nStandalone Chatbots\nCNet: Best AI Chatbots of 2024 This link opens in a new window\nChatGPT This link opens in a new window\nChatbot by OpenAI\nGemmi This link opens in a new window\nChatbot by Google\nCopilot This link opens in a new window\nChatbot by Microsoft\nClaude This link opens in a new window\nChatbot by Anthropic\nStandalone AI Image Generators\nCNet: Best AI Image Generators of 2024 This link opens in a new window\nDALL·E 3 This link opens in a new window\nAI Image App by Open AI\nLeonardo AI This link opens in a new window\nAI Image App owned by Canva\nCanva This link opens in a new window\nOnline graphic design tool with AI Image App\nInvoke AI This link opens in a new window\nPaid program.\nFrom the website: \"Invoke is a powerful, secure, and easy-to-deploy generative AI platform for professional studios to create visual media. Train models on your intellectual property, control every aspect of the production process, and maintain complete ownership of your data, in perpetuity.\"\nUnderstanding Prompts\nThis video will give you a crash course in building prompts for generative AI, such as ChatGPT. Learn more about the six prompt components: Task, Context, Exemplars, Persona, Format, and Tone.\n<< Previous: Home\nNext: Countermeasures >>\nLast Updated: Jul 8, 2025 6:08 AM\nURL: https://library.nscad.ca/AI\nPrint Page\nLogin to LibApps\nReport a problem"
+  },
+  {
+   "url": "https://library.nscad.ca/AI/countermeasures",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "Countermeasures",
+   "status": 200,
+   "finalUrl": "https://library.nscad.ca/AI/countermeasures",
+   "kind": "html",
+   "title": "Countermeasures - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)",
+   "textLength": 2340,
+   "aiMentions": 17,
+   "text": "Countermeasures - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)\nSkip to Main Content\nGo!\nAdvanced Search\nCourse Reserves\nMy Library Account\nSearch this Guide\nSearch\nGenerative Artificial Intellegence (AI) Launchpad: Countermeasures\nHome\nGetting Started\nCountermeasures\nNews and Developments\nAI-free Google search\n&udm=14 This link opens in a new window\nAI-free Google search\nHow I made Google's \"Web\" view my default search This link opens in a new window\nNightshade: Data Poisoning\nNightshade App This link opens in a new window\nFrom the website: \"Nightshade [is] a tool that turns any image into a data sample that is unsuitable for model training. More precisely, Nightshade transforms images into \"poison\" samples, so that models training on them without consent will see their models learn unpredictable behaviors that deviate from expected norms, e.g. a prompt that asks for an image of a cow flying in space might instead get an image of a handbag floating in space.\"\nGlaze: Protection from AI\nGlaze App This link opens in a new window\ndefense against style mimicry\nViews on AI Counter Measures\nThe AI lab waging a guerrilla war over exploitative AI This link opens in a new window\nHeikkiläarchive, M. (2023, November 13) MIT Technology Review.\nAnti-DreamBooth: Protecting users from personalized text-to-image synthesis This link opens in a new window\nVan Le, T., Phung, H., Nguyen, T. H., Dao, Q., Tran, N., & Tran, A. (2023). (arXiv:2303.15433). arXiv. https:/doi.org/10.48550/arXiv.2303.15433\nHow to detect and mitigate AI data poisoning This link opens in a new window\nAshley Altus, Updated Jaly 23, 2024\nIBM Watsonx: Data poisoning risk for AI This link opens in a new window\nUpdated: Sept. 26, 2024\nPoisoning Attacks Against Machine Learning: Can Machine Learning Be Trustworthy? This link opens in a new window\nA. Oprea, A. Singhal and A. Vassilev, (2022). Computer, 55(11), pp. 94-99, doi: 10.1109/MC.2022.3190787.\nThis new data poisoning tool lets artists fight back against generative AI This link opens in a new window\nHeikkiläarchive, M. (2023, October 23) MIT Technology Review.\n<< Previous: Getting Started\nNext: News and Developments >>\nLast Updated: Jul 8, 2025 6:08 AM\nURL: https://library.nscad.ca/AI\nPrint Page\nLogin to LibApps\nReport a problem"
+  },
+  {
+   "url": "https://library.nscad.ca/AI/developments",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "News and Developments",
+   "status": 200,
+   "finalUrl": "https://library.nscad.ca/AI/developments",
+   "kind": "html",
+   "title": "News and Developments - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)",
+   "textLength": 1862,
+   "aiMentions": 20,
+   "text": "News and Developments - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)\nSkip to Main Content\nGo!\nAdvanced Search\nCourse Reserves\nMy Library Account\nSearch this Guide\nSearch\nGenerative Artificial Intellegence (AI) Launchpad: News and Developments\nHome\nGetting Started\nCountermeasures\nNews and Developments\nAI-Da the Painting AI Robot\nAI-Da the Robot Homepage This link opens in a new window\nTed Talks on AI\nTED Talks: Artificial intelligence This link opens in a new window\nTED Talks AI page at TED.com\nGoogle News RSS Feed: Artificial Intelligence & Art\nLoading ...\nCopyright and Terms of Use\nThe Conversation: Ten things you should know about Instagram’s terms of use This link opens in a new window\nPosted: September 12, 2018 7.22am\nEuropean Innovation Council and SMEs Executive Agency: Artificial intelligence and copyright: use of generative AI tools to develop new content This link opens in a new window\nPosted: July 16, 2024\nHarvard Business Review: Generative AI Has an Intellectual Property Problem This link opens in a new window\nAppel, G., Neelbauer, J., & Schweidel, D. A. (2023, April 7)\nSnopes: Why Opting Out of Meta's Use of Facebook, Instagram Posts for AI Training Isn't Easy This link opens in a new window\nUpdated: June 17, 2024\nUS Federal Trade Commission: AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive This link opens in a new window\nStaff in the Office of Technology and The Division of Privacy and Identity Protection. (February 13, 2024)\nThe Verge: The New York Times prohibits using its content to train AI models This link opens in a new window\nPosted: Aug 14, 2023, 7:26 AM ADT\n<< Previous: Countermeasures\nLast Updated: Jul 8, 2025 6:08 AM\nURL: https://library.nscad.ca/AI\nPrint Page\nLogin to LibApps\nReport a problem"
+  }
+ ]
+}

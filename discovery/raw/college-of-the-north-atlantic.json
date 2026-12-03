@@ -1,0 +1,30 @@
+{
+ "institution": "College of the North Atlantic",
+ "province": "Newfoundland and Labrador",
+ "base": "https://www.cna.nl.ca/",
+ "hosts": [
+  "www.cna.nl.ca"
+ ],
+ "sitemaps": 3,
+ "sitemapUrls": 403,
+ "crawled": 35,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://www.cna.nl.ca/program/bachelor-of-applied-information-technology-artificial-intelligence-and-machine-learning"
+ ],
+ "candidates": [
+  {
+   "url": "https://www.cna.nl.ca/program/bachelor-of-applied-information-technology-artificial-intelligence-and-machine-learning",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.cna.nl.ca/program/bachelor-of-applied-information-technology-artificial-intelligence-and-machine-learning",
+   "kind": "html",
+   "title": "College of the North Atlantic - Bachelor of Applied Information Technology: Artificial Intelligence and Machine Learning - Program Details",
+   "textLength": 14605,
+   "aiMentions": 42,
+   "text": "Bachelor of Applied Information Technology: Artificial Intelligence and Machine Learning\nCanadian Students\nInternational Students\nProgram Details\nBachelor of Applied Information Technology: Artificial Intelligence and Machine Learning\nProgram Code: 7A1\nCredential: Applied Degree\nDuration: Four Years\nSchool of Business & Information Technology\nArea: Information Technology\nDomestic Applications: OPEN\nInternational Applications: OPEN\nAPPLY NOW\nCompare To\nView Another Program\nSHOW PROGRAM DETAILS:\nOverview\nAdmission Requirements\nCourses\nCareers & Pathways\nTuition & Fees\nOverview\nAdmission Requirements\nCourses\nCareers & Pathways\nTuition & Fees\nProgram Overview\nPrint Overview\nJUMP TO SECTION\nPROGRAM HIGHLIGHTS\nDID YOU KNOW?\nOBJECTIVES\nREFERENCES\nLocation/Delivery Modes & Dates\nPrince Philip Drive - On Campus delivery - September\nGraduates with a Software Development (Co-op) diploma or equivalent 3-year diploma may apply directly to year 4. Students currently enrolled in the Software Development (Co-op) program may apply in their last year of study. Applicants who do not meet the criteria, must apply to year 1 of Software Development (Co-op) program.\nThe future is now.\nArtificial Intelligence (AI) and Machine Learning (ML) technologies are continuously reshaping the landscape of businesses and organizations, the imperative lies in bridging the divide between theoretical understanding and practical application. Our Bachelor of Applied Information Technology: Artificial Intelligence and Machine Learning program is crafted to provide you with hands-on experiences, enabling you to effectively leverage the capabilities of AI and ML to address real-world challenges.\nUpon completing this program, you will emerge as a well-prepared professional, equipped to navigate the ever-evolving IT landscape with finesse, thus becoming an indispensable asset to potential employers. This program is purposefully designed to elevate your expertise within the dynamic realm of AI and ML by integrating theory and practice.\nBuilding upon the strong foundation laid by our existing Software Development (Co-op) three-year diploma, this program extends a unique opportunity for you to dig deep into the captivating domains of artificial intelligence and machine learning during an additional one-year specialization.\nUpon successful completion of the program, you will possess a formidable skill set and a comprehensive knowledge base that will empower you to excel. By undertaking the Bachelor of Applied Information Technology: Artificial Intelligence and Machine Learning program, you position yourself to make a significant impact within industry.\nYour contributions will stimulate innovation and play a pivotal role in the success of organizations in an increasingly data-driven world.\nPROGRAM HIGHLIGHTS\nCreate end-to-end applications—from analysis to maintenance\nImplement AI and ML solutions that drive innovation\nTeach machines to understand and extract information from visual data like images and videos\nUtilize algorithms to process data and recognize patterns for machine learning tasks\nInnovate and create in a specialized lab designed for accelerating AI computations and advanced machine learning models\nDID YOU KNOW?\nThe demand is growing for AI and ML Professionals, with the World Economic Forum 1 predicting 75% of companies globally planning to implement some form of AI and ML. 1\nAccording to Forbes 2 , employers value professionals who can leverage data-driven insights and au"
+  }
+ ]
+}

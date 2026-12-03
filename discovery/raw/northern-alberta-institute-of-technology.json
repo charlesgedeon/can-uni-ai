@@ -1,0 +1,33 @@
+{
+ "institution": "Northern Alberta Institute of Technology",
+ "province": "Alberta",
+ "base": "https://www.nait.ca/",
+ "hosts": [
+  "www.nait.ca",
+  "library.nait.ca",
+  "nait.libguides.com",
+  "learningservices.nait.ca"
+ ],
+ "sitemaps": 10,
+ "sitemapUrls": 1935,
+ "crawled": 35,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://www.nait.ca/nait/student-life/academic-support/academic-integrity"
+ ],
+ "candidates": [
+  {
+   "url": "https://www.nait.ca/nait/student-life/academic-support/academic-integrity",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.nait.ca/nait/student-life/academic-support/academic-integrity",
+   "kind": "html",
+   "title": "Academic Integrity - NAIT",
+   "textLength": 22150,
+   "aiMentions": 0,
+   "text": "Academic Integrity - NAIT\nPopular Pages:\nParking\nLocations & Maps\nHow to Apply\nLibrary\nWhat can we help you find?:\nAbout NAIT\nContact NAIT\nHelp & Support\nMaps\nStudent Service Centre\nFrequently Asked Questions\nCampus Services Directory\nSocialNAIT\nTechnology Support\nOur Vision & Promises\nBrand\nQuick Facts\nCommunity & Belonging\nResearch Ethics\nSustainability\nAwards & Recognition\nHistory\nCorporate Structure\nAcademic Council\nBoard of Governors\nMeet the Executive Team\nLegal, Policies & Reporting\nPresidential Search\nOur Campuses\nParking & Transportation\nFacilities Services\nProtective Services\nMaps & Locations\nWork at NAIT\nCurrent Opportunities\nApplying for Careers at NAIT\nOur Workplace Culture\nNews and Stories\nNewsroom\ntechlifetoday\nExplore by Topic\nEvent Calendar\nSchools & Programs\nPrograms\nSearch for Programs\nExplore your options\nOffice of Apprenticeship\nWork Integrated Learning\nJR Shaw School of Business\nPrograms\nIndustry Engagement\nExperiential Learning\nDepartment of Culinary Arts and Professional Food Studies\nBusiness Information Centre\nMawji Centre for New Venture and Student Entrepreneurship\nSchool of Construction and Building Sciences\nPrograms\nIndustry Engagement\nSchool of Energy and Natural Resources\nPrograms\nIndustry Engagement\nSchool of Health and Life Sciences\nPrograms\nIndustry Engagement\nCentre for Advanced Medical Simulation\nDental and Denture Clinic\nInterprofessional Education\nSchool of Manufacturing and Automation\nPrograms\nIndustry Engagement\nSchool of Media and Information Technology\nPrograms\nIndustry Engagement\nSchool of Transportation\nPrograms\nIndustry Engagement\nAdmissions\nFind a Program\nProgram Availability for Domestic Applicants\nProgram Availability for International Applicants\nExplore your options\nChoosing Your NAIT Program\nTips for Mature Students\nCounsellors, Teachers and Community Organizations\nAcademic Schedule\nEnrolment Deadlines\nApplication Deadlines\nApplying to NAIT\nHow to Apply\nEntrance Requirements\nTranscripts & Supporting Documents\nHow NAIT evaluates your application\nAccepting your offer\nCourse Enrolment\nAdmission Deferral\nFinancial Planning\nTuition and Fees\nPayment Options\nPayment Plan\nRefunds\nCancellations\nAdditional Fees and Expenses\nStudent Awards and Funding Options\nTransfer Credit Options\nApplying for College and University Transfer Credits\nCredit for Work or Life Experience\nHigh School Transfer Credit\nHigh School Equivalency\nProgram Pathways\nTours, Events & Info Sessions\n360° Virtual Tour\nOpen House\nProgram Previews\nOffice of the Registrar\nAcademic Standing and Student Procedures\nFull-time Studies\nGrading System\nGraduation\nOrdering NAIT Transcripts\nStudent Forms\nStudent Life\nAcademic Support\nAdvising\nAssessment Services\nBooks & Supplies\nLearning Services\nLibrary Services\nPrinting\nStudent Orientation\nOn Campus\nBicycle Storage\nCampus Map\neat AT NAIT\nFinding Housing\nFitness Facilities & Rentals\nLocker Rentals\nOneCard\nParking\nProtective Services\nPublic Transit & LRT\nFinancial Aid\nAward Deadlines\nSearch for Scholarships & Bursaries\nStudent Aid, Loans & Grants\nHealth & Well-Being\nCounselling\nDental and Denture Clinic\nFitness Programs\nHealth, Safety and Environment\nMental Health Resources\nReligion & Spirituality\nGender-based & Sexual Violence\nStudent Rights and Responsibilities\nGraduation & Convocation\nGet Ready to Graduate\nAbout the Convocation Ceremony\nSpeakers & Award Recipients\nGraduation Photos & Gifts\nWatch Livestream\nTickets\nClubs, Groups & Community\n2SLGBTQIA+\nCentre for Community and Belonging\nFairnes"
+  }
+ ]
+}

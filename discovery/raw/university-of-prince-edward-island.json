@@ -1,0 +1,33 @@
+{
+ "institution": "University of Prince Edward Island",
+ "province": "Prince Edward Island",
+ "base": "https://www.upei.ca/",
+ "hosts": [
+  "www.upei.ca",
+  "libraryupei.ca"
+ ],
+ "sitemaps": 6,
+ "sitemapUrls": 1603,
+ "crawled": 35,
+ "rawMatches": 3,
+ "allMatchedUrls": [
+  "https://libraryupei.ca/generative-ai",
+  "https://libraryupei.ca/ai/home",
+  "https://www.upei.ca/artificial-intelligence-in-medicine"
+ ],
+ "candidates": [
+  {
+   "url": "https://www.upei.ca/artificial-intelligence-in-medicine",
+   "tier": "weak",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.upei.ca/artificial-intelligence-in-medicine",
+   "kind": "html",
+   "title": "Artificial Intelligence in Health Care | UPEI",
+   "textLength": 2605,
+   "aiMentions": 15,
+   "text": "Artificial Intelligence in Health Care\nThe University of Prince Edward Island and the University of Toronto's Temerty Centre for AI Research and Education in Medicine (T-CAIREM) are offering a one-week program for 30 high school students in August 2026 in PEI . The program will be delivered in-person to high school students (grades 10-12) with interests in health care, AI policy, or computer science.\nStudents will gain an understanding and receive hands-on experience developing AI models. The program has been designed for students interested in careers in medicine and those who want to develop AI tools in health care.\nThe one-week program consists of:\nSeminars and presentations from local and national AI experts\nSocial/breakout activities with other students\nGroup project with students (5 groups of 6 people)\nFinal presentations with esteemed faculty from UPEI\nStudents who finish the program will receive a Certificate of Completion.\nBy the end of the program, participants will be able to:\nExplain fundamental concepts of artificial intelligence (AI) and machine learning (ML)\nWrite basic code in Python to implement simple ML tasks\nDescribe and apply the steps involved in developing a machine learning model\nAnalyze real-world applications of AI in health-care settings\nCritically evaluate the broader implications of AI in health care, including sustainability and One Health perspectives\nExplore and reflect on potential career pathways at the intersection of health care, technology, and innovation\nWhen and where\nAugust 24 to 28, 2026\n9:00 am to 2:00 pm AT each day\nUPEI Campus, 550 University Avenue, Charlottetown, PE\nApplication details\nStudents who have completed grade 9 as of June 2026 and are entering grade 10 in September are also eligible to apply.\nThe program is open to all high school students with interests in health care, AI policy, or computer science. Although coding skills are not required, they can be helpful before the program, as we will teach students how to develop machine learning models.\nApply today!\nApplication deadline: August 12, 2026 by 11:30 pm ET\nApplications will be accepted on a first-come, first-served basis, so we recommend you apply early!\nSuccessful applicants will be invited to register and pay the program fee after acceptance.\nPlease apply only if you can attend the full week.\nProgram cost\n$450 for PEI residents; $600 non-residents (+tax).\nAI in Health Care Summer Program\nRelevant Links\nFaculty of Science\nSchool of Mathematical and Computational Sciences\nFaculty of Nursing\nKinesiology\nFoods and Nutrition\nTeaching and Learning Centre"
+  }
+ ]
+}

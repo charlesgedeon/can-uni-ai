@@ -1,0 +1,87 @@
+{
+ "institution": "Athabasca University",
+ "province": "Alberta",
+ "base": "https://www.athabascau.ca/",
+ "hosts": [
+  "www.athabascau.ca",
+  "libguides.athabascau.ca"
+ ],
+ "sitemaps": 4,
+ "sitemapUrls": 241,
+ "crawled": 35,
+ "rawMatches": 5,
+ "allMatchedUrls": [
+  "https://libguides.athabascau.ca/artificial_intelligence",
+  "https://www.athabascau.ca/programs/summary/graduate-certificate-artificial-intelligence.html",
+  "https://libguides.athabascau.ca/researchprocess/academic_integrity",
+  "https://www.athabascau.ca/university-secretariat/_documents/policy/student-academic-misconduct-policy.pdf",
+  "https://www.athabascau.ca/university-secretariat/_documents/policy/non-academic-misconduct-policy.pdf"
+ ],
+ "candidates": [
+  {
+   "url": "https://libguides.athabascau.ca/artificial_intelligence",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://libguides.athabascau.ca/artificial_intelligence",
+   "kind": "html",
+   "title": "Resources for Learners - Academic Integrity and Artificial Intelligence Tools - LibGuides at Athabasca University Library",
+   "textLength": 2061,
+   "aiMentions": 20,
+   "text": "Resources for Learners - Academic Integrity and Artificial Intelligence Tools - LibGuides at Athabasca University Library\nSkip to Main Content\nSearch this Guide\nSearch\nAcademic Integrity and Artificial Intelligence Tools: Resources for Learners\nThis guide provides lists of resources on Artificial Intelligence for learners and instructors.\nResources for Learners\nCiting AI\nAI FAQ\nWebinars\nAI and Ethics\nAI and Privacy\nResources for Instructors\nWho, me? Cheat? Webinar on GenAI\nTop 5 AI FAQ\nSome of the FAQ are currently under construction, and you may experience a broken link. Thank you for your patience!\nContact Us\nWe're here to help. Contact the library with any questions.\nE-mail: library@athabascau.ca\nIntroduction to Academic Integrity and AI\nWith the increased use of generative artificial intelligence tools like ChatGPT in the educational sector, issues of academic integrity are a common topic of conversation. This guide presents a selection of resources related to academic integrity for learners and instructors.\nVisit our AI FAQ for more.\nSome of the FAQ are currently under construction, and you may experience a broken link. Thank you for your patience!\nAI Literacy Process\nConsult: Communicate with your instructor for guidance and preferences.\nRecord your prompts: Keep a dated record of your list of prompts and inputs. You may also want to keep screenshots of the generated material.\nFact check: Recognize that generated AI content is not accurate. Large Language Models (LLMs) can use biased algorithms and data. Fact check responses for accuracy.\nVoice check: Generated AI content can overwrite your voice. Draft your own work to avoid unintentional plagiarism.\nOther Resources\nAU hub post: What AU students need to know about AI\nHow to contact your course coordinator for course guidelines\nHow to cite ChatGPT\nContact the Write Site for writing support\nContact the Library for research support\nLast Updated: Apr 14, 2026 11:14 AM\nURL: https://libguides.athabascau.ca/artificial_intelligence\nPrint Page\nLogin to LibApps\nReport a problem."
+  },
+  {
+   "url": "https://www.athabascau.ca/programs/summary/graduate-certificate-artificial-intelligence.html",
+   "tier": "weak",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.athabascau.ca/programs/summary/graduate-certificate-artificial-intelligence.html",
+   "kind": "html",
+   "title": "Graduate Certificate – Artificial Intelligence | Online learning | Athabasca University",
+   "textLength": 8145,
+   "aiMentions": 33,
+   "text": "Graduate Certificate – Artificial Intelligence\nApply online\nAt a glance\nAbout\nProgram details\nResources\nStart your journey\nAt a glance\nCredential: graduate certificate\nFaculty: Science and Technology\nCredits: 12\nNext start: see program details\nGet the technical skills and tools you need to understand and utilize machine learning, natural language processing, deep learning, and more with Athabasca University’s Graduate Certificate – Artificial Intelligence.\nBe a part of the AU student community\nA journey of a thousand miles starts with a single step. Sign up to receive more information from AU and start your education with us.\nStart your journey\nAbout Graduate Certificate – Artificial Intelligence\nThe Graduate Certificate – Artificial Intelligence (GC AI) program prepares information technology (IT) developers and leaders for AI technologies and best practices used for building effective intelligent systems.\nThis program is designed for individuals seeking advanced, practical AI skills without the time and cost commitment of a full master’s degree.\nPlus, you'll be sharing the virtual classroom with students from our Master of Science – Computing and Information Systems (MSc CIS) program, giving you a diverse and enriching learning experience.\nAdmission requirements\nAdmission requirements include a baccalaureate degree in a related area or equivalent education and experience.\nSee full Graduate Certificate – Artificial Intelligence admission requirements\nProgram details\nOverview\nTuition and fees\nCourses\nCareer options\nOverview\nOverview\nThe Graduate Certificate – Artificial Intelligence (GC AI) program prepares information technology (IT) developers and leaders for the latest breakthroughs in research, cutting-edge technologies, and best practices used for building effective intelligent systems.\nThe program emphasizes foundational and applied AI concepts, including machine learning, computational intelligence, natural language processing, data mining, and ethical considerations in AI deployment.\nGraduates develop the skills needed to apply AI techniques to real-world problems, enhance data-driven decision-making, and contribute responsibly to AI-enabled systems across a wide range of sectors.\nThe program also provides an opportunity to ladder directly into AU’s Master of Science – Computing and Information Systems (MSc CIS) program.\nApplication deadlines and start dates\nApplication deadline Start date\nMarch 1 Fall\nOct. 1 Winter\nMost courses are online paced study, with defined start and end dates.\nThe Graduate Certificate – Artificial Intelligence is a 12-credit online graduate program. You must complete at least 6 credits through Athabasca University.\nRoutes and options\nLadder to a degree\nOnce you have completed the Graduate Certificate – Artificial Intelligence, you may apply to the Master of Science – Computing and Information Systems program. If you're admitted within 7 years, your Graduate Certificate – Artificial Intelligence credits may be applied towards the Master of Science – Computing and Information Systems degree.\nLearn more about laddering to an MSc CIS degree Completion times\nFinish this program in as little as 1.5 years of full-time study. You can take up to 2 years to complete all requirements.\nTuition and fees\nTuition and fees\nA non-refundable convenience charge will be charged when using Visa or Mastercard to pay student fees. American Express is no longer an accepted method of payment. For more information on the conveni"
+  },
+  {
+   "url": "https://libguides.athabascau.ca/researchprocess/academic_integrity",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Academic Integrity guide",
+   "status": 200,
+   "finalUrl": "https://libguides.athabascau.ca/researchprocess/academic_integrity",
+   "kind": "html",
+   "title": "Academic Integrity - Guide to the Research Process - LibGuides at Athabasca University Library",
+   "textLength": 800,
+   "aiMentions": 0,
+   "text": "Academic Integrity - Guide to the Research Process - LibGuides at Athabasca University Library\nSkip to Main Content\nSearch this Guide\nSearch\nGuide to the Research Process: Academic Integrity\nGetting Started\nSize Up Your Assignment\nKey Concepts\nDeveloping a Search Strategy\nBoolean Search Guide\nThis link opens in a new window\nWhere to search\nAssessing Results\nNarrowing Results\nAccessing Sources\nWriting the Research Paper\nCiting Your Sources\nThis link opens in a new window\nAdditional Resources\nAcademic Integrity\nAcademic Misconduct Policy\nFor information on plagiarism, please see AU's Academic Misconduct Policy\nFind recent recordings on academic integrity below:\nLast Updated: Dec 1, 2026 1:08 PM\nURL: https://libguides.athabascau.ca/researchprocess\nPrint Page\nLogin to LibApps\nReport a problem."
+  },
+  {
+   "url": "https://www.athabascau.ca/university-secretariat/_documents/policy/student-academic-misconduct-policy.pdf",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Student Academic Misconduct Policy",
+   "status": 200,
+   "finalUrl": "https://www.athabascau.ca/university-secretariat/_documents/policy/student-academic-misconduct-policy.pdf",
+   "kind": "pdf",
+   "title": "student-academic-misconduct-policy.pdf",
+   "textLength": 13091,
+   "aiMentions": 0,
+   "text": "Athabasca University Policy\n Student Academic Misconduct Policy\nDepartment Policy Number\n087\nEffective Date\nSeptember 1, 2009\nDefinitions\nApplicant Any individual who has completed and submitted a General Application\n Form for admission to Athabasca University (\"AU\").\nAU Athabasca University.\nComplainant Any individual who has brought forward a complaint of academic\n misconduct against an applicant or a student.\nCoursework Any assignment, project, essay, examination, thesis or other item that\n contributes to the evaluation of a student's performance in a course.\nExpulsion The permanent revocation of permission for a student or applicant to\n take part in or attend a course or a program or to attend at AU.\nInvigilator A person who supervises a student or students during an examination.\nPenalty The punishment imposed by AU on an Applicant or Student after it has\n been determined that the applicant or student has violated this policy.\nStudent Any individual who has completed and submitted a General Application\n Form and has been admitted to AU.\nSuspension The temporary revocation of permission for a student or applicant to\n take part in a course or re-register in a course or program or to attend at\n AU.\nUniversity Officer The AU representative responsible for investigation of alleged violation\n of this Policy, or with the authority to determine the penalty for violation\nNovember 27, 2017 Page 1 of 8\n\f of this Policy, or both, as set out in the Student Academic Misconduct\n Disciplinary Procedures.\nPolicy\nAU is defined by tradition as a community of people dedicated to the pursuit of advancement of\nknowledge and as a place where there is freedom to teach, and learn, and a concomitant\nobligation to respect these freedoms when they are exercised by others.\nAU has the right to define the conduct that constitutes an academic offence and to apply whatever\ndisciplinary actions it deems appropriate to deal with these offences. Possible penalties may\ninclude action ranging from a reduction in grade for a specific course to revocation of an awarded\ncredential.\nNothing in this policy shall prevent AU from referring an individual or matter to the appropriate law\nenforcement agency or commencing legal action against an individual when appropriate.\n1.0 Academic Offences\n Academic offences include, but are not limited to, engaging in or attempting to engage in,\n the following:\n a. Falsifying information to obtain admission to AU\n b. Plagiarism\n c. Cheating\n d. Collusion\n e. Unauthorized use of AU materials\n f. Misrepresentation of facts and fraud\n g. Aiding another in committing an academic offence\n2.0 Definition of Academic Offences\n 2.1 Falsifying Information to Obtain Admission\n Any applicant who applies for admission that:\n a. misrepresents, or aids another person or persons to falsify material facts for the\n purpose of gaining admission, enrolment, or obtaining academic advantage;\nNovember 27, 2017 Page 2 of 8\n\f b. commits, or assists another person or persons to commit an act designed to\n misrepresent an applicant’s academic status or eligibility for admission, enrollment\n or for receiving transfer credit;\n c. withholds records, transcripts, or other documents with the intent to gain unfair\n academic advantage; or\n d. any other act of falsification or misrepresentation in the admission process that AU\n deems inappropriate;\n is guilty of falsifying information to gain admission to AU and may be subject to\n penalties listed under Section 3.0 Penalties "
+  },
+  {
+   "url": "https://www.athabascau.ca/university-secretariat/_documents/policy/non-academic-misconduct-policy.pdf",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Student Non-Academic Misconduct Policy",
+   "status": 200,
+   "finalUrl": "https://www.athabascau.ca/university-secretariat/_documents/policy/non-academic-misconduct-policy.pdf",
+   "kind": "pdf",
+   "title": "non-academic-misconduct-policy.pdf",
+   "textLength": 14927,
+   "aiMentions": 0,
+   "text": "Athabasca University Policy\n Non-Academic Misconduct Policy\nDepartment Policy Number\nEffective Date\nNovember 3, 2004\nPurpose\nN/A\nDefinitions\nN/A\nPolicy\n 1. General Regulations\n Non-academic offences, attempted or committed by students on University premises or\n during University-sponsored activities shall be grounds for disciplinary action by the\n University. The University reserves the right, notwithstanding anything contained herein, to\n refer any non-academic offence to the appropriate civil or criminal authority, as the\n University deems appropriate.\n 2. Non-Academic Offences\n Non-academic offences include\n a. disruption of University activities\n b. unauthorized entry or use of University facilities\n c. misappropriation of, misuse of, or damage to University property\n d. physical abuse or dangerous activity resulting or likely to result in physical abuse of\n person or property\n e. written and/or verbal abuse\nNovember 27, 2017 Page 1 of 9\n\f f. sexual harassment\n g. refusal to provide identification\n h. smoking in prohibited areas\n 3. Definitions of Non-Academic Offences\n 3.1 Disruption of University Activities\n Disruption of University activities includes but is not limited to exam-writing, tutoring,\n teaching, studying, research, administration, and meetings.\n 3.2 Unauthorized Entry and Use\n Unauthorized entry and/or use refers to any University building, facility, room, or\n office. Facilities include but are not limited to the central office, learning centres,\n University House, and parking lots.\n 3.3 Misappropriation of, Misuse of, or Damage to University Property\n Misappropriation of, misuse of, or damage to University property includes\n a. misappropriation of or possession of misappropriated University property\n b. intentional or negligent damage of University property\n c. removal of books or other library and audiovisual material without proper\n authorization\n d. mutilation or defacing of books or other library materials\n e. intentionally misplacing resources or in any other way intentionally depriving other\n members of the University of the property or of having access to the resources\n 3.4 Physical Abuse and Dangerous Activity\n Physical abuse and dangerous activity include\n a. actual physical abuse or threat of physical abuse to another person\n b. damage to another person's property\n c. knowingly, and without just cause, cause another person to fear physical abuse or\n fear damage to his/her property\nNovember 27, 2017 Page 2 of 9\n\f d. creating a condition that unnecessarily endangers or threatens the health, safety,\n or well-being of other persons, or could cause damage to property\n 3.5 Written and/or Verbal Harassment\n Written and/or verbal harassment includes the use of threatening, obscene, profane,\n or racist language, or language that is otherwise abusive in the circumstances, by a\n student, directed to another student, an instructor, officer, or other employee of the\n University, or any other person.\n 3.6 Sexual Harassment\n Sexual harassment includes\n a. written and/or verbal abuse or threats\n b. unwelcome remarks, jokes, innuendos, or taunting\n c. displaying pornographic or other offensive or derogatory pictures\n d. practical jokes which cause awkwardness or embarrassment\n e. unwelcome invitations or requests, whether direct, explicit or intimidating\n f. leering or other gestures\n g. unnecessary physical contact such as touching, patting, pinching, punching\n h. physical assault\n 3.7 Refusal to Provide Identification\n It"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "institution": "Université Sainte-Anne",
+ "province": "Nova Scotia",
+ "base": "https://www.usainteanne.ca/",
+ "hosts": [
+  "www.usainteanne.ca"
+ ],
+ "sitemaps": 3,
+ "sitemapUrls": 0,
+ "crawled": 35,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

@@ -1,0 +1,33 @@
+{
+ "institution": "University of King’s College",
+ "province": "Nova Scotia",
+ "base": "https://ukings.ca/",
+ "hosts": [
+  "ukings.ca",
+  "libguides.ukings.ca",
+  "policies.ukings.ca",
+  "academiccalendar.ukings.ca"
+ ],
+ "sitemaps": 16,
+ "sitemapUrls": 3081,
+ "crawled": 35,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://ukings.ca/course/imagining-artificial-intelligence-and-robotics/"
+ ],
+ "candidates": [
+  {
+   "url": "https://ukings.ca/course/imagining-artificial-intelligence-and-robotics/",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://ukings.ca/course/imagining-artificial-intelligence-and-robotics/",
+   "kind": "html",
+   "title": "Imagining Artificial Intelligence | University of King's College",
+   "textLength": 1263,
+   "aiMentions": 7,
+   "text": "Imagining Artificial Intelligence | University of King's College\nHome\n/ Academic Programs\n/ Courses\n/ Imagining Artificial Intelligence\nLibrary\nDal Online\nMy Dal\nGive\nImagining Artificial Intelligence\nThough the term ‘artificial intelligence’ was first coined in 1956, human beings have dreamt of creating intelligent machines for centuries. In this course, we will uncover the rich history of attempts to create artificial intelligence. We will begin with the automata of ancient Greece and work our way through the Islamic golden age toward the modern era of artificial intelligence research. This historical picture will be complemented by an examination of current advances in AI in several fields, including mathematical proof, policing, high-frequency trading, art, and warfare. Along the way, we will also pay close attention to the philosophical, social, and ethical implications posed by these technological developments and their applications to nearly every aspect of modern life.\nSummer: May 11 – August 11, 2026\nAlso offered in fall term\nRelated Areas of Study\nHistory of Science and Technology\nCourse Code\nHSTC 2410.03\nSemester & Year\nFall ,\nSummer ,\n2026/27\nBuilding Name & Room Number\nOnline/Asynchronous\nInstructor\nMark Burke\nPart-time instructor"
+  }
+ ]
+}

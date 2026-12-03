@@ -1,0 +1,118 @@
+URL: https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning
+Final URL: https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning
+Title: Using generative AI in teaching and learning | Teaching and Learning Knowledge Base
+Fetched: 2026-12-03
+
+Breadcrumbs
+Course planning
+On this Page
+Using generative AI in teaching and learning
+See examples of how McGill instructors have incorporated statements on the use of generative AI in their course outlines .
+Explore the new myCourses self-paced module: Generative AI for Teaching and Learning
+What is generative AI?
+Generative AI (gen AI) is a type of artificial intelligence that uses machine learning to create new types of media, including text, images, sound, and video. Many tools exist that use generative AI to create new content. Some examples include:
+Media
+Example tools
+Text
+Copilot ( Secure version approved at McGill)
+ChatGPT , Claude , Gemini (not approved for use at McGill)
+Images
+Copilot ( Secure version approved at McGill)
+Adobe Firefly , Midjourney , DALL-E3 (not approved for use at McGill)
+Sound
+Copilot ( Secure version approved at McGill)
+Voiceify (not approved for use at McGill)
+Video
+D-ID (not approved for use at McGill)
+A secure version of Microsoft Copilot has been approved at McGill. Copilot is an AI chatbot tool integrated into Microsoft Edge and accessible from other browsers. Read more about using Copilot at McGill.
+Generative AI tools are built upon large language models ( LLM ) that have been trained on enormous corpora of information and are designed to respond to input prompts with well-structured output. They are focused on predictive text (i.e., the most likely word to follow a previous word), as well as generated media based on patterns or styles in existing datasets. While the outputs can often demonstrate seemingly sophisticated language interaction, there may be situations where they provide inaccurate information in that interaction (e.g., fictional sources). These tools are constantly improving, however, it is important to examine any generative AI output with a critical lens. The McGill Library has a page on artificial intelligence with a section on AI Literacy that discusses the importance of critically approaching AI.
+Ethical use of generative AI
+The development of generative AI has brought many ethical considerations that must be addressed with its use. The 2018 Montreal Declaration for a Responsible Development of Artificial Intelligence and the 2021 UNESCO Recommendation on the Ethics of Artificial Intelligence provide a number of principles important to the adoption of these new technologies. Both documents offer an excellent framework for how organizations need to consider these new technologies.
+The emergence of generative AI is leading to a process of reflection on the evolution of the concept of academic integrity. For any questions related to disciplinary procedures, contact the Office of the Dean of Students .
+McGill instructors should follow the same disciplinary procedures as for any other instance where there are concerns about academic integrity. To note: the ⁠ Code of Student Conduct was updated last month and it now includes specific reference to generative AI with respect to academic offenses (see Articles 25-b and 26-f). For further information, such as the quantity of cases McGill is dealing with, the Office of the Dean of Students might be able to provide information.
+Instructors might be able to mitigate such cases by providing students with guidance about whether and how gen AI use is permitted in their courses. McGill strongly recommends that all instructors include in their course outlines a statement about gen AI use .
+Learn more:
+AI in academia: The end of the essay? (Maple League of Universities - YouTube video)
+Infographic: Generative AI explained by AI (Visual Capitalist)
+Teaching AI literacy: How to begin (Inside Higher Education)
+What is generative AI? (McKinsey)
+Back to top
+How can generative AI be used in teaching and learning?
+In May 2023, the Senate Subcommittee on Teaching and Learning (STL) created a working group to address the use of generative AI at McGill. The working group drafted a report with key recommendations for the use of generative AI at McGill . The report also presents principles for the use of generative AI in teaching and learning.
+Many different strategies exist for using generative AI tools in course teaching. For example, instructors can use them to create sample texts for students to analyze, create images for presentations, design entire presentation materials, and generate sample practice questions. Strategies also exist for students to use generative AI tools to support their learning. For example, they can be used to brainstorm ideas, create images to support assignments such as presentations, and summarize documents. These resources offer more ideas for creating instructional materials and supporting student learning: How could AI be used for learning and teaching? and How AI can be used meaningfully by teachers and students in 2023 .
+Assessment is one facet of course design. The course design approach we promote at McGill suggests beginning with learning outcomes – what knowledge/skills/values would we like students to leave a course with? From there, we can consider what types of assessments align with the desired outcomes. The advent of gen AI might mean rethinking what those learning outcomes are before considering how to redesign assessment. Rethinking learning outcomes – this is an important consideration with implications for higher ed/society.
+Specifically in online education, McGill promotes experiential learning activities that require students to apply skills, make decisions, and produce work similar to what they would encounter in professional practice. These activities may take the form of interactive simulations, scenario-based assessments, authentic tasks linked to real-world contexts, and reflective activities that help students connect their experiences with course concepts. In some cases, gen AI use is intentionally integrated into the learning activities and requires that any use of gen AI tools be properly cited.
+It is important to note that students need AI literacy skills to responsibly use generative AI tools. These potentially new literacy skills could include elements such as fact-checking and prompt engineering . All McGill instructors and students can explore the new myCourses self-paced module Generative AI for Teaching and Learning .
+Avoid AI detection tools
+AI detection tools are tools designed to identify content that is partially or wholly generated by AI. These tools (specifically regarding generated text) are unreliable and often inaccurate, a statement corroborated by OpenAI , the creators of ChatGPT. OpenAI states that their false positive rate is 9%, which is a similar rate found in other AI detection tools . A false positive is when the tool identifies text as being generated by AI when it was actually created by a student. False positive results misguide instructors and can create situations where students are wrongly accused of a violation that they did not commit, forcing them to defend work that is rightfully theirs. Such situations can result in a negative classroom climate and create unnecessary stress and anxiety for all involved. McGill therefore discourages the use of AI detection tools.
+Note : McGill also does not recommend online proctoring .
+Course outline statements
+There should be no default assumption as to the use of generative AI tools. Therefore, McGill recommends that instructors explain to students in their course outline what the appropriate use or non-use is of generative AI tools in the context of that course. The use or non-use of these tools should align with the learning outcomes associated with the course. For this reason, instructors will need to write their own context-appropriate course outline statements. Below are four external examples to draw on:
+Monash University policy and practice guidance around acceptable and responsible use of AI technologies : See the Actions box and the section entitled Specify conditions for the use of generative AI in assessment .
+University of Florida has an excellent AI resource page that shows concise examples of course outline statements and multiple categories of suggestions on how to either neutralize or capitalize on using AI in courses.
+University of Toronto syllabus language : This document provides suggestions for clarifying whether students can use generative AI tools; can use generative AI tools in certain instances; or cannot use them at all in the course.
+Update your course syllabus for ChatGPT (Medium): See the section entitled Before editing your syllabus and the one entitled Update your syllabus.
+If you allow students to use generative AI tools in your course, provide guidance in your course outline for how students should acknowledge the use. Monash University provides useful examples, as well as links to APA and MLA citation guidelines. See the section entitled How students acknowledge the use of generative AI .
+Course outline statements from McGill instructors
+The following examples demonstrate how some McGill instructors have communicated their expectations, requirements, and/or limitations regarding the use of generative AI by students within specific courses. These statements have been reproduced with instructor permission.
+Dr. Véronique Brulé
+Dr. Véronique Brulé (Course coordinator), Fundamentals of Genetics and Genomics (BIOL 302)
+The use of generative AI is permitted in this course as a study aid, particularly for generating practice problems and summarizing concepts. The instructional team views AI as a tool to support learning—not to replace it. We encourage you to leverage AI to enhance your study process, but strongly discourage its use in connection with course assessments.
+Dr. Véronique Brulé and Dr. Armin Yazdani
+Dr. Véronique Brulé and Dr. Armin Yazdani (Course coordinators), Undergraduate Research Projects in Teaching and Learning (Independent study) (FSCI 396/397)
+If you choose to use generative AI tools to aid in any of your FSCI 396/397 assignments in any way, it is expected that gen AI tools will be properly referenced using APA style, and a description outlining why the gen AI tool was used/for what purpose, and how it enhanced your assignment. This description needs to be explicit and accompany all assignments that utilize gen AI tools. Failure to include a proper reference and description will be considered to be a breach of academic integrity and an academic misconduct. If you have any questions about the use of gen AI tools or AI assistants, please reach out to me for clarification. APA info: https://apastyle.apa.org/blog/how-to-cite-chatgpt .
+Dr. Jasmin Chahal
+Dr. Jasmin Chahal (course instructor), Laboratory in Microbiology (MIMM 212)
+NOTE – Generative AI usage beyond [the designated] assignment: Generative AI resources are changing the way we work. For this course, it is strongly recommended that you produce the presentation and written material on your own. Gen AI should only be used for the specific assignment that asks for it. Producing your own work is a chance for you to develop critical analysis, interpretation, writing and oral communication skills in a supportive environment. GenAI has been known to provide factually inaccurate statements, implicit bias, misinterpretation of published data and references that might not exist. For more information about the level of risks of various tasks: https://www.mcgill.ca/gps/files/gps/using_generative_ai_in_research_gps_guidelines_november_2024.pdf
+Dr. Emily MacLeod
+Dr. Emily MacLeod (course instructor), Educational Implications of Social Theory (EDER 608)
+Using Generative AI (Gen AI) for assignments: In this course I am using a three-tier categorisation for using Generative AI (Gen AI) in student assessments. The three categories of green, amber and red are not rigidly defined. They are intended to create a shared understanding of how and when to use Generative AI tools in a particular assessment:
+AI CATEGORY Green: There are no assignments with an AI category rating of green in this course.
+AI CATEGORY Amber: Where an assignment has an AI category rating of Amber, this means that you are permitted to use Gen AI tools in an assistive role should you wish to in this assignment. Here you may use Gen AI to complete assignments in ways that will optimise – rather than damage – learning. Please always indicate where and how Gen AI has been used. For this, you may wish to use the text at the bottom of this section.
+AI CATEGORY Red: Where an assignment has an AI category of Red, this means that Gen AI cannot be used in this assignment. Where appropriate, you are still permitted to use dictionaries, thesauri, spelling and grammar-checking software to help identify and correct spelling mistakes and grammatical errors (even if they are powered by Gen AI). However, you should not use any software to rewrite sentences or make substantive changes to your original text, as this would be against the rules of this category.
+If you choose to use Gen AI, you should always take a critical approach to the use of any output from a Generative AI tool. Gen AI tools can create content that is superficial, inaccurate, not peer-reviewed, nor academically rigorous. Outputs are often without any academic sources underpinning their content. So, you should always analyze and verify the information Gen AI tools provide, rather than accepting it at face value.
+When you use Gen AI tools to support your work, you should always save copies of the outputs that the Gen AI tool produces for you. You may be asked to provide this information as part of your assessment or in any academic misconduct process.
+To minimize data protection and privacy risks, all staff and students should use Microsoft Copilot for university work. For more information please see McGill’s information on using Copilot as a Gen AI tool .
+Finally, I welcome conversations if you have ideas for how to make the most of Gen AI in future assignments.
+Please use the following convention to cite any content generated using Gen AI:
+I acknowledge the use of [insert AI system(s) and link] to [specific use of generative artificial intelligence]. The prompts used include [list of prompts]. The output from these prompts was used to [explain use].
+e.g., I acknowledge the use of Copilot ( https://m365.cloud.microsoft/chat ) to generate materials for background research and self-study in the drafting of this assignment. I entered the following prompts on 29 January 2026: Write a 50 word summary about Judith Butler’s contribution to queer theory. Write it in an academic style. Add references and quotations from Butler’s text ‘Gender trouble’. The output from the generative artificial intelligence was adapted and modified for the final response. Below is a version of the AI platform’s output that I edited. You can see my edits using “Track Changes” (Word).
+This statement was developed through discussion with colleagues and with inspiration from these resources: Arizona State University and the University of Leeds .
+Prof. Anthony C. Masi
+Prof. Anthony C. Masi, Cross-Cultural Management (ORGB 380)
+Course AI Charter
+Why this charter?
+Generative AI tools (e.g., Copilot, ChatGPT, Gemini, Claude, etc.) have very quickly become part of the working reality of managers, consultants, teachers, and researchers. Students too are making broad use of these rapidly developing tools. In this course, a developmental goal is for all students to nurture their ability to think critically about cross-cultural management. That won’t happen if you let Generative AI do that thinking for you.
+This charter explains how AI may and may not be used in student work for this course. At the present time, other professors may have established different guidelines, so please familiarize yourselves with this charter for the work that I will evaluate to give you a grade.
+Core principles
+Thinking first, tools second. You are expected to do your own reading, note-taking, and reasoning first. If you use AI, it should be to clarify, challenge, or refine thoughts you already have. In short, do not us AI to produce your thoughts from scratch. If you do, they are not your thoughts, are they?
+AI is a support, not an author. AI can assist you (like a calculator or grammar checker), but under no circumstances should AI tools be the primary creator of the content you submit.
+No fake data or sources. You may not use AI to invent interviews, survey responses, observations, or references and present them as real. Remember, as good as some AI tools are, they are still subject to errors and even hallucinations.
+Transparency is mandatory. For every submitted assignment, students must include a short “AI Use Statement” describing whether and how you used AI. Concealing substantial AI assistance is an academic integrity violation (see course policies for more details on detection and the consequences).
+You remain responsible. You are responsible for the accuracy, originality, and argumentation of all submitted work, regardless of whether AI tools were involved.
+Acceptable uses (with disclosure)
+Examples of generally acceptable uses after you have done your own initial work :
+Clarifying concepts: “Here is my definition of cultural metacognition. Can you put it into simpler language?”
+Checking understanding of an article you have read: “I think the main arguments are X and Y. What am I missing?”
+Brainstorming counterarguments or additional perspectives on points you have already written.
+Getting suggestions for improving clarity, structure, or grammar in a draft you wrote on your own.
+Generating practice questions for self-testing (not for submission).
+You must still read critically and decide what to accept and what to reject.
+Unacceptable uses
+Examples of uses that are not permitted :
+Asking AI to “write my thought questions or my article critique or our group case analysis and presentation or our team research paper” and/or submitting such text (even with light editing).
+Using AI summaries of articles instead of reading the article yourself.
+Having AI invent “data” (interview transcripts, survey results, observation notes) or realsounding references that you have not read and verified.
+Using AI during closed-book or in-class assessments where it is not explicitly allowed.
+These potential uses fall under academic misconduct because they misrepresent someone else’s (or something else’s) work as your own.
+AI Use Statements
+For each major assignment in this course (thought questions, article critique, case, research paper), you must include a short, carefully labelled “ AI Use Statement ” at the end. Here is an example: “I used Copilot after drafting my outline to help identify possible counterarguments to my main points, and I used Grammarly to check grammar. I did not use AI to generate any full paragraphs or summaries. I accepted one suggestion (to consider X as an alternative explanation) and rejected others that misinterpreted the article.” You should consider this as a sworn oath!
+AI Use Statements will be graded for honesty and thoughtfulness, not for “using” or “not using” AI per se.
+When in doubt
+If you are not sure whether a particular use of AI is acceptable:
+Ask me before proceeding
+Err on the side of more disclosure, not less .
+Using AI thoughtfully and transparently is part of the skill sets that this course aims to develop.
+Prof. Heidi Wendt
+Prof. Heidi Wendt, Classics Honours Seminar (CLAS 500) and Formation of the New Testament (RELG 311)
+The use of generative artificial intelligence (AI) tools is strictly forbidden for use in the production of any written work in this course. While we will discuss how certain tools may aid in conducting very preliminary research, for the purpose of data compilation, or to track certain themes or terminology across ancient literature, under no circumstances may they stand in for original thinking, writing, or critical engagement with scholarship. Any suspected violations of this policy will be reported to the Facult

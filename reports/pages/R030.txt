@@ -1,0 +1,279 @@
+URL: https://brocku.ca/pedagogical-innovation/resources/guidance-on-chatgpt-and-generative-ai/
+Final URL: https://brocku.ca/pedagogical-innovation/resources/guidance-on-chatgpt-and-generative-ai/
+Title: Guidance on Generative Artificial Intelligence – Centre for Pedagogical Innovation
+Fetched: 2026-12-03
+
+Guidance on Generative Artificial Intelligence – Centre for Pedagogical Innovation
+Skip to content
+Skip to this site's menu
+Skip to search
+Welcome to Brock University
+Information for
+Future students
+Current students
+International
+Co-op
+Professional and Continuing Studies
+Community partners
+Alumni and donors
+Academics
+Faculties & Departments
+Graduate Studies and Postdocs
+Teaching & Learning
+Libraries
+Calendars
+Academic Integrity
+Research
+Research @ Brock
+Institutes and Centres
+Research services
+Brock innovation
+Transdisciplinarity at Brock
+Funding opportunities
+About
+About Brock
+Visitor information
+Contact us
+Careers @ Brock
+A–Z directory
+Emergency
+Quick links
+Student Email / 365
+my.brocku.ca
+Brightspace
+Office of the Registrar
+Campus Store
+Brock Sports
+Important Dates
+Students’ Union (BUSU)
+Graduate Students’ Union (GSA)
+The Brock News
+Events around campus
+Faculty and Staff directory
+Campus Safety
+Faculty and Staff Login
+Faculty and Staff Email
+ITS Help Desk - Password Resets
+Brock U Home
+Close
+Want to go to Brock but not sure where to start? We can help.
+How to apply
+Undergraduate students
+Graduate students
+Teacher education
+Continuing education and ESL
+Our programs
+Undergraduate programs
+Graduate programs
+Spring / Summer courses
+Online Learning
+Our campus
+Take a virtual tour
+Book a campus tour
+Living at Brock
+Smart Start
+More information
+Admissions @ Brock
+Important dates
+Financial aid
+Request information
+Close
+Apply @ Brock
+Menu
+Centre for Pedagogical Innovation
+Menu
+Apply
+Search
+In this section
+Main
+What We Offer
+Curriculum Support
+Instructional Development
+Documenting Teaching Effectiveness
+Educational Technology Support
+Teaching Tools
+Asynchronous Video
+Brightspace (Learning Management System)
+Course Outline Template
+Guidance on Generative Artificial Intelligence
+Multimedia Transcripts & Captioning
+Student Course Experience Survey
+Turnitin & iThenticate
+Other Supported Tools
+Awards and Grants
+Distinguished Teaching Award
+Chancellor’s Chair for Teaching Excellence
+Brock-Wide Teaching Awards
+Faculty Fellows in Accessibility
+Faculty-Specific Teaching Awards
+Teaching Assistant Awards
+External Awards
+Teaching & Learning Innovation Grants
+Brock 3M Fellows
+2024-25 Awards Showcase
+Research
+Scholarship of Teaching and Learning (SoTL)
+Chancellor’s Chairs
+Brock SoTL Articles
+Teaching and Learning Societies and Conferences
+Teaching Culture Survey
+Resources
+Academic Plan
+CPI Library
+Experiential Education
+Faculty Spotlight
+Faculty Spotlight: Neta Gordon
+Pride 2026 by Dr. Pauli Gardner
+Teaching and Learning Newsletter
+Teaching Resources
+Academic Integrity
+Accessibility
+Accessibility Considerations for Brightspace: Overview Resource
+Alt-Text Use In Teaching and Learning Spaces
+Assessing Higher-Order Thinking with Multiple-Choice Questions (MCQs)
+Assessment Wrappers and Metacognition
+Asynchronous Discussion Design and Guidance
+Bias in Generative AI and its Implications in Education
+Breaks during Lectures
+Cognitive Load Theory
+Creating Accessible Classroom Resources
+Co-Creating Community Agreements in the Classroom: A Guide for TAs
+Co-Creating Community Agreements in the Classroom: A Faculty Guide
+Designing Assessments to Mitigate the Use of AI Writing Tools
+Developing More Meaningful Multiple-Choice Questions (MCQ)
+Essential Course Requirements
+Benefits and Approaches to Syllabus Sharing and Review with Students
+Flexible Teaching and Learning at Brock University
+Inclusive Considerations for Multimodal Assessments
+Inclusive Pedagogy Considerations to Support First-Generation Students
+Interactive Oral Assessments: Accessible Pedagogy Design Considerations
+Large Class Assessments and Activities
+Learning Styles as Educational Myth
+Making Engagement Accessible
+Making Equity Equitable
+Microaggressions in the Classroom: A Resource for Teaching Teams
+Open Educational Resources
+Pedagogical Strategies to Support Retention
+Pop Quiz Alternatives to Support Inclusive Pedagogy
+Recognizing Visual Bias in Teaching and Assessment Strategies
+Reflecting on Ableist Language in Educational Settings
+Rubrics for Multimodal Assessments
+Strategies to Reduce the Cognitive Load
+Supporting Accessibility in Large Classes
+Supporting Note-Taking Accommodations
+Supporting 2SLGBTQIA+ Learners Through Inclusive Pedagogy
+Teaching with Trauma-Informed Practices
+Trauma-Informed Practices
+What is a rubric?
+What is a Quiz, a Test, and an Exam?
+Working with Teaching Assistants
+Events & Important Dates
+Communities of Practice
+Faculty Workshop Series
+Important Dates
+SoTL Showcase
+SoTL Book Reading Club
+Spring Perspectives in Teaching and Learning
+Spring Perspectives in Teaching and Learning: Past Editions
+2025 Spring Perspectives in Teaching and Learning
+TA Reception
+TA Workshop Series
+Teaching Day
+Tribute to Teaching
+Contact Us
+Request Support
+Staff directory
+Brock University Centre for Pedagogical Innovation Teaching Tools
+Guidance on Generative Artificial Intelligence
+Guidance on Generative Artificial Intelligence
+CPI’s Guidance on GenAI is designed to support Brock instructors and staff in navigating the changes brought on by Generative Artificial Intelligence. Tools such as ChatGPT , Claude , Gemini , Anara , Perplexity , and Copilot are now ubiquitous; this page explores their pedagogical implications.
+This site provides principled, evidence-based guidance for both responsible and effective use of GenAI in education, and aspires to do so without compromise to equity, accessibility, and privacy. Beyond overarching commentary on trends and concerns, it also aims to equip the Brock community with tools that are discipline-aware and practice-ready.
+The Brock campus cyberpunk’d by ChatGPT-5.
+Why does GenAI matter? As educators, we must strive to help students navigate GenAI use responsibly, foster digital literacy, and support ethical research and learning practices. By engaging with GenAI thoughtfully, we can work towards an environment that prepares students to evaluate and apply emerging technologies in academic and professional contexts. The path forward is not set and will be shaped by the choices educators and students make now.
+Events and Workshops
+Enroll in the GenAI in Education asynchronous course for instructors
+Join CPI’s GenAI and Assessment Community of Practice
+Enroll in the GenAI in Education asynchronous course for Teaching Assistants (TAs)
+Schedule an individual, Department, or Faculty consultation on GenAI and teaching
+This site’s contents have been prepared by CPI staff and are informed by the 2023-2028 Academic Plan and the Ethical Framework for Educational Technologies , and align with the institutional values espoused in the Academic Integrity Policy , the Undergraduate Student Calendar , the Graduate Student Calendar , and the Faculty Handbook .
+Last updated July 17, 2026.
+Guidance for instructors
+Use of GenAI in a course is at the instructor’s discretion. Incorporate it only when and where it aligns with course outcomes and disciplinary norms, and, as with any pedagogical approach or educational tool, take care to weigh benefits against risks. Instructors should be mindful of the GenAI industry’s rapid advancement and tool providers continually changing terms of use, and thus must anticipate regular revision.
+Teaching alongside GenAI
+Regardless of whether it is embraced, approached with caution, or banned, GenAI will likely play a role in your course (and we know that discursive preventative measures are largely ineffective , and that detection is both ineffective and inequitable (see the AI Detection section in our References below). A pragmatic approach to teaching will at the very least involve a conversation with your students and some shared understanding.
+While that may eventually involve a welcoming of the tools into practice, steps must regardless be taken to keep grades based on students’ own work. Establishing guidelines on informed GenAI use and factual verification, promoting academic values and exploring bias, and setting safeguards for proper disclosure are critical regardless of your approach.
+What is GenAI?
+Artificial intelligence is a set of computer systems that perform tasks associated with human reasoning, perception, and problem solving.
+GenAI is a subset that can output content in a human-like and conversational tone, and can produce text, images, code, music, and video. These models leverage enormous amounts of training data to derive patterns and statistical relationships to craft responses based on the statistical likelihood of meeting a prompt’s request. Thus, they appear to produce new or unique material.
+UBC’s Centre for Teaching, Learning and Technology maintains an expansive Glossary of GenAI Terms .
+How should you start? Eight suggestions for instructors
+Explore the tools: Test potential use of GenAI in your course and alongside your assignments. Work to understand its capabilities and limits, and consider adjustments to approximate expected time on task and evaluation.
+Choose privacy-aligned tools: Use Brock’s institutionally-licensed option, Microsoft’s Copilot, which has data protection and clear privacy settings , or other approved tools .
+Rethink outcomes and assessments: Align tasks with the learning you intend to capture , especially in context with GenAI. Pair open practice with assessment that assures learning, perhaps by considering assessments designed to mitigate GenAI use .
+Clarify expectations: Discuss allowable use with your students. Add clear language to your syllabus and with each assignment.
+Align with your TAs: Set expectations for student use and for any available student support.
+Prepare a conversation: Plan a brief, discipline-aware talk on responsible use in your course with students. If use is to be allowed, ensure that the human-in-the-loop is prioritized.
+Model and reflect: Consider discussing a sample GenAI output for an assignment and how it did or did not meet your requirements. If use is allowed, ask students to reflect on what GenAI changed in their coursework.
+Mid-term check-in: Consider revisiting your GenAI policy with the class. Note any lessons learned and discuss how it has impacted coursework.
+How might you discuss GenAI with your students?
+What belongs in the syllabus?
+A clear GenAI policy. CPI provides Course Outline Templates that you can modify and add to your syllabus.
+A brief rationale that links said policy to your Course Learning Outcomes . Explain where GenAI can help learning in your course and field and where it does not, and, if required, what verification and disclosure steps are needed.
+Consequences for misuse as aligned with Academic Integrity Policy .
+Instructions on how to cite GenAI content ( if GenAI output should be attributed ), and perhaps a short GenAI use disclosure template .
+Directions to privacy-aligned tools, e.g., Copilot in protected mode .
+A statement that students may opt out of any GenAI activity and that alternatives are available.
+The Brock University Library offers a self-paced tutorial for students in Brightspace. Lib 102: Me, Myself and A.I.
+Students (and your teaching assistants) will arrive with different levels of familiarity and will look to you for guidance on what is permitted and why.
+Assessment rationale
+GenAI policies vary by course, so students will benefit from clear, repeated guidance.
+Communicate its value. Tell students how each assessment will help them learn or demonstrate their learning to you, and connect that to course outcomes.
+Discuss assignments in class and review instructions. Be explicit about the extent of allowed GenAI use and why you encourage or discourage it for the related task.
+If GenAI is part of a task, show how to use it appropriately and why it will help.
+Consider an integrity and/or reflection prompt. Add a space for students to note how they used resources, including GenAI when permitted.
+Share a pre-submission checklist that shows students what to submit and why. This could describe the criteria (what’s required), any skills or knowledge gained through completion, and the process involved (potentially including how GenAI tools were used to support learning).
+What should your syllabus say?
+Make your course policy explicit and keep it consistent across the term.
+Not permitted. AI assistance is not allowed for this course or for specified assessments. Explain why it conflicts with learning goals.
+Limited with disclosure. Define allowable uses. Outline required verification steps. Provide a short disclosure template.
+Permitted with disclosure. Allow broad use with transparent reporting of tools, prompts, edits, and checks. State quality standards.
+Further details and full text examples are provided in the suggested syllabus language for GenAI section of our Course Outline Template page. Such language might be included in the Academic Integrity section of a course outline. Instructors may copy relevant sections but should be sure to replace all square-bracketed text with your course specific information .
+Special thanks to Dr. Linda Carreiro, Dr. Pauli Gardner, and Dr. Tanya Martini for their contributions to the syllabus templates.
+Inclusive teaching, accessibility, and equitable access
+Accessibility
+GenAI may support some learners in terms of assistive technology but may also create accessibility barriers for those using those same assistive technologies or with disability support needs . Ethical use requires transparent and reflective design that respects learners with disabilities as supported by the Ontario Human Rights Code .
+OCAD’s Inclusive Design Research Centre created a comprehensive Framework for Accessible and Equitable Artificial Intelligence (AI) in Education .
+Equitable access
+Many GenAI tools offer free access tiers although these most certainly have limited features, which can create inequities if paid access confers an advantage. If you assign tool use, design activities so students who can only access certain versions are not disadvantaged and provide a no-cost path where needed. Also consider uneven off-campus internet access, data limits, and that some GenAI tools are unavailable in certain countries.
+All Brock students, instructors, and staff have free and full access to Microsoft’s Copilot with an active Brock account. Other approved tools could also be considered.
+Student GenAI use in your class
+If you plan to use or encourage the use of GenAI tools in your course, inform students what data the tool collects and where it is stored (or ask that they investigate, e.g., OpenAI’s Terms of use ), and offer a privacy-respecting alternative for those who do not wish to share identifying information. When use is optional, allow students to opt-out without penalty, and design activities so students who decline are not disadvantaged relative to those who opt-in.
+Students may wish to avoid GenAI use entirely due to concerns around privacy and data exposure, ethics, the environment, bias and harm, accessibility, tool complexity, or even potential skill erosion . If student use is required, plan for alternatives.
+Can I prevent students from using GenAI tools on my assignments?
+While there is no guaranteed method to prevent students from using GenAI tools, you can use the following strategies to clarify why their use may not be appropriate for your course or for a specific assignment or assessment:
+Talk to students about GenAI and its limitations. This will let them know that you are aware of the technology and can generate interesting discussion and help to set guidelines.
+Let students know clearly, both verbally and in assignment instructions, what tools may or may not be used to complete assignments.
+Advise students of the limitations of the technology, and its propensity to generate erroneous content.
+Students may be tempted to use GenAI even for assignments where you have specifically precluded its use. Brock University has information on how instructors can support student integrity ,  including designing submission methods and timelines to reduce this temptation.
+If you decide to limit or prohibit the use of GenAI tools in your assignments, you can explore strategies on our page Designing Assessments to Mitigate the Use of AI Writing Tools. We also welcome you to book an appointment with our team to discuss your goals and concerns in more detail.
+Can I use GenAI tools to create course material?
+Yes. GenAI tools can support instructors in developing and updating course materials, for example by generating quiz questions, rubrics, or alternative explanations that can then be reviewed and revised. Instructors may also wish to use the technology to demonstrate how it can be used productively, or determine current limitations.
+If GenAI tools make a substantive contribution to course material, consider some form of usage disclosure and acknowledgement, in the same way you would credit materials borrowed or adapted from a colleague. Doing so models the kind of transparent, responsible GenAI use expected of students.
+Copyright and intellectual property considerations remain unsettled for content produced with GenAI in Canada , so instructors who choose to use these tools should:
+Recognize that they can create content with GenAI, but may not straightforwardly own or hold copyright over all aspects of the resulting outputs .
+Avoid entering confidential information or materials they do not have rights to use (e.g., unpublished research, student work, or exam questions) without permission.
+Exercise additional care even with institutionally sanctioned or protected tools (e.g., Copilot at Brock), and seek permission from the owner of any third-party or student materials before uploading or adapting them.
+Review each tool’s terms of service (e.g., OpenAI’s Terms of use ), which govern how inputs and outputs can be used and shared. For tools that are not institutionally licensed, these terms can be changed unilaterally by the provider, sometimes without prior notice, and so should be avoided if relied upon for critical course functions.
+Content entered into an unvetted tool may be stored and processed outside Canada, or reused as part of the service (i.e., as training data).
+Academic Integrity
+Academic Integrity remains a core principle for coursework at Brock, and CPI does not necessarily encourage student use of GenAI to complete assessment. The concepts and theories on this page reflect current trends in education and technology and have been shared to support informed and ethical teaching practice.
+Academic Integrity and GenAI at Brock
+Unauthorized use of GenAI and its outputs is a major concern for all members of the Brock community. Instructors, in particular, face new challenges around fairness, grading, and the monitoring of student learning.
+Educators must consider how to promote academic honesty in an environment where GenAI is widely accessible, regardless of whether it is formally integrated into coursework.
+The Brock University Academic Integrity Policy has identified the following behaviors as inappropriate. Violations may lead to disciplinary procedures under this Policy.
+Examinations and Tests
+Use of unauthorized material, resources, or auxiliary tools, including artificial intelligence or providers from commercial or non-commercial sources.
+Essays, Assignments, Major Research Papers, Theses
+Submission of an essay, thesis, or major research paper written in whole or in part by someone else as though it is one’s own or using output from unauthorized tools or sources (including AI) especially when plagiarism is identified through similarity reports.
+Submitting, in whole or in part, a computer program or code completed by someone else, with or without modifications, as though it is one’s own, including unauthorized AI resources.
+Instructors should be aware that student-created coursework is considered the intellectual property of the student, per Section III C.4 of the Faculty Handbook . Consequently, instructors should not upload or submit student work to third-party platforms, inclu
