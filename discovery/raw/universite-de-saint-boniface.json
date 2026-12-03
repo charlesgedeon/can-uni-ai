@@ -4,11 +4,12 @@
  "base": "https://ustboniface.ca/",
  "hosts": [
   "ustboniface.ca",
-  "ustboniface.libguides.com"
+  "sites.ustboniface.ca",
+  "sites2.ustboniface.ca"
  ],
- "sitemaps": 4,
- "sitemapUrls": 732,
- "crawled": 35,
+ "sitemaps": 8,
+ "sitemapUrls": 705,
+ "crawled": 12,
  "rawMatches": 0,
  "allMatchedUrls": [],
  "candidates": []

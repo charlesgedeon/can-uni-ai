@@ -4,11 +4,12 @@
  "base": "https://nscad.ca/",
  "hosts": [
   "nscad.ca",
-  "library.nscad.ca"
+  "library.nscad.ca",
+  "learningcommons.nscad.ca"
  ],
- "sitemaps": 6,
+ "sitemaps": 8,
  "sitemapUrls": 575,
- "crawled": 35,
+ "crawled": 78,
  "rawMatches": 4,
  "allMatchedUrls": [
   "https://library.nscad.ca/AI",

@@ -5,12 +5,11 @@
  "hosts": [
   "www.lakeheadu.ca",
   "libguides.lakeheadu.ca",
-  "library.lakeheadu.ca",
-  "idp.lakeheadu.ca"
+  "library.lakeheadu.ca"
  ],
- "sitemaps": 10,
+ "sitemaps": 7,
  "sitemapUrls": 1162,
- "crawled": 35,
+ "crawled": 123,
  "rawMatches": 3,
  "allMatchedUrls": [
   "https://libguides.lakeheadu.ca/ai",

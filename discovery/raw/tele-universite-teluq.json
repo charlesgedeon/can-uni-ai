@@ -5,12 +5,15 @@
  "hosts": [
   "www.teluq.ca",
   "bibliotheque.teluq.ca",
-  "plagiat-integrite.teluq.ca"
+  "sites.teluq.ca",
+  "plagiat-integrite.teluq.ca",
+  "login.tlqprox.teluq.ca",
+  "communications.teluq.ca"
  ],
- "sitemaps": 7,
+ "sitemaps": 14,
  "sitemapUrls": 1332,
- "crawled": 35,
- "rawMatches": 20,
+ "crawled": 100,
+ "rawMatches": 21,
  "allMatchedUrls": [
   "https://bibliotheque.teluq.ca/Ressources_Sujet_Intelligence_Artificielle_Generative",
   "https://bibliotheque.teluq.ca/c.php?g=742145",
@@ -31,6 +34,7 @@
   "https://www.teluq.ca/etudes/programmes/9224-programme-court-de-1er-cycle-en-intelligence-artificielle-dans-les-entreprises",
   "https://curio-ca.tlqprox.teluq.ca/fr/catalogue/themes/fea1ea0f-72e3-427b-97b6-19a143c0119a",
   "https://www.teluq.ca/site/etudes/clom/initiation-vocabulaire-ia.php",
+  "https://www-taylorfrancis-com.tlqprox.teluq.ca/books/edit/10.1201/9781003469315/adopting-artificial-intelligence-tools-higher-education-thangavel-murugan-karthikeyan-periasamy-abirami",
   "https://www.teluq.ca/site/documents/universite/reglement-integrite-intellectuelle.pdf"
  ],
  "candidates": [
@@ -228,19 +232,6 @@
    "textLength": 3347,
    "aiMentions": 22,
    "text": "Utiliser l'intelligence artificielle générative en contexte professionnel | Université TÉLUQ - Formation à distance\nMaTÉLUQ\nSi vous découvrez ou utilisez déjà l'intelligence artificielle, cette formation vous aidera à l'intégrer de façon réfléchie, éthique et efficace dans votre pratique enseignante. De plus, la démarche proposée fournit aux intervenants ou aux gestionnaires scolaires une approche structurée pour apprendre à utiliser l'intelligence artificielle dans un contexte professionnel.\nCette formation se distingue par son lien direct avec la réalité du milieu scolaire. Elle encadre l'usage et les limites de l'IA en adéquation avec le guide L'utilisation pédagogique, éthique et légale de l'intelligence artificielle générative , tout en s'appuyant sur le Cadre de référence de la compétence numérique .\nJe m'inscris\nInscription\nen continu\nAccès\n100 % en ligne, disponible 24/7\nDurée\n± 120 minutes, à votre rythme\nCoût\n150 $\nAppareils\nordinateur recommandé (ou tablette)\nÉvaluation\nquiz formatifs\nAttestation de participation\nà la fin de la formation\nLangue\nfrançais\nDescription\nCette formation vous offre :\nDes outils concrets applicables dans votre pratique\nDes exemples adaptés au contexte québécois\nDes stratégies pour gagner en efficacité sans perdre votre autonomie\nUn apprentissage flexible qui respecte votre emploi du temps\nLe respect de votre expertise\nCette formation a été conçue pour soutenir l'expertise du personnel scolaire québécois dans l'usage de l'IA générative.\nL'IA est un outil d'assistance qui doit toujours être validé par votre jugement professionnel. Vous restez maître de vos décisions.\nCe que vous pourrez accomplir grâce à cette formation :\nObtenir de meilleurs résultats plus rapidement grâce à une démarche structurée.\nFormuler des demandes efficaces pour générer du matériel pédagogique adapté à vos besoins.\nAppliquer l'IA générative dans votre planification et la création de ressources didactiques.\nDiversifier vos activités d'apprentissage pour répondre aux besoins variés des élèves.\nCréer des évaluations, des exercices et des situations d'apprentissage pertinentes.\nEmployer l'IA générative en respectant les balises éthiques et légales du système éducatif québécois.\nContenu\nModule 1 : Comprendre le fonctionnement de l'IA générative\nDéfinition et fonctionnement de l'IA générative\nPrincipes de base des modèles de langage\nVocabulaire et terminologie associés à l'IA\nModule 2 : Formuler des requêtes structurées et efficaces\nAnatomie d'une requête ( prompt ) efficace\nModèles et gabarits de requêtes\nTechniques de reformulation et d'itération\nModule 3 : Intégrer l'IA dans une démarche pédagogique réfléchie\nApproche structurée en trois phases\nApplications concrètes en contexte professionnel\nRôle du jugement professionnel dans le processus\nModule 4 : Respecter les principes éthiques et les obligations légales\nPrincipes éthiques et obligations légales\nMaintien de l'autonomie professionnelle de l'enseignant\nDéveloppement du sens critique face aux contenus générés\nAvantages\nEntièrement en ligne et à votre rythme, selon votre horaire\nSuit les recommandations gouvernementales en matière de pédagogie de l'IA générative et des compétences numériques\nGuides d'intégration téléchargeables\nJe m'inscris\nJ'accède à ma formation\nDes questions?\ninfoetudes@teluq.ca\n1 888 843-4333\nEnglish\nMaTÉLUQ"
-  },
-  {
-   "url": "https://www.teluq.ca/etudes/programmes/9224-programme-court-de-1er-cycle-en-intelligence-artificielle-dans-les-entreprises",
-   "tier": "weak",
-   "source": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://www.teluq.ca/etudes/programmes/9224-programme-court-de-1er-cycle-en-intelligence-artificielle-dans-les-entreprises",
-   "kind": "html",
-   "title": "Programme court de 1er cycle en intelligence artificielle dans les entreprises (9224) - Programme en ligne | Université TÉLUQ - Formation à distance",
-   "textLength": 3190,
-   "aiMentions": 15,
-   "text": "9224\nProgramme court de 1 er cycle en intelligence artificielle dans les entreprises\nAccueil\nÉtudes\nProgrammes\nProgramme court de 1 er cycle en…\nDéposer ma demande d’admission\nCrédits\n12\nCycle\n1 er cycle\nDépartement\nScience et Technologie\nAttestation\nAttestation d'études de premier cycle\n01\nEn bref\nObjectifs\nLe programme court en intelligence artificielle dans les entreprises vise à former des professionnelles et professionnels d'entreprise capables d'utiliser des outils de l'IA dans leur milieu de travail.\nPlus spécifiquement, ce programme vise à permettre à l'étudiante ou l'étudiant de développer les compétences suivantes :\nNommer et décrire les concepts fondamentaux de l'intelligence artificielle, ses principales composantes et outils.\nAppliquer le processus de gestion des données afin de permettre à l'IA de résoudre adéquatement des problèmes d'une entreprise.\nIdentifier les enjeux éthiques et légaux de l'IA en entreprise.\nPorter un jugement critique sur l'utilisation de l'IA en entreprise.\nRéaliser un projet d'application, réel ou simulé, d'utilisation de l'IA en entreprise.\n02\nConditions d'admission\nÊtre titulaire d'un diplôme d'études collégiales (DEC) ou l'équivalent;\nou\nêtre âgé d'au moins 21 ans, détenir des connaissances appropriées et une expérience pertinente liée au domaine d'études (communication, sociologie, médias, relations publiques, etc.);\nou\nêtre titulaire d'un diplôme universitaire;\net\nmaîtriser le français. La maîtrise du français doit être attestée par le test de français écrit de l'Université TÉLUQ ou un test jugé équivalent.\nComplément d'information à la maîtrise du français\n03\nCours du programme\nProgramme de 12 crédits\nComprendre l'IA - Obtenir les 6 crédits suivants :\nADM 2155\nUtilisation de l'IA en entreprise\n3 crédits\nINF 1901\nInitiation à l'intelligence artificielle : Concepts et réflexions\n3 crédits\nEnjeux de l'IA - Obtenir 3 crédits parmi les suivants :\nADM 2158\nGouvernance de l'intelligence artificielle*\n3 crédits\nADM 3028\nLes enjeux éthiques, légaux et sociétaux des TI\n3 crédits\nDRT 2103\nDroit de l'entreprise et intelligence artificielle*\n3 crédits\nApplication - Obtenir les 3 crédits suivants :\nINF 5114\nProjet d'application de l'intelligence artificielle 1\n3 crédits\nRèglements et particularités du programme\nRèglements pédagogiques particuliers\nINF 5114 doit être inscrit au dernier trimestre.\nNotes\nL'astérisque (*) qui suit le titre d'un cours indique qu'il n'est pas offert actuellement.\n04\nResponsables\nDes questions sur ce programme? Contactez la personne coordonnatrice à la gestion des études .\nDaniel Lemire\nProfesseur responsable\nDépartement Science et Technologie\nVoir le profil\nLina Racine\nPersonne coordonnatrice à la gestion des études\nDes questions?\nÉtudier à distance\nUniversité 100 % à distance\nÉtudiez vraiment à votre rythme\nSuivez vos cours où vous voulez\nNous vous accompagnons du début à la fin\nDéposer ma demande d’admission\nPasser à la section\n01\nEn bref\n02\nConditions d'admission\n03\nCours du programme\n04\nResponsables\nAvant de commencer\nVotre projet d’études, pensez-vous le réaliser avec nous? Vous voulez en discuter ou en savoir plus? Nous sommes là pour vous aiguiller!\nAvant de commencer"
   },
   {
    "url": "https://www.teluq.ca/site/etudes/clom/initiation-vocabulaire-ia.php",

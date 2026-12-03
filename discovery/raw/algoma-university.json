@@ -4,12 +4,11 @@
  "base": "https://algomau.ca/",
  "hosts": [
   "algomau.ca",
-  "library.algomau.ca",
-  "students.algomau.ca"
+  "library.algomau.ca"
  ],
- "sitemaps": 16,
+ "sitemaps": 13,
  "sitemapUrls": 1991,
- "crawled": 35,
+ "crawled": 122,
  "rawMatches": 14,
  "allMatchedUrls": [
   "https://library.algomau.ca/ai-resources/",

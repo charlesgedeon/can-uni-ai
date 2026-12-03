@@ -4,11 +4,12 @@
  "base": "https://www.uqat.ca/",
  "hosts": [
   "www.uqat.ca",
-  "bib.uqat.ca"
+  "bib.uqat.ca",
+  "enseigner.uqat.ca"
  ],
- "sitemaps": 4,
+ "sitemaps": 6,
  "sitemapUrls": 0,
- "crawled": 35,
+ "crawled": 27,
  "rawMatches": 2,
  "allMatchedUrls": [
   "https://cdn.uqat.ca/cms/monsymbiose/documents/services/decanat-aux-etudes/plagiat-et-integrite-intellectuelle/Outil-verification-requetes-IAG_modele-FLUF.pdf",

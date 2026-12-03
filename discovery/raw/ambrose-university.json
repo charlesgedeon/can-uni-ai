@@ -4,12 +4,11 @@
  "base": "https://ambrose.edu/",
  "hosts": [
   "ambrose.edu",
-  "ambrose.libguides.com",
-  "students.ambrose.edu"
+  "ambrose.libguides.com"
  ],
- "sitemaps": 32,
+ "sitemaps": 29,
  "sitemapUrls": 1966,
- "crawled": 35,
+ "crawled": 100,
  "rawMatches": 0,
  "allMatchedUrls": [],
  "candidates": []

@@ -9,13 +9,14 @@
  ],
  "sitemaps": 9,
  "sitemapUrls": 2858,
- "crawled": 35,
- "rawMatches": 5,
+ "crawled": 123,
+ "rawMatches": 6,
  "allMatchedUrls": [
   "http://twu.ca/ai-business/admission-requirements",
   "http://twu.ca/ai-business/program-overview",
   "http://twu.ca/ai-business/curriculum",
   "http://twu.ca/academics/school-business/ai-business",
+  "https://www.twu.ca/admissions-aid/scholarships-financial-aid/graduate-students?utm_source=chatgpt.com%22%20%5Ct%20%22_blank",
   "http://twu.ca/about-us/policies-guidelines/university-policies/academic-misconduct-fraud"
  ],
  "candidates": [

@@ -5,11 +5,12 @@
  "hosts": [
   "www.ecuad.ca",
   "guides.ecuad.ca",
-  "tlc.ecuad.ca"
+  "tlc.ecuad.ca",
+  "blogs.ecuad.ca"
  ],
- "sitemaps": 7,
+ "sitemaps": 10,
  "sitemapUrls": 56,
- "crawled": 4,
+ "crawled": 13,
  "rawMatches": 1,
  "allMatchedUrls": [
   "https://guides.ecuad.ca/ai"

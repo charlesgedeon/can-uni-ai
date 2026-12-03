@@ -3,13 +3,11 @@
  "province": "Manitoba",
  "base": "https://www.cmu.ca/",
  "hosts": [
-  "www.cmu.ca",
-  "studentcmu.sharepoint.com",
-  "media.cmu.ca"
+  "www.cmu.ca"
  ],
- "sitemaps": 9,
+ "sitemaps": 3,
  "sitemapUrls": 4318,
- "crawled": 35,
+ "crawled": 121,
  "rawMatches": 0,
  "allMatchedUrls": [],
  "candidates": []

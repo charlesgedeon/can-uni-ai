@@ -4,11 +4,12 @@
  "base": "https://www.ocadu.ca/",
  "hosts": [
   "www.ocadu.ca",
-  "ocadu.libguides.com"
+  "ocadu.libguides.com",
+  "culturalpolicyhub.ocadu.ca"
  ],
- "sitemaps": 4,
+ "sitemaps": 7,
  "sitemapUrls": 1337,
- "crawled": 35,
+ "crawled": 123,
  "rawMatches": 4,
  "allMatchedUrls": [
   "https://ocadu.libguides.com/AI",

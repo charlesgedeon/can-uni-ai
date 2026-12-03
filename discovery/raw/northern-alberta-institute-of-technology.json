@@ -6,16 +6,31 @@
   "www.nait.ca",
   "library.nait.ca",
   "nait.libguides.com",
-  "learningservices.nait.ca"
+  "learningservices.nait.ca",
+  "academicadvising.nait.ca"
  ],
- "sitemaps": 10,
+ "sitemaps": 12,
  "sitemapUrls": 1935,
- "crawled": 35,
- "rawMatches": 1,
+ "crawled": 120,
+ "rawMatches": 2,
  "allMatchedUrls": [
+  "https://www.nait.ca/getmedia/0833bf76-62bb-4b5f-8146-7e7e35f0eba0/SR-2-0-Academic-Integrity-Policy.pdf.aspx",
   "https://www.nait.ca/nait/student-life/academic-support/academic-integrity"
  ],
  "candidates": [
+  {
+   "url": "https://www.nait.ca/getmedia/0833bf76-62bb-4b5f-8146-7e7e35f0eba0/SR-2-0-Academic-Integrity-Policy.pdf.aspx",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Academic Integrity Policy",
+   "status": 200,
+   "finalUrl": "https://www.nait.ca/getmedia/0833bf76-62bb-4b5f-8146-7e7e35f0eba0/SR-2-0-Academic-Integrity-Policy.pdf.aspx",
+   "kind": "pdf",
+   "title": "SR-2-0-Academic-Integrity-Policy.pdf.aspx",
+   "textLength": 11852,
+   "aiMentions": 0,
+   "text": "Policy\n Policy Name Academic Integrity\n Student Rights and\n Policy # SR 2.0 Category\n Responsibilities\n Policy Owner Vice President – Academic Effective Date November 28, 2023\n Policy Lead Deans Review Date April 24, 2024\n Approved by Executive Management Committee Approval Date November 20, 2023\n1.0 Policy Statement\n The purpose of this policy is to support a strong culture of Academic Integrity at NAIT.\n Academic Integrity is defined as a commitment, even in the face of adversity, to six fundamental\n values in the Learning Environment: honesty, trust, fairness, respect, responsibility, and\n courage. 1\n Academic Integrity is critical to the educational mission of NAIT. NAIT programs and courses are\n based on specific learning outcomes that students are required to achieve. Programs and\n courses offer regular Assessments (tests, assignments, practical exams, etc.) to assess student\n learning. These evaluations allow students to demonstrate their ability to achieve the outcomes\n and require a student to achieve a certain level of competency to be given credit for a course.\n2.0 Definitions\n Term Definition\n Academic Integrity is defined as a commitment, even in the face of\n Academic Integrity adversity, to six fundamental values in the Learning Environment:\n honesty, trust, fairness, respect, responsibility, and courage.1\n Academic Misconduct is an offence against the Academic Integrity of the\n learning environment. Academic Misconduct includes but is not limited\n Academic Misconduct\n to Plagiarism, Cheating, Misrepresentation, and the Facilitation of\n Academic Dishonesty.\n Assessments are activities used to evaluate and grade a student’s ability\n Assessment to perform program and/or course outcomes by demonstrating\n successful completion of real-world tasks.\n Cheating includes the use of unauthorized materials or information,\n Cheating copying from an unauthorized source, unpermitted collaboration or\n consultation with others, presenting false results, or contract cheating-\n1\n The Fundamental Value of Academic Integrity (3rd ed.), International Centre for Academic Integrity, 2021\n 1\n\f when a third party completes Assessments, with or without payment,\n for a student.\n Facilitation of Academic Dishonesty includes offering, sharing, or selling\n Facilitation of Academic information (like Assessment questions) or completed Assessments\n Dishonesty (contract Cheating), allowing work to be copied or aiding in the\n Misrepresentation of another student’s knowledge or skills.\n The physical and virtual space where learning takes place including but\n not limited to classrooms, hallways, common areas, labs, digital learning\n Learning Environment\n resources like Moodle or Brightspace, work-integrated learning\n locations, all social media platforms, and other spaces on campus.\n Misrepresentation involves the act of misrepresenting knowledge, skills,\n or competencies in an academic Assessment, impersonating someone or\n Misrepresentation having someone impersonate you (in writing or in person) during an\n Assessment, misrepresenting credentials, educational background or\n altering academic documents.\n Plagiarism is intentionally or unintentionally representing assignments,\n ideas, words, data, photos, or work, that have been taken from another\n Plagiarism source, or completed by another person, as your own. Ideas from\n another source without citation are considered plagiarized even if\n paraphrased. This does not include facts that are common knowledge.\n A "
+  },
   {
    "url": "https://www.nait.ca/nait/student-life/academic-support/academic-integrity",
    "tier": "context",

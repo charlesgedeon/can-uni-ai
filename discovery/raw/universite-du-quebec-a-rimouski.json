@@ -6,14 +6,13 @@
   "www.uqar.ca",
   "biblio.uqar.ca",
   "uqar.libguides.com",
-  "annuaire.uqar.ca",
-  "portail.uqar.ca",
-  "entrepreneuriat.uqar.ca"
+  "salles-biblio.uqar.ca",
+  "biblioressources.uqar.ca"
  ],
- "sitemaps": 19,
- "sitemapUrls": 1001,
- "crawled": 35,
- "rawMatches": 23,
+ "sitemaps": 8,
+ "sitemapUrls": 1007,
+ "crawled": 123,
+ "rawMatches": 19,
  "allMatchedUrls": [
   "https://www.uqar.ca/projets-fi3e/ia-pour-lautonomisation-de-robots-collaboratifs-dans-lindustrie-4-0/",
   "https://www.uqar.ca/cours/intelligence-artificielle-et-ethique-du-numerique/",
@@ -21,9 +20,6 @@
   "https://www.uqar.ca/cours/architecture-et-validation-de-systemes-dintelligence-artificielle-generative/",
   "https://www.uqar.ca/cours/sujet-special-en-intelligence-artificielle/",
   "https://www.uqar.ca/la-parole-aux-jeunes-sur-les-systemes-dintelligence-artificielle/",
-  "https://entrepreneuriat.uqar.ca/jai-besoin-de-financement/",
-  "https://entrepreneuriat.uqar.ca/jai-besoin-den-apprendre-plus/",
-  "https://entrepreneuriat.uqar.ca/je-desire-structurer-mon-projet-daffaires/",
   "https://www.uqar.ca/luniversite/intelligence-artificielle/",
   "https://www.uqar.ca/projets-fi3e/detection-et-classification-des-defauts-du-bois-par-ia/",
   "https://www.uqar.ca/projets-fi3e/reconnaissance-de-gestes-inertiels-par-ia-pour-le-controle-dun-bras-robotise/",
@@ -35,7 +31,6 @@
   "https://www.uqar.ca/projets-fi3e/developpement-dun-systeme-de-prediction-des-codes-icd-10-en-utilisant-lintelligence-artificielle/",
   "https://www.uqar.ca/projets-fi3e/illustration-de-chansons-par-des-intelligences-generatives/",
   "https://www.uqar.ca/projets-fi3e/detection-de-la-fatigue-au-volant-a-laide-de-lintelligence-artificielle/",
-  "https://www.uqar.ca/categories/intelligence-artificielle/",
   "https://www.uqar.ca/recherche/vitrine-sur-la-recherche/combiner-lintelligence-artificielle-la-logistique-maritime-et-la-reduction-des-ges/",
   "https://www.uqar.ca/recherche/unites-de-recherche/chaire-de-recherche-en-intelligence-artificielle-pour-des-chaines-dapprovisionnement-numeriques-resilientes-agiles-et-durables/"
  ],
@@ -208,19 +203,6 @@
    "textLength": 1411,
    "aiMentions": 2,
    "text": "Détection de la fatigue au volant à l’aide de l’intelligence artificielle\n2023\nInformatique\nContexte : Avec l’augmentation des véhicules sur les routes, le nombre d’accidents mortels n’a cessé d’augmenter ces dernières années. Un des facteurs principaux causant ces accidents est la fatigue et la somnolence au volant.\nObjectif: L’objectif principal de ce projet est de mettre les dernières avancées en termes d’intelligence artificielle au profit de l’estimation automatique du niveau de fatigue et pouvoir alerter adéquatement le conducteur afin qu’il puisse s’arrêter et d’éviter d’éventuels accidents.\nMéthodologie:\nUtiliser les signaux annotés de la base de donnée DROZY.\nPasser par une phase de pré-traitement.\nAppliquer des techniques d’extraction des caractéristiques.\nProcéder par classification pour l’entraînement d’un modèle capable de prédire l’état du conducteur.\nRésultats: L’arbre de décision a donné les meilleurs résultats parmi plusieurs algorithmes d’apprentissage utilisés.\nConclusion: Malgré le manque de données (seulement 36 fichiers), la méthode proposée a pu être évaluée et a permis d’obtenir des résultats prometteurs.\nPrésenté par\nDorra LAMOUCHI , étudiante à la maîtrise en informatique (recherche)\nYacine YADDADEN , professeur\nRaef CHERIF , professeur\n\" class=\"c-tabs-nav-mobile__button\" role=\"tab\">\nAffiche\nImages\nPrésentation\nConsulter le document de présentation du projet .pdf"
-  },
-  {
-   "url": "https://www.uqar.ca/categories/intelligence-artificielle/",
-   "tier": "weak",
-   "source": "crawl",
-   "anchor": "Redirection vers la page : Intelligence artificielle",
-   "status": 200,
-   "finalUrl": "https://www.uqar.ca/categories/intelligence-artificielle/",
-   "kind": "html",
-   "title": "Catégorie : Intelligence artificielle - Université du Québec à Rimouski",
-   "textLength": 3969,
-   "aiMentions": 23,
-   "text": "Actualités\nIntelligence artificielle\nFermer l'affichage superposé\nCatégories\nAdministration\nRedirection vers la page : Administration\nAntenne de Baie-Comeau\nRedirection vers la page : Antenne de Baie-Comeau\nAntenne de Gaspésie-Îles-de-la-Madeleine\nRedirection vers la page : Antenne de Gaspésie-Îles-de-la-Madeleine\nBiologie\nRedirection vers la page : Biologie\nChimie de l’environnement et des bioressources\nRedirection vers la page : Chimie de l’environnement et des bioressources\nDéveloppement régional, social et territorial\nRedirection vers la page : Développement régional, social et territorial\nDomaines d'études\nRedirection vers la page : Domaines d'études\nÉducation\nRedirection vers la page : Éducation\nÉthique\nRedirection vers la page : Éthique\nÉtudes littéraires\nRedirection vers la page : Études littéraires\nGénie\nRedirection vers la page : Génie\nGéographie\nRedirection vers la page : Géographie\nGestion de projet\nRedirection vers la page : Gestion de projet\nGestion des personnes en milieu de travail\nRedirection vers la page : Gestion des personnes en milieu de travail\nGestion des ressources maritimes\nRedirection vers la page : Gestion des ressources maritimes\nHistoire\nRedirection vers la page : Histoire\nInformatique\nRedirection vers la page : Informatique\nIntelligence artificielle\nRedirection vers la page : Intelligence artificielle\nISMER\nRedirection vers la page : ISMER\nKinésiologie\nRedirection vers la page : Kinésiologie\nMaîtrise en administration des affaires\nRedirection vers la page : Maîtrise en administration des affaires\nOcéanographie\nRedirection vers la page : Océanographie\nPortrait\nRedirection vers la page : Portrait\nPsychologie\nRedirection vers la page : Psychologie\nPsychosociologie\nRedirection vers la page : Psychosociologie\nRecherche\nRedirection vers la page : Recherche\nRetraités et retraitées\nRedirection vers la page : Retraités et retraitées\nSciences comptables\nRedirection vers la page : Sciences comptables\nSciences infirmières\nRedirection vers la page : Sciences infirmières\nTravail social\nRedirection vers la page : Travail social\nVie universitaire\nRedirection vers la page : Vie universitaire\nArchives\nRedirection vers la page : Archives\nRéinitialiser Réinitialiser les catégories d'actualités\nFiltrer par catégories\n29 octobre 2026\nÉthique\nIntelligence artificielle\nPortrait\nRecherche\nLa parole aux jeunes sur les systèmes d’intelligence artificielle\n9 octobre 2026\nAdministration\nIntelligence artificielle\nRecherche\nLa professeure Loubna Benabbou est nommée au Cercle d’excellence de l’Université du Québec\n25 août 2026\nAdministration\nIntelligence artificielle\nPenser la technologie pour transformer intelligemment les organisations\n6 mai 2026\nInformatique\nIntelligence artificielle\nIA’Hack : coder, collaborer, innover\n19 septembre 2025\nÉthique\nIntelligence artificielle\nRecherche\nUn rôle clé au sein d’Obvia pour la professeure en éthique Hazar Haidar\n3 juillet 2025\nGénie\nIntelligence artificielle\nUne première école d’été en intelligence artificielle en Tunisie\n2 juillet 2025\nÉducation\nIntelligence artificielle\nComprendre les rouages de l’intelligence artificielle pendant l’été\n7 mai 2025\nAdministration\nIntelligence artificielle\nUne quatrième édition du Rendez-vous de la recherche en sciences de la gestion axée sur l’intelligence artificielle et les dynamiques de pouvoir en organisation\n3 avril 2025\nInformatique\nIntelligence artificielle\nUn parcours universitaire d’exception en informatique\n31 mai 2024\nDomaines d'études\nÉthique\nIntelli"
   },
   {
    "url": "https://www.uqar.ca/recherche/vitrine-sur-la-recherche/combiner-lintelligence-artificielle-la-logistique-maritime-et-la-reduction-des-ges/",

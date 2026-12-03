@@ -5,11 +5,12 @@
  "hosts": [
   "www.msvu.ca",
   "libguides.msvu.ca",
-  "tlc.msvu.ca"
+  "tlc.msvu.ca",
+  "learn.msvu.ca"
  ],
- "sitemaps": 21,
+ "sitemaps": 23,
  "sitemapUrls": 4697,
- "crawled": 35,
+ "crawled": 123,
  "rawMatches": 6,
  "allMatchedUrls": [
   "https://libguides.msvu.ca/ai",

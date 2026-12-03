@@ -5,13 +5,12 @@
  "hosts": [
   "carleton.ca",
   "library.carleton.ca",
-  "students.carleton.ca",
-  "gradstudents.carleton.ca"
+  "login.proxy.library.carleton.ca"
  ],
- "sitemaps": 106,
- "sitemapUrls": 1332,
- "crawled": 35,
- "rawMatches": 40,
+ "sitemaps": 155,
+ "sitemapUrls": 924,
+ "crawled": 122,
+ "rawMatches": 36,
  "allMatchedUrls": [
   "https://carleton.ca/ai",
   "https://gradstudents.carleton.ca/ai-considerations-for-research/",
@@ -19,8 +18,6 @@
   "https://library.carleton.ca/feature/library-launches-genai-quickstart-course-brightspace",
   "https://library.carleton.ca/node/28462",
   "https://library.carleton.ca/node/31162",
-  "https://gradstudents.carleton.ca/2023/two-carleton-grad-students-win-vector-scholarship-in-artificial-intelligence/",
-  "https://gradstudents.carleton.ca/2022/carleton-grad-students-win-prestigious-vector-scholarships-for-ai-research/",
   "https://carleton.ca/ai/instructors/",
   "https://carleton.ca/ai/ai-for-researchers/",
   "https://carleton.ca/ai/students/",
@@ -50,8 +47,6 @@
   "https://carleton.ca/its/2024/copilot-university-recommended-generative-ai-platform/",
   "https://sprott.carleton.ca/exec-ed/all-programs/certificate-in-applied-ai-leadership/certificate-in-applied-ai-leadership-program-outline/",
   "https://carleton.ca/its/all-services/computers/site-licensed-software/microsoft-copilot/",
-  "https://students.carleton.ca/services/academic-integrity/",
-  "https://students.carleton.ca/service-terms/academic-integrity/",
   "https://library.carleton.ca/guides/help/academic-integrity-0"
  ],
  "candidates": [
@@ -71,8 +66,8 @@
   {
    "url": "https://gradstudents.carleton.ca/ai-considerations-for-research/",
    "tier": "strong",
-   "source": "sitemap",
-   "anchor": "",
+   "source": "crawl",
+   "anchor": "AI Considerations for Research",
    "status": 200,
    "finalUrl": "https://gradstudents.carleton.ca/ai-considerations-for-research/",
    "kind": "html",
@@ -132,32 +127,6 @@
    "textLength": 2095,
    "aiMentions": 9,
    "text": "The Library plays a vital role in providing the Carleton community with access to reliable, high-quality information sources to support their research, teaching and learning activities. As such, we recognize both the opportunities and challenges that Artificial Intelligence (AI) tools present to our users.\nOur approach to AI-based features in our discovery systems, databases, and other online resources is to make them available to the Carleton community to give everyone a chance to experiment and learn about both their capabilities as well as the potential risks. When possible, library staff review these tools internally before making them available to determine whether, even in their imperfect state, they could be useful to students and faculty to experiment with or use.\nUnlike general services such as ChatGPT and Copilot, the tools and features integrated into Library resources are tailored to academic use cases and are trained on scholarly content. These tools are designed to complement—not replace—traditional research methods by helping scholars to navigate increasingly complex information landscapes. Features vary by database, but can assist in refining queries, summarizing concepts, identifying relevant sources more quickly, and uncovering connections across topics and disciplines that might otherwise be missed. These tools are not perfect, but they are improving and can be a useful complement to other approaches of engaging with scholarly materials. Please see our detailed subject guide for a list of available AI tools .\nWe believe that our approach to providing access to generative AI tools is an important and appropriate way for the Library to support the University’s recommendations and guidelines concerning AI in teaching\nWe are interested in feedback on the tools, on the experience of using them and on the output they provide. If you have any feedback, questions, or concerns that you would like to share with us, please contact us at collectionsfeedback@cunet.carleton.ca .\n‹ Collections\nAccess to Standards ›\nContent last reviewed: November 19, 2026"
-  },
-  {
-   "url": "https://gradstudents.carleton.ca/2023/two-carleton-grad-students-win-vector-scholarship-in-artificial-intelligence/",
-   "tier": "strong",
-   "source": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://gradstudents.carleton.ca/2023/two-carleton-grad-students-win-vector-scholarship-in-artificial-intelligence/",
-   "kind": "html",
-   "title": "Two Carleton Grad Students Win Vector Scholarship in Artificial Intelligence - Graduate Students",
-   "textLength": 4521,
-   "aiMentions": 25,
-   "text": "Two Carleton Grad Students Win Vector Scholarship in Artificial Intelligence\nPublished on August 24, 2023\nAwards of Distinction\nNews\nBy Malavika Sajan\nCarleton University master’s students Benjamin Faveri (Political Economy) and David Clarabut (Civil Engineering) have each been awarded a Vector Scholarship in Artificial Intelligence. Valued at $17,500, this scholarship is awarded to top students pursuing an AI master’s in Ontario and is offered by the Vector Institute, one of Canada’s three national AI labs.\nCarleton University Political Economy master’s student Benjamin Faveri has won a Vector Scholarship in Artificial Intelligence\nFaveri is researching the various pathways that standards and certifications have taken to become referenced or incorporated in national legislation and regulation—a process called orchestration—and applying any identified pathways to emerging AI standards and certifications.\nAccording to Faveri, “There are 1400+ AI and AI-related national and international standards and certifications. It is unrealistic to expect firms to have the expertise or time to sift through that many standards and certifications to find the ideal or best one for their goals. Previously, in other industries, this same problem emerged and was addressed by the government essentially choosing the ideal or best standard or certification and incorporating or referencing its requirements in national legislation or regulations.”\nAs firms look to these standards and certifications to tangibly demonstrate their responsible AI practices, often to gain a market advantage over those that cannot tangibly demonstrate their responsible AI practices, they need a way of determining which standards and certifications are “ideal” or “best.”\n“It is wonderful to see Faveri’s research receiving this support,” says Prof. Graeme Auld, Faveri’s MA supervisor. “The challenges of governing AI may seem unique, but there is great value in seeking to understand past experiences to see whether, and how, they may inform more effective AI governance approaches. Moreover, his work stands to make important contributions investigating the relationships between technical standards and regulation.”\nAfter his MA, Faveri will take the identified pathways in his thesis and apply them to the Responsible AI Certification Program and international AI standards he has helped build and develop over the last 2.5 years at the Responsible AI Institute and International Organization for Standardization. He also may continue this line of research into a PhD.\nWhile Faveri’s previous professional experience and proposed research is focused on AI governance, Clarabut’s exposure to AI-related research and outstanding research potential prompted him to apply for the scholarship.\nCarleton University Civil Engineering master’s student David Clarabut has won a Vector Scholarship in Artificial Intelligence\nClarabut’s previous research involved studying the non-linear structural dynamics of spinning blades. Clarabut aims to use AI to perform inverse modelling, which involves using measurements to estimate the contribution of components in dynamical systems to their overall behavior.\nHis research tackles “…some fundamental problems that machine learning algorithms face,” says Prof. Abhijit Sarkar , Clarabut’s MASc supervisor.\nAccording to Sarkar, the application of AI in Clarabut’s research is focused on addressing the “overfitting problem and uncertainty quantification” in machine learning algo"
-  },
-  {
-   "url": "https://gradstudents.carleton.ca/2022/carleton-grad-students-win-prestigious-vector-scholarships-for-ai-research/",
-   "tier": "strong",
-   "source": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://gradstudents.carleton.ca/2022/carleton-grad-students-win-prestigious-vector-scholarships-for-ai-research/",
-   "kind": "html",
-   "title": "Carleton Grad Students Win Prestigious Vector Scholarships for AI Research - Graduate Students",
-   "textLength": 3374,
-   "aiMentions": 25,
-   "text": "Carleton Grad Students Win Prestigious Vector Scholarships for AI Research\nPublished on May 24, 2022\nAwards\nNews\nResearch\nOn May 9, 2022, the Vector Institute announced 110 winners of the 2022-23 Vector Scholarship in Artificial Intelligence (VSAI). Valued at $17,500, these merit-based scholarships recognize top candidates pursuing studies in either Vector-recognized master’s programs, which provide students with the AI skills and competencies sought by employers, or individual AI study paths in Ontario.\nCongratulations to the four Vector recipients from Carleton: Omar Imran, Michael Pantano , Devipriya Raju and Anthony Fuller.\nVector Scholarship in AI recipients are pursuing a range of programs from engineering to computer science, health informatics, and business analytics and more. This year’s cohort received almost $2 million in total scholarship funding. These talented individuals will join Ontario’s growing pool of workforce-ready AI talent.\nThe Vector Scholarship in AI attracts top talent to AI master’s programs across Ontario and is part of a suite of programs run by Vector that connects top talent with companies adopting AI. To date, Ontario companies and organizations have hired more than 850 Vector-affiliated students from AI master’s programs, including VSAI recipients.\nThis fifth round of VSAI recipients represents 13 universities across Ontario. There have been 461 scholarships awarded since the program launched in 2018, with many scholarship recipients joining newly created AI master’s programs. More than 1,000 students will have graduated from Ontario AI master’s programs this year, ahead of the province’s target to graduate 1,000 AI master’s students per year by 2023.\nScholarship recipients and students enrolled in master’s programs recognized by the Vector Institute attend events and talks that put them face-to-face with top AI researchers, clinicians, and teams from top Canadian employers, providing unique access to career opportunities. The master’s students also receive access to Vector’s Digital Talent Hub, career development and networking events, and AI-specific career support programs.\nAbout the Vector Institute\nThe Vector Institute drives excellence and leadership in Canada’s knowledge, creation, and use of AI to foster economic growth and improve the lives of Canadians. Vector’s Three-Year Strategy aims to advance AI research, increase adoption in industry and health through programs for talent, commercialization, and application, and lead Canada towards the responsible use of AI. Programs for industry , led by top AI practitioners, offer foundations for applications in products and processes, company-specific guidance, training for professionals, and connections to workforce-ready talent. Vector is funded by the Province of Ontario, the Government of Canada through the CIFAR Pan-Canadian AI Strategy , and industry sponsors.\nInternships, networking, and the Vector Scholarship in Artificial Intelligence are core components of Vector Institute’s AI Master’s initiative supported by the Province of Ontario. The initiative aims to develop and connect Ontario’s AI workforce to fuel AI-based economic development and job creation.\nVector will announce the 2023-24 scholarship competition dates in Fall 2022. Learn more: vectorinstitute.ai/scholarship\nShare on Facebook\nFollow on X\nView on LinkedIn"
   },
   {
    "url": "https://carleton.ca/ai/instructors/",
@@ -345,7 +314,7 @@
    "url": "https://library.carleton.ca/guides/help/generative-ai-chatgpt-and-citations",
    "tier": "strong",
    "source": "crawl",
-   "anchor": "Generative AI / ChatGPT and citations",
+   "anchor": "Generative AI/ChatGPT and citations",
    "status": 200,
    "finalUrl": "https://library.carleton.ca/guides/help/generative-ai-chatgpt-and-citations",
    "kind": "html",
@@ -509,32 +478,6 @@
    "textLength": 1840,
    "aiMentions": 13,
    "text": "Name:\nMicrosoft 365 Copilot (paid version)\nDescription:\nMicrosoft 365 (M365) Copilot is the paid version of Copilot.\nWhile the free version of Copilot Chat is available at no cost when signed in with your MC1 and ensures your prompts aren’t used for generative AI training, the paid M365 Copilot offers these additional features:\nCopilot access to the account holder’s Exchange, OneDrive and MS Teams sites.\nCopilot integration with desktop MS Office apps, MS Teams and OneNote.\n[A Service Desk ticket may be required to enable this desktop app integration.]\nOS Supported:\nWindows & Macs\nAvailable to:\nFaculty & Staff on/off campus\nHow to Get:\nUsers can submit a request to obtain a purchase quote for M365 Copilot by clicking the following link (Intranet login required):\nMicrosoft Paid Subscription Request\nITS will obtain a quote on behalf of the client, from our authorized Microsoft reseller, Softchoice. Once client has reviewed and approved the quote, ITS will continue to facilitate the purchase and provisioning of the software license.\nLicense Details:\nMicrosoft M365 Copilot is an annual subscription (from time-of-order to April 30, 2026), which must be purchased separately per named-user.\nThe initial purchase of a M365 Copilot subscription may be charged against either a P-card or a departmental FOAPAL. However, after the initial purchase, any subsequent renewals for M365 Copilot subscriptions (May 1, 2026 onward) will require that a departmental FOAPAL be used. ITS will contact applicable users as the renewal date approaches.\nAll Microsoft software requests must be purchased through Softchoice as they are the third-party software distribution vendor for the Carleton Microsoft Campus Agreement.\nSupport:\nProvided by Microsoft and ITS Service Desk\nShare: Twitter , Facebook\nShort URL:\nhttps://carleton.ca/its/?p=35326"
-  },
-  {
-   "url": "https://students.carleton.ca/services/academic-integrity/",
-   "tier": "context",
-   "source": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://students.carleton.ca/services/academic-integrity/",
-   "kind": "html",
-   "title": "Academic Integrity - Current Students",
-   "textLength": 539,
-   "aiMentions": 0,
-   "text": "Summary\nCarleton University demands academic integrity from all its members. The Academic Integrity Policy governs the academic behaviour of students. Academic dishonesty, in whatever form, is destructive to the values of the university, and risks harming the university’s reputation as a place of learning and innovation. Furthermore, it is unfair and discouraging to those students who pursue their studies honestly.\nContact Details\nDepartment: University Registrar’s Office\nEmail: registrar@carleton.ca\nPhone: 613-520-3500\nVisit Website"
-  },
-  {
-   "url": "https://students.carleton.ca/service-terms/academic-integrity/",
-   "tier": "context",
-   "source": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://students.carleton.ca/service-terms/academic-integrity/",
-   "kind": "html",
-   "title": "Academic Integrity Archives - Current Students",
-   "textLength": 306,
-   "aiMentions": 0,
-   "text": "Academic Integrity Archives - Current Students\nSearch Input\nCurrent Students\nLogin to 360\nNews\nEvents and Important Dates\nStudent Services\nOk. Got it.\nCookies Notice\nThis site uses cookies to offer you a better browsing experience. Find out more on how we use cookies and how you can change your settings ."
   },
   {
    "url": "https://library.carleton.ca/guides/help/academic-integrity-0",

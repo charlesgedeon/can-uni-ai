@@ -4,14 +4,15 @@
  "base": "https://inrs.ca/",
  "hosts": [
   "inrs.ca",
-  "inrs.libguides.com",
-  "portail.inrs.ca"
+  "pedagogie.inrs.ca",
+  "inrs.libguides.com"
  ],
  "sitemaps": 21,
  "sitemapUrls": 6098,
- "crawled": 35,
- "rawMatches": 10,
+ "crawled": 39,
+ "rawMatches": 11,
  "allMatchedUrls": [
+  "https://inrs.ca/wp-content/uploads/REF-2025-Balises-utilisation-responsable-IA-etudes-20251010.pdf",
   "https://inrs.ca/les-etudes/services-ressources-etudiants/utilisation-responsable-de-lintelligence-artificielle/",
   "https://inrs.ca/en/studies/student-services-and-resources/responsible-use-of-artificial-intelligence/",
   "https://inrs.ca/les-etudes/projets-de-maitrise-et-de-doctorat/repertoire-des-projets-etudes/application-des-quantiles-et-des-expectiles-a-lapprentissage-machine-pour-reduire-les-biais-associes-a-lintelligence-artificielle/",
@@ -24,6 +25,19 @@
   "https://inrs.ca/les-etudes/futurs-etudiants/vie-universitaire/integrite-intellectuelle/"
  ],
  "candidates": [
+  {
+   "url": "https://inrs.ca/wp-content/uploads/REF-2025-Balises-utilisation-responsable-IA-etudes-20251010.pdf",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "Consulter l’aide-mémoire sur l’IA",
+   "status": 200,
+   "finalUrl": "https://inrs.ca/wp-content/uploads/REF-2025-Balises-utilisation-responsable-IA-etudes-20251010.pdf",
+   "kind": "pdf",
+   "title": "REF-2025-Balises-utilisation-responsable-IA-etudes-20251010.pdf",
+   "textLength": 11709,
+   "aiMentions": 62,
+   "text": "BALISES SUR L’UTILISATION\nRESPONSABLE DE L’INTELLIGENCE\nARTIFICIELLE AUX ÉTUDES SUPÉRIEURES\nGUIDE À DESTINATION DE LA COMMUNAUTÉ ÉTUDIANTE\nSERVICE DES ÉTUDES SUPÉRIEURES ET DE LA RÉUSSITE ÉTUDIANTE\nSeptembre 2025\n\fFace à l’intégration croissante des outils d’intelligence artificielle (IA) dans les pratiques\nacadémiques et scientifiques, et notamment de l’IA générative (i.e. ChatGPT d’OpenAI, Copilot\nde Microsoft, etc.), l'INRS propose des balises pour encadrer l'utilisation de l’IA dans les travaux\nacadémiques, mémoires, thèses et publications scientifiques. Ces balises s'adressent à la\ncommunauté étudiante et visent à assurer l'intégrité académique.\nCe document présente dans un premier temps les principales balises, et dans un deuxième\ntemps un aide-mémoire sur l’utilisation responsable de l’IA à la page 5.\nÉtant donné les développements très rapides des outils d’IA, ces balises peuvent être appelées à\névoluer : il est essentiel que la communauté étudiante se tienne informée de cette évolution.\n2\n\fTRANSPARENCE DANS L’UTILISATION DE L’IA\nL’IA peut enrichir les activités universitaires et favoriser des recherches de haute qualité\nlorsqu’elle est utilisée de manière créative et réfléchie. Cependant, son utilisation doit respecter\nles normes les plus strictes en matière d’intégrité académique et de recherche. « Par conséquent,\nl’utilisation d’outils d’IA générative dans le processus de recherche et de rédaction des travaux\ndirigés, des mémoires de maitrise, des essais doctoraux et des thèses de doctorat doit toujours\nse faire en toute transparence » [1].\nLa transparence dans l’utilisation des outils d’IA s’appuie sur les éléments suivants:\n • Entente préalable avec la direction de recherche : Les étudiantes et étudiants aux cycles\n supérieurs doivent convenir à l’avance des modalités d’utilisation des outils d’IA avec\n leurs directions de recherche.\n • Identification et citation des contributions de l’IA : toute contribution générée par un\n outil d’IA doit être :\n o Clairement identifiée dans les travaux académiques, les mémoires et les thèses.\n o Décrite avec précision, en spécifiant son rôle.\n o Mentionnée explicitement. Pour vous assurer de citer adéquatement cette\n utilisation, veuillez communiquer avec l'équipe du SDIS.\n • Distinction des contributions personnelles : Les étudiantes et étudiants doivent\n clairement différencier leurs propres apports intellectuels de ceux produits par les outils\n d’IA, en veillant à expliciter ces distinctions dans leur rédaction.\nAUTORISATION PRÉALABLE\nL’utilisation d’outils d’IA sans autorisation explicite peut constituer une infraction aux principes\nd’intégrité académique et de conduite responsable en recherche. Cela peut entraîner des\nsanctions disciplinaires graves.\nIl est donc important de s’assurer qu’il est possible d’utiliser l’IA dans vos travaux d’études et de\nrecherche :\n • Obligation d’autorisation : Les étudiantes et étudiants doivent obtenir une autorisation\n explicite de leur direction de recherche, de leurs professeures et professeurs ou des\n responsables de leur programme avant d’utiliser des outils d’IA, quel que soit le contexte.\n • Application large : Cette règle s’applique autant au processus de génération de contenu\n qu’aux produits générés, y compris:\n o Les textes (rédaction, résumés, etc.)\n o Les images (illustrations, etc.)\n o Les graphiques et autres données visuelles ou analytiques.\n • Dispositions spécifiques : les Centres de l’INRS peuvent avoir des directives plus stricte"
+  },
   {
    "url": "https://inrs.ca/les-etudes/services-ressources-etudiants/utilisation-responsable-de-lintelligence-artificielle/",
    "tier": "strong",

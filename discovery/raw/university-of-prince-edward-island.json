@@ -4,11 +4,12 @@
  "base": "https://www.upei.ca/",
  "hosts": [
   "www.upei.ca",
-  "libraryupei.ca"
+  "libraryupei.ca",
+  "librarydocs.vre3.upei.ca"
  ],
- "sitemaps": 6,
+ "sitemaps": 8,
  "sitemapUrls": 1603,
- "crawled": 35,
+ "crawled": 122,
  "rawMatches": 3,
  "allMatchedUrls": [
   "https://libraryupei.ca/generative-ai",

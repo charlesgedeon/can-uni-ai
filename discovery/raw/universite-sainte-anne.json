@@ -7,8 +7,24 @@
  ],
  "sitemaps": 3,
  "sitemapUrls": 0,
- "crawled": 35,
- "rawMatches": 0,
- "allMatchedUrls": [],
- "candidates": []
+ "crawled": 121,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://www.usainteanne.ca/documents/doc/lintelligence-artificielle-aux-etudes-postsecondaires"
+ ],
+ "candidates": [
+  {
+   "url": "https://www.usainteanne.ca/documents/doc/lintelligence-artificielle-aux-etudes-postsecondaires",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "L'intelligence artificielle aux études postsecondaires",
+   "status": 200,
+   "finalUrl": "https://www.usainteanne.ca/documents/doc/lintelligence-artificielle-aux-etudes-postsecondaires",
+   "kind": "pdf",
+   "title": "lintelligence-artificielle-aux-etudes-postsecondaires",
+   "textLength": 4279,
+   "aiMentions": 24,
+   "text": "Janvier 2024\n Bibliothèque Louis-R.-Comeau\nFeuille d’information\nL’intelligence artificielle aux études postsecondaires\n À L’ U N IV ER S IT É\nL’intelligence artificielle SA I N T E -A N N E\nL'intelligence artificielle générative (IA) est une technologie\nrelativement nouvelle qui se développe rapidement. Comme Selon le bureau du décanat,\nl’Internet en général, ces outils d'IA, comme ChatGPT ou Bard « toute utilisation de ChatGPT ou\n(Google), représentent une nouvelle façon d'interagir avec de tout autre logiciel recourant à\n l’intelligence artificielle dans le\nl'information. cadre d’une activité d’évaluation\n est considérée comme une\nL'intention de cette feuille d’information est de vous aider à forme de tricherie, sauf\nvous engager de manière critique avec l’IA. lorsqu’explicitement prévue et\n autorisée par la personne\nÉtudiante et étudiant : veuillez d'abord confirmer auprès de donnant le cours.\nvotre professeure ou professeur que l'utilisation de ChatGPT Lorsque permis dans un cours,\nou d'un autre logiciel recourant à l’intelligence artificielle est un texte généré par ChatGPT ou\n tout autre agent conversationnel\nacceptable avant de l'utiliser pour tout devoir. recourant à l’intelligence\n artificielle doit être signalé en\nLes informations présentées dans cette feuille d’information ont été tirées en partie citant la source selon les\ndu document « AI, Chat GPT, and the Library » (consulté le 18 avril 2023) avec pratiques et les règles en usage.\nl'aimable autorisation de Salt Lake Community College Libraries. Se servir d’un texte issu d’un\n[https://libguides.slcc.edu/ChatGPT/InformationLiteracy] et du « Plan de cours » de agent conversationnel sans en\nl’Université Sainte-Anne. mentionner la source constitue\n une forme de plagiat. »\n\fLes références Vérifier la crédibilité\n Il est fortement recommandé\nLorsque ChatGPT fournit une réponse à une question, il\n d'évaluer la crédibilité de toutes les\nne fournira pas immédiatement une référence pour\n informations, quel que soit l'endroit\nsavoir d'où proviennent les informations. En effet, il tire\n où vous les trouvez. Cela est vrai pour\nun langage prédictif d'une grande variété d'endroits, de\n les réponses de ChatGPT et tout autre\nsorte que les informations ne proviennent souvent pas\n logiciel recourant à l’intelligence\nd'une source unique. Pour cette raison, vous ne pouvez\n artificielle. Il existe de nombreux\ngénéralement pas retracer la réponse.\n outils, listes de contrôle et stratégies\nChatGPT peut fournir des références si demandées. différentes pour vous aider à évaluer\nCependant, il se peut que ces références ne soient pas vos sources. Aucune d'entre elles\ncelles d‘où proviennent réellement les informations et, n'est une liste de contrôle absolue\nplus important encore, peuvent ne pas concerner des pour déterminer si une source est\nsources réelles. ChatGPT peut facilement inventer des crédible et si vous devez l'utiliser.\ncitations! Cela dit, voici deux stratégies utiles :\nPar exemple, lors d'un test de l'outil, ChatGPT a fourni Lecture latérale : Ne prenez pas ce\nune citation et un résumé en réponse à une demande que ChatGPT vous dit pour acquis.\nd’article de revue. Bien que le résumé et la citation aient Cherchez d'autres sources fiables qui\nsemblé réels, l'article cité n'existait pas! La revue existait, contiennent les mêmes informations.\ntout comme l'auteur principal. Le reste a été fabriqué. Lorsque vous vérifiez plusieurs\n sources, vous maximisez la lecture\n latérale et pouvez aider "
+  }
+ ]
 }

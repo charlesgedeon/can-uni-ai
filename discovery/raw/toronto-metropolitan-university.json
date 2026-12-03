@@ -4,30 +4,60 @@
  "base": "https://www.torontomu.ca/",
  "hosts": [
   "www.torontomu.ca",
-  "library.torontomu.ca"
+  "library.torontomu.ca",
+  "learn.library.torontomu.ca",
+  "library.cf.torontomu.ca"
  ],
- "sitemaps": 6,
- "sitemapUrls": 740,
- "crawled": 35,
- "rawMatches": 3,
+ "sitemaps": 9,
+ "sitemapUrls": 963,
+ "crawled": 122,
+ "rawMatches": 5,
  "allMatchedUrls": [
-  "https://experts.torontomu.ca/search?query=Artificial+intelligence",
+  "https://learn.library.torontomu.ca/artificialintelligence",
+  "https://library.torontomu.ca/copyright/genai-copyright-and-intellectual-property/",
+  "http://www.torontomu.ca/academicintegrity/",
   "https://www.torontomu.ca/content/ryerson/academicintegrity/",
   "https://www.torontomu.ca/content/ryerson/senate/policies/academic-integrity-policy-60/"
  ],
  "candidates": [
   {
-   "url": "https://experts.torontomu.ca/search?query=Artificial+intelligence",
-   "tier": "weak",
+   "url": "https://learn.library.torontomu.ca/artificialintelligence",
+   "tier": "strong",
    "source": "crawl",
-   "anchor": "Artificial Intelligence",
+   "anchor": "More information",
    "status": 200,
-   "finalUrl": "https://experts.torontomu.ca/search?query=Artificial+intelligence",
+   "finalUrl": "https://learn.library.torontomu.ca/artificialintelligence",
    "kind": "html",
-   "title": "22 Experts In \"Artificial intelligence\" &bull; Toronto Metropolitan University Faculty Experts",
-   "textLength": 2771,
-   "aiMentions": 35,
-   "text": "22 Experts In \"Artificial intelligence\" &bull; Toronto Metropolitan University Faculty Experts\nLimit to French speakers\n22 results for \"Artificial intelligence\":\nNorah Lorway\nExpert In:\nArtificial intelligence\nDigital health\nElectronic music\nHuman-computer interaction\nView Profile\nApril Khademi\nExpert In:\nArtificial intelligence\nMachine learning\nMachine learning in medicine\nAI for Healthcare\nView Profile\nOzgur Turetken\nExpert In:\nArtificial intelligence applications\nAnalytics\nEveryday use of technology\nHuman computer interaction\nView Profile\nMichael Bergmann\nExpert In:\nAI \"hallucination\" and machine creativity\nArtificial intelligence in the arts and creative industries\nRobots and AI in live performance\nProjection mapping and immersive media (AR/VR)\nView Profile\nAfsoon Soudi\nExpert In:\nArtificial Intelligence\nResponsible Machine Learning\nEntrepreneurship\nMedia Analytics\nView Profile\nTamer Abdou\nExpert In:\nArtificial Intelligence\nMachine Learning\nBig Data\nData Analytics\nView Profile\nCeni Babaoglu\nExpert In:\nArtificial Intelligence\nMachine Learning\nBig Data\nData Analytics\nView Profile\nJake Okechukwu Effoduh\nExpert In:\nArtificial Intelligence\nDevelopment\nHuman Rights\nInternational Law\nView Profile\nOwais Lightwala\nExpert In:\nArtificial Intelligence in Creative Industries\nCreative Entrepreneurship\nCultural Leadership\nInnovation\nView Profile\nNaimul Khan\nExpert In:\nArtificial Intelligence\nAugmented Reality\nBiomedical Signal Processing\nMedical Imaging\nView Profile\nLaurel Walzak\nExpert In:\nSport and Artificial Intelligence\nGlobal Sport Media\nSport Technology\nSports Audiences\nView Profile\nReza Samavi\nExpert In:\nAI\nMachine Learning\nView Profile\nAngela Misri\nExpert In:\nAI and ethics\nAI and journalism\nChatGPT\nFiction writing\nView Profile\nRobert Hudyma\nExpert In:\nDeep learning\nAlgorithms\nInformation security\nWireless communications system\nView Profile\nXavier Fernando\nExpert In:\nMachine Learning\nInternet of Things\nVehicular Networks\nWireless Communications\nView Profile\nAnatoliy Gruzd\nExpert In:\nGenerative AI\nInformation Privacy\nMisinformation\nRussian Propaganda\nView Profile\nPhilip Mai\nExpert In:\nAI Misinformation\nDisinformation\nPropaganda\nSocial Media\nView Profile\nAJ Cordeiro\nExpert In:\nAI\nEducation\nJournalism\nMedia production\nView Profile\nDafna Sussman\nExpert In:\nMachine Learning\nDisease Prognostication\nMaternal-Fetal Diagnostics\nMRI\nView Profile\nRichard Lachman\nExpert In:\nAI and ethics\nDigital media and culture\nGaming\nInternet startups and businesses\nView Profile\nFinlay Braithwaite\nExpert In:\nAI in audio production\nAccessibility in media\nFuture of radio\nHow we listen (listening speed / playback speed)\nView Profile\nLing Guan\nExpert In:\nMachine learning\nAugmented reality\nDigital media over Internet\nHuman-computer interaction\nView Profile"
+   "title": "What is AI? - Generative AI Guide - Research Guides at Toronto Metropolitan University Libraries",
+   "textLength": 8442,
+   "aiMentions": 64,
+   "text": "What is AI? - Generative AI Guide - Research Guides at Toronto Metropolitan University Libraries\nSkip to Main Content\nSearch this Guide\nSearch\nGenerative AI Guide: What is AI?\nWhat is AI?\nWhat is AI?\nDatabases with Embedded Generative AI Tools\nInstitutional Generative AI\nCreative Commons License\nCiting AI & AI Statements\nGoogle Gemini & Notebook LM\nAI Fluency Framework\nConsiderations when using AI\nEvaluating AI Outputs\nAI Tools for Literature and Systematic Reviews\nFree Generative AI Tools\nCreating Prompts\nImportant Notice\nAcademic Integrity\nConsult with your instructor before using any form of artificial intelligence (Gemini, Grammarly, etc.) for your work. If you have been given permission to use AI tools, you must always cite the tool you used.\nPolicy 60 defines academic misconduct as \"Any behaviour that undermines the university’s ability to evaluate fairly students’ academic achievements, or any behaviour that a student knew, or reasonably ought to have known, could gain them or others unearned academic advantage or benefit, counts as academic misconduct.\" (Section 3.1)\nAdditionally, Senate has approved the following changes to Appendix A of Policy 60, specifically, under the category of \"Misrepresentation of Personal Identity or Performance\":\n5.5. submitting work created in whole or in part by artificial intelligence tools unless expressly permitted by the Faculty/Contract Lecturer;\n5.6. submitting work that does not reasonably demonstrate your own knowledge, understanding and performance\nThe submission of false or fabricated material, such as data generated by artificial intelligence tools, may also be considered as cheating under Policy 60, Appendix A , Section 3.7, \"presenting falsified or fabricated material, including research results\".\nFor more information on Academic Integrity and AI, visit Artificial Intelligence FAQs .\nSpeed of Information\nThe area of artificial intelligence is rapidly changing. While this guide will be periodically updated, new information may be available that is not currently reflected here.\nWhat is AI?\nArtificial Intelligence (AI), a term introduced by the Stanford Professor John McCarthy in 1955, was originally described as \"the science and engineering of making intelligent machines.\" Initially, AI research centered on programming machines to demonstrate certain behaviors, like playing games. However, the current focus is on crafting machines with the capacity to learn, resembling aspects of human learning processes.\nAndresen, S. L. (2002). John McCarthy: father of AI. IEEE Intelligent Systems, 17(5), 84-85.\nLearn More\nO'Reilly for Higher Education\nThis link opens in a new window\nThis link opens in a new window\nThis link opens in a new window\nThis link opens in a new window\nO’Reilly offers hundreds of courses, audiobooks, ebooks, videos and more on many aspects of AI and machine learning at beginner to advanced levels. It includes topics such as AI Python programming, Gen AI for finance, deep dives on specific tools like Midjourney, and beginner-friendly courses and titles on GenAI.\nWhat Is Generative AI?\nAudiobook\nGenerative AI in the real world. Vibe coding with Steve Yegge\neBook\nPrompt Engineering for Generative AI\neBook\nDatabases with Embedded Generative AI Tools\nSelect library databases are beginning to incorporate Generative AI tools to help with aspects of reading, brainstorming and research. Some of these are in beta form, and include notices of caution. See database descriptions for notes on"
+  },
+  {
+   "url": "https://library.torontomu.ca/copyright/genai-copyright-and-intellectual-property/",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "GenAI and Copyright",
+   "status": 200,
+   "finalUrl": "https://library.torontomu.ca/copyright/genai-copyright-and-intellectual-property/",
+   "kind": "html",
+   "title": "GenAI, Copyright and Intellectual Property – Copyright",
+   "textLength": 15806,
+   "aiMentions": 52,
+   "text": "GenAI, Copyright and Intellectual Property\nFAQ\n1) Can I upload journal articles or book chapters from TMU Library electronic resources to GenAI tools like Gemini or NotebookLM?\nGenerally, no. TMU Libraries electronic resources are under licence agreements that often prohibit uploading content to GenAI tools or using this material to train AI models. Some licences may allow limited use (e.g., short excerpts) under fair dealing for education or research, with proper attribution. Always check the specific database terms of use for details or email copyrt@torontomu.ca.\n2) Is it my responsibility to Check License Terms?\nYes, TMU users are responsible for reviewing database-specific terms before uploading content to institutional AI tools to ensure compliance, as permissions and restrictions vary across licensed resources. If you have questions about licence terms please email copyrt@torontomu.ca.\n3) Fair dealing and GenAI use of Library Resources, is it allowed?\nYou may be able to upload content under fair dealing if a licence allows it. However, fair dealing is limited in Canada as it allows only short excerpts to be used for certain purposes (research, private study, education, parody, satire, criticism or review and news reporting). Proper attribution is required when reusing for criticism or review and news reporting.\n4) What can I upload to GenAI products like Gemini or NotebookLM?\nYou may upload content under the following conditions:\nPermissive Library Licenses: If the specific database terms explicitly allow for AI processing, or allows for fair dealing in the licence (under fair dealing you can upload a short excerpt of a work, and attribute the source if you reuse the output).\nPublic Domain & Creative Commons: Material that is no longer under copyright (such as works in the public domain) or are marked with a Creative Commons license. Please preserve the CC licence and attribution if reusing in a paper for example.\nOpen Internet: Material freely available on the public web (not behind a password or paywall), as long as the Terms of Use does not prohibit reuse if using for educational purposes, or you are using a short excerpt under fair dealing, with appropriate attribution.\nPrint Materials: Short excerpts from physical books or journals, provided they meet fair dealing criteria, and if using the work for criticism, news reporting or review you include an attribution of the work.\n5) If I use prompts to create an image or text using a GenAI tool like Gemini or NotebookLM do I own the output?\nUnder current Canadian law, copyright protection can only be granted to a natural person and requires human authorship. As a result, content generated entirely by GenAI tools with human prompts is currently unlikely to be eligible for copyright protection in Canada. The work needs significant human contribution to be considered for copyright protection, and to date there has been little legal precedent set on this question in Canada.\n6) Why should I use TMU versions of AI tools like Gemini or NotebookLM (when this goes live)?\nInstitutional versions offer more protections to users than public commercial versions. If GenAI tools retain or use uploaded content for training, this may breach both copyright and TMU licence terms, especially if safeguards are not turned on. Institutional versions of GenAI tools do not allow the content that is uploaded by TMU community members to be shared outside of the institution.\nIntroduction: Copyright and GenAI\nT"
+  },
+  {
+   "url": "http://www.torontomu.ca/academicintegrity/",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Plagiarism",
+   "status": 200,
+   "finalUrl": "https://www.torontomu.ca/academicintegrity/",
+   "kind": "html",
+   "title": "Academic Integrity Office - Toronto Metropolitan University (TMU)",
+   "textLength": 1415,
+   "aiMentions": 4,
+   "text": "Want to know more about generative AI in the classroom?\nView the Community Update and Guidance on the Use of Generative Artificial Intelligence in Learning and Teaching at TMU\nDefinitions of academic misconduct\nSuspected of academic misconduct?\nReport academic misconduct\n(opens in new window)\nAcademic Integrity: Our Shared Responsibility\nAcademic integrity is achieved through honesty, trust, fairness, respect, and courage. These values are central to the development and sharing of knowledge, and each of us has a responsibility to foster and uphold the highest standards of academic integrity at Toronto Metropolitan University.\nSome ways that we can protect the integrity of our institution and our degrees are:\nFocus on education and prevention--On our \"Students\" and \"Faculty\" pages you'll find valuable resources to that effect.\nUnderstand and apply the definition of academic misconduct under Policy 60: Academic Integrity .\nUnderstand that each of us has a responsibility to report academic misconduct if we believe it may have occurred.\nKeep the lines of communication open between instructors and students.\nTake advantage of the resources (opens in new window) available to you.\nGet involved with the Academic Integrity Office by joining the Academic Integrity Council (faculty & students), the Designated Decision Makers Council (faculty), and/or the Academic Integrity Ambassadors Program (students)."
   },
   {
    "url": "https://www.torontomu.ca/content/ryerson/academicintegrity/",

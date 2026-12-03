@@ -7,13 +7,11 @@
   "libguides.acadiau.ca",
   "teaching.acadiau.ca",
   "library.acadiau.ca",
-  "policies.acadiau.ca",
-  "openacadia.acadiau.ca",
-  "sustainability.acadiau.ca"
+  "policies.acadiau.ca"
  ],
- "sitemaps": 17,
- "sitemapUrls": 153,
- "crawled": 35,
+ "sitemaps": 11,
+ "sitemapUrls": 181,
+ "crawled": 120,
  "rawMatches": 1,
  "allMatchedUrls": [
   "https://libguides.acadiau.ca/plagiarism"

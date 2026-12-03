@@ -5,15 +5,17 @@
  "hosts": [
   "www.ufv.ca",
   "libguides.ufv.ca",
-  "library.ufv.ca"
+  "library.ufv.ca",
+  "blogs.ufv.ca"
  ],
- "sitemaps": 7,
- "sitemapUrls": 5638,
- "crawled": 35,
- "rawMatches": 23,
+ "sitemaps": 17,
+ "sitemapUrls": 11406,
+ "crawled": 120,
+ "rawMatches": 26,
  "allMatchedUrls": [
   "https://libguides.ufv.ca/educ704ai",
   "https://www.ufv.ca/ai-at-ufv/",
+  "http://www.ufv.ca/ai/",
   "https://www.ufv.ca/ai-at-ufv/ai-101/",
   "https://www.ufv.ca/ai-at-ufv/ai-principles/",
   "https://www.ufv.ca/teaching-and-learning/artificial-intelligence/",
@@ -27,12 +29,25 @@
   "https://www.ufv.ca/ai-at-ufv/using-ai-at-ufv/research-with-ai/",
   "https://www.ufv.ca/faculty-business-and-computing/microcredentials/offerings/ai-prompt-writing-microcredential/",
   "https://www.ufv.ca/academic-success-centre/writing-support-tools/check-your-work-for-plagiarism-turnitin/",
+  "https://www.ufv.ca/media/assets/office-of-integrity-and-appeals/Student-Academic-Misconduct-(70)_Regulations-and-Procedures.pdf",
   "https://www.ufv.ca/student-rights-responsibilities-office/academics/integrity/academic-misconduct/",
   "https://www.ufv.ca/student-rights-responsibilities-office/academics/integrity/academic-misconduct-appeal/",
-  "https://www.ufv.ca/student-rights-responsibilities-office/faculty-resources/academic-matters/promoting-academic-integrity/",
-  "https://www.ufv.ca/student-rights-responsibilities-office/academics/integrity/academic-misconduct-process/"
+  "https://www.ufv.ca/student-rights-responsibilities-office/faculty-resources/academic-matters/promoting-academic-integrity/"
  ],
  "candidates": [
+  {
+   "url": "https://libguides.ufv.ca/educ704ai",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://libguides.ufv.ca/educ704ai",
+   "kind": "html",
+   "title": "Home - EDUC 704, AI Transparency and Disclosure in MEd Research - LibGuides UFV at University of the Fraser Valley",
+   "textLength": 1925,
+   "aiMentions": 12,
+   "text": "Home - EDUC 704, AI Transparency and Disclosure in MEd Research - LibGuides UFV at University of the Fraser Valley\nSkip to Main Content\nSearch this Guide\nSearch\nEDUC 704, AI Transparency and Disclosure in MEd Research: Home\nHome\nAI Tools\nFECHD Librarian\nHeather Compeau\nshe/her\nEmail Me\nSchedule Appointment\nContact: Mission Campus Library\n33700 Prentis Avenue\nMission, BC, Canada V2V 7B1\n604-557-4096\nSubjects: Child, Youth & Family Studies , Education , Library & Information Studies , Social Work & Human Services\nUFV Guidelines\nGuidelines for the Use and Acknowledgement of GenAI in Major Papers and Theses This link opens in a new window\nUFV Using Research with AI This link opens in a new window\nGenerative AI and UFV: Guiding Considerations This link opens in a new window\nEducation Journal AI Guideline Example\nSage Journals policy on AI This link opens in a new window\nJournal of Education Submission guidelines from SAGE: This link opens in a new window\nAID Disclosure Framework\nWeaver, K. (2024). The Artificial Intelligence Disclosure (AID) Framework: An Introduction. College & Research Libraries News, 85(10), 407. https://doi.org/10.5860/crln.85.10.407 This link opens in a new window\nArtificial Intelligence Disclosure (AID) – Statement Builder (Kari Weaver) This link opens in a new window\nPreface Examples\nUBC Thesis Preface Examples This link opens in a new window\nLast Updated: Oct 16, 2026 4:50 PM\nURL: https://libguides.ufv.ca/educ704ai\nPrint Page\nAdmin Login\nReport a problem\nSubjects: Education\nThe University of the Fraser Valley is situated on the traditional territory of the Stó:lō peoples. The Stó:lō have an intrinsic relationship with what they refer to as S’olh Téméxw (Our Sacred Land), therefore we express our gratitude and respect for the honour of living and working in this territory.\n© , University of the Fraser Valley, 33844 King Road, Abbotsford, B.C., Canada V2S 7M8\nChat loading..."
+  },
   {
    "url": "https://www.ufv.ca/ai-at-ufv/",
    "tier": "strong",
@@ -216,6 +231,19 @@
    "text": "Academic Success Centre > Writing support tools > Check your work for plagiarism (Turnitin) | UFV.ca\nWriting support tools > Check your work for plagiarism (Turnitin)\" />\nFuture Students\nInternational\nCurrent Students\nAlumni\nDonors\nCalendar\nmyUFV\nmyClass\nLibrary\nCareers\nUFV / Academic Success Centre / Writing support tools / Check your work for plagiarism (Turnitin)\nWriting & study resources\nPlagiarism checker (Turnitin)\nGet feedback on your paper\nBook a tutoring appointment\nBecome a peer tutor\nCheck your work for plagiarism (Turnitin)\nWhat is Turnitin?\nIt's an online tool that you and your instructor can use to check for plagiarism in the content of your written work. After creating your account, you'll be able to add courses using the class ID and enrollment keys provided by your instructors and the Academic Success Centre.\nWhy should I use Turnitin?\nTurnitin is a great tool that you should consider using regularly to help you stay away from plagiarism. Here are a few examples of when you would use it while working on an assignment:\nAs part of a group project so that you all have a way of double-checking the authenticity of each others' contributions\nAs a way of checking your own ability to paraphrase and use quotations effectively and honestly\nNote: Some of your instructors will require you to use it and will have it set up as part of their course.\nHow do I use the ASC Turnitin account as a UFV student?\nI am not yet enrolled in the askASC course in myClass (Brightspace)\nLog into Brightspace\nUse the navigation menu to go to the Discover section\nClick on the ask the Academic Success Centre course\nClick Enroll\nClick Submit\nI am already enrolled in the askASC and ASC_Turnitin courses in myClass (Brightspace)\nLog in to Brightspace\nUse the navigation menu to go to the ask the Academic Success Centre course\nClick on the ask the Academic Success Centre course\nClick the Content link at the top of the navigation menu\nClick on Turn It In, then select \"How to Use TurnItIn at the ASC\"\nYou will find the TurnItIn Class ID and Enrollment Key for the current semester.\nHow does Turnitin work?\nWe have answers to your most common questions about Turnitin.\nHow often can I use Turnitin?\nYou can submit one document three times and receive an instant similarity report each time. After that, you will be required to wait 24 hours for your next report. You can submit a different document during that time but it will still take 24 hours to receive a report.\nHow much does it cost to use?\nIt's free for all UFV students. By accessing the ASC Turnitin \"course\" called Academic Integrity Matters at UFV , you can use Turnitin for free yourself anytime even if your instructor hasn't made it available to you through their course.\nWhat happens to my paper after I use the ASC Turnitin?\nThe ASC has set up its Turnitin course so that your paper is not added to the larger repository of written work that makes up the global database. If your paper is added to the database, it becomes part of the pool of written work that any submission is compared to (that's a good thing because the larger the database, the more confident you and your instructor can be about the results).\nWe opted out of this for any submissions to the Academic Integrity Matters at UFV because we want to give you a chance to check your paper before it is officially submitted to your instructor. If the submission to the ASC course is added to the database, then the official submission to the instructor would b"
   },
   {
+   "url": "https://www.ufv.ca/media/assets/office-of-integrity-and-appeals/Student-Academic-Misconduct-(70)_Regulations-and-Procedures.pdf",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Regulations and Procedures",
+   "status": 200,
+   "finalUrl": "https://www.ufv.ca/media/assets/office-of-integrity-and-appeals/Student-Academic-Misconduct-(70)_Regulations-and-Procedures.pdf",
+   "kind": "html",
+   "title": "404 | UFV.ca",
+   "textLength": 1074,
+   "aiMentions": 0,
+   "text": "404 | UFV.ca\nFuture Students\nInternational\nCurrent Students\nAlumni\nDonors\nCalendar\nmyUFV\nmyClass\nLibrary\nCareers\nUFV / 404\n404\nPage not found (404 Error)\nThe page you are requesting is not found on our websites. It may have been removed or does not exist.\nSearch UFV\nYou can also check our:\nUFV.ca home page\nA-Z websites\nPeople Directory\nExam Schedules and Schedule of Classes\nWebsite Sitemap\n(604) 504-7441\ninfo@ufv.ca\nFuture students\nAcademic Calendar\nFind your program\nHow to Apply\nBook a tour\nTransfer credits\nTuition & fees\nFAQs\nHelp\nAsk a question\nA to Z websites\nDirectory\nEmergency contacts\nIT Service Desk\nReset your password\nSafety & Security\nmyUFV\nCurrent Students\nAcademic Advising Centre\nBookstore\nRegister for courses\nSafe Student Community\nShuttle bus\nStudent services\nSchedule of classes\nmyClass\nCIVL Radio\nAbout us\nUFV Changemaking\nAccessible UFV\nEDI & Human Rights Office\nOpen Education\nAccreditation\nCareers at UFV\nCascades Athletics\nMake a gift\nEvents\nHuman Resources\nNews\nContact us\nContact Us\n1-604-504-7441\n1-888-504-7441 Toll-Free\nMaps\nAsk a question"
+  },
+  {
    "url": "https://www.ufv.ca/student-rights-responsibilities-office/academics/integrity/academic-misconduct/",
    "tier": "context",
    "source": "sitemap",
@@ -253,19 +281,6 @@
    "textLength": 2429,
    "aiMentions": 0,
    "text": "Faculty resources > Academic matters > Promoting academic integrity | UFV.ca\nAcademic matters > Promoting academic integrity\" />\nFuture Students\nInternational\nCurrent Students\nAlumni\nDonors\nCalendar\nmyUFV\nmyClass\nLibrary\nCareers\nUFV / Student Rights & Responsibilities Office / Faculty resources / Academic matters / Promoting academic integrity\nPromoting academic integrity\nWhat is academic misconduct?\nShare this list of misconduct practices with your students.\nReview the list &raquo;\nRequest an in-class info session\nArrange a 10-15 minute presentation on academic integrity for your class.\nRequest an academic integrity info session &raquo;\nAcademic Success Centre\nConnect with the ASC to find guides to share with your students.\nAcademic Success Centre website &raquo;\nUFV Library\nResearch help, citation style guides, copyright guidelines, and finding images.\nLibrary website &raquo;\nStudent Support referral\nYou can refer a student for support if you are concerned.\nLearn about referring a student to SSC &raquo;\nAbout the SRRO\nAcademic integrity & appeals\nAcademic integrity\nWhat is academic misconduct?\nAcademic misconduct process\nAcademic misconduct appeal\nAcademic appeals\nLate withdrawal appeal\nFinal grade appeal\nAcademic record renewal\nRequired to withdraw\nCredit restriction appeal\nCourse repeat petition\nSafe Student Community\nDisruptive behaviours\nReport an incident\nSafe Student Learning Community Policy\nSexualized violence prevention\nDisclose sexualized violence\nSexualized Violence Prevention (SVP) Learning & Resources\nSexualized violence support\nConsent culture at UFV\nFaculty resources\nAcademic matters\nPromoting academic integrity\nHow to report academic misconduct\nHow to respond to a final grade appeal\nContact us\n604-504-7441 ext 5105\nSRRO@ufv.ca\nFuture students\nAcademic Calendar\nFind your program\nHow to Apply\nBook a tour\nTransfer credits\nTuition & fees\nFAQs\nHelp\nAsk a question\nA to Z websites\nDirectory\nEmergency contacts\nIT Service Desk\nReset your password\nSafety & Security\nmyUFV\nCurrent Students\nAcademic Advising Centre\nBookstore\nRegister for courses\nSafe Student Community\nShuttle bus\nStudent services\nSchedule of classes\nmyClass\nCIVL Radio\nAbout us\nUFV Changemaking\nAccessible UFV\nEDI & Human Rights Office\nOpen Education\nAccreditation\nCareers at UFV\nCascades Athletics\nMake a gift\nEvents\nHuman Resources\nNews\nContact us\nContact Us\n1-604-504-7441\n1-888-504-7441 Toll-Free\nMaps\nAsk a question"
-  },
-  {
-   "url": "https://www.ufv.ca/student-rights-responsibilities-office/academics/integrity/academic-misconduct-process/",
-   "tier": "context",
-   "source": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://www.ufv.ca/student-rights-responsibilities-office/academics/integrity/academic-misconduct-process/",
-   "kind": "html",
-   "title": "Academic integrity & appeals > Academic integrity > Academic misconduct process | UFV.ca",
-   "textLength": 5922,
-   "aiMentions": 0,
-   "text": "Academic integrity & appeals > Academic integrity > Academic misconduct process | UFV.ca\nAcademic integrity > Academic misconduct process\" />\nFuture Students\nInternational\nCurrent Students\nAlumni\nDonors\nCalendar\nmyUFV\nmyClass\nLibrary\nCareers\nUFV / Student Rights & Responsibilities Office / Academic integrity & appeals / Academic integrity / Academic misconduct process\nAcademic misconduct process\nIf you have been suspected of academic misconduct, UFV will follow the steps below.\nDetailed versions of your rights and responsibilities are available in these documents:\nStudent Academic Misconduct - Policy 70\nStudent Academic Misconduct (70) Regulations & procedures\nAn overview of this process is available in the Student Academic Misconduct Process Flowchart .\nProcess followed if you are suspected of academic misconduct\nYou will be notified\nIf you are suspected of academic misconduct, you will receive email notification from your instructor that an investigation is commencing.\nAfter investigation, if the instructor determines the complaint does not have merit, you will be notified that the investigation is complete and that there is no finding of academic misconduct.\nResolution meeting\nIf the department head determines the investigation has found academic misconduct, you will be invited to attend a resolution meeting, where you have the opportunity to discuss the matter and the proposed penalty.\nThis is documented on a Notice of Disciplinary Action for Academic Misconduct form filled out by the department head. If you do not attend the resolution meeting, the penalty is still applied and the completed Notice will be sent to you by UFV student email.\nYou will receive a penalty\nThe penalties for an academic misconduct range from moderate to severe. In determining the severity of the penalty for academic misconduct assigned, the department head or designate takes into consideration any other instances of academic or non-academic misconducts.\nPossible penalties:\nAllow re-do of same or modified academic work with or without &le;50% deduction of total mark\nWritten explanation\nRequired Academic Integrity Workshop. The workshop consists of 3 components that can usually be completed within one week:\nComplete online reading and quizzes\nMeet with a student mentor to discuss academic integrity and identify resources to support you in the future\nAttend a follow-up meeting\nScore of zero on the assignment, exam, online posting, artwork, presentation, paper, project, or submission\nF or FD (disciplinary fail) grade for the course\nPlacement on academic probation\nRecommendation to the President for suspension from UFV\nRecommendation to the President for expulsion from UFV\nRevocation of an award\nRevocation of a degree, diploma, certificate, or other academic credential\nDenial of admission or readmission to the university, and forfeiture of university awards or financial assistance\nAn academic misconduct also impacts the following areas:\nFees. No fees are refunded if you are required to withdraw or lose credit for any class taken, or if you are suspended or dismissed from any class or program as a result of a penalty for academic misconduct.\nCourse withdrawal. You are not permitted to withdraw from a course to avoid incurring the penalty for academic misconduct.\nTransfer credit. If you are under suspension from the university you cannot receive transfer credit for courses taken in that time period at other institutions.\nYour misconduct will be recorded\nThe Notice"
   }
  ]
 }
