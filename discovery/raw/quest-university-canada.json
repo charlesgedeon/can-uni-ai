@@ -1,0 +1,14 @@
+{
+ "institution": "Quest University Canada",
+ "province": "British Columbia",
+ "base": "https://questu.ca/",
+ "hosts": [
+  "questu.ca"
+ ],
+ "sitemaps": 1,
+ "sitemapUrls": 0,
+ "crawled": 25,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

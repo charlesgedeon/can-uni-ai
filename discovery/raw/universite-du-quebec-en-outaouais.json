@@ -1,0 +1,15 @@
+{
+ "institution": "Université du Québec en Outaouais",
+ "province": "Quebec",
+ "base": "https://uqo.ca/",
+ "hosts": [
+  "uqo.ca",
+  "uqo.libguides.com"
+ ],
+ "sitemaps": 4,
+ "sitemapUrls": 4,
+ "crawled": 116,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

@@ -6,8 +6,8 @@
    with the site doesn't drift too far from the live sheet:
 
      1. In Google Sheets, File ▸ Download ▸ CSV for each of the four
-        tabs. Save them into /data as institutions.csv, resources.csv,
-        insights.csv, prompts.csv
+        tabs. Save them into data/ as institutions.csv, resources.csv,
+        insights.csv, prompts.csv (overwriting the copies there)
      2. node tools/build-snapshot.js
      3. Commit the updated assets/data-snapshot.js
 

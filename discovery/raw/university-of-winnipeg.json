@@ -1,0 +1,16 @@
+{
+ "institution": "University of Winnipeg",
+ "province": "Manitoba",
+ "base": "https://www.uwinnipeg.ca/",
+ "hosts": [
+  "www.uwinnipeg.ca",
+  "libguides.uwinnipeg.ca",
+  "library.uwinnipeg.ca"
+ ],
+ "sitemaps": 7,
+ "sitemapUrls": 116,
+ "crawled": 6,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

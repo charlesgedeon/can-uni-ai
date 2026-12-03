@@ -1,0 +1,308 @@
+{
+ "https://www.ualberta.ca/en/centre-for-teaching-and-learning/resources/generative-ai/index.html": {
+  "hash": "876fd0c31dcd8f71",
+  "len": 2224,
+  "title": "Teaching and Learning in the Context of AI | Centre for Teaching and Learning",
+  "checked": "2026-12-03"
+ },
+ "https://www.mtroyal.ca/AboutMountRoyal/TeachingLearning/AcademicDevelopmentCentre/ClassroomAndCurriculum/artificial-intelligence.htm": {
+  "hash": "52b350d81013e041",
+  "len": 16471,
+  "title": "Artificial Intelligence | MRU",
+  "checked": "2026-12-03"
+ },
+ "https://www.macewan.ca/about-macewan/teaching/resources/generative-ai/": {
+  "hash": "0548f01c2315b073",
+  "len": 5618,
+  "title": "Generative Artificial Intelligence - MacEwan University",
+  "checked": "2026-12-03"
+ },
+ "https://www.ulethbridge.ca/teachingcentre/ai-resources": {
+  "hash": "2abbae4b92bbea3f",
+  "len": 914,
+  "title": "AI Resources | University of Lethbridge",
+  "checked": "2026-12-03"
+ },
+ "https://www.kpu.ca/generative-ai": {
+  "hash": "f3a31a63f420bb0c",
+  "len": 5233,
+  "title": "Generative AI at KPU | Kwantlen Polytechnic University",
+  "checked": "2026-12-03"
+ },
+ "https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html": {
+  "hash": "25dfb77151a15fef",
+  "len": 21763,
+  "title": "Our Approach to AI - Simon Fraser University",
+  "checked": "2026-12-03"
+ },
+ "https://aieducation.trubox.ca/": {
+  "hash": "7d41c86472ef8106",
+  "len": 2065,
+  "title": "GenAI in Education",
+  "checked": "2026-12-03"
+ },
+ "https://cte.capilanou.ca/generative-ai/": {
+  "hash": "ddad017e9e1720dd",
+  "len": 2714,
+  "title": "Generative AI | Centre for Teaching Excellence",
+  "checked": "2026-12-03"
+ },
+ "https://genai.ubc.ca/guidance/principles/": {
+  "hash": "4915e4fbe1ab5c15",
+  "len": 11766,
+  "title": "Principles - Generative AI",
+  "checked": "2026-12-03"
+ },
+ "https://libguides.uvic.ca/AI_Tools": {
+  "hash": "2ba018ae90e8e04d",
+  "len": 1595,
+  "title": "Start Here - Scholarly Use of GenAI Tools - LibGuides at University of Victoria Libraries",
+  "checked": "2026-12-03"
+ },
+ "https://www.ufv.ca/teaching-and-learning/artificial-intelligence/": {
+  "hash": "d62d5350c2a513c0",
+  "len": 35984,
+  "title": "Teaching and Learning Centre > Artificial Intelligence | UFV.ca",
+  "checked": "2026-12-03"
+ },
+ "https://umanitoba.ca/centre-advancement-teaching-learning/integrity/artificial-intelligence": {
+  "hash": "064a192438dd7c1d",
+  "len": 17472,
+  "title": "Artificial intelligence | The Centre for the Advancement of Teaching and Learning | University of Manitoba",
+  "checked": "2026-12-03"
+ },
+ "https://wordpress.viu.ca/ciel/2023/09/01/what-does-ai-mean-in-your-classroom/": {
+  "hash": "3482149912cfc2ec",
+  "len": 13685,
+  "title": "What does AI mean in your classroom? – The CIEL blog",
+  "checked": "2026-12-03"
+ },
+ "https://libguides.thomasu.edu/AILiteracy/Home": {
+  "hash": "aa9c58fcd696458c",
+  "len": 16501,
+  "title": "Home - AI Literacy - Research Guides at Thomas University",
+  "checked": "2026-12-03"
+ },
+ "https://libraryguides.mta.ca/genai": {
+  "hash": "f7be97071016016d",
+  "len": 14451,
+  "title": "Home - Artificial Intelligence (AI) - Mount A Libraries at Mount Allison University Libraries & Archives",
+  "checked": "2026-12-03"
+ },
+ "https://www.unbc.ca/provost/guidance-acceptability-using-generative-ai-coursework": {
+  "hash": "0f91ba6e63c3facb",
+  "len": 16329,
+  "title": "Guidance on the acceptability of using generative AI in coursework | UNBC",
+  "checked": "2026-12-03"
+ },
+ "https://www.mun.ca/citl/explore/generative-ai/": {
+  "hash": "b8a6b3ce75a35643",
+  "len": 5897,
+  "title": "Generative AI | Centre for Innovation in Teaching and Learning | Memorial University of Newfoundland",
+  "checked": "2026-12-03"
+ },
+ "https://dal.ca.libguides.com/genai/teaching": {
+  "hash": "7d5ee3e1edb546d2",
+  "len": 14689,
+  "title": "Information for teaching - Generative AI: A Guide for Dalhousie Students, Staff, and Faculty - LibGuides at Dalhousie University",
+  "checked": "2026-12-03"
+ },
+ "https://www.umoncton.ca/integrite/intelligence_artificielle": {
+  "hash": "541c4bdd239c254d",
+  "len": 5400,
+  "title": "Les outils d'intelligence artificielle | Intégrité",
+  "checked": "2026-12-03"
+ },
+ "https://libguides.msvu.ca/ai/teaching": {
+  "hash": "dc933330b79a969c",
+  "len": 3547,
+  "title": "Teaching & Pedagogy - AI (Generative Artificial Intelligence) - Guides at Mount Saint Vincent University",
+  "checked": "2026-12-03"
+ },
+ "https://studio.smu.ca/ai-in-teaching-and-learning": {
+  "hash": "379da566bd3a83da",
+  "len": 17592,
+  "title": "Artificial Intelligence in Teaching and Learning — Centre for Excellence in Teaching and Learning",
+  "checked": "2026-12-03"
+ },
+ "https://library.nscad.ca/AI": {
+  "hash": "35d81830b84bb94a",
+  "len": 7261,
+  "title": "Home - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)",
+  "checked": "2026-12-03"
+ },
+ "https://www.lakeheadu.ca/teaching-commons/teaching-and-ai": {
+  "hash": "6e9161037d5f703f",
+  "len": 9339,
+  "title": "Teaching and AI | Lakehead University",
+  "checked": "2026-12-03"
+ },
+ "https://brocku.ca/pedagogical-innovation/resources/guidance-on-chatgpt-and-generative-ai/": {
+  "hash": "d84143232aa30202",
+  "len": 49029,
+  "title": "Guidance on Generative Artificial Intelligence – Centre for Pedagogical Innovation",
+  "checked": "2026-12-03"
+ },
+ "https://carleton.ca/ai/instructors/recommendations-and-guidelines/": {
+  "hash": "83c8669eef457a04",
+  "len": 4006,
+  "title": "GenAI in the Classroom: Recommendations and Guidelines - Artificial Intelligence",
+  "checked": "2026-12-03"
+ },
+ "https://teaching-learning.ucalgary.ca/resources-educators/generative-ai-teaching-and-learning": {
+  "hash": "31f810736df25752",
+  "len": 7136,
+  "title": "Generative AI in Teaching and Learning | Teaching and Learning | University of Calgary",
+  "checked": "2026-12-03"
+ },
+ "https://www.ocadu.ca/sites/default/files/WLC/Generative%20AI%20-%20Teaching%20and%20Learning%20Strategies.pdf": {
+  "hash": "d5340bd26e66d27f",
+  "len": 6296,
+  "title": "Generative AI - Teaching and Learning Strategies.pdf",
+  "checked": "2026-12-03"
+ },
+ "https://tlc.ontariotechu.ca/nexthub/artificial-intelligence/for-instructors/index.php": {
+  "hash": "11f3bd8ed19dea1d",
+  "len": 4191,
+  "title": "Generative AI Resources for Instructors | NEXTHub",
+  "checked": "2026-12-03"
+ },
+ "https://mi.mcmaster.ca/generative-artificial-intelligence-in-teaching-and-learning/": {
+  "hash": "035be925f84bcc35",
+  "len": 15077,
+  "title": "Generative Artificial Intelligence in Teaching and Learning – MacPherson Institute",
+  "checked": "2026-12-03"
+ },
+ "https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/": {
+  "hash": "98be01045bb0ddef",
+  "len": 21452,
+  "title": "Generative Artificial Intelligence in Learning and Teaching at TMU - Centre for Excellence in Learning and Teaching - Toronto Metropolitan University (TMU)",
+  "checked": "2026-12-03"
+ },
+ "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/": {
+  "hash": "0bbc71baf4c37bcb",
+  "len": 1627,
+  "title": "Guidelines for the Responsible Use of Generative AI in Teaching and Learning - Algoma University",
+  "checked": "2026-12-03"
+ },
+ "https://teaching.utoronto.ca/teaching-uoft-genai/": {
+  "hash": "3bbccc223763c7b4",
+  "len": 1213,
+  "title": "Teaching and Generative AI at U of T - Centre for Teaching Support & Innovation",
+  "checked": "2026-12-03"
+ },
+ "https://www.uwindsor.ca/ai/303/generative-ai-faculty": {
+  "hash": "f4ec3c8835824ba3",
+  "len": 7816,
+  "title": "Generative AI for Instructors | Artificial Intelligence",
+  "checked": "2026-12-03"
+ },
+ "https://www.uoguelph.ca/vpacademic/avpa/generative-ai-teaching-and-learning/": {
+  "hash": "61800eaba5f4a9c6",
+  "len": 2199,
+  "title": "Generative AI in Teaching and Learning | University of Guelph",
+  "checked": "2026-12-03"
+ },
+ "https://researchcentres.wlu.ca/teaching-and-learning/building/generative-ai-in-teaching-and-learning.html": {
+  "hash": "bd159aec3339c17c",
+  "len": 3238,
+  "title": "Generative AI in Teaching and Learning | A Guide to Teaching, Learning and Assessment | Wilfrid Laurier University",
+  "checked": "2026-12-03"
+ },
+ "https://ubishops.libguides.com/AI-Research": {
+  "hash": "88bc0ff1a1012047",
+  "len": 7869,
+  "title": "Generative AI - Artificial Intelligence in Research - LibGuides at Bishop's University",
+  "checked": "2026-12-03"
+ },
+ "https://sites.google.com/view/instructional-resources/guidance-on-using-generative-ai-in-teaching-and-learning": {
+  "hash": "f9be609901bfe389",
+  "len": 15577,
+  "title": "Guidance on Using Generative AI in Teaching and Learning",
+  "checked": "2026-12-03"
+ },
+ "https://etsmtl.libguides.com/IAgenerative": {
+  "hash": "c797ed9834ebf3b0",
+  "len": 2223,
+  "title": "Accueil - IA Générative : concepts de base, ChatGPT et plus - LibGuides at École de Technologie Supérieure",
+  "checked": "2026-12-03"
+ },
+ "https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage": {
+  "hash": "d945c28b50d01c38",
+  "len": 13094,
+  "title": "Policy on Artificial Intelligence (AI) and Large Language Model (LLM) Usage - GradStudies | Faculty of Medicine",
+  "checked": "2026-12-03"
+ },
+ "https://www.trentu.ca/ai-trent/ai-guidance/guidance-faculty": {
+  "hash": "9c39185df593a4c2",
+  "len": 2945,
+  "title": "Guidance for Faculty - AI at Trent - Trent University",
+  "checked": "2026-12-03"
+ },
+ "https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning": {
+  "hash": "2e6207b93e6ff4ce",
+  "len": 26854,
+  "title": "Using generative AI in teaching and learning | Teaching and Learning Knowledge Base",
+  "checked": "2026-12-03"
+ },
+ "https://www.concordia.ca/ctl/tech-tools/teach-with-technology/guidelines-gen-ai.html": {
+  "hash": "602c7979cfbd5d14",
+  "len": 21228,
+  "title": "Generative AI teaching guidelines | Centre for Teaching and Learning (CTL) - Concordia University",
+  "checked": "2026-12-03"
+ },
+ "https://esp.umontreal.ca/fileadmin/esp/documents/PDF/Lignes_directrices_Utilisation_IA_Memoire_et_these_Octobre2024.pdf": {
+  "hash": "953aff7eebec7f7c",
+  "len": 13730,
+  "title": "Lignes_directrices_Utilisation_IA_Memoire_et_these_Octobre2024.pdf",
+  "checked": "2026-12-03"
+ },
+ "https://www.usherbrooke.ca/ssf/enseignement/intelligence-artificielle-ia": {
+  "hash": "a13b21c3f9149fb8",
+  "len": 1342,
+  "title": "Intelligence artificielle (IA) - Service de soutien à la formation - Université de Sherbrooke",
+  "checked": "2026-12-03"
+ },
+ "https://lib.unb.ca/guides/artificial-intelligence-ai-undergraduate-students": {
+  "hash": "98de0bbc246b1bd4",
+  "len": 14713,
+  "title": "Artificial Intelligence (AI) for Undergraduate Students | UNB Libraries",
+  "checked": "2026-12-03"
+ },
+ "https://oraprdnt.uqtr.uquebec.ca/portail/gscw031?owa_no_site=7759": {
+  "hash": "317adb5d7d78c405",
+  "len": 1375,
+  "title": "Intelligence artificielle générative - (ne pas récupérer) Bureau de pédagogie et de formation à distance - UQTR",
+  "checked": "2026-12-03"
+ },
+ "https://www.yorku.ca/teachingandlearning/gen-ai/": {
+  "hash": "8b38e58905143df8",
+  "len": 4342,
+  "title": "GenAI in Teaching and Learning - Generative AI in Teaching & Learning",
+  "checked": "2026-12-03"
+ },
+ "https://cpu.umontreal.ca/fileadmin/cpu/documents/enseignement-apprentissage/enseigner-numerique/ia/utiliser-iag/GUI_PIM_Usages-IAg.pdf": {
+  "hash": "fc8056f1ef558588",
+  "len": 23799,
+  "title": "GUI_PIM_Usages-IAg.pdf",
+  "checked": "2026-12-03"
+ },
+ "https://ai.usask.ca/index.php": {
+  "hash": "b75cce0fb2be6c97",
+  "len": 2302,
+  "title": "AI at USask - Artificial intelligence at USask | University of Saskatchewan",
+  "checked": "2026-12-03"
+ },
+ "https://www.uqat.ca/uqat/ia/": {
+  "hash": "eee7081323b04bbb",
+  "len": 4311,
+  "title": "Intelligence artificielle à l'UQAT - L'Université du Québec en Abitibi-Témiscamingue",
+  "checked": "2026-12-03"
+ },
+ "https://www.uqac.ca/ia/boite-a-outils/": {
+  "hash": "4aad2a7cb2175cb5",
+  "len": 3024,
+  "title": "Boîte à outils – Intelligence artificielle",
+  "checked": "2026-12-03"
+ }
+}

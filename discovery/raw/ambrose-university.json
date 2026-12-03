@@ -1,0 +1,15 @@
+{
+ "institution": "Ambrose University",
+ "province": "Alberta",
+ "base": "https://ambrose.edu/",
+ "hosts": [
+  "ambrose.edu",
+  "ambrose.libguides.com"
+ ],
+ "sitemaps": 29,
+ "sitemapUrls": 1966,
+ "crawled": 100,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

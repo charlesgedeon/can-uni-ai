@@ -1,0 +1,99 @@
+Institution,Base URL,Province,City,Institution Type,Language of Instruction,Has Published Guidance,Institution Notes,Publish
+Ambrose University,https://ambrose.edu,Alberta,"Calgary, AB",University,English,Not found,,Yes
+Athabasca University,https://www.athabascau.ca,Alberta,"Athabasca, AB",University,English,Yes,,Yes
+Burman University,https://www.burmanu.ca,Alberta,"Lacombe, AB",University,English,Not found,,Yes
+MacEwan University,https://www.macewan.ca,Alberta,"Edmonton, AB",University,English,Yes,,Yes
+Mount Royal University,https://www.mtroyal.ca,Alberta,"Calgary, AB",University,English,Yes,,Yes
+Northern Alberta Institute of Technology,https://www.nait.ca,Alberta,"Edmonton, AB",Polytechnic,English,Not found,,Yes
+Southern Alberta Institute of Technology,https://www.sait.ca,Alberta,"Calgary, AB",Polytechnic,English,Yes,,Yes
+St. Mary’s University (Calgary),https://stmu.ca,Alberta,"Calgary, AB",University,English,Not found,,Yes
+The King’s University,https://www.kingsu.ca,Alberta,"Edmonton, AB",University,English,Not found,,Yes
+University of Alberta,https://www.ualberta.ca,Alberta,"Edmonton, AB",University,English,Yes,,Yes
+University of Calgary,https://www.ucalgary.ca,Alberta,"Calgary, AB",University,English,Yes,,Yes
+University of Lethbridge,https://www.ulethbridge.ca,Alberta,"Lethbridge, AB",University,English,Yes,,Yes
+British Columbia Institute of Technology,https://www.bcit.ca,British Columbia,"Burnaby, BC",Polytechnic,English,Yes,,Yes
+Capilano University,https://www.capilanou.ca,British Columbia,"North Vancouver, BC",University,English,Yes,,Yes
+Emily Carr University of Art + Design,https://www.ecuad.ca,British Columbia,"Vancouver, BC",University,English,Yes,,Yes
+Kwantlen Polytechnic University,https://www.kpu.ca,British Columbia,"Surrey, BC",Polytechnic,English,Yes,,Yes
+Nicola Valley Institute of Technology,https://www.nvit.ca,British Columbia,"Merritt, BC",Indigenous Institute,English,Yes,,Yes
+Quest University Canada,https://questu.ca,British Columbia,"Squamish, BC",University,English,Not found,,Yes
+Royal Roads University,https://www.royalroads.ca,British Columbia,"Victoria, BC",University,English,Yes,,Yes
+Simon Fraser University,https://www.sfu.ca,British Columbia,"Burnaby, BC",University,English,Yes,,Yes
+Thompson Rivers University,https://www.tru.ca,British Columbia,"Kamloops, BC",University,English,Yes,,Yes
+Trinity Western University,https://www.twu.ca,British Columbia,"Langley, BC",University,English,Yes,,Yes
+University Canada West,https://www.ucanwest.ca,British Columbia,"Vancouver, BC",University,English,Not found,,Yes
+University of British Columbia,https://www.ubc.ca,British Columbia,"Vancouver, BC",University,English,Yes,,Yes
+University of Northern British Columbia,https://www.unbc.ca,British Columbia,"Prince George, BC",University,English,Yes,,Yes
+University of the Fraser Valley,https://www.ufv.ca,British Columbia,"Abbotsford, BC",University,English,Yes,,Yes
+University of Victoria,https://www.uvic.ca,British Columbia,"Victoria, BC",University,English,Yes,,Yes
+Vancouver Island University,https://www.viu.ca,British Columbia,"Nanaimo, BC",University,English,Yes,,Yes
+Brandon University,https://www.brandonu.ca,Manitoba,"Brandon, MB",University,English,Yes,,Yes
+Canadian Mennonite University,https://www.cmu.ca,Manitoba,"Winnipeg, MB",University,English,Not found,,Yes
+Université de Saint-Boniface,https://ustboniface.ca,Manitoba,"Winnipeg, MB",University,French,Not found,,Yes
+University of Manitoba,https://umanitoba.ca,Manitoba,"Winnipeg, MB",University,English,Yes,,Yes
+University of Winnipeg,https://www.uwinnipeg.ca,Manitoba,"Winnipeg, MB",University,English,Yes,,Yes
+Crandall University,https://www.crandallu.ca,New Brunswick,"Moncton, NB",University,English,Not found,,Yes
+Kingswood University,https://www.kingswood.edu,New Brunswick,"Sussex, NB",University,English,Not found,,Yes
+Mount Allison University,https://mta.ca,New Brunswick,"Sackville, NB",University,English,Yes,,Yes
+St. Stephen’s University,https://www.ssu.ca,New Brunswick,"St. Stephen, NB",University,English,Not found,,Yes
+St. Thomas University,https://www.stu.ca,New Brunswick,"Fredericton, NB",University,English,Yes,,Yes
+Université de Moncton,https://www.umoncton.ca,New Brunswick,"Moncton, NB",University,French,Yes,,Yes
+University of New Brunswick,https://www.unb.ca,New Brunswick,"Fredericton, NB",University,English,Yes,,Yes
+Yorkville University,https://www.yorkvilleu.ca,New Brunswick,"Fredericton, NB",University,English,Yes,,Yes
+College of the North Atlantic,https://www.cna.nl.ca,Newfoundland and Labrador,"Stephenville, NL",College,English,Not found,,Yes
+Memorial University of Newfoundland,https://www.mun.ca,Newfoundland and Labrador,"St. John's, NL",University,English,Yes,,Yes
+Acadia University,https://www2.acadiau.ca,Nova Scotia,"Wolfville, NS",University,English,Yes,,Yes
+Cape Breton University,https://www.cbu.ca,Nova Scotia,"Sydney, NS",University,English,Yes,,Yes
+Dalhousie University,https://www.dal.ca,Nova Scotia,"Halifax, NS",University,English,Yes,,Yes
+Mount Saint Vincent University,https://www.msvu.ca,Nova Scotia,"Halifax, NS",University,English,Yes,,Yes
+NSCAD University,https://nscad.ca,Nova Scotia,"Halifax, NS",University,English,Yes,,Yes
+Saint Mary’s University,https://www.smu.ca,Nova Scotia,"Halifax, NS",University,English,Yes,,Yes
+St. Francis Xavier University,https://www.stfx.ca,Nova Scotia,"Antigonish, NS",University,English,Yes,,Yes
+Université Sainte-Anne,https://www.usainteanne.ca,Nova Scotia,"Church Point, NS",University,French,Not found,,Yes
+University of King’s College,https://ukings.ca,Nova Scotia,"Halifax, NS",University,English,Not found,,Yes
+Algoma University,https://algomau.ca,Ontario,"Sault Ste. Marie, ON",University,English,Yes,,Yes
+Brock University,https://brocku.ca,Ontario,"St. Catharines, ON",University,English,Yes,,Yes
+Carleton University,https://carleton.ca,Ontario,"Ottawa, ON",University,English,Yes,,Yes
+Lakehead University,https://www.lakeheadu.ca,Ontario,"Thunder Bay, ON",University,English,Yes,,Yes
+Laurentian University,https://laurentian.ca,Ontario,"Sudbury, ON",University,Bilingual,Yes,,Yes
+McMaster University,https://www.mcmaster.ca,Ontario,"Hamilton, ON",University,English,Yes,,Yes
+Nipissing University,https://www.nipissingu.ca,Ontario,"North Bay, ON",University,English,Yes,,Yes
+OCAD University,https://www.ocadu.ca,Ontario,"Toronto, ON",University,English,Yes,,Yes
+Ontario Tech University,https://ontariotechu.ca,Ontario,"Oshawa, ON",University,English,Yes,,Yes
+Queen’s University,https://www.queensu.ca,Ontario,"Kingston, ON",University,English,Yes,,Yes
+Redeemer University,https://www.redeemer.ca,Ontario,"Ancaster, ON",University,English,Not found,,Yes
+Royal Military College of Canada,https://www.rmc-cmr.ca,Ontario,"Kingston, ON",Military College,Bilingual,Not found,,Yes
+Toronto Metropolitan University,https://www.torontomu.ca,Ontario,"Toronto, ON",University,English,Yes,,Yes
+Trent University,https://www.trentu.ca,Ontario,"Peterborough, ON",University,English,Yes,,Yes
+University of Guelph,https://www.uoguelph.ca,Ontario,"Guelph, ON",University,English,Yes,,Yes
+University of Ottawa,https://www.uottawa.ca,Ontario,"Ottawa, ON",University,Bilingual,Yes,,Yes
+University of Toronto,https://www.utoronto.ca,Ontario,"Toronto, ON",University,English,Yes,,Yes
+University of Waterloo,https://uwaterloo.ca,Ontario,"Waterloo, ON",University,English,Yes,,Yes
+University of Windsor,https://www.uwindsor.ca,Ontario,"Windsor, ON",University,English,Yes,,Yes
+Western University,https://www.uwo.ca,Ontario,"London, ON",University,English,Yes,,Yes
+Wilfrid Laurier University,https://www.wlu.ca,Ontario,"Waterloo, ON",University,English,Yes,,Yes
+York University,https://www.yorku.ca,Ontario,"Toronto, ON",University,English,Yes,,Yes
+University of Prince Edward Island,https://www.upei.ca,Prince Edward Island,"Charlottetown, PE",University,English,Yes,,Yes
+Bishop’s University,https://www.ubishops.ca,Quebec,"Sherbrooke, QC",University,English,Yes,,Yes
+Concordia University,https://www.concordia.ca,Quebec,"Montréal, QC",University,English,Yes,,Yes
+École de technologie supérieure,https://www.etsmtl.ca,Quebec,"Montréal, QC",University,French,Yes,,Yes
+École nationale d’administration publique,https://enap.ca,Quebec,"Québec, QC",University,French,Not found,,Yes
+École Polytechnique de Montréal,https://www.polymtl.ca,Quebec,"Montréal, QC",Engineering School,French,Not found,,Yes
+HEC Montréal,https://www.hec.ca,Quebec,"Montréal, QC",Business School,French,Yes,,Yes
+Institut national de la recherche scientifique,https://inrs.ca,Quebec,"Québec, QC",Research Institute,French,Yes,,Yes
+McGill University,https://www.mcgill.ca,Quebec,"Montréal, QC",University,English,Yes,,Yes
+Télé-université (TELUQ),https://www.teluq.ca,Quebec,"Québec, QC",University,French,Yes,,Yes
+Université de Montréal,https://www.umontreal.ca,Quebec,"Montréal, QC",University,French,Yes,,Yes
+Université de Sherbrooke,https://www.usherbrooke.ca,Quebec,"Sherbrooke, QC",University,French,Yes,,Yes
+Université du Québec à Chicoutimi,https://www.uqac.ca,Quebec,"Saguenay, QC",University,French,Yes,,Yes
+Université du Québec à Montréal,https://uqam.ca,Quebec,"Montréal, QC",University,French,Yes,,Yes
+Université du Québec à Rimouski,https://www.uqar.ca,Quebec,"Rimouski, QC",University,French,Yes,,Yes
+Université du Québec à Trois-Rivières,https://www.uqtr.ca,Quebec,"Trois-Rivières, QC",University,French,Yes,,Yes
+Université du Québec en Abitibi-Témiscamingue,https://www.uqat.ca,Quebec,"Rouyn-Noranda, QC",University,French,Yes,,Yes
+Université du Québec en Outaouais,https://uqo.ca,Quebec,"Gatineau, QC",University,French,Not found,,Yes
+Université Laval,https://www.ulaval.ca,Quebec,"Québec, QC",University,French,Yes,,Yes
+First Nations University of Canada,https://www.fnuniv.ca,Saskatchewan,"Regina, SK",Indigenous University,English,Not found,,Yes
+Luther College (University of Regina),https://www.luthercollege.edu,Saskatchewan,"Regina, SK",Federated College,English,Not found,,Yes
+St. Thomas More College,https://stmcollege.ca,Saskatchewan,"Saskatoon, SK",Federated College,English,Not found,,Yes
+University of Regina,https://www.uregina.ca,Saskatchewan,"Regina, SK",University,English,Yes,,Yes
+University of Saskatchewan,https://www.usask.ca,Saskatchewan,"Saskatoon, SK",University,English,Yes,,Yes

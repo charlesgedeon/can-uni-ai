@@ -1,0 +1,66 @@
+name: Scan university AI pages
+
+# Checks every indexed link, then crawls each institution's own sites for
+# AI guidance pages. Results are committed back to the branch it ran on:
+#   reports/    link check (dead, moved, changed pages)
+#   discovery/  candidate pages to review, and recall against known URLs
+# Nothing here edits the Google Sheet or the live site.
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only scan institutions whose name contains this (blank = all)"
+        required: false
+        default: ""
+      skip_discovery:
+        description: "Run the link check only"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 13 1 * *"   # 1st of each month, 13:00 UTC
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/**", ".github/workflows/scan.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install pdftotext
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
+      - name: Check links
+        run: node tools/check-links.js
+
+      - name: Discover pages
+        if: ${{ !inputs.skip_discovery }}
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            node tools/discover.js --only "${{ inputs.only }}"
+          else
+            node tools/discover.js
+          fi
+
+      # Commit before failing anything, so the reports always survive.
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add reports discovery 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Scan results $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

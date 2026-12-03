@@ -1,0 +1,89 @@
+{
+ "institution": "Trinity Western University",
+ "province": "British Columbia",
+ "base": "https://www.twu.ca/",
+ "hosts": [
+  "www.twu.ca",
+  "libguides.twu.ca",
+  "learn.twu.ca"
+ ],
+ "sitemaps": 9,
+ "sitemapUrls": 2858,
+ "crawled": 123,
+ "rawMatches": 6,
+ "allMatchedUrls": [
+  "http://twu.ca/ai-business/admission-requirements",
+  "http://twu.ca/ai-business/program-overview",
+  "http://twu.ca/ai-business/curriculum",
+  "http://twu.ca/academics/school-business/ai-business",
+  "https://www.twu.ca/admissions-aid/scholarships-financial-aid/graduate-students?utm_source=chatgpt.com%22%20%5Ct%20%22_blank",
+  "http://twu.ca/about-us/policies-guidelines/university-policies/academic-misconduct-fraud"
+ ],
+ "candidates": [
+  {
+   "url": "http://twu.ca/ai-business/admission-requirements",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.twu.ca/ai-business/admission-requirements",
+   "kind": "html",
+   "title": "Admission Requirements | Trinity Western University",
+   "textLength": 705,
+   "aiMentions": 3,
+   "text": "Breadcrumb\nHome\nAdmission Requirements\nAdmission Questions\nFor questions about admission requirements, application processes, deadlines, or next steps, please contact:\nTWU Admissions\nEmail: admissions@twu.ca\nConnect With Us\nChoosing the right graduate credential is an important decision. Our team is available to answer your questions and help you understand how the AI for Business certificate can support your professional development, entrepreneurial ambitions, or future graduate education plans.\nWhether you're exploring AI leadership, entrepreneurship, or a potential pathway into TWU's MBA program, we'd be happy to hear from you.\nAI for Business\nAdmission Requirements\nCurriculum\nProgram Overview"
+  },
+  {
+   "url": "http://twu.ca/ai-business/program-overview",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.twu.ca/ai-business/program-overview",
+   "kind": "html",
+   "title": "Program Overview | Trinity Western University",
+   "textLength": 2867,
+   "aiMentions": 12,
+   "text": "Breadcrumb\nHome\nProgram Overview\nChoose Your Pathway\nDeveloped with real-world industry professionals for real-world application, the AI for Business certificate combines a shared foundation in AI literacy with a focused application course, allowing you to align your learning with your professional goals.\nThe courses are infused with a consistent thread of ethical responsibility and Christ-centred values, grounding the certificate in the University’s Christian mission.\nIn this two-course certificate, all students begin with AI for Business Foundations , where they develop a practical understanding of AI concepts, opportunities, risks, governance considerations, and responsible implementation. From there, students will choose one of two course options, creating a specialized pathway.\nAI Leadership Pathway\nDesigned for professionals, managers, consultants, and emerging executives, this pathway focuses on leading organizational AI adoption. You'll explore strategic decision-making, governance frameworks, organizational readiness, and responsible AI implementation. Graduates gain the confidence to guide AI initiatives, evaluate opportunities, and support transformation efforts across teams and organizations.\nPotential career outcomes:\nOperations Manager\nStrategy or Innovation Leader\nBusiness Consultant\nProduct Manager\nOrganizational Change Advisor\nAI Entrepreneurship Pathway\nDesigned for founders, innovators, and aspiring entrepreneurs, this pathway focuses on identifying, validating, and developing AI-enabled business opportunities. Learners explore emerging technologies, business models, and practical applications that support venture creation and innovation.\nPotential career outcomes:\nEntrepreneur or Founder\nVenture Development Professional\nInnovation Specialist\nStartup Team Member\nBusiness Development Leader\nA Flexible Way Forward\nThe certificate is intentionally designed to provide meaningful graduate-level learning in a short, accessible format. Whether your goal is to strengthen your leadership capabilities, launch a venture, or explore future graduate studies, you'll gain practical skills that can be applied immediately in professional settings.\nEligible students may receive recognition for up to three MBA credits upon admission to TWU's MBA program. Credit recognition is intended as a pre-admission bridge and does not guarantee admission to the MBA or substitute for MBA coursework completed within the degree.\nHave Questions?\nWe're here to help you learn more about the AI for Business certificate and determine whether it's the right fit for your academic and professional goals.\nProgram Questions\nFor questions about curriculum, course delivery, pathways, or program outcomes, please contact:\nSophie Luo\nIncubator Coordinator\nEmail: sophie.luo@twu.ca\nAI for Business\nAdmission Requirements\nCurriculum\nProgram Overview"
+  },
+  {
+   "url": "http://twu.ca/ai-business/curriculum",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.twu.ca/ai-business/curriculum",
+   "kind": "html",
+   "title": "Curriculum | Trinity Western University",
+   "textLength": 2025,
+   "aiMentions": 18,
+   "text": "Breadcrumb\nHome\nCurriculum\nThis is a two-course certificate. All students must take MINC 501 and then choose either MINC 502 or MINC 503 to create their specialized pathway.\nMINC 501 — AI for Business Foundations\nThis course introduces the foundations and practical uses of artificial intelligence in business and society. Students explore how AI systems function and examine applications such as generative AI, automation, decision support, and AI-enabled workflows. The course also develops students’ ability to evaluate AI outputs critically, with attention to limitations, bias, risk, and ethical responsibility. Emphasis is placed on responsible use, discernment, integrity, and stewardship in the application of AI.\nMINC 502 — Building an AI Business\nThis course prepares students to identify, validate, and develop AI-enabled business opportunities. Students explore customer problems, venture design, product-market fit, experimentation, business models, and go-to-market strategies for AI-enabled products and services. The course also addresses the ethical, social, legal, and human implications of AI-driven innovation. Emphasis is placed on responsible commercialization, integrity, and the creation of meaningful customer and societal value.\nMINC 503 — AI Strategy for Business Leaders\nThis course prepares students to lead the strategic adoption and implementation of artificial intelligence within organizations. Students examine AI strategy, organizational readiness, governance, risk management, competitive advantage, and AI-enabled transformation. The course develops practical decision-making and leadership skills for evaluating opportunities, aligning AI initiatives with organizational goals, and leading cross-functional change. Emphasis is placed on ethical oversight, accountability, integrity, and responsible leadership.\n*These course details are currently under review. Course offerings and descriptions may be subject to change.\nAI for Business\nAdmission Requirements\nCurriculum\nProgram Overview"
+  },
+  {
+   "url": "http://twu.ca/academics/school-business/ai-business",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.twu.ca/academics/school-business/ai-business",
+   "kind": "html",
+   "title": "AI for Business | Trinity Western University",
+   "textLength": 3587,
+   "aiMentions": 15,
+   "text": "Breadcrumb\nHome\nAcademics\nSchool of Business\nAI for Business\nLead with confidence, integrity, and vision in the age of artificial intelligence.\nRequest Info\nApply Now\nGain strategic yet practical AI expertise for today’s business and leadership challenges.\nArtificial intelligence is transforming how organizations operate, innovate, and compete. The AI for Business certificate, offered through TWU’s EMBARK venture incubator, equips professionals, entrepreneurs, and aspiring leaders with the knowledge, frameworks, and practical skills to navigate this rapidly evolving landscape with confidence and moral clarity.\nDesigned for those who want to leverage AI without needing a technical background, this two-course graduate-level certificate focuses on responsible application, strategic decision-making, and real-world business impact. Through a shared foundation in AI literacy and one of two specialized pathways, you'll learn how to evaluate opportunities, understand risks, and identify meaningful ways to create value using AI.\nDelivered fully online in a flexible six-week format, the certificate fits the schedules of working professionals while providing immediate, practical learning outcomes. Eligible learners may also receive recognition for up to three MBA credits upon admission to TWU's MBA program, offering a potential pathway into future graduate business studies.\nAdmission to the MBA is subject to normal admission requirements and is not guaranteed through completion of the certificate alone.\nDegrees\nGraduate Certificate\nRelated Programs\nBusiness (MBA)\nLeadership (MA)\nProgram Highlights\nDelivery Method\nDelivery Method\nOnline with in-person option\nAnticipated Length\nAnticipated Length\n6 weeks\nPathways\nPathways\nAI Leadership or AI Entrepreneurship\nProgram Info\nAdmission Requirements\nFind out what you need to join our community.\nLearn More\nProgram Overview\nExplore the certificate pathways and learning outcomes.\nLearn More\nSchool of Business\nLearn more about graduate business education at TWU.\nLearn More\nMeet the Faculty\nMeet some of our world class faculty and staff inspiring great minds and changing the world.\nRobert Ian Angell, MBA\nAssistant Dean, School of Business; Assistant Professor of Business\nView Profile\nCareers in Business with AI\nAs organizations increasingly adopt AI technologies, professionals who can evaluate, lead, and apply AI responsibly are in growing demand. This certificate can help prepare you for leadership, innovation, strategy, consulting, operations, product development, and entrepreneurial roles where AI-informed decision-making is becoming essential. Graduates may also use the certificate as a stepping stone toward further graduate business education.\nNews & Events\nRelated News\nTWU & TUFE celebrate 14 years of partnership as Great Wall MBA welcomes 2026 cohort\nThe longstanding Sino-Canadian partnership continues to develop globally minded business leaders…\nTWU & BC-IBN Youth Council bring entrepreneurs together at TWU Richmond\nEMBARK entrepreneurs connect with Richmond’s business community at World Cup watch party\nTWU Richmond and the Richmond Chamber of Commerce brought students, entrepreneurs, and business…\nTurning opportunity into outcomes at EMBARK\nFrom experiential learning to career launch, students turn their skills into professional…\nSee All\nRelated Events\nPreview Day\nFeb. 26, 2027, 8:15 a.m. – 5 p.m. — Langley Campus\nWe are thrilled to have you joining us for Preview Day! This will be an amazing opportun"
+  },
+  {
+   "url": "http://twu.ca/about-us/policies-guidelines/university-policies/academic-misconduct-fraud",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.twu.ca/about-us/policies-guidelines/university-policies/academic-misconduct-fraud",
+   "kind": "html",
+   "title": "Academic Misconduct & Fraud | Trinity Western University",
+   "textLength": 1616,
+   "aiMentions": 4,
+   "text": "Breadcrumb\nHome\nAbout Us\nPolicies & Guidelines\nUniversity Policies\nAcademic Misconduct & Fraud\nOne of the core values of Trinity Western University is the integration of high standards of personal, moral, and spiritual integrity with academic excellence. As such, the University considers it a serious offence when an individual knowingly acts, or fails to act, in a manner to gain unearned academic credit.\nIt is the student’s responsibility to inform him or herself as to what constitutes academic misconduct, and to address any questions to the individual professors with whom he or she is dealing. It is the instructor’s responsibility to confront any student who, in the instructor’s judgment, has committed an act of academic misconduct.\nThe penalty for an act of academic misconduct will be assigned according to procedures listed below. The University does not record acts of academic misconduct on student transcripts, but does keep a permanent record of such acts for internal purposes.\nA 2-18 Policy on Academic Misconduct & Fraud\nA 2-18 Procedures on Academic Misconduct & Fraud\nA 2-30 Use of Generative AI in Teaching & Learning\nA 2-30 Guidelines for Use of Generative AI in Teaching & Learning\nPolicies & Guidelines\nUniversity Policies\nAcademic Freedom at TWU\nAcademic Misconduct & Fraud\nCampus Notification\nMovie Viewing Policy\nResearch Policies & Forms\nAnimal Care Policies\nPolicies Relevant to Tri-Agency Compliance\nTWU Camps Registration Policies\nTrademark & Branding Protection\nAnimals on Campus\nBullying & Harassment Policy\nClass/Service Disruption by Emergencies Policy\nMobile Terms & Conditions"
+  }
+ ]
+}

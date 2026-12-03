@@ -1,0 +1,129 @@
+{
+ "institution": "Algoma University",
+ "province": "Ontario",
+ "base": "https://algomau.ca/",
+ "hosts": [
+  "algomau.ca",
+  "library.algomau.ca"
+ ],
+ "sitemaps": 13,
+ "sitemapUrls": 1991,
+ "crawled": 122,
+ "rawMatches": 14,
+ "allMatchedUrls": [
+  "https://library.algomau.ca/ai-resources/",
+  "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/",
+  "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/using-generative-ai-responsibly/",
+  "https://algomau.ca/academics/academic-integrity-office/",
+  "https://algomau.ca/academics/academic-integrity-office/academic-integrity-at-algoma-u/",
+  "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/",
+  "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/",
+  "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/understanding-the-balance-of-probabilities/"
+ ],
+ "candidates": [
+  {
+   "url": "https://library.algomau.ca/ai-resources/",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://library.algomau.ca/ai-resources/",
+   "kind": "html",
+   "title": "AI Resources – Arthur A. Wishart Library",
+   "textLength": 475,
+   "aiMentions": 8,
+   "text": "A collection of AI resources for both students and faculty.\nAlgoma University Policies and Guidelines\nGuidelines for the Responsible Use of Generative AI by Students\nGuidelines for the Responsible Use of Generative AI in Teaching and Learning\nExternal Resources\nAI learning modules (Concordia University)\nCentre for Artificial Intelligence Ethics, Literacy and Integrity (CAIELI, University of Calgary)\nResponsible AI tool selection for researchers (University of Birmingham)"
+  },
+  {
+   "url": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/",
+   "kind": "html",
+   "title": "Guidelines for the Responsible Use of Generative AI in Teaching and Learning - Algoma University",
+   "textLength": 1627,
+   "aiMentions": 17,
+   "text": "Home > Academics > Academic Integrity Office > Faculty Resources on Academic Integrity > Guidelines for the Responsible Use of Generative AI in Teaching and Learning\nGuidelines for the Responsible Use of Generative AI in Teaching and Learning\nAs the use of generative AI tools continues to grow in higher education, instructors at Algoma University are encouraged to reflect carefully on how these tools are used in their teaching practices and classroom environments.\nFiling a Notice of Offence\nBalance of Probabilities\nFaculty Support Tools\nTo support this, the Teaching and Learning and Technical Support Committee has prepared official guidelines that outline key principles, ethical considerations, and recommended practices related to generative AI in instruction and assessment.These guidelines were approved by the Algoma University Senate on May 2, 2025.\nThese guidelines address important topics, including:\nWhen and how generative AI can be used in course design and teaching\nWhat instructors should communicate to students about AI use in their courses\nHow AI relates to academic integrity and the university’s policy on misconduct\nEthical and privacy concerns when using AI tools in assessments or feedback\nRecommendations for transparent and responsible AI use by both faculty and students\nWhether you prohibit the use of AI in your classroom or integrate it into your teaching, this resource will help you make informed, policy-aligned decisions that protect student learning and uphold academic standards.\nClick here to read the full Guidelines for the Responsible Use of Generative AI in Teaching and Learning."
+  },
+  {
+   "url": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/using-generative-ai-responsibly/",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/using-generative-ai-responsibly/",
+   "kind": "html",
+   "title": "Using Generative AI Responsibly at Algoma University - Algoma University",
+   "textLength": 1493,
+   "aiMentions": 18,
+   "text": "Home > Academics > Academic Integrity Office > Academic Integrity for Students > Using Generative AI Responsibly at Algoma University\nUsing Generative AI Responsibly at Algoma University\nWith the rapid rise of tools like ChatGPT, Copilot, and Gemini, it’s more important than ever for students to understand when and how these technologies can be used in academic work.\nTypes of Academic Integrity Violations\nGuidance\nAppealing a Notice of Offence\nSupport and Resources\nTo help you navigate this, Algoma University has developed the Guidelines for the Responsible Use of Generative AI by Students, approved by Senate on May 2, 2025. These guidelines explain:\nWhen the use of Generative AI is allowed—and when it isn’t\nHow AI use relates to academic integrity\nWhat counts as ethical and responsible use of AI in your learning\nHow to protect your privacy when using AI tools\nBest practices for completing your coursework responsibly , including tips on how to protect your work, demonstrate authorship, and avoid unintentional academic integrity violations when using AI tools\nWhether you’ve used AI before or are just getting started, it’s essential to understand how to use these tools responsibly at university.\nClick here to read the full student guidelines on the responsible use of Generative AI.\nIf you’re unsure about anything in the guidelines or have questions about using AI in a specific course, talk to your instructor or contact the Academic Integrity Office at [email protected] ."
+  },
+  {
+   "url": "https://algomau.ca/academics/academic-integrity-office/",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/",
+   "kind": "html",
+   "title": "Academic Integrity Office - Algoma University",
+   "textLength": 1436,
+   "aiMentions": 0,
+   "text": "Home > Academics > Academic Integrity Office\nWelcome to the Academic Integrity Office\nThe Academic Integrity Office (AIO) at Algoma University plays a central role in promoting a culture of honesty, responsibility, and fairness in academic work. Our work is organized into three broad areas of focus.\nContact\n[email protected]\nPolicy-Related Functions\nThe AIO contributes to the ongoing development and implementation of academic integrity policy by:\nResearching, reviewing, and recommending revisions to the Disciplinary Regulations on Academic Integrity.\nPromoting awareness and understanding of the policy across the university community.\nMonitoring compliance with the policy and ensuring procedures are followed by all stakeholders.\nLearn More\nFaculty Engagement\nWe aim to work closely with faculty to support and promote academic integrity through:\nHosting academic integrity workshops tailored for faculty members\nOffering one-on-one consultations on academic integrity concerns or questions\nDeveloping and sharing practical tools and resources to support faculty processes\nLearn More\nStudent Engagement\nOur office is committed to helping students understand and uphold academic integrity by:\nDelivering student-focused academic integrity workshops\nProviding individual consultations for students with questions or concerns\nRaising awareness of resources designed to support student learning and success with integrity\nLearn More"
+  },
+  {
+   "url": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-at-algoma-u/",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-at-algoma-u/",
+   "kind": "html",
+   "title": "Academic Integrity at Algoma U - Algoma University",
+   "textLength": 2396,
+   "aiMentions": 0,
+   "text": "Home > Academics > Academic Integrity Office > Academic Integrity at Algoma U\nAcademic Integrity at Algoma University\nAcademic integrity is a foundational value at Algoma University, essential to maintaining the credibility and reputation of our academic programs and credentials.\nThe Disciplinary Regulations on Academic Integrity establish the framework for addressing all academic integrity related matters at the university. These regulations guide how violations are identified, reported, and resolved, and ensure that academic standards are upheld consistently, transparently and fairly.\nThe current policy was approved by the Algoma University Senate on January 10, 2025 and came into force the same day.\nFaculty Resources\nStudent Resources\nCore Values and Ethical Commitments\nAt Algoma University, academic integrity is grounded in six core values recognised by the International Center for Academic Integrity: honesty, trust, fairness, respect, responsibility, and courage. These values are deeply aligned with the Seven Grandfather Teachings of the Anishinaabe people—honesty, wisdom, respect, bravery, truth, humility, and love.\nTogether, these principles are more than just ideals; they shape how we approach our academic work, how we treat one another, and how we make decisions. They call us to act ethically, honestly, and responsibly in every aspect of university life.\nAlgoma’s academic integrity framework reflects a shared commitment to learning with honour, and treating each other with fairness and respect.\nPurpose of the Policy\nThe primary objective of the academic integrity policy is to protect the integrity and value of the academic credentials issued by Algoma University—such as degrees and certificates—by ensuring they reflect the genuine knowledge, skills, and competencies of their recipients.\nWhat the Policy Covers\nTo preserve the value of its credentials, the policy outlines:\nAcademic Integrity Violations Under Section 6\nDefinitions and examples of actions that constitute breaches of academic integrity.\nProcedure for Filing a Notice of Offence Under Section 8\nA step-by-step process for reporting suspected academic integrity violations.\nPenalties and Sanctions Under Section 7\nPossible consequences for violations, depending on the severity and circumstances.\nAppeals Process Under Section 9\nProcedures for students who wish to appeal a Notice of Offence."
+  },
+  {
+   "url": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/",
+   "kind": "html",
+   "title": "Academic Integrity for Students - Algoma University",
+   "textLength": 1729,
+   "aiMentions": 2,
+   "text": "Home > Academics > Academic Integrity Office > Academic Integrity for Students\nAcademic Integrity for Students\nAcademic integrity is a core value at Algoma University. As a student, you are expected to uphold the principles of honesty, trust, fairness, respect, responsibility, and courage in all aspects of your academic work.\nThis webpage is your central hub for understanding academic integrity, learning how to avoid misconduct, and accessing the support you need to succeed with integrity.\nTypes of Academic Integrity Violations\nGuidance\nAppealing a Notice of Offence\nSupport and Resources\nUsing Generative AI Responsibly\nWhy Academic Integrity Matters\nAcademic integrity is a foundational value of learning and scholarship. It reflects your commitment to learning honestly and fairly, and it plays a critical role in your academic and professional development.\nUpholding academic integrity is also essential to ensure that the degrees and credentials issued by Algoma University are respected and recognized. When every student is held to the same academic standards, it protects the value of your education and the reputation of the university as a whole.\nBenefits of Academic Integrity\nPersonal Growth : You learn more deeply and meaningfully when you engage honestly with your work.\nInstitutional Trust : Employers and graduate programs rely on the credibility of Algoma University’s credentials.\nFairness : Academic integrity ensures that all students are evaluated on their own merit.\nConsequences of Violations\nViolations can result in disciplinary actions, including grade penalties, suspension, or expulsion. They can also harm your academic record and future opportunities.\nNeed Help?\nEmail us at [email protected]"
+  },
+  {
+   "url": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/",
+   "kind": "html",
+   "title": "Faculty Resources on Academic Integrity - Algoma University",
+   "textLength": 1498,
+   "aiMentions": 2,
+   "text": "Home > Academics > Academic Integrity Office > Faculty Resources on Academic Integrity\nFaculty Resources on Academic Integrity\nThis page provides information and links to resources designed to support faculty members in upholding academic integrity at Algoma University.\nFiling a Notice of Offence\nBalance of Probabilities\nFaculty Support Tools\nUsage of Generative AI\nOur Role\nThe Academic Integrity Office serves as a facilitator in promoting academic integrity across the university. We support faculty by helping to ensure compliance with the university’s Academic Integrity Policy and by providing guidance on prevention, investigation, and resolution of academic integrity matters.\nThe Academic Integrity Office does not make decisions related to the filing of Notices of Offence or appeals.\nHow We Can Support You\nThe Academic Integrity Office can assist faculty by:\nAnswering questions about academic integrity policies and procedures\nAdvising on how to investigate suspected violations\nProviding guidance on preventive strategies\nAssisting in determining whether a violation has occurred\nSupporting other academic integrity-related concerns\nConnect With Us:\nWe encourage you to reach out with any questions or concerns:\nEmail : [email protected]\nWe Welcome Your Feedback\nThe Academic Integrity Office values faculty input and continually seeks to improve our services. Please feel free to contact us to share your feedback on how we can better support you in relation to academic integrity."
+  },
+  {
+   "url": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/understanding-the-balance-of-probabilities/",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/understanding-the-balance-of-probabilities/",
+   "kind": "html",
+   "title": "Understanding the Balance of Probabilities - Algoma University",
+   "textLength": 3589,
+   "aiMentions": 2,
+   "text": "Home > Academics > Academic Integrity Office > Faculty Resources on Academic Integrity > Understanding the Balance of Probabilities\nUnderstanding the Balance of Probabilities\nWhen investigating and determining whether an Academic Integrity Violation (AIV) has occurred, faculty at Algoma University are required to use the balance of probabilities as the standard of proof. This page explains what that means, why it matters, and how to apply it in practice.\nSections 8.2 and 4.6 of the Disciplinary Regulations on Academic Integrity require faculty members to apply the balance of probabilities standard when deciding whether to file a Notice of Offence.\nFiling a Notice of Offence\nFaculty Support Tools\nUsage of Generative AI\nWhat is the Balance of Probabilities?\nThe balance of probabilities is the standard of proof used to determine whether a student has committed an academic integrity offence under Algoma University’s Disciplinary Regulations on Academic Integrity .\nThis standard requires that, based on the evidence available, it is more likely than not that the academic integrity violation occurred. In other words, if you are more certain, than not, that the academic misconduct happened, the standard has been met.\nThis is fundamentally different from the “beyond a reasonable doubt” threshold used in criminal law, which requires near-certainty beyond reasonable doubt. The balance of probabilities is more appropriate for academic decision-making, as it allows faculty members to weigh available evidence and make reasoned decisions.\nKey Principles\nThe burden of proof is on the university , not the student. It is up to the faculty members to demonstrate, based on valid and relevant evidence, that the misconduct more likely than not took place.\nThe process must be fair and impartial . Your investigation and decision-making must follow a procedurally fair, unbiased, and evidence-based process.\nYou are not required to eliminate all doubt , but you must be able to justify your decision based on a careful and honest evaluation of the available evidence.\nApplying the Balance of Probabilities: A Practical Approach\nWhen determining whether to proceed with a Notice of Offence, consider the following:\nWhat does the evidence show?\nReview all relevant materials. For example, student submissions, similarity reports, metadata, communications, and discussions with the student.\nIs there a plausible innocent explanation?\nAsk yourself: Is it more reasonable to conclude that a violation occurred, or that there is an alternative, legitimate explanation for the anomaly?\nHow strong and consistent is the evidence?\nEvaluate multiple pieces of information together. You are not looking for a single definitive proof, but rather a consistent pattern that tips the scale toward establishing that the student “more likely than not” committed a violation.\nWould a reasonable person in your position reach the same conclusion?\nUse your judgment and professional experience as a university faculty member. Decisions should be grounded in fairness and supported by documentation.\nWhy this matters\nUsing the balance of probabilities ensures that:\nStudents are treated fairly , with decisions made on reasonable and evidence-based grounds.\nFaculty members are empowered to act with confidence, even in cases where certainty is impossible.\nSupporting Resources\nExamples of Balance of Probabilities in Use\nFaculty Guide to Filing a Notice of Offence\nDetermining Whether to File a Notice of Offence\n"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "institution": "Brandon University",
+ "province": "Manitoba",
+ "base": "https://www.brandonu.ca/",
+ "hosts": [
+  "www.brandonu.ca",
+  "libguides.brandonu.ca"
+ ],
+ "sitemaps": 6,
+ "sitemapUrls": 105,
+ "crawled": 122,
+ "rawMatches": 2,
+ "allMatchedUrls": [
+  "https://libguides.brandonu.ca/academicintegrity",
+  "https://www.brandonu.ca/governors/files/Student-Non-Academic-Misconduct-Policy-October-2021.pdf"
+ ],
+ "candidates": [
+  {
+   "url": "https://libguides.brandonu.ca/academicintegrity",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://libguides.brandonu.ca/academicintegrity",
+   "kind": "html",
+   "title": "Academic Integrity - Academic Integrity - LibGuides at Brandon University",
+   "textLength": 4921,
+   "aiMentions": 1,
+   "text": "Academic Integrity - Academic Integrity - LibGuides at Brandon University\nSkip to Main Content\nSearch this Guide\nSearch\nAcademic Integrity: Academic Integrity\nJohn E. Robbins Library's Guide to Academic Integrity.\nAcademic Integrity\nWhat is Academic Integrity?\nWhat is Academic Dishonesty?\nLibrary Resources\nAcademic Skills Centre\nCitation Guides\nWhat is Academic Integrity?\nWhat is Academic Integrity? Why Is It Important?\nThe International Center for Academic Integrity defines academic integrity as \"... a commitment, even in the face of adversity, to six fundamental values: honesty, trust, fairness, respect, responsibility, and courage. From these values flow principles of behavior that enable academic communities to translate ideals into action. The Fundamental Values of Academic Integrity describes these core values in detail and provides examples of how to put them into practice on campuses, in classrooms, and in daily life. \" 1\nWhat is Academic Dishonesty?\nAcademic Dishonesty\nWhat does academic dishonesty look like? As per Brandon University's Academic Integrity Policy :\nPlagiarism\nRepresentation of thoughts, writing/creative work, or inventions derived from another source as one’s own. In the University community, plagiarism includes, but is not limited to the following:\n&bull; Work which is submitted or presented in partial fulfilment of course/degree requirements as one’s own work that was completed, in whole or in part, by another individual\n&bull; Portions of the work extracted from another source without proper and full credit to the original source (e.g. concepts, sentences, graphics, data, ideas presented through paraphrase); this could include unauthorized use of AI\n&bull; The entirety of a work copied from another source\nPlagiarism can also include re-using one’s own work without permission, such as submitting work in one course that has been or is simultaneously being submitted for credit in another course without the expressed written permission of all instructors involved. In such cases, the entirety of the work may originate with the student; nevertheless, plagiarism has occurred. Plagiarism can also include performing the same musical piece for credit in more than one course without the expressed written permission of all instructors involved.\nCheating\nAny dishonest and/or deceptive action carried out as part of a University activity or within a University relationship. In the University community, cheating includes, but is not limited to the following:\n&bull; Using, giving, receiving, or the attempt to use, give or receive unauthorized information related to an examination in oral, written or other form\n&bull; Sharing answers or information directly related to the assessment activity when doing take-home or online assignments, tests or examinations except where the instructor has authorized collaborative work\n&bull; Copying an essay, examination, report or like form of evaluation\n&bull; Allowing another to copy an essay, examination, report or like form of evaluation\n&bull; Impersonating another person in an examination or test, being knowingly impersonated by another person in an examination or test, and/or serving as a confederate in such activities\n&bull; Buying or otherwise obtaining term papers or assignments for submission as one’s own\n&bull; Unauthorized use of an editor o The instructor should specify the extent of editing that is authorized. Students should consult with the instructor if they are unsure about "
+  },
+  {
+   "url": "https://www.brandonu.ca/governors/files/Student-Non-Academic-Misconduct-Policy-October-2021.pdf",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Student Non-Academic Misconduct Policy",
+   "status": 200,
+   "finalUrl": "https://www.brandonu.ca/governors/files/Student-Non-Academic-Misconduct-Policy-October-2021.pdf",
+   "kind": "pdf",
+   "title": "Student-Non-Academic-Misconduct-Policy-October-2021.pdf",
+   "textLength": 35498,
+   "aiMentions": 0,
+   "text": "Page 1 of 15\n First Approved:\n November 24, 2018\n Student Non-Academic Misconduct\n Policy Updated:\n October 15, 2021\n Approved by Board of Governors Revised:\nBoard of Governors\n Administered by Vice-President (Academic October 15, 2021\n Policy & Provost)\n Brandon University is dedicated to promoting the intellectual and personal growth of its\n students. For effective operation the University depends on its members to respect each other\n by upholding community standards of conduct. It is the responsibility of each student to\n contribute to an environment of trust and respect that protects the freedom of all to live, work,\n and learn together. Any actions that undermine the ability of the University to achieve its\n purpose diminish the educational experience of its members.\n Every student enjoys the opportunity to participate in the academic and social life of the\n University regardless of:\n i. ancestry, including colour and perceived race;\n ii. nationality or national origin;\n iii. ethnic background or origin;\n iv. religion or creed, or religious belief, association or activity;\n v. age;\n vi. sex including sex-determined characteristics or circumstances;\n vii. gender identity and gender expression;\n viii. sexual orientation;\n ix. marital or family status;\n x. source of income;\n xi. political belief, political association or political activity (including union affiliation or\n activity);\n xii. physical or mental disability or related characteristics or circumstances; and\n xiii. social disadvantage.\n All Brandon University students are expected to subscribe to the principles embodied in this\n Policy.\n This document is available in PDF format on the Brandon University website. This document can\n be attained in alternative formats from the Office of the President, Room 116 Clark Hall.\n\f Page 2 of 15\nPurpose\nThe purpose of this Policy is to:\n - Communicate the University’s expectations with respect to student behaviour;\n - Protect the health, safety and security of students, faculty and staff;\n - Preserve the orderly operation of the University.\nScope\nThis policy applies to actions, interactions, and behaviours of students that occur on or off (in\nperson or by distance delivery) Brandon University campuses including the business of Brandon\nUniversity or other actions sanctioned by or representing the University including but not\nlimited to athletic events, work term, clinical placements, academic or professional\nconferences, volunteer activities, and academic or field research work. A violation of this policy\nmay include, but is not limited to electronic communications: social media, text messages,\nemail, etc.\nA Student enrolled in Professional Programs is bound by and shall comply with the\nProfessional Code of Ethics governing that profession and the practice of its discipline.\nA complaint of Student Non-Academic Misconduct which is alleged to have occurred in a\nUniversity residence is subject to the Residence Agreement and the conduct process outlined in\nthe Residence Handbook; except where the alleged misconduct, at the discretion of the\nResidence Manager is deemed to be sufficiently serious to be directly referred to the Dean of\nStudents to be dealt with under this Policy.\nInappropriate student behaviour may also be addressed via the Sexualized Violence Prevention\nPolicy, the Discrimination and Harassment Prevention Policy, and the Policy on Academic\nDishonesty and Misconduct. Brandon University students have a responsibility to adhere to\n"
+  }
+ ]
+}

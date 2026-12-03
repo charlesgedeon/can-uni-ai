@@ -1,0 +1,16 @@
+{
+ "institution": "Université de Saint-Boniface",
+ "province": "Manitoba",
+ "base": "https://ustboniface.ca/",
+ "hosts": [
+  "ustboniface.ca",
+  "sites.ustboniface.ca",
+  "sites2.ustboniface.ca"
+ ],
+ "sitemaps": 8,
+ "sitemapUrls": 705,
+ "crawled": 12,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

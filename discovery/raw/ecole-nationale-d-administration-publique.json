@@ -1,0 +1,32 @@
+{
+ "institution": "École nationale d’administration publique",
+ "province": "Quebec",
+ "base": "https://enap.ca/",
+ "hosts": [
+  "enap.ca",
+  "bibliotheque.enap.ca",
+  "enap.libguides.com"
+ ],
+ "sitemaps": 9,
+ "sitemapUrls": 1433,
+ "crawled": 123,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://enap.ca/formation/programmes-etudes/cours/intelligence-artificielle-administration-publique-avantages-enjeux-defis-gestion-enp7341-30"
+ ],
+ "candidates": [
+  {
+   "url": "https://enap.ca/formation/programmes-etudes/cours/intelligence-artificielle-administration-publique-avantages-enjeux-defis-gestion-enp7341-30",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://enap.ca/formation/programmes-etudes/cours/intelligence-artificielle-administration-publique-avantages-enjeux-defis-gestion-enp7341-30",
+   "kind": "html",
+   "title": "L’intelligence artificielle dans l’administration publique : avantages, enjeux et défis de gestion | ENAP",
+   "textLength": 2123,
+   "aiMentions": 9,
+   "text": "Cours\nNouveau\nL’intelligence artificielle dans l’administration publique : avantages, enjeux et défis de gestion\nNombre de crédits : 1\nCode : ENP7341-30\nCycle du cours : 2 e cycle\nDescription\nL'intelligence artificielle occupe une place de plus en plus importante dans la gestion des services publics et dans l’élaboration des politiques et des programmes. L’intelligence artificielle procure des avantages indéniables pour les organisations publiques, ne serait-ce que par le gain d’efficacité et d’efficience découlant de l’automatisation de tâches à faible valeur. Cependant, son utilisation comporte aussi d’importants enjeux\néthiques (exemple : biais, explicabilité et responsabilité);\ninformationnelles (exemple : disponibilité et qualité des données);\ntechnologiques (exemple : interopérabilité des systèmes);\norganisationnels (exemple : valorisation de la donnée et disponibilité de l'expertise);\nenvironnementaux (exemple : empreinte carbone).\nCe cours aborde les concepts généraux relatifs à l’intelligence artificielle (exemple : apprentissage profond, analyse prédictive, système d’intelligence artificielle) ainsi que les avantages, les enjeux, les défis et les risques de gestion qui accompagnent son déploiement en administration publique. Il aborde aussi les mesures gouvernementales qui visent à encadrer de façon responsable l’intelligence artificielle, en particulier dans l’administration publique québécoise.\nObjectifs\nAu terme de ce cours, la personne étudiante sera capable de :\nde distinguer les concepts généraux relatifs à l’intelligence artificielle;\nd’analyser les avantages, les enjeux, les défis et les risques de gestion associés à l’utilisation de l’intelligence artificielle en administration publique;\nde tenir compte des mesures d’encadrement gouvernemental lors de l’utilisation de l’intelligence artificielle, en particulier dans l’administration publique québécoise.\nNote : Plusieurs types de cours sont offerts (présentiel, hybride, comodal, à distance, etc.). L'information pour chaque cours est précisée sur l'horaire.\nFormations associées\nMicroprogramme en gouvernance du numérique"
+  }
+ ]
+}

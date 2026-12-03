@@ -1,0 +1,111 @@
+URL: https://www.ufv.ca/teaching-and-learning/artificial-intelligence/
+Final URL: https://www.ufv.ca/teaching-and-learning/artificial-intelligence/
+Title: Teaching and Learning Centre > Artificial Intelligence | UFV.ca
+Fetched: 2026-12-03
+
+Teaching and Learning Centre > Artificial Intelligence | UFV.ca
+Artificial Intelligence" />
+Future Students
+International
+Current Students
+Alumni
+Donors
+Calendar
+myUFV
+myClass
+Library
+Careers
+UFV / Teaching and Learning Centre / Artificial Intelligence
+Brightspace Tutorials
+Find an event
+Find a workshop
+Book a consultation
+Request a Course Review
+ConnectED event
+Artificial Intelligence
+The UFV Artificial Intelligence website is now live. Explore AI principles, guidelines, and resources developed to support teaching and learning at UFV. Explore the AI website .
+Browse this page to explore UFV AI Principles, AI Guidelines developed by TLC and other AI resources for teaching and learning. As the field of generative AI is evolving rapidly, this page will continue to be updated with additional guidance and resources for instructors in an effort to support them in navigating the changing educational landscape.
+What is AI?
+Artificial Intelligence (AI) aims to create machines controlled by computers or software that mimic human cognitive functions (intelligence) such as learning, problem-solving, logical reasoning, perception or understanding natural language.
+Types of AI:
+Reactive AI responds to specific input with always the same output, without learning from past experiences. Examples of reactive AI are autonomous robotic vacuum cleaners.
+Predictive AI analyzes data to predict future events or behaviors, looking for patterns in data collected from users. Examples of predictive AI are the personalized recommendation systems in platforms such as Amazon, Netflix or Spotify, where products are suggested based on user’s preferences.
+Generative AI (GenAI) is a type of AI that has the capability to generate new content. It refers to algorithms or models that have been trained on large sets of existing data so that they can create text, images, code, and other forms of content. GenAI models learn to recognize patterns in the training data and build predictive models based on this learning. You can further refine the generated content by providing feedback to the AI tool, or by editing your original prompt to meet your specific needs. Examples of GenAI tools are ChatGPT, CoPilot or MidJourney.
+Agentic AI refers to AI systems that can independently plan, make decisions, and carry out multi-step tasks to achieve a goal on a user's behalf. While Generative AI creates content in response to a prompt, Agentic AI can take actions, use digital tools, gather information from multiple sources, solve complex multifaceted problems and adapt its approach with minimal human intervention.
+Examples of Agentic AI include AI assistants that can schedule meetings, research and organize information, analyze documents, generate reports, or automatically complete workflows involving several applications. In post-secondary education, Agentic AI can provide personalized support, improve student engagement and streamline workflows, but it also presents challenges related to academic integrity, privacy, accountability, and the need for ongoing human oversight. Agentic AI agents have the potential to independently navigate a digital tool such as Brightspace, consult course resources, open quizzes or activities and complete and submit them on the student’s behalf. Learn more about Agentic AI with this guide for academic institutions .
+If you would like to learn more about AI in teaching and learning, we encourage you to connect with TLC members. Whether you are exploring these technologies for the first time, considering new applications, or prohibiting its use, we can support you in assessing opportunities, limitations, and implications for student learning, assessment, and academic integrity.
+UFV AI Principles
+Artificial intelligence is transforming the way we teach, learn and work. We must carefully consider both the benefits and challenges that come with it. Balancing human-AI interactions requires careful planning and consideration. UFV created the Artificial Intelligence Task Force (AITF) to gather input from all university stakeholders and develop institution-wide AI principles to ensure that its integration into education is beneficial and aligned with UFV core values. These seven overarching principles were developed through a receptive, flexible, and proactive lens, keeping in mind the diverse needs of the various sectors of the UFV community. Academic, research, and administrative units can apply these principles for guiding them in the degree and nature of AI use in their respective areas.
+UFV AI Principles (PDF)
+Integrity and Innovation
+Flexibility, Adaptability, and Effectiveness
+Informed, Balanced, and Appropriate Use
+Data, Content, and Governance
+Ethics, Digital Literacy, Regulation
+Inclusion and Accessibility
+Positive Mindset, Forward Leaning Approaches
+TLC AI Guidelines
+TL C has focused on creating guidelines that support instructors in applying each of the UFV AI Principle s in the ir pedagogy . The guidelines urge instructors to b e open, innovative, and flexible to technology . They also encourage instructors to critically analyze the ethical implications of using generative AI tools and take steps to mitigate them .
+TLC AI Guidelines (WORD)
+TLC AI Guidelines (PDF)
+Use of AI Detection Tools
+A large number of detection tools have emerged in the market to try and assuage educators’ concerns around academic integrity that have resurfaced with the prevalence of generative AI tools. These tools currently fail to reliably distinguish between content which is original from that which is generated. They may frequently come up with false positive s, incorrectly detec ting AI generated content i n a student’s original work ( Dalalah & Dalalah , 2023 ; Elkhatat , Elsaid, & Almeer, 2023 ) .
+Moreover, when content is flagged as generated , detection tools do not produce a similarity report showing the sourc es from which tha t content may have come from ( Dalalah & Dalalah , 2023) . Of great concern is also the potential of bias in detection tools due to the language models used to develop them . Evidence shows that detection tools are more likely to wrongly label non-native English writing as generated (Liang et al., 2023). The ability of detection tools to mitigate against such bia s has not been substantiated yet. Due to the fallibility of AI detection tools, UFV has not approved the use of any detection tools as of yet . This stance is consistent with that of several other post-secondary educational institutions across British Columbia.
+Since detection tools are likely to be more detrimental to teaching and learning than beneficial, the university has decided to err on the side of caution until the effectiveness and accuracy of these tools has been widely established .
+Research Articles: Unreliability of AI Detection Tools
+Dalalah, D. & Dalalah, O. M. A. (2023). The false positives and false negatives of generative AI detection tools in education and academic research: The case of ChatGPT . The International Journal of Management Education, 21 (2), https://doi.org/10.1016/j.ijme.2023.100822 .
+Elkhatat, A. M., Elsaid, K., & Almeer, S. (2023). Evaluating the efficacy of AI content detection tools in differentiating between human and AI-generated text . International Journal for Educational Integrity, 19 . https://doi.org/10.1007/s40979-023-00140-5
+Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J.(2023). GPT detectors are biased against non-native English writers . Patterns, 4 (7), https://doi.org/10.1016/j.patter.2023.100779
+Additional Resources
+A Guide to Generative AI for Educators: Ryan Mann at SAIT has compiled this guide to support instructors in using AI constructively for enhancing teaching and learning. The guide shares ways in which AI can serve as a teaching aid and a learning tool, while also cautioning instructors about challenges around data privacy, transparency, and appropriate use  of AI. It is a useful resource for faculty and instructors to use in conjunction with the AI principles and guidelines referenced above.
+The Curious Educator's Guide to AI: This open educational resource authored by Kyle Mackie and Erin Aspenlieder aims to inform educators of the academic possibilities that generative AI offers, while also discussing the challenges involved in its application in education. It not only shares practical ways to use generative AI for enhancing teaching and learning, but also communicates the importance of reflection and evaluation in an effort to promote ethical and responsible use.
+The Artificial Intelligence Assessment Scale (AIAS): Perkins et al. (2024) have designed this simple yet comprehensive tool for educators to use for determining the extent to which generative AI may be used in assessments within their courses. The tool is based on the foundational assertion that the use of generative AI should be permissible to the extend that it does not contradict learning objectives of the course, and provides a framework for educators to apply to their pedagogical practice.
+Five Principles for the Effective Ethical Use of Generative AI: This website outlines five student-centered principles that foster effective and ethical use of generative AI in education. It also presents practical strategies that educators can adopt to implement each of these principles.
+Introduction to Generative AI for Educators, by McMaster University: This online module aims to provide educators with an understanding of generative AI to help you think through how these technologies intersect with your teaching practices. Whether you have reservations or enthusiasm about AI in education, “Introduction to Generative AI for Educators” offers a space for exploration and thoughtful consideration. Topics include: what is GenAI is, what can/can’t GenAI tools do, how to use GenAI tools, and how GenAI is changing the teaching and learning landscape.
+The Artificial Intelligence Disclosure (AID) Framework: An Introduction: Kari D. Weaver (2024) explains why traditional citation practices are sometime insufficient for documenting the many ways generative AI tools can be used. Kari introduces the AID Framework as a structured, transparent method for disclosing how AI tools are used in education, academic work, and research, addressing growing calls for clarity and accountability in AI supported tasks.
+AI Courses
+Amii (Alberta Machine Intelligence Institute) designed AI literacy training courses, to give every Canadian the knowledge, skills, and confidence to navigate, use, and thrive in an AI-enabled world.
+AI for All: Essentials for Students : A foundational 3-hour online course tailored to post-secondary students.
+AI for All: Essentials for Educators : Practical grounding in AI literacy designed for K-12 educators.
+AI for All: Essentials for Canadians : Guide to AI for everyday life and work.
+Teach with AI FAQ (for instructors)
+Can instructors use GenAI tools to create course content?
+Yes, instructors can use GenAI tools for support with development of teaching materials such as slide decks, assignment descriptions, rubrics, or other content. It is the instructor’s responsibility to ensure that any AI-generated content is accurate, up-to-date, and inclusive before using it in a course. Use of GenAI tools must align with UFV AI Principles.
+Instructors should acknowledge their GenAI use in their syllabus and on AI-generated material, similar to how they would credit materials borrowed or adapted from a colleague. Consistent acknowledgement will model appropriate use and citation of GenAI tools for students.
+Can instructors use GenAI tools for pedagogical purposes?
+Yes, instructors may use GenAI technology in their teaching face-to-face or online. Instructors can model the ethical and judicious use of a GenAI tool themselves or give students the option to use a GenAI tool to accomplish the learning outcomes of a course. In designing learning experiences that integrate AI use, instructors should consider ways to scaffold AI literacy skills such as:
+understanding how AI works,
+interacting effectively with AI technology through prompt engineering,
+recognizing ethical implications such as bias, cultural appropriation, stereotypes, privacy and copyright issues, among other elements,
+or critically evaluating AI outputs and use, such as AI hallucination, dated language, missing perspectives, voices and knowledge.
+Can instructors require students to use GenAI tools for an assignment?
+Instructors could ask their students to use the protected version of Microsoft Copilot. However, asking students to access GenAI tools that have not been vetted by UFV for privacy and security is not recommended or supported. The University generally discourages the use of such digital tools for instruction until it is assured that that digital tool is protecting any personal data (e.g., the email address used to register on the system).
+Instructors should provide alternative means to complete assignments for students who choose not to use GenAI technology. Instructors should indicate on their syllabus what AI tools may be used in the course.
+Can students use AI tools to complete assignments?
+It is up to individual instructors to decide if AI is allowed when completing assignments.
+Instructors are strongly encouraged to explicitly specify in their syllabus the extent to which the use of generative AI tools and technology is permitted in the course, which tools are permitted or prohibited, and conventions for referencing AI use. (See Examples of syllabi statements )
+Students are responsible for submitting assignments that are their original work and represent their own learning.
+Student should first review carefully their course and syllabus to understand expectations around AI use and academic integrity before starting assignments. Students should not use AI for generating or completing assigned tasks unless explicitly permitted by the instructor within their course. Instructors should give clear parameters, as to what the AI tool is to be used for, when completing the task. Instructors should clearly communicate expectations around AI use. If the use of AI is not addressed in the course syllabus or if it is unclear, students should discuss it with their instructors to clarify expectations around its potential use.
+If students are permitted to use AI-generated information, they must cite the AI tool following the instructor’s guidelines.
+Students should be aware of the limitations of GenAI tools, including the potential for generating inaccurate or biased information. They must also adhere to copyright compliance guidelines (see copyright question below) before inserting any information when using an AI tool.
+What content should not be uploaded or copy-pasted into a GenAI tool (Copyright issues)?
+Course materials developed by instructors (e.g., syllabus, lecture notes, slides) are their intellectual property. Similarly, original work and assignments submitted by students are their intellectual property, and course texts (e.g., textbooks, readings) are likely copyrighted. Since many GenAI tools use prompts, copied text and uploaded documents to train their models, students and instructors may violate copyright laws, if they submit these materials to third-party GenAI tools without prior consent of the content owner.
+Students are also not allowed to record or capture class lectures using AI tools without obtaining explicit instructor permission.
+Students and instructors should not input personal or confidential information, such as name, contact information, or other identifying information into GenAI tools (e.g., imagine you want to get advice on writing a better CV, remove all personal information before uploading).
+Copyright ownership of outputs produced by GenAI is still an emerging area of law and there is no clear legislation about GenAI and copyright yet. Instructors considering using these tools should:
+Understand that they may not own or hold copyright over the work generated with these AI tools.
+Review the terms of service of each AI tool used carefully, as it dictates the use and ownership of inputs and outputs. Be aware that these terms can change without notice.
+Is the use of GenAI tools considered to be academic misconduct at UFV?
+The use of AI tools such as Microsoft CoPilot, ChatGPT, or other generative AI tools, does not automatically equate to academic misconduct at UFV. At this time, the use of AI tools in courses is determined by individual instructors, by clarifying expectations in their syllabus and explicitly informing students at the beginning of the course.
+If using AI tools has been prohibited by the instructor, then using these tools to complete assignments would be considered academic misconduct.
+If using AI tools has been permitted or permitted in specific circumstances by the instructor, then the extent to which the use of GenAI tools is permitted, which tools are permitted or prohibited, and conventions for referencing AI use should be transparent and clearly conveyed. If students use AI tools outside of the parameters set by the instructor, then it could be considered academic misconduct.
+If the use of AI tools has not been discussed or specified by the instructor, then students should not assume that all available technologies are permitted. If students are not sure about whether AI tools are allowed in a course, they should ask their instructor for clarification and guidance.
+Policy 70 has guidance as to what is considered academic misconduct at UFV and addresses the use of AI, referring to it as 'unauthorized technologies’.
+It is important for instructors to promote academic integrity throughout their course term and provide opportunities for explicit conversations to reinforce student’s commitment to uphold UFV’s values and the importance of honesty and integrity, while encouraging responsible use of AI and clarifying expectations.
+Refer to the Academic Integrity, Student rights & Responsibility office for more information on Academic Integrity, including the student academic misconduct Policy 70, regulations and procedures, appeal and more.
+Are instructors authorized to use AI detection tools at UFV?
+Like most post-secondary institutions in British Columbia, UFV does not currently support AI-detection software on student work for two important reasons. First, inputting student work into a detector without their knowledge or consent is a violation of privacy law. Instructors are currently not authorized to share student work outside of the course without the students’ permission and sharing it with an AI-detector – a third-party for-profit company – is no exception. Second, research has shown that these tools currently fail to reliably distinguish between content which is original from that which is AI generated. They are known to frequently come up with false positives, incorrectly detecting AI generated content in a student’s original work and often producing results that are biased against speakers of English as an additional language ( Dalalah & Dalalah, 2023 ; Elkhatat, Elsaid, & Almeer, 2023 ; Liang et al., 2023 ). Until the effectiveness and accuracy of these tools has been widely established, the university has decided to err on the side of caution and does not support AI detection tools.
+With these reasons in mind, AI detection tools results cannot be used as the sole factor for an allegation of academic misconduct. If an instructor suspects an unauthorized use of AI to complete an assignment, they should proceed as they would for any other potential allegation of academic misconduct. The procedure of investigating academic misconduct is highlighted in Policy 70, Student Academic Misconduct Procedures .
+How can instructors prevent students from using GenAI tools to complete assignments?
+Provide opportunities for open discussions
+Instructors could provide opportunities to their students for open discussion on GenAI tools , how to effectively 

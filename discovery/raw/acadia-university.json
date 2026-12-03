@@ -1,0 +1,34 @@
+{
+ "institution": "Acadia University",
+ "province": "Nova Scotia",
+ "base": "https://www2.acadiau.ca/",
+ "hosts": [
+  "www2.acadiau.ca",
+  "libguides.acadiau.ca",
+  "teaching.acadiau.ca",
+  "library.acadiau.ca",
+  "policies.acadiau.ca"
+ ],
+ "sitemaps": 11,
+ "sitemapUrls": 181,
+ "crawled": 120,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://libguides.acadiau.ca/plagiarism"
+ ],
+ "candidates": [
+  {
+   "url": "https://libguides.acadiau.ca/plagiarism",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://libguides.acadiau.ca/plagiarism",
+   "kind": "html",
+   "title": "Home - Plagiarism Guide - LibGuides at Acadia University",
+   "textLength": 6955,
+   "aiMentions": 0,
+   "text": "Home - Plagiarism Guide - LibGuides at Acadia University\nSkip to Main Content\nSearch this Guide\nSearch\nPlagiarism Guide: Home\nThis is the Acadia Library guide for Plagiarism.\nHome\nFor Faculty\nYou Quote it, You Note it!\nUnderstanding Plagiarism\nWhat is plagiarism?\nPlagiarism is a serious academic offense. According to the online Oxford English Dictionary, plagiarism is defined as:\nThe action or practice of plagiarizing; the wrongful appropriation or purloining, and publication as one's own, of the ideas, or the expression of the ideas (literary, artistic, musical, mechanical, etc.) of another.\nPlagiarism also includes:\nHaving a friend write a paper for you or using someone else's as your own.\nSubmitting a paper or assignment for more than one class!\nDownloading or buying a term paper from the web.\nStated in simpler terms, plagiarism is stealing. Attempting to pass off others' work as if it were your own is fraud and grounds for academic discipline.\nTerminology\nThe University of Alberta Libraries have created an excellent guide which defines common terminology associated with plagiarism: http://www.library.ualberta.ca/guides/plagiarism/terminology/index.cfm\nAvoiding Plagiarism\nThere are many steps and techniques you can follow in order to avoid plagiarism.\nBegin research early\nResearch required to produce quality papers and assignments takes time. Plan carefully, allowing lots of room for research, preparation and writing to avoid panic situations where plagiarism can easily occur.\nBe sure when you are doing research that you also carefully note where you have found your information (e.g. title, author, page(s), year, etc). You will need this for documenting your sources and creating bibliographies for your papers (see next sections for guides). For more information on where to start, consult a research guide or your librarian .\nIncorporate information wisely\nThe information you find during the research process is used as a framework for developing your ideas and used as background material as you critically analyze your topic through the papers you write.\nIf you must incorporate others' ideas into a paper or assignment, direct quotes or paraphrasing are two alternatives. In order to avoid too many quotations, paraphrasing is a technique used to express others' ideas into your own words.\nPlace \" \" marks around any direct quotes used and always document the source.\nEven if you paraphrase information, you must give credit for others' specific ideas.\nInformation such as dates and facts which are considered common knowledge do not need to be documented.\nWhen in doubt about common knowledge it's best to document the source anyway!\nParaphrasing Information - Online Writing Lab, Perdue University\nQuoting and Paraphrasing - Writing Center, University Wisconsin-Madison\nAcceptable & Unacceptable Paraphrasing - Writing Tutorial Service, Indiana University\nDocument your sources\nAt university you constantly learn about other people's ideas. When you use this information for your assignments, it is important to document your sources, often referred to as citing, and give due credit. Citations are formally written references which indicate where you found the information.\nDepending on your program or the course you are taking, you may be required to use specific styles of documentation. Check with your professor or instructor on what style they prefer.\nGuide to Documentation Styles - Writing Center, University Wisconsin-Madison\nGet help\nYour professor o"
+  }
+ ]
+}

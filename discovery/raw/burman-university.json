@@ -1,0 +1,15 @@
+{
+ "institution": "Burman University",
+ "province": "Alberta",
+ "base": "https://www.burmanu.ca/",
+ "hosts": [
+  "www.burmanu.ca",
+  "libguides.burmanu.ca"
+ ],
+ "sitemaps": 4,
+ "sitemapUrls": 41,
+ "crawled": 78,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

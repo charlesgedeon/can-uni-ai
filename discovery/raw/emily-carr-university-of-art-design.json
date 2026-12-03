@@ -1,0 +1,33 @@
+{
+ "institution": "Emily Carr University of Art + Design",
+ "province": "British Columbia",
+ "base": "https://www.ecuad.ca/",
+ "hosts": [
+  "www.ecuad.ca",
+  "guides.ecuad.ca",
+  "tlc.ecuad.ca",
+  "blogs.ecuad.ca"
+ ],
+ "sitemaps": 10,
+ "sitemapUrls": 56,
+ "crawled": 13,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://guides.ecuad.ca/ai"
+ ],
+ "candidates": [
+  {
+   "url": "https://guides.ecuad.ca/ai",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://guides.ecuad.ca/ai",
+   "kind": "html",
+   "title": "Home - Artificial Intelligence - LibGuides at Emily Carr University of Art & Design",
+   "textLength": 3619,
+   "aiMentions": 32,
+   "text": "Home - Artificial Intelligence - LibGuides at Emily Carr University of Art & Design\nSkip to Main Content\nSearch this Guide\nSearch\nArtificial Intelligence: Home\nResources on the history and ethics of AI\nHome\nSocial and Political Aspects of AI\nAI in Art and Design\nAI in education\nHistory and Overview of AI\nChat loading...\nFinding Resources on Artificial Intelligence\nWhat you will find in this guide\nThe following paragraph was written using AI - not to condone it's use, but to demonstrate transparency when using it and model citation practices when AI is used.\nArtificial intelligence (AI) is a rapidly developing field that has the potential to change many industries, including art and design. AI algorithms can be used to create new works of art, generate designs, and even analyze and critique existing works. The use of AI in art and design raises a number of interesting questions and challenges, such as how AI can be used ethically and creatively, and what the future role of human artists and designers might be in a world with increasing AI capabilities. This resource guide will provide an introduction to AI and its implications for art and design, covering topics such as the history of AI in art, current and emerging applications of AI in the field, and the ethical and philosophical considerations surrounding the use of AI in creative endeavors. (This paragraph was created using ChatGPT with the prompt \"introduction to resource guide on artificial intelligence and the implications for art and design\", 2023)\nKeywords and subjects headings\nThis guide is focused primarily on the ethical aspects of AI and implications for art and design, but AI is a broad field with many possible research directions. Below is a list of terms you can use to find information in the library databases about artificial intelligence and related topics.\nArtificial Intelligence (AI)\nArtificial Intelligence -- Moral and ethical aspects\nArtificial Intelligence -- Social aspects\nArtificial Intelligence -- History\nMachine Intelligence\nMachine Learning\nKnowledge Representation\nNatural language processing\nArtificial neural networks\nSearch optimization\nDeep learning\nAlgorithms\nAlgorithmic bias\nPattern Recognition\nSuggested Databases\nLibrary Stack\nThis link opens in a new window\nFocused on contemporary art, design, expanded cinema, sound art, and critical theory. Formats include e-books, essays, exhibition materials, sound and film, and other none-traditional digital formats. Broadly relevant across art and design.\nPRIVACY NOTICE: Account creation in order to borrow books requires personal information stored outside Canada.\nAcademic Search Complete\nThis link opens in a new window\nA multi-disciplinary database with peer-reviewed journals, books, reports, and periodicals covering humanities, social sciences, arts, medical sciences, and more.\nArt, Design & Architecture Collection\nThis link opens in a new window\nIncludes indexes such as ARTbibliographies Modern, Design and Applied Arts Index, and International Bibliography of Art, along with full-text journals. Relevant to Fine Arts, Design, and Architecture.\nArt & Architecture Source\nThis link opens in a new window\nFull-text articles and abstracts from international journals, books, podcasts, and images, including Art Index, Art Abstracts, and Art & Architecture Complete. Relevant to Visual Arts, Art History, and Architecture.\nNext: Social and Political Aspects of AI >>\nLast Updated: May 22, 2026 11:24 AM\nURL: https://guides.ec"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "institution": "Nicola Valley Institute of Technology",
+ "province": "British Columbia",
+ "base": "https://www.nvit.ca/",
+ "hosts": [
+  "www.nvit.ca"
+ ],
+ "sitemaps": 9,
+ "sitemapUrls": 317,
+ "crawled": 26,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://www.nvit.ca/students/services/library/artificial-intelligence/"
+ ],
+ "candidates": [
+  {
+   "url": "https://www.nvit.ca/students/services/library/artificial-intelligence/",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.nvit.ca/students/services/library/artificial-intelligence/",
+   "kind": "html",
+   "title": "Artificial Intelligence - NVIT",
+   "textLength": 9141,
+   "aiMentions": 48,
+   "text": "Artificial Intelligence - NVIT\nHit enter to search or ESC to close\nSearch\nClose Search\nArtificial Intelligence\nWhat is AI ?\nArtificial intelligence are computer programs capable of performing tasks with human-like intelligence. They have been used in all kinds of fields, from video games to manufacturing. Apps like Alexa or Siri, auto-correct on your phone, and voice-to-text programs are all examples of artificial intelligence that you may encounter in your daily life.\nGenerative AI , like the popular programs ChatGPT and DALL-E, are programmed to ‘learn’ a particular dataset – text in ChatGPT, visual images in DALL-E – by analyzing patterns and relationships in the data, and then produce new content based on the data they have received. For example, ChatGPT can be asked for a summary of a story or a cover letter, which it will produce based on reading previous examples of the requested product; DALL-E can produce a new image based on a particular painter’s style or mimicking a certain medium (oil paint, pastels, etc.), based on images it has previously analyzed.\nUsing AI\nHow can you use AI in your studies appropriately?\nFirst and foremost, if you want to use AI tools in your work, make sure that your instructor has approved it, and make sure that you only use it in the ways they specifically approve. If you are allowed to use AI, make sure to cite it properly.\nGenerative AI can be a helpful tool for studying. For example, you can ask ChatGPT to generate quiz-like questions or explain concepts in simpler language. However, you cannot upload material written by your instructors to ‘teach’ the AI what you want without the permission of those instructors. If you generate explanations or summaries, it is your responsibility to make sure that the generative AI accurately explains the topic.\nYou may also be able to generate content for the express purpose of discussing the material critically, for example in an essay on poetry or a discussion of a particular artist’s style. However, this use again should only be done with the knowledge and permission of your instructor, and it is critical that you cite the source properly.\nUsing AI tools without permission or citation is an academic violation. It can fall under the categories of cheating, plagiarism, and copyright infringement, all of which have serious academic and possibly legal consequences.\nAssessing AI Content\nThere are a few things to consider when looking at AI-generated content. Firstly, generative AI can often create content that seems plausible or trustworthy, but you should always double-check for factual accuracy. Since the AI relies on the information it finds or is given in order to create new data, it will also display the biases of its original input – if the majority of information on a particular topic is biased towards a particular gender, race, political entity or so on, that bias will appear in the AI-generated content too.\nAI may also be selective, especially if a lot of the information needed to generate content requires subscriptions or other paywalls – such as the wide array of information available on the library databases, which would be generally inaccessible to an AI search algorithm. This can result in vague, repetitive content, or even outright contradictory statements. AI-generated content will often use incorrect or even completely made-up citations, so make doubly sure to check that quoted sources exist and have been cited correctly.\nMERRITT CAMPUS\nOffice of "
+  }
+ ]
+}

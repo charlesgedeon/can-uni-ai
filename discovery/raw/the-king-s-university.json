@@ -1,0 +1,15 @@
+{
+ "institution": "The King’s University",
+ "province": "Alberta",
+ "base": "https://www.kingsu.ca/",
+ "hosts": [
+  "www.kingsu.ca",
+  "kingsu.libguides.com"
+ ],
+ "sitemaps": 7,
+ "sitemapUrls": 726,
+ "crawled": 45,
+ "rawMatches": 0,
+ "allMatchedUrls": [],
+ "candidates": []
+}

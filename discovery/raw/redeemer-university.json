@@ -1,0 +1,46 @@
+{
+ "institution": "Redeemer University",
+ "province": "Ontario",
+ "base": "https://www.redeemer.ca/",
+ "hosts": [
+  "www.redeemer.ca",
+  "libguides.redeemer.ca"
+ ],
+ "sitemaps": 16,
+ "sitemapUrls": 3242,
+ "crawled": 79,
+ "rawMatches": 3,
+ "allMatchedUrls": [
+  "https://www.redeemer.ca/research-publications/sparking-transformation-redemptive-adaptive-ai-courseware-for-student-achievement/",
+  "https://www.redeemer.ca/research-publications/consumer-behaviour-and-ai/",
+  "https://www.redeemer.ca/academics/offices/office-of-the-vice-president-academic/academic-integrity-policy/"
+ ],
+ "candidates": [
+  {
+   "url": "https://www.redeemer.ca/research-publications/consumer-behaviour-and-ai/",
+   "tier": "weak",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.redeemer.ca/research-publications/consumer-behaviour-and-ai/",
+   "kind": "html",
+   "title": "Consumer Behaviour and AI | Redeemer University",
+   "textLength": 398,
+   "aiMentions": 2,
+   "text": "Schonewille, Matthew, and Vahagn S. Asatryan. “Consumer Behaviour and AI.” In AI in marketing: Applications, insights, and analysis , edited by Walters and R. Hammond. Routledge, 2025.\nRead or Buy Online\nPublication Information\nAuthor(s):\nDr. Vahagn Asatryan ,\nProf. Matthew Schonewille\nPublisher or Title:\nRoutledge\nPublication date:\n2025\nCategory:\nBook Chapter\nRelated Program:\nBusiness (General)"
+  },
+  {
+   "url": "https://www.redeemer.ca/academics/offices/office-of-the-vice-president-academic/academic-integrity-policy/",
+   "tier": "context",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.redeemer.ca/academics/offices/office-of-the-vice-president-academic/academic-integrity-policy/",
+   "kind": "html",
+   "title": "Academic Integrity Policy | Redeemer University",
+   "textLength": 11711,
+   "aiMentions": 0,
+   "text": "Home\n/ Academics\n/ Offices\n/ Office of the Vice President, Academic\n/ Academic Integrity Policy\nAll students must adhere to the Academic Integrity policy regardless of the date in which they began their studies at Redeemer.\nPolicy on Academic Integrity\nRedeemer University affirms that all members of the university community are obliged to maintain the highest standards of academic integrity. All students, staff, faculty, and administrators at Redeemer University are responsible for creating and maintaining an environment where academic integrity flourishes in all areas of academic life, including instruction, learning, research, and administration. This is an integral part of our mandate to perform scholarly work under the Lordship of Jesus Christ and to serve Him.\nSpecifically, students must take responsibility for their own academic work, adhering to integrity standards for themselves but also encouraging and cultivating a culture of integrity among their classmates. Students are responsible for being familiar with and avoiding the academic-integrity violations described below.\nThe faculty, staff, and administration of Redeemer University are responsible, in particular, for encouraging students to be mindful of the need for integrity in instruction, learning, and research, and to set standards for academic work by which students must abide. It is the responsibility of the faculty and administration of Redeemer University to ensure that expectations with respect to academic integrity are clearly communicated to students. Some departments and instructors may have specific rules designed to maintain academic integrity; if so, these are to be clearly communicated to students.\nThe faculty, staff, and administration of Redeemer University believe that breaches of academic integrity significantly undermine the university’s ability to fairly evaluate students and, as such, consider breaches of academic integrity to be unacceptable and counter to the learning objectives of the university.\nTypes of Academic Violations:\nCheating on any kind of test. Cheating involves using, or attempting to use, unauthorized materials during a quiz, test, or examination. This includes looking at the work of students near you during testing.\nAltering a returned assignment and then asking that it be re-graded. If you receive an assignment back, alter the work so that it is different than what you submitted, and then ask the instructor to check the grading so that you can get a better grade, doing so is a violation.\nPlagiarizing. Plagiarism is the submission of material that has been, entirely or in part, copied from, stolen from, purchased from, written by, created by, designed by, or produced by another person(s) without proper acknowledgement. When students directly quote or use material from a particular source, or when they use material indirectly (i.e. they are expressing in their own words a concept, idea, or interpretation that they have obtained from another source), they are required to provide a reference or footnote to give credit to the original source of the material. Failure to do so constitutes plagiarism, as does neglecting to use quotation marks around direct quotations, even if a citation is provided. The following points further clarify the issue:\nThe offence could stem from a deliberate attempt to deceive, which is particularly serious, or from careless scholarship, which is less serious, but still plagiarism.\nPlagiarism applies not only to wri"
+  }
+ ]
+}

@@ -97,6 +97,31 @@ node tools/build-snapshot.js
 
 ---
 
+## Scanning for new and changed pages
+
+Two scripts in `tools/` do the legwork; a GitHub Action runs them.
+
+| Script | What it does | Output |
+|---|---|---|
+| `tools/check-links.js` | Opens every URL in `data/resources.csv` and flags dead, moved, empty or changed pages. | `reports/link-check.md`, `reports/link-check.csv` |
+| `tools/discover.js` | For each institution's `Base URL`, reads its sitemaps and crawls its teaching, library and integrity pages (English and French), keeping pages that discuss AI. It never looks at existing URLs while searching; afterwards it reports how many it found again. | `discovery/candidates.csv`, `discovery/recall.md`, `discovery/raw/` |
+
+**Run it:** Actions ▸ *Scan university AI pages* ▸ *Run workflow*. It also runs
+on the 1st of each month. Results are committed back to the branch it ran on.
+GitHub turns off scheduled runs after 60 days without a commit, so check now
+and then that it's still running.
+
+**Then:** the candidates are sorted by hand into a review sheet (for example
+`discovery/review-2026-12.csv`). Approved rows go into the Google Sheet, the
+four tabs are downloaded into `data/`, and `node tools/build-snapshot.js`
+refreshes the offline copy.
+
+The crawl can't see everything. Pages on other domains (Google Sites, a
+WordPress blog on a different host) and sites that block bots are missed, so
+a web search per institution is still worth doing for the gaps.
+
+---
+
 ## The sheet, tab by tab
 
 ### `institutions` — one row per institution
