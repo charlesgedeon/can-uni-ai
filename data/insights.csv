@@ -1,0 +1,166 @@
+Insight ID,Order,Emoji,Title,Summary,Body (Markdown),Publish
+I001,10,📘,How many unis call it a ‘policy’ vs ‘guidelines’?,"The short answer: almost none call it a *policy*. Across Canadian universities, GenAI documents are overwhelmingly framed as guidelines, guidance, or principles rather than as a single, institution-wi","> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+
+**The short answer:** almost none call it a *policy*. Across Canadian universities, GenAI documents are overwhelmingly framed as **guidelines, guidance, or principles** rather than as a single, institution-wide AI policy.
+
+This wording choice is not accidental. It reflects a pattern where AI is treated primarily as a **pedagogical issue**, with flexibility left to instructors, rather than as a rigid compliance framework.
+
+### 📌 “Policy” is the exception
+
+- [University of Ottawa (Faculty of Medicine / Graduate Studies)](https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage)
+- [MacEwan University](https://www.macewan.ca/about-macewan/teaching/resources/generative-ai/)
+- [Western University](https://ai.uwo.ca/Guidance/index.html)
+- [Simon Fraser University](https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html)
+
+When “policy” appears, it is usually tied to **institutional governance, risk, or compliance** rather than classroom practice.
+
+### 🧩 “Guidelines” are the dominant framing
+
+- [University of Waterloo](https://uwaterloo.ca/generative-ai/ai-use-principles-and-guidelines)
+- [Concordia University](https://www.concordia.ca/ctl/tech-tools/teach-with-technology/guidelines-gen-ai.html)
+- [Algoma University](https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/)
+- [Trent University](https://www.trentu.ca/ai-trent/ai-guidance/guidance-faculty)
+- [Thompson Rivers University](https://aieducation.trubox.ca/)
+
+These documents are often described as *living* or *iterative* resources and are commonly authored by teaching & learning units or libraries.
+
+### 🧠 Some go even softer: “principles” and “recommendations”
+
+- [University of British Columbia](https://genai.ubc.ca/guidance/principles/)
+- [University of Calgary](https://teaching-learning.ucalgary.ca/resources-educators/generative-ai-teaching-and-learning)
+- [York University](https://www.yorku.ca/teachingandlearning/gen-ai/)
+- [University of Guelph](https://www.uoguelph.ca/vpacademic/avpa/generative-ai-teaching-and-learning/)
+
+**Quick mental model:**
+ *Policy* = laws of the land · *Guidelines* = rules of the house · *Principles* = how we want to think about it.",Yes
+I002,20,✍️,Who actually writes GenAI guidance at Canadian universities?,"One of the clearest patterns in the dataset is who is tasked with authoring GenAI guidance. Rather than being owned by a single office, responsibility is distributed across several institutional actor","> **Disclosure:** This insight reflects synthesis by **ChatGPT 5.2** across the resources in this directory, using URL patterns and known institutional units to infer authorship.
+
+One of the clearest patterns in the dataset is **who** is tasked with authoring GenAI guidance. Rather than being owned by a single office, responsibility is distributed across several institutional actors.
+
+### The three most common authors
+
+- **Teaching & Learning units:** often framing AI through pedagogy, assessment design, and instructor autonomy.
+- **Libraries:**especially where AI intersects with research literacy, citation, and student-facing use.
+- **Provost or central academic offices:** typically when guidance is tied to institutional strategy or academic integrity.
+
+Less commonly, guidance is authored at the **faculty or school level** (for example, in medicine or graduate studies), usually where AI use has discipline-specific stakes.
+
+**Why this matters:** who writes the document often signals *how AI is being framed*—as a teaching practice issue, a research skills issue, or a governance concern—long before the word “policy” ever appears.",Yes
+I003,30,🌱,The environment: from hidden cost to strategic pillar,"The short answer: most universities barely mention the environmental footprint of generative AI but the ones that do, do so very deliberately.","> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+
+**The short answer:** most universities barely mention the environmental footprint of generative AI but the ones that do, do so very deliberately.
+
+Across Canadian institutions, environmental impact is usually treated as an *implicit* concern (if it appears at all). Only a small subset explicitly acknowledge that “the cloud” has a physical footprint, powered by data centres that consume significant amounts of electricity, water, and raw materials.
+
+### 🚰 Making energy visible
+
+- [University of New Brunswick (UNB)](https://lib.unb.ca/guides/artificial-intelligence-ai-undergraduate-students) explicitly warns that data centres require enormous amounts of energy and water for cooling, noting that a single generative AI query can consume far more energy than a standard Google search.
+
+### 🌿 Sustainability as strategy
+
+- [Kwantlen Polytechnic University (KPU)](https://www.kpu.ca/generative-ai) lists **Sustainability** as one of its five Generative AI Strategic Commitments, stating that AI adoption decisions should be informed in part by analysis of environmental impact.
+
+### ⚡ Mitigation over avoidance
+
+- [University of British Columbia (UBC)](https://genai.ubc.ca/guidance/principles/) includes *Mitigating Ecological Impacts* in its GenAI principles, advising users to favour vendors that leverage renewable energy to offset the significant electricity demands of AI systems.
+
+### ⚖️ Environmental impact as an ethical issue
+
+- [University of Prince Edward Island (UPEI)](https://sites.google.com/view/instructional-resources/guidance-on-using-generative-ai-in-teaching-and-learning)
+- [Concordia University](https://www.concordia.ca/ctl/tech-tools/teach-with-technology/guidelines-gen-ai.html)
+- [Wilfrid Laurier University](https://researchcentres.wlu.ca/teaching-and-learning/building/generative-ai-in-teaching-and-learning.html)
+
+These institutions reference environmental costs alongside other ethical risks such as labour exploitation, bias, and data governance, positioning energy use and carbon footprint as part of AI’s broader ethical profile.
+
+**Context:** The environmental impact of data centres long predates generative AI. Cloud computing, streaming, and large-scale digital infrastructure have raised similar concerns for over a decade. Today, there is active—and sometimes contentious—research on the marginal environmental impact of generative AI, including debates about efficiency gains, rebound effects, and limited vendor transparency.",Yes
+I004,40,🧠,"Consciousness: the “math, not magic” defence",The short answer: universities generally don’t treat “AI consciousness” as a live possibility to plan for — they treat it as a misconception to correct. The guidance focuses heavily on de-anthropomorp,"> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+
+**The short answer:** universities generally don’t treat “AI consciousness” as a live possibility to plan for — they treat it as a **misconception to correct**. The guidance focuses heavily on **de-anthropomorphizing** these tools so students don’t trust them too deeply (or mistake fluency for understanding).
+
+### 🚫 “Not sentient” (and not doing your thinking)
+
+- [Vancouver Island University (VIU)](https://wordpress.viu.ca/ciel/2023/09/01/what-does-ai-mean-in-your-classroom/) is explicit: AI is not sentient, cannot reason, and cannot think critically, meaning humans still have to do that work.
+
+### 🧍‍♂️ Anthropomorphism warnings
+
+- [Capilano University](https://cte.capilanou.ca/generative-ai/) warns against attributing human-like qualities to LLMs, especially when we describe them with verbs like “reason,” “create,” or “imagine.”
+
+### 📊 “Predictive text” framing: probability, not understanding
+
+- [University of Winnipeg](https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html) emphasizes how these systems generate plausible next words from patterns, a statistical process, not comprehension.
+- [McGill University](https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning) similarly frames LLMs as tools that can sound confident while being wrong, reinforcing the need for verification and judgement.
+
+### 👤 “Human-in-the-loop”: the accountability anchor
+
+- [Queen’s University](https://www.queensu.ca/provost/teaching-and-learning/statements-guidelines-and-resources/teaching-and-learning-statements) reinforces that responsibility and academic judgement remain with the human user, regardless of how polished the output looks.
+- [Western University](https://ai.uwo.ca/Guidance/index.html) similarly emphasizes informed, accountable use, treating AI as an assistive system, not an authority.
+
+### 🔭 A future-facing counterpoint (from industry)
+
+Interestingly, Microsoft AI CEO Mustafa Suleyman argues that what he calls *“seemingly conscious AI”* is approaching, not because machines are truly conscious, but because they may soon be able to **convince people** they are. His essay is here: [Seemingly conscious AI is coming](https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming).
+
+**Why this matters for universities:** Conversations about “AI consciousness” can feel speculative or philosophically distant from classroom realities. But higher education is uniquely positioned to shape how future generations interpret human-like AI: what it means to trust it, how to resist misplaced authority, and how to build literacy that separates *appearance* (fluency, emotion, confidence) from *capability* (reasoning, evidence, accountability).
+
+**Notable omission:** most guidance focuses on current technical limitations rather than the longer-run social dynamics that could emerge if “seeming conscious” systems become common. This is especially true in education, where authority, dependency, and identity formation are already high-stakes.",Yes
+I005,50,🪶,Indigenous data sovereignty: whose data is AI allowed to learn from?,"The short answer: Indigenous Data Sovereignty is emerging as a critical, but still highly specialized, component of Canadian university AI guidance. While many institutions include land acknowledgemen","> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+
+**The short answer:** Indigenous Data Sovereignty is emerging as a critical, but still highly specialized, component of Canadian university AI guidance. While many institutions include land acknowledgements, only a small number explicitly address how Indigenous knowledge should, or should not, be used in AI systems.
+
+Where it does appear, Indigenous Data Sovereignty reframes AI not as a neutral tool, but as a data governance challenge, one that raises questions of consent, control, and the historical extraction of knowledge.
+
+### ⚠️ The core conflict: AI training vs Indigenous rights
+
+- [Concordia University](https://www.concordia.ca/ctl/tech-tools/teach-with-technology/guidelines-gen-ai.html) explicitly warns that AI models can appropriate Indigenous languages, knowledge systems, and worldviews without free, prior, and informed consent, leading to bias, misrepresentation, or erasure.
+- [Kwantlen Polytechnic University (KPU)](https://www.kpu.ca/generative-ai) highlights how AI systems can reproduce systemic inequities, reinforcing the need for decolonial and anti-racist approaches in AI adoption.
+
+### 🚫 Explicit protocols and “no-go” zones
+
+- [KPU](https://www.kpu.ca/generative-ai) provides one of the clearest directives in the dataset: avoid using AI to generate, reproduce, or distribute Indigenous knowledge without explicit permission.
+- The same guidance requires users to respect Indigenous protocols and community-specific data governance, even when information is publicly accessible.
+- [University of British Columbia (UBC)](https://genai.ubc.ca/guidance/principles/) advises consultation with its Indigenous Guiding Network when reviewing AI outputs for cultural bias or potential human rights impacts.
+
+### 🧭 Decolonization as a strategic commitment
+
+- [KPU](https://www.kpu.ca/generative-ai) names **Justice** as one of its five Generative AI Strategic Commitments, explicitly centering decolonial and antiracist practices in AI adoption.
+- [Saint Mary’s University](https://studio.smu.ca/ai-in-teaching-and-learning) classifies culturally significant Indigenous knowledge as sensitive data that must not be entered into AI tools, alongside medical and biometric information.
+- [Simon Fraser University (SFU)](https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html) emphasizes incorporating Indigenous perspectives into research ethics, shaping how AI is governed at the institutional level.
+
+### 📚 Building literacy through external frameworks
+
+- [NSCAD University](https://library.nscad.ca/AI) directs users to the *Indigenous Protocol and Artificial Intelligence Position Paper* as foundational reading.
+- [Concordia University](https://www.concordia.ca/ctl/tech-tools/teach-with-technology/guidelines-gen-ai.html) points faculty toward the UN’s work on Indigenous Peoples’ rights in the age of AI and its internal Decolonization and Indigenization Hub.
+
+**What the dataset suggests:** A quiet but meaningful shift is underway, from treating Indigenous knowledge as reusable “content” to treating it as **governed data**. In this framing, permission is not implied by access, and AI use is constrained by community-defined sovereignty rather than institutional convenience.",Yes
+I006,60,🧩,"Mental health: is AI reducing stress, or quietly amplifying it?","The short answer: conversations about mental health and generative AI are more fragmented than discussions of academic integrity, but clear patterns are emerging. Across the dataset, AI is increasingl","> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+
+**The short answer:** conversations about mental health and generative AI are more fragmented than discussions of academic integrity, but clear patterns are emerging. Across the dataset, AI is increasingly linked to student anxiety, the pressure of surveillance, and concerns about social isolation.
+
+Rather than treating mental health as a standalone topic, most universities address it indirectly, through decisions about AI detection, classroom trust, workload pressure, and the preservation of human relationships in learning.
+
+### 👁️ Anxiety, surveillance, and false accusation
+
+- [McGill University](https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning) explicitly advises against the use of AI detection tools, warning that false positives can lead to wrongful accusations and create a negative classroom climate, resulting in unnecessary stress and anxiety for students and instructors alike.
+- [Ontario Tech University](https://tlc.ontariotechu.ca/nexthub/artificial-intelligence/for-instructors/index.php) frames the rise of AI detection as an “arms race,” raising concerns about whether the educator’s role becomes one of trust or one of surveillance, a tension with psychological and relational consequences.
+
+### 📚 AI use as a signal of pressure, not just misconduct
+
+- [Ontario Tech University](https://tlc.ontariotechu.ca/nexthub/artificial-intelligence/for-instructors/index.php) notes that students’ self-reported reasons for academic misconduct, now including AI misuse, often stem from performance pressure, high-stakes assessment, and overwhelming workload.
+- [Wilfrid Laurier University](https://researchcentres.wlu.ca/teaching-and-learning/building/generative-ai-in-teaching-and-learning.html) points educators toward scholarship linking generative AI, temporality, and anxiety, highlighting how the pursuit of speed and immediacy can intensify stress rather than relieve it.
+
+### 🤝 Human connection vs social isolation
+
+- [Kwantlen Polytechnic University (KPU)](https://www.kpu.ca/generative-ai) names “Experience” as a strategic commitment, explicitly aiming to maintain meaningful human connections in AI-enhanced learning environments.
+- [Toronto Metropolitan University (TMU)](https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/) emphasizes reciprocity, care, and the social dynamics of learning, cautioning against letting AI displace relational aspects of education.
+- [University of Regina](https://ctl.uregina.ca/generative-ai-at-the-university-of-regina) acknowledges the uncertainty surrounding AI and commits to approaching it with curiosity, care, and humanity.
+
+### 🧠 When AI reduces anxiety, not increases it
+
+- [Bishop’s University](https://ubishops.libguides.com/AI-Research) notes that AI can act as a judgment-free space for students who feel shy or embarrassed asking questions, potentially helping them build confidence before engaging with instructors or peers.
+- [Saint Mary’s University](https://studio.smu.ca/ai-in-teaching-and-learning) suggests that AI can boost confidence in writing and communication, functioning as an always-available assistant rather than a replacement for human feedback.
+
+### 🧩 Managing distress when things go wrong
+
+- [Queen’s University](https://www.queensu.ca/provost/teaching-and-learning/statements-guidelines-and-resources/teaching-and-learning-statements) provides guidance on supporting students in distress, emphasizing compassion, de-escalation, and referrals to care services during difficult classroom conversations.
+- [TMU](https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/) advises instructors to approach suspected AI misuse through non-adversarial, educational conversations to reduce conflict and stress.
+
+**What the dataset suggests:** Mental health appears in AI guidance less as a standalone policy issue and more as an environmental outcome. Decisions about surveillance, trust, workload, and human connection quietly shape whether AI becomes a stressor or a support in students’ lives.",Yes
