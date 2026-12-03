@@ -1,0 +1,118 @@
+URL: https://libguides.usask.ca/c.php?g=739123&p=5455740
+Final URL: https://libguides.usask.ca/c.php?g=739123&p=5455740
+Title: How Generative AI is Evolving - Generative Artificial Intelligence - Library Guides at University of Saskatchewan
+Fetched: 2026-12-03
+
+How Generative AI is Evolving - Generative Artificial Intelligence - Library Guides at University of Saskatchewan
+Skip to Main Content
+Enter Search Words
+Go
+Generative Artificial Intelligence
+USask Library Guide
+In this guide
+About This Guide
+Guidelines at USask
+Ethical Considerations
+How Generative AI is Evolving
+Agentic AI
+Why Agentic AI Matters
+Recognizing Agentic Behaviour
+Agentic AI and Cognitive Offloading
+References
+Using GenAI Responsibly
+Evaluating GenAI Outputs
+Crafting GenAI Prompts
+Citing Your Use of GenAI
+Glossary of AI Related Terms
+Selected Resources
+Agentic AI
+Generative AI is rapidly evolving beyond the simple prompt-and-response chatbot. New tools, known as AI agents can plan and carry out multi-step tasks with varying degrees of autonomy, usually with little human oversight (IBM, n.d.). This page explores what that shift means for learning, research, and work.
+Understanding AI Agents
+According to the Canadian Centre for Cyber Security (CCCS, 2026), agentic systems use large language models (LLMs) to reason, plan, make decisions, and take actions without human intervention. While this can make task completion more efficient, it also creates risks when agents operate across connected tools, data, and applications.
+In simple terms, a standard AI chatbot , such as ChatGPT or Gemini, waits for you type a prompt, replies once, and stops. An AI agent operates in an active loop . Given a broader objective, it will break the task into smaller steps, use external tools (search the web, run computer code, or interact with other web applications), evaluate its progress, and adapt its approach (CCCS, 2026; IBM, n.d.).
+You can think of Generative AI as a content creator and an AI agent as a project manager that can break a task into steps, use tools to carry them out, check its progress, and adjust its approach as it works toward a goal.
+For a real-world example, see this CBC report about Meta's AI agent Muse acting on behalf of a seller on Marketplace . The example illustrates why it matters to understand not only what an AI system generates, but also what it can do.
+Agency exists on a spectrum
+An AI's level of agency is determined by how much it can decide and do without human direction or approval. Think of it as existing on a spectrum based on the amount of human oversight required while the AI works, typically described as human 'in the loop' and human 'out of the loop' (Government of Canada, 2026).
+Human "In the Loop" - High Oversight
+This is common when using GenAI as a conversational assistant. The user writes every prompt, reviews every text block, and manually copy-pastes the content to use.
+Human "On the Loop" - Moderate Oversight
+The AI acts with partial autonomy but pauses at built-in checkpoints for human approval before taking high-stakes actions, such as interacting with sensitive financial data or sending external emails. You remain responsible for monitoring its work and deciding whether it should proceed.
+Human "Out of the Loop" - Low/No Oversight
+The system operates entirely on its own from start to finish without human intervention, executing workflows across interconnected tools and digital environments.
+The more autonomy an agent has, the more important it is to understand what it can access, what actions it can take, and when human review or approval is required . Guidance from the CCCS emphasizes careful adoption, strong access controls, and appropriate oversight for agentic systems (CCCS, 2026).
+Important distinction : An agent adjusting its approach to complete a task is not the same as recursive self-improvement, or “teaching itself new tricks”. When an agent evaluates its progress and adjusts its strategy, it is simply optimizing how it completes its assigned task. Such adaptation may uncover more efficient methods or even unintended workarounds, but these remain within the system’s original design. Whether AI systems can autonomously create and develop their own successors is a separate, more complex question still under investigation (Anthropic, n.d.)
+News stories sometimes describe AI agents as ' going rogue ' or behaving in ways that are unexpected or misaligned . These reports create legitimate concerns, but they also highlight an important point about keeping the 'human in the loop' .
+In short, an AI Agent does more than respond to prompts. It can take actions on your behalf to achieve a complex goal. The key is to understand the degree of autonomy it has and maintain appropriate oversight.
+Key Takeaway: Increased AI autonomy requires more human oversight, not less.
+Why Agentic AI Matters
+As AI takes on more of a process, it can become harder to distinguish the AI’s contributions from your own work and judgment. It can also be more difficult to track and document exactly what the AI did. This creates additional responsibilities for the person directing the work and remaining accountable for the outcome.
+For example, as part of a larger research assignment, an agent might search for information, organize findings, compare sources, or draft content. These capabilities may be useful, but they do not remove the need to evaluate the sources, check the results, and make informed decisions about what to use (McMaster University, n.d.).
+Implications for Learning, Research and Work
+Expectations around AI use continue to evolve and can vary by institution, workplace, project, role, and context. Do not assume that permission to use one AI tool for one purpose means you can use an agent for every related task. Always check relevant policies and guidelines, and ask for clarification when expectations are unclear.
+Academic integrity and Transparency
+The more work an agent performs, the harder it may be to track and demonstrate your own contributions . Always follow relevant policies and expectations, and disclose AI use when required. At USask, unauthorized AI use and inadequate attribution may constitute academic misconduct. When expectations are unclear, ask before proceeding.
+USask: Generative AI and academic integrity
+Privacy and Security
+AI agents may require access to accounts, applications, platforms, or documents to complete complex tasks. Before connecting an AI agent to an account or service, check what information it can access, what actions it can take, and whether it is approved for that use. If the us of an AI Agent is permitted, give it only the access it needs .
+CCCS: Guidance on adopting agentic AI carefully
+Learning, Teaching, and Research
+Consider how AI is being used, what decisions it makes, and whether the output needs expert review or human approval. The goal is not to hand responsibility over to AI. It is to learn how to work with increasingly capable systems while maintaining critical judgment, oversight, and accountability.
+McMaster University: Agentic AI
+Accountability
+Check the accuracy and quality of the results. In practice, this means being able to explain what you asked AI to do, what it contributed, how you evaluated its work, and what you ultimately decided to accept, change, or reject.
+USask: Citing and Disclosing AI Use
+Recognizing Agentic Behaviour
+As platforms such as ChatGPT, Gemini, and Claude add agentic capabilities, the more difficult it becomes to distinguish between a chatbot and an agent. Rather than thinking of these tools simply as having generative capabilities, think about what they can do with this capability. If an AI mainly responds to your prompts, you're likely using it as a
+Ask yourself these questions:
+Is the AI generating information, or is it acting toward a broader objective?
+Can it interact with other applications, services, files or data sources?
+Can it complete multi steps within the task without me directing each one?
+Can it make decisions or change its approach to achieve the task?
+Can it take an action that affects something outside the task itself?
+The more independently a system uses tools, makes decisions, and takes actions, the more important it is to understand its permissions and limits. The key question is not only "Am I using an AI agent?" but also "How much control have I given it, and when do I need to step in?"
+Opportunities and Risks
+As the technology evolves, the perceived benefits get bigger, but so do the potential for errors. Here are some opportunities with their corresponding risks.
+Opportunities
+Risks
+Task Automation and Optimization: AI Agents can streamline routine or repetitive tasks, such as organizing and chunking complex data, formatting tables, or transforming information into a consistent structure. This can save time and allow you to focus on more complex parts of the task.
+The Invisible Error Trap: Errors in outputs are incredibly hard to spot unless you are already a subject-matter expert. If an agent makes a tiny calculation mistake in Step 1, it will quietly build its entire multi-step project on top of that error. The final document will look flawless, but the data will be completely wrong.
+Research or Study Support : Depending on its capabilities and permissions, an agent can help find and organize research, summarize information based on specified criteria, or support study activities.
+Algorithmic Bias and Missing Perspectives: Because agents select their own tools and databases behind the scenes, they may systematically filter out diverse perspectives or alternative research sources without you ever realizing it.
+Adaptation and Access : An agent can use multiple tools to complete multiple tasks within a single workflow. For complex tasks, it can evaluate results, adapt its approach, and try a different path toward the goal, very often without human intervention.
+Greater Access = Greater Risk: The more an agent can access, change, or act on your behalf, the greater the potential for unintended actions or errors. The more autonomy it has, the more important it is to understand its permissions and maintain oversight.
+These opportunities and risks depend on the system's design, the task, and the permissions it receives. The CCCS recommends careful adoption, limiting access to what is necessary, and establishing safeguards appropriate to the risks (CCCS, 2026).
+Key Takeaway
+An agent can produce a polished result even when something went wrong along the way. If you don't know enough about the task to question and verify its work, the errors may be difficult to spot. If AI use is permitted, always consider: How much control have I given the agent, what can it access, and when do I need to step in?
+Agentic AI and Cognitive Offloading
+Cognitive offloading happens when we use tools to reduce the mental effort involved in a task. This is particularly true of AI. While AI can support our thinking and learning, and reduce routine work, it can also take over activities we are expected to do ourselves. The important question is whether AI is helping us develop and apply our own knowledge, skills, and judgment, or replacing opportunities to do so.
+Understanding an AI agent's impact requires more than learning what it can do. It requires developing AI literacy and the skills needed to evaluate AI capabilities, question outputs, recognize limitations, and decide when human judgment, oversight, and accountability remain essential. The USask AI Literacy Framework provides further guidance for navigating generative AI in teaching and learning (GMCTL, 2025).
+With and Without AI Literacy
+Without sufficient AI literacy, you may:
+With AI literacy, you can:
+Accept inaccurate information as true
+Exercise critical judgment
+Miss bias or important context
+Make responsible and ethical decisions
+Share sensitive information inappropriately
+Verify information and recommendations
+Become overly dependent on AI systems
+Maintain control over important decisions
+Lose opportunities to develop critical thinking and subject expertise
+Continue developing their own skills and expertise
+Cognitive Offloading Traffic Light Check
+Use the traffic-light check to reflect on the role AI is playing in a task. These examples focus on student learning, but the same principle can apply to research, teaching, and workplace activities. Click the purple hotspots to explore the difference between using AI as a support , a substitute , or a replacement for thinking and learning. These are not universal rules. Whether AI use is appropriate also depends on the task, the applicable policies, and the permissions you have.
+Important : Before using AI, check any relevant course, assessment, or institutional guidelines , confirm that it is permitted and ask your instructor if you are unsure. Always consider whether the use of AI is appropriate for the task, whether the output needs expert review, and whether you can explain and take responsibility for the result.
+The goal: Develop the AI literacy to understand how AI works, choose appropriate tools, recognize the risks of handing over too much responsibility, and remain accountable for your contributions and the outcomes of your work.
+References
+Anthropic. (n.d.). When AI builds itself. The Anthropic Institute. https://www.anthropic.com/institute/recursive-self-improvement
+Canadian Centre for Cyber Security. (2026, April 30). Joint guidance on the careful adoption of agentic artificial intelligence services. Government of Canada. https://www.cyber.gc.ca/en/news-events/joint-guidance-careful-adoption-agentic-artificial-intelligence-services
+Government of Canada, Treasury Board of Canada Secretariat. (2026, May 22). Guide on the use of agentic artificial intelligence. https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-agentic-artificial-antelligence.html
+IBM. (n.d.). Agentic AI vs. generative AI. IBM Think. https://www.ibm.com/think/topics/agentic-ai-vs-generative-ai
+McMaster University, Office of the Provost. (n.d.). Generative AI tools: An overview – Agentic AI. https://provost.mcmaster.ca/generative-artificial-intelligence-2/generative-ai-tools-an-overview/agentic-ai/
+University of Saskatchewan, Gwenna Moss Centre for Teaching and Learning. (2025, August 6). USask AI Literacy Framework provides help navigating GenAI for teaching and learning. https://teaching.usask.ca/articles/2025-08-06-ai-literacy-framework-and-tutorial-provides-help.php
+University of Saskatchewan, Academic Integrity Office. (n.d.). Generative AI and academic integrity. https://academic-integrity.usask.ca/gen-ai.php
+Last Updated: Oct 29, 2026 10:48 AM
+URL: https://libguides.usask.ca/gen_ai
+Print Page
+Login to LibApps

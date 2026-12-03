@@ -1,0 +1,111 @@
+URL: https://guides.library.ualberta.ca/generative-ai/citation
+Final URL: https://guides.library.ualberta.ca/generative-ai/citation
+Title: How to Cite AI - Using Generative AI - Subject Guides at University of Alberta Libraries
+Fetched: 2026-12-03
+
+How to Cite AI - Using Generative AI - Subject Guides at University of Alberta Libraries
+University of Alberta Library Subject Guides
+University of Alberta Library Home
+Subject Guides
+Using Generative AI
+How to Cite AI
+Search this Guide
+Search
+Using Generative AI
+Welcome
+Deciding Whether to Use AI
+Ethical Considerations
+Turning Off AI Features
+Which AI Tool to Use
+How to Use AI Tools
+Evaluating AI Content
+How to Cite AI
+Do you have feedback about this guide? Let us know!
+For all other questions, Ask Us .
+How to Cite Generative AI
+You may not always need formal citations for genAI, but transparency is important. A common alternative is an AI usage statement explaining which tool you used and how you applied it. Kari D. Weaver's article, "The Artificial Intelligence Disclosure (AID) Framework: An Introduction," gives examples of AI usage statements. Always check with your course instructor about their expectations for disclosing AI use in assignments.
+Some citation styles have developed guidelines for citing AI-generated content. The following examples are based on information provided by popular styles. Guidelines may change and new examples may be added, so check back frequently for updates, and consult resources specific to the citation style you are using. If the style does not yet have relevant guidelines, you could consider using the format for software .
+Jump to:
+APA (7th edition)
+Chicago (18th edition)
+MLA (9th edition)
+COAL Guide (1st revised edition)
+Citing Generative AI for Publication
+APA (7th edition)
+The APA Style Blog explains how to incorporate genAI into academic work. Along with citation examples, these three posts offer advice on how to ethically use, document, and credit AI tools in your work:
+Citing generative AI in APA Style: Part 1—Reference formats
+Citing generative AI in APA Style: Part 2—AI as a search engine and AI integrated into common software
+Citing generative AI in APA Style: Part 3—Is AI “allowed” in APA Style?
+Note: The author is the company responsible for developing the AI tool. For example, OpenAI is the author of ChatGPT, and Google is the author of Gemini.
+In-text citation
+Template
+Parenthetical: (AI Company Name model, year)
+Narrative: AI Company Name (year)
+Examples
+(OpenAI, 2026)
+Google (2025)
+Reference list entry for specific AI chat
+Template
+AI Company Name. (year, month day). Title of chat [Description, such as generative AI chat]. Tool/Model Name. URL to the chat
+Example
+OpenAI. (2026, July 15). Best practices for project management [Generative AI chat]. ChatGPT. https://chatgpt.com/s/t_6a58138844348191ba33db7e0aa855ef
+Reference list entry for AI tool generally
+Template
+AI Company Name. (year). Tool/Model Name [Description, such as large language model]. URL for the tool
+Example
+Google. (2025). Gemini 2.5 Flash [Large language model]. https://gemini.google.com
+Chicago (18th edition)
+According to the Chicago Manual of Style (18th ed., sec. 14.112) and an FAQ entry on the Chicago style website, you usually only need to cite genAI models like ChatGPT within the text of your paper. If you’re using the notes-bibliography system, use a footnote or endnote. For the author-date system, use a parenthetical citation. You do not need to include AI tools in a bibliography or reference list unless your instructor asks you to. The Chicago Manual does show how to format a bibliography or reference list entry in case you need one.
+Note: In Chicago-style citations, the AI model (e.g., ChatGPT) functions as the author, and the developing company (e.g., OpenAI) is the publisher.
+Footnote or endnote (notes-bibliography system)
+Template
+Note number. Description of prompt, AI model including version, publisher/developer, date the text was generated, URL if available.
+(Omit the prompt or any other details if you describe them in your text.)
+Example
+1. Response to "List some keywords related to the topic of environmental impacts of generative AI," ChatGPT-5.5, OpenAI, July 16, 2026, https://chatgpt.com/s/t_6a5953f9dca08191b1161629e314ae10.
+2. Image generated in response to "Pepperoni pizza" in a surrealist style, Stable Diffusion, Black Technology LTD, February 28, 2024.
+Bibliography entry (notes-bibliography system)
+Template
+Publisher/Developer. Description of prompt. AI model including version, date the text was generated. URL if available.
+Example
+OpenAI. Response to "List some keywords related to the topic of environmental impacts of generative AI." ChatGPT-5.5, July 16, 2026. https://chatgpt.com/s/t_6a5953f9dca08191b1161629e314ae10.
+In-text citation (author-date system)
+Either in the text or in a parenthetical citation, include details like the AI tool you used (including version if available), the date the content was generated, and a description of the prompt. A parenthetical citation should include any information not described in your text.
+Example
+ChatGPT-5.5 generated a list of keywords about environmental impacts of generative AI (OpenAI, July 16, 2026).
+I gave Stable Diffusion the prompt, "Pepperoni pizza" and selected a surrealist style (Black Technology LTD, February 28, 2024).
+Reference list entry (author-date system)
+Template
+Publisher/Developer. Year the text was generated. Description of prompt. AI model including version, month and day the text was generated. URL if available.
+Example
+OpenAI. 2026. Response to "List some keywords related to the topic of environmental impacts of generative AI." ChatGPT-5.5, July 16, 2026. https://chatgpt.com/s/t_6a5953f9dca08191b1161629e314ae10.
+MLA (9th edition)
+MLA gives guidance and examples in their MLA Style Center post about citing genAI . MLA does not consider AI tools to be authors, so omit the author element in your works-cited list entry. Include a stable URL that directs readers to the AI-generated information. If the tool lacks a shareable link feature, use the tool’s general URL. For more details, visit MLA's AI Resources .
+In-text citation
+Include the "title of source" element, shortened based on MLA guidelines if needed. For genAI, the title will usually be a description of what was generated by the AI model.
+Example
+("Describe the symbolism")
+("Green light")
+Works-cited list entry
+Template
+“Title of source" prompt. Name of AI Tool , version, Company, Date content was generated, URL to AI tool or archived content.
+Example
+“Describe the symbolism of the green light in the book The Great Gatsby by F. Scott Fitzgerald” prompt. ChatGPT , model GPT-5, OpenAI, 26 Sept. 2025, chatgpt.com/share/68d6c58b-0c70-8011-bca9-4bf89956d5c7.
+"Green light in The Great Gatsby in a futuristic style" prompt. Stable Diffusion , Stable Diffusion XL model, Black Technology LTD, 28 Aug. 2025, https://stablediffusionweb.com.
+COAL Guide (1st revised edition)
+The Canadian Open Access Legal Citation Guide (COAL) is currently the only Canadian legal citation style to provide a format for AI-generated content. For more guidance and examples, see the full COAL guide . It also includes instructions for citing AI-generated content that is not publicly available.
+Provide citations as either footnotes or in-text references, but do not use both in the same document ( section 2.1 ).
+If the AI-generated content is publicly available, use the following general format.
+Template
+General Format ( section 8.1.1 )
+Name of AI | version if available | , Prompt | (Translation of prompt if applicable) | (developer | : host if different than developer | , date or date range of response) | URL if conversation publicly saved | . | (Description of any additional prompts.)
+Example
+ChatGPT 5.5, “What are the main differences between fair dealing and fair use?.” (OpenAI, 17 July 2026) https://chatgpt.com/s/t_6a5a79aaf13081919fca15f5ee20f97f. (Further prompts to request sources of information provided in response.)
+Citing Generative AI for Publication
+GenAI policies vary significantly by publisher. Before submitting your work for publication, review the specific author guidelines provided by the publisher.
+This page was adapted from Guide to Acknowledging and Referencing AI by the University of Queensland Library , which is licensed under CC BY-NC 4.0 .
+<< Previous: Evaluating AI Content
+Last Updated: Sep 14, 2026 10:10 AM
+URL: https://guides.library.ualberta.ca/generative-ai
+Print Page
+Login to LibApps .

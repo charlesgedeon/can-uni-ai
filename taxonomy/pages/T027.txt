@@ -1,0 +1,28 @@
+URL: https://www.capilanou.ca/programs--courses/courses/comp-440---applied-artificial-intelligence-tools-systems-and-society/
+Final URL: https://www.capilanou.ca/programs--courses/courses/comp-440---applied-artificial-intelligence-tools-systems-and-society/
+Title: COMP 440 - Applied Artificial Intelligence: Tools, Systems, and Society - Capilano University
+Fetched: 2026-12-03
+
+COMP 440 - Applied Artificial Intelligence: Tools, Systems, and Society - Capilano University
+COMP 440
+Applied Artificial Intelligence: Tools, Systems, and Society
+4.00 credits
+(4,2,0)
+15 wks
+This course introduces core concepts in modern AI - including prompting, embeddings, generative models, and evaluation frameworks—through a hands-on, systems-based approach. Emphasizing practical application over formal theory, it is designed for undergraduate students, presenting AI concepts at an accessible, systems level without requiring advanced mathematics. Students develop the ability to understand, build, and apply AI tools to real-world problems while critically reflecting on broader societal impacts.
+Prerequisites
+COMP 330 or 45 credits of 100-level or higher coursework including one of the following: COMP 215 (B+), COMP 320, MATH 336, STAT 305, STAT 310
+Course Notes
+COMP 440 is an approved Science and Technology course for Cap Core requirements.
+COMP 440 is an approved Science course.
+Course Outlines
+Please note: Course outlines of record posted may vary from the section syllabus distributed by each instructor (e.g. textbooks, assignments, timing of midterms).
+Effective Term
+Fall 2027 onwards
+Contact
+Have questions about this course?
+Student Information Services
+604 984 4900
+604 984 1798 (fax)
+Library Building, room LB152
+registration@capilanou.ca

@@ -1,0 +1,148 @@
+URL: https://www.unbc.ca/continuing-studies/courses/machine-learning-ai-bootcamp-certificate
+Final URL: https://www.unbc.ca/continuing-studies/courses/machine-learning-ai-bootcamp-certificate
+Title: Machine Learning & AI Bootcamp Certificate | UNBC
+Fetched: 2026-12-03
+
+Machine Learning & AI Bootcamp Certificate
+Cover Image
+Description
+Accelerate Your Future: Unleash the Power of AI and Machine Learning in our Immersive Bootcamp
+Our daily lives are increasingly shaped by artificial intelligence, and many of the applications we use are powered by AI and machine learning. This is leading many industries and countries to invest in artificial intelligence technologies, creating exciting career opportunities.
+This bootcamp will increase your knowledge and prepare you for full-time and freelance jobs in diverse industries that are adopting AI and machine learning. You will be able to relate your prior education and experience to authentic and relevant programming projects while learning in a game-based environment. Experience hands-on lessons in solving simple and complex real-world problems across different industries that may include retail, finance, tech, and health care.
+Gain in-demand programming skills that will allow you entry into the world of machine learning, AI and deep data analytics. Techniques learned in this program will allow you to use data sources to make informed decisions that yield real improvements in growth, efficiency, and cost-savings across all industry sectors.
+Complete the program with an experiential learning capstone project where you will learn about freelance coding projects and complete a small freelance coding assignment.
+Learn more at our upcoming online, info sessions!
+November 16, 2026
+December 16, 2026
+January 5, 2027
+Course details
+Discover how machine learning is used to create models that understand large amounts of data. Learn to use Python libraries for predictive problems (supervised learning) and for data clustering problems (unsupervised learning).
+Study major machine learning techniques such as multiple linear regressions (Ridge and Lasso), generalized linear models and classification, and clustering and dimensionality reduction methods.
+Technologies you will learn:
+Data Analytics
+Predictive Analytics
+Python for Data Analysis and Visualization
+Classical Machine Learning
+Pandas
+Deep Learning
+Matplotlib
+Computer Vision (CV)
+Seaborn
+Natural Language Processing (NLP)
+Jupyter Notebook
+scikit-learn
+GitHub
+Tensorflow
+What is Artificial Intelligence?
+Artificial Intelligence (AI) refers to the simulation of human intelligence in machines, enabling them to perform tasks that typically require human intelligence, such as learning from experience, reasoning, problem-solving, and decision-making. AI systems can process and analyze large amounts of data, adapt to new information, and improve their performance over time.
+These technologies encompass various subfields, including machine learning, natural language processing, computer vision, and robotics, and hold the potential to revolutionize industries, enhance automation, and advance scientific understanding.
+What is Machine Learning?
+Machine Learning (ML) is a subset of artificial intelligence that focuses on developing algorithms and models that enable computers to learn from data and improve their performance on specific tasks over time. Instead of being explicitly programmed, ML systems use patterns and insights from large datasets to make predictions, decisions, or classifications.
+This iterative process involves the system adjusting its parameters based on examples, allowing it to generalize and make accurate predictions on new, unseen data. Machine learning has applications in various fields, from image and speech recognition to recommendation systems and medical diagnoses.
+The Machine Learning and Artificial Intelligence Bootcamp
+The Machine Learning and Artificial Intelligence Bootcamp includes virtual face-to-face instruction and practical hands-on lessons delivered using an interactive learning system powered by RoboGarden. The RoboGarden platform teaches coding literacy by guiding users through a sequence of interactive challenges built using a game-based methodology.
+Learners will benefit from instructors and teaching assistants selected for their teaching ability, leading-edge skills, and experience. Students will have 24/7 access to course materials, allowing them to save their progress and resume at any time.
+The bootcamp is comprised of 10 modules:
+Module 1: Introduction to Python
+Module 2: Introduction to Machine Learning
+Module 3: Classical Machine Learning: Classification, Regression, and Clustering
+Module 4: Recommender Systems
+Module 5: Natural Language Processing
+Module 6: Modern Machine Learning: ANN, CNN, and RNN
+Module 7: LLM and Gen AI
+Module 8: Deploying Models and ML Ops
+Module 9: Portfolio Builder
+Module 10: Learn to Earn
+Prefer an introduction to machine learning before committing to the Bootcamp? Check out our Machine Learning Foundation course.
+Machine Learning Foundation Micro-credential
+Who is this Bootcamp for?
+The Machine Learning and AI Bootcamp is designed for individuals who are interested in diving deep into the world of data science and machine learning. This program is ideal for those who want to learn the practical skills needed to apply machine learning concepts to solve real-world challenges.
+It is designed for those who want to pursue careers like:
+Data Scientist
+Machine Learning Engineer
+AI and ML Researcher
+Data Analyst
+Data Engineer
+Researcher
+Payment Plan Available!
+Explore a flexible payment plan with our partner, RoboGarden.
+We understand that investing in your education is a significant decision, and we want to make it as accessible as possible for you. With RoboGarden’s payment plan option, you have the opportunity to pay just 30% of the Bootcamp fees before the course start date. In addition to this initial payment, there is a nominal administration fee of $250 CAD. The remaining fees will be conveniently divided equally over the next six months.
+To learn more about the payment plan and explore how it can work for you, email us at programs@robogarden.ca with the subject line "UNBC Bootcamp - Payment Plan Request". Their dedicated team will be happy to provide you with all the information you need and guide you through the process.
+Course Details
+Location
+Online
+Session
+Winter 2027
+Course Date
+25 Jan 2027
+to 25 Jun 2027
+Day Details
+Part-time study over 22 weeks. Live sessions Monday to Thursday 4:00pm - 7:00pm PCT and Friday 4:00pm - 5:00pm. No classes on statutory holidays.
+Price
+$5995.00
+Registration Deadline
+Jan 15, 2027
+Registration or Contact Link
+Register today!
+Location
+Online
+Session
+Spring 2027
+Course Date
+03 May 2027
+to 16 Jul 2027
+Day Details
+Full time study over 11 weeks. Live sessions Monday to Thursday 1:00pm - 7:00pm PCT and Friday 1:00pm - 3:00pm. No classes on statutory holidays.
+Price
+$5995.00
+Registration Deadline
+Apr 23, 2027
+Registration or Contact Link
+Register today!
+Location
+Online
+Session
+Summer 2027
+Course Date
+12 Jul 2027
+to 24 Sep 2027
+Day Details
+Full time study over 11 weeks. Live sessions Monday to Thursday 1:00pm - 7:00pm PCT and Friday 1:00pm - 3:00pm. No classes on statutory holidays.
+Price
+$5995.00
+Registration Deadline
+Jul 2, 2027
+Registration or Contact Link
+Ask to be added to our course interest list.
+Location
+Online
+Session
+Fall 2027
+Course Date
+04 Oct 2027
+to 10 Mar 2028
+Day Details
+Part-time study over 23 weeks. Live sessions Monday to Thursday 4:00pm - 7:00pm PCT and Friday 4:00pm - 5:00pm. No classes on statutory holidays.
+Price
+$5995.00
+Registration Deadline
+Sep 24, 2027
+Registration or Contact Link
+Ask to be added to our course interest list.
+Learning Outcomes
+Develop awareness and master basic programming concepts to solve real problems.
+Understand and master data handling, processing, and visualization.
+Conceptually visualize and describe machine learning.
+Analyze and consider data classification using powerful algorithms on publicly available datasets.
+Understand and demonstrate data clustering.
+Analyze artificial neural networks and connection to advanced artificial neural network models.
+Apply software methodology to create applications.
+Identify real world applications where machine learning make a difference in our lives.
+Collaborate with teammates to complete a project.
+Identify the state of the art in relation to all aspects of machine learning.
+Communicate and pitch an idea for a project and its implementation in front of industry experts.
+Integrate current AI tools, frameworks and methodologies used in today's industry.
+Course Requirements
+Students must have a computer with webcam to attend and participate in class discussions and exercises.
+Course Content
+Program delivered in partnership with RoboGarden

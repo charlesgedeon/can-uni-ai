@@ -1,0 +1,30 @@
+URL: https://library.wlu.ca/help/help/artificial-intelligence-and-libraries/copilot-and-libraries
+Final URL: https://library.wlu.ca/help/help/artificial-intelligence-and-libraries/copilot-and-libraries
+Title: Copilot and Libraries | Laurier Library
+Fetched: 2026-12-03
+
+Skip to sidebar after main content
+Copilot and Libraries
+Overview of Microsoft 365 Copilot for students, including its benefits, limits for library research, accuracy concerns, open access content, and Omni.
+Expand All +
+Collapse All -
+All students have access to Copilot Microsoft 365 through Laurier. It is the basic plan. Copilot uses Open AI's ChatGPT 5.6.
+Before making Copilot available to students, the university reviewed the service to ensure it met relevant requirements and standards, such as :
+Laurier Policy 10.1 , Privacy Protection and Information Access Policy
+Laurier Policy 9.5 , External Information Technology and Cloud Services
+Laurier Policy 9.6 , Use, Procurement, and Development of Generative Artificial Intelligence
+While these are important overarching criteria, the review process was not intended to assess whether Copilot is suited for library research.
+Trustworthiness for Library Research
+Copilot has Limited Access
+To increase its accuracy, Copilot may draw on information available from publicly websites. While this process of “grounding” the response in authoritative sources of information increase the accuracy, it is not reliable in academic settings.
+Lots of academic information, such as journal articles or electronic books, are not actually available publicly. University libraries subscribe to hundreds of academic database and content providers that contain journal articles and eBooks. Copilot can not access many of those items.
+However, some journal articles are published under an “open access” model. This means they are freely available to everyone online. Copilot may be able to access those open access articles.
+Copilot Requires Checking for Accuracy
+Copilot is not free from hallucinations. The interface indicates “AI-generated content may be incorrect.”
+Reviewing the results are important, particular in academic settings. Academic publishing goes through a process of peer-review , where academic experts review content before it is published. AI-based platforms that summarize academic texts may actually introduce errors and so not be as helpful as it seems.
+If having to verify creates too much work, then searching manually is best. If you need help doing things manually, reach out to your subject librarian .
+Copilot and Searching Omni
+Although Omni is the main search engine for the Laurier Library, Copilot can’t determine what books are available through the Laurier Library. Copilot has been found hallucinating and providing links to University of Waterloo’s Omni. The Library provides tutorials to help you develop skills to search Omni. We also have an Omni guide for blind screen reader users .
+Page Owner: Mark Weiler
+Page Feedback
+Last Updated: Tuesday, November 3, 2026 4:32 pm

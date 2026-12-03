@@ -1,0 +1,302 @@
+URL: https://umanitoba.ca/student-supports/academic-supports/academic-integrity
+Final URL: https://umanitoba.ca/student-supports/academic-supports/academic-integrity
+Title: Academic Integrity | University of Manitoba
+Fetched: 2026-12-03
+
+Back to top
+Breadcrumb
+Home
+Student supports
+Academic supports
+Academic integrity
+Academic supports
+University 1
+Academic integrity
+How an academic misconduct investigation works
+Charge Ahead
+Academic advising
+Academic Learning Centre
+English Language Centre
+Student Advocacy
+The Libraries
+How to register using Aurora
+Orientation
+The University of Manitoba takes academic integrity seriously. As a member of the International Centre for Academic Integrity , the University defines academic integrity as a commitment to six fundamental values: honesty, trust, fairness, respect, responsibility and courage. Working with academic integrity demonstrates credibility and respect for good academic practices, while upholding the value of a UM degree.
+Academic Integrity
+On this page:
+Student resources Academic misconduct Faculty and staff resources Artificial Intelligence
+What UM students need to know about academic integrity
+Working with academic integrity demonstrates credibility and respect for good academic practices while upholding the value of a UM degree. Every student has an obligation to educate themselves about the policies at UM that govern academic integrity such as the Student Discipline Bylaw and the Student Academic Misconduct Procedure. Violations of these policies may result in a disciplinary investigation and the imposition of significant disciplinary actions.
+For each course, students will receive a course outline, or syllabus, that will include information about Academic Integrity policies at UM. Students are expected to know these policies. Ignorance of these policies or saying “I didn’t know” is not a reasonable excuse. If students are ever unsure about whether a situation constitutes academic misconduct, they must ask their instructors questions about what is and is not allowed in their course.
+Consequences of Academic Misconduct
+A finding of academic misconduct can result in serious negative consequences for students, including:
+Zero on assignment
+F in course
+Disciplinary notation on transcript
+Suspension/expulsion
+These consequences can affect graduation, co-op placements, and study permits.
+Academic Integrity & Artificial Intelligence
+What students need to know about AI at UM
+The University of Manitoba takes academic integrity seriously and students must familiarize themselves with UM expectations about the use of Artificial Intelligence (AI) and Generative Artificial Intelligence (GenAI) tools and technologies. AI and GenAI tools have implications for education and the completion of course work.
+UM’s Artificial Intelligence Guiding Principles highlight several considerations for UM Faculty, students, and staff when it comes to ethically using AI tools.
+You can learn more about the use of AI at UM, including UM’s AI guiding principles on the Artificial Intelligence page. You can also learn more about AI through the UM-Student AI course , available on UM Learn.
+What is artificial intelligence (AI)? Is it the same as Generative AI (GenAI?)
+AI is the ability of digital computers to perform tasks commonly associated with intelligent beings.
+GenAI refers to the type of machine learning model that is being used. Generative models can create new content by learning from training data and generating new outputs based on this training data. These are tools that generate text, video or images based on questions, phrases, or keywords that you provide.
+In both contexts, these new technologies are capable of learning from experience, reasoning, understanding language, recognizing patterns, and problem solving.
+Examples of GenAI Tools and Technologies
+Artificial intelligence could fall into any of the following types of tools:
+Machine Translators (MT) – Google Translate, DeepL
+Digitial Writing Assistants (DWA) – Grammarly, Wordtune, ColloCaid
+Automated Paraphrasing Tools – Grammarly, Quillbot, sPINBOT
+Text and Image Generators – ChatGPT, Dall-E
+Predictive Text – Examples include suggestions in Outlook or Microsoft Word
+This list is not exhaustive, see the Generative AI Product Tracker here .
+Can students use AI?
+Authorized use of Artificial Intelligence and Generative AI (GenAI) tools depends on your program of study, the course you are in, and the assignment you are working on. Students may only use AI and GenAI tools if permission has been explicitly stated by their instructor—students are encouraged to check their syllabus and to ask questions to confirm what is allowed in their course.
+If you are allowed to use GenAI tools in your course, your instructor will provide specific guidance on how these tools are expected to be used.
+Expectations vary from course to course. Don’t assume that just because you are allowed to use GenAI tools in one course means you’re allowed to use them in all of your courses. How one instructor allows you to use these tools might be different from many instructors you encounter in your studies. It is your responsibility to remain informed.
+Are graduate students allowed to use AI and GenAI tools in their coursework or research?
+Graduate students should only use Generative AI tools if permitted by their course instructor, their program’s supplemental regulations, and their advisor or supervisory committee. Expectations vary across graduate programs so don’t make assumptions. Graduate students should always review their syllabus, check their program’s Supplemental Regulations, and confirm with their advisor before using any AI tool.
+What if I use an AI tool as an accommodation?
+Student Accessibility Services (SAS) can answer your questions about accommodations and GenAI tools.
+I'm allowed to use AI for an assignment, do I need to cite the tool I’m using?
+Yes, if you are using AI or GenAI for an assignment you must cite the tool you’ve used. If you have any questions about how you are supposed to cite these tools for an assignment make sure you consult with your instructor first.
+The UM Libraries also offers guidelines on how to properly cite AI tools here .
+Are there AI tools I can use to conduct research?
+The UM Libraries offers an AI Research Assistant tool that students can use to search the UM Libraries collections. This tool is more reliable for conducting academic research than using an open generative AI online tool like ChatGPT. You can check out the UM Library’s AI Research Assistant here .
+Can I use AI to format my citations?
+Assuming there is an active permission to use AI tools in your course, you may be able to use these tools to assist in formatting your citations. Students should keep in mind that GenAI can make mistakes and may not include all the necessary formatting details for each citation style (UM Libraries, n.d.). Always double check that your citations are correct by comparing your work with a style guide .
+If you are not allowed to use GenAI tools in your course work, you are not permitted to use these tools to format your citations.
+The UM Libraries provides guidance on using AI to format citations here .
+What are the consequences of using AI without permission?
+Unauthorized use of Generative AI is recognized as a form of academic misconduct at UM. As such, students who are not permitted to use AI or students who do not use AI within the parameters indicated by their instructors may face an academic misconduct allegation. Penalties for unauthorized use of GenAI can include:
+A grade of zero (0) on the assignment/test/exam
+A grade of ‘F’ in the course
+Disciplinary notations on transcripts
+Suspension/expulsion
+These penalties can impact study permits, co-op placements, scholarships, and employment eligibility on campus.
+What are the risks of using AI in my work?
+AI is not a replacement for human work or judgement. There are several risks that arise while using AI and GenAI tools, including:
+Content or information from AI tools may not be properly cited or referenced.
+Content or information from AI tools may be inaccurate, false, misleading, biased or offensive ( Hocky & White, 2022 ).
+Content or information may be repetitive or poorly worded/phrased.
+Knowledge loss and cognitive offloading ( Chayka, 2025 ).
+Reliance on AI does not allow for learning or demonstrating your understanding of ideas and concepts.
+Large-scale data processing and energy-intensive training of AI contribute to the climate crisis via carbon emissions, and the depletion of freshwater resources and rare earth minerals.
+How can I avoid being falsely accused of AI use?
+If you are concerned about being accused of using GenAI tools, there are precautions you can take to protect yourself and clearly show your authorship.
+Review your course syllabus and ensure you understand the expectations around GenAI use for your course. Never assume that GenAI tools are allowed in a course.
+If you are permitted to use AI tools, you must follow citation and transparency guidelines provided by your instructor— failure to do so constitutes academic misconduct. When in doubt, save screenshots of any prompts you have used and any AI-generated text you incorporated into your assignment. Seek clarification from your instructor if you are insure this content is appropriate for your course.
+Document your writing process. Keep records of the materials you consulted to complete your assignment. This might include: Research notes and article links
+Brainstorming notes or outlines
+Lecture notes that informed your ideas
+Drafts saved with dates.
+Track changes or editing history in Word/Google Docs
+Feedback from the Writing Centre or other supports
+Give yourself enough time to produce draft copies of your work. Last-minute, single-draft submissions can raise questions because there is no visible writing process to corroborate your work. Taking time to produce your work naturally will create supporting materials to prove your authorship.
+Academic Integrity Podcasts
+Podcasts
+The Uni­ver­si­ty of Man­i­to­ba takes Aca­d­e­m­ic Integri­ty very seri­ous­ly. Listen to these episodes of “ The Learning Curve ” on UMFM.
+Episode 39 | Aca­d­e­m­ic Integri­ty and Arti­fi­cial Intel­li­gence. In this episode, Fran­cois Jor­daan, the UM’s Aca­d­e­m­ic Integri­ty Coor­di­na­tor, talks about Aca­d­e­m­ic Integri­ty and Arti­fi­cial Intel­li­gence.
+Episode 8 | Aca­d­e­m­ic Integri­ty and Gen­er­a­tive Arti­fi­cial Intelligence.
+In this episode, Loie Ger­vais and Hal Loewen field ques­tions from stu­dents about issues relat­ed to Aca­d­e­m­ic Integri­ty and Gen­er­a­tive Arti­fi­cial Intelligence.
+Resources to conduct academic work with integrity
+Do you want to learn more about how academic integrity rules apply to your academic work? Check out these on-campus resources for more information about what is expected from you in your courses and how to incorporate academic integrity into your conduct.
+In-person help
+Your first line of defense should always be to ask your professor, instructor, or teaching assistant (TA) for assistance or clarification.
+Visit any library service desk in person to ask a question.
+Make an in-person appointment with a writing tutor at the Academic Learning Centre
+Attend a graduate student workshop
+For help with copyright regulations, contact the copyright office
+For help with English language skills, contact the English Language Centre
+Online resources
+There are many self-directed online resources to help you act with integrity. These resources are a great place to start learning to manage citations, do research, as well as to avoid misconduct in your work.
+Learn at the Libraries: Citing
+Use a citation manager like EndNote, Mendeley or Zotero.
+Use one of the Libraries’ subject guides.
+Use the live chat on the Libraries website (look for the blue “Ask Us” button)
+Make an appointment with a librarian
+Make an online appointment with a writing tutor at the Academic Learning Centre
+Integrity is doing the right thing when nobody's watching, and doing as you say you would do.
+Roy T. Bennett
+If you receive an allegation of academic misconduct
+If you receive an allegation of academic misconduct, contact Student Advocacy as soon as possible. They will provide confidential guidance to help you address an allegation.
+Student Advocacy
+Academic integrity resources for your class
+Are you an instructor looking for academic integrity tutorials and other resources for use in your course? Please see Knowledge Nuggets in UM Learn, a repository of teaching and learning resources for promoting academic integrity and related topics.
+The Centre for the Advancement of Teaching and Learning offers academic integrity supports to instructors.
+Academic integrity resources for your class
+Academic misconduct and how to avoid it
+Academic misconduct at UM is defined as “any action or attempted action that undermines the Academic Integrity of the University and may result in an unfair academic advantage or disadvantage for any member of the academic community or wider society” ( University of Manitoba, 2025 )
+Most instances of academic dishonesty are accidental. Students make a mistake because they don't understand the rules, or the rules vary from course to course. This section covers the eight forms of academic misconduct that are recognized by UM, and how to avoid them.
+Plagiarism
+UM defines plagiarism as “the presentation or use of information, ideas, sentences, findings, images, etc. as one’s own without appropriate attribution in any assessment.” (University of Manitoba, 2025) .
+Plagiarism can be intentional or unintentional. It is plagiarism whether you incorrectly add a citation, can’t remember where you got an idea and choose not to cite, or simply forget to include a citation.
+Other terms for plagiarism include:
+improper citation
+failure to cite
+unreferenced quotes and passages
+unreferenced sources
+re-writing without citing
+misattributing citations
+Examples of plagiarism
+taking credit for someone else's ideas
+copying images, graphs, tables or diagrams without permission
+presenting an unreferenced idea
+incorrect citations or references
+incomplete bibliography or reference list
+self-plagiarism.
+How to avoid plagiarism
+Make sure you cite correctly. If you are not sure how to cite, take advantage of help provided by the Academic Learning Centre, the libraries or talk to your instructor or TA.
+Cheating on quizzes, tests, or final examinations
+The University of Manitoba (2025) defines cheating as “the circumventing of fair testing procedures or contravention of exam regulations. Such acts may be premeditated/planned or may be unintentional or opportunistic.”
+If you do anything during an exam that gives you an unfair advantage, it is considered cheating. It is also your responsibility to protect your answers from view during an exam. Both a person being cheated off and the individual alleged to be cheating can be implicated in an academic misconduct investigation.
+Examples of cheating
+• looking at another student's paper or screen
+• letting another student copy off of your exam knowingly or unknowingly.
+• helping a friend on an exam
+• not protecting your answers
+• taking answers or cheat sheets into an exam
+• using a cell phone or other unauthorized materials during an exam
+• asking a TA for special treatment
+• continuing to write after the exam time is up
+• using unauthorized technological assistance in an exam (e.g. AI glasses, earpieces, etc.)
+How to avoid cheating
+It is important to avoid even the appearance of cheating. Get help from instructors, teaching assistants, and join study groups well before exam time. If you find yourself overwhelmed during exam time, take advantage of counselling services to help you through. If someone asks you to help them cheat, speak to your instructor or talk to someone in Student Advocacy immediately.
+Inappropriate collaboration
+Inappropriate collaboration occurs “when a Student and any other person work together on assignments, projects, labs or other work unless authorized by the course instructor." (University of Manitoba, 2025)
+Learning how to work collaboratively with your peers is as important as learning to work by yourself in your university education. While it may be obvious that you shouldn’t work with another person on certain assignments, there can be situations where the line between appropriate and inappropriate collaboration can blur.
+Students should always complete individual assignments independently and seek clarification if they are unsure of an instructor’s expectations.
+Other terms for inappropriate collaboration include:
+unauthorized assistance
+collusion
+unequal group or team contribution.
+Examples of inappropriate collaboration
+copying from another student or allowing them to copy from you
+using another student's data
+allowing someone else to do your lab work
+working together on an individual assignment
+dishonest use of old assignments/tests for the use of completing new assignments
+sharing course materials online without authorization
+submitting material created by someone else
+writing an essay for someone else.
+How to avoid inappropriate collaboration
+Depending on the expectations of your instructor, even asking a classmate to proofread a paper may be considered inappropriate collaboration. Unless the instructor has specifically stated the project can be worked on collaboratively with others or in groups, you should assume the assignment is meant to be done individually.
+Duplicate submission
+Duplicate submission is a form of “cheating where a student submits a paper/assignment/test in full or in part, for more than one course without the permission of the course instructor.” (University of Manitoba, 2025)
+The university expects you to create new and original work for each class instead of re-using a previously submitted paper or assignment. You may notice that you are writing papers with similar topics, that there is a significant overlap between a past and current assignment, or that you want to build on a point you’ve made in a previous course. It is important that you first ask your professor if you can reuse work you have already submitted for a grade. If permission is granted, you must cite yourself.
+Other terms for duplicate submission include: self-plagiarism and copying yourself.
+Examples of duplicate submission
+re-submitting text or data without proper citation
+re-submitting the same lab or assignment for another class that has been marked and graded
+submitting an old paper for a new grade.
+How to avoid duplicate submission
+Do not re-use old work. If you must, and you've received permission from a professor, you can cite yourself just as you would cite another author, but it should be for the purpose of expanding an idea or building on previous work not to cut corners or save time.
+Impersonation
+Impersonation is defined as “writing an assignment, lab, test, or examination for another Student, or the unauthorized use of another person’s signature or identification in order to impersonate someone else. Impersonation includes both the personator and the person initiating the impersonation.” (University of Manitoba, 2025)
+Impersonation is straightforward. If you do something in place of another student, or another student does something in your place, you both have committed impersonation.
+Examples of Impersonation
+signing an attendance sheet for another student
+using fake ID or copying someone else's signature
+posting online or completing an exam for a distance course for another student
+grading one’s own paper to imply the instructor has graded it
+asking another student to write your exam or writing an exam for another student.
+writing a paper or assignment or lab for another student
+How to Avoid Impersonation
+There is no grey area with impersonation. Only do your own work and never pretend to be another student or have someone else pretend to be you. Even signing an attendance sheet for someone else counts as impersonation.
+Academic fraud
+Academic fraud is the “falsification of data or official documents as well as the falsification of medical or compassionate circumstances/documentation to gain accommodations to complete assignments, tests, examinations or other evaluations of academic work.” (University of Manitoba, 2025)
+Sometimes you don't get the results you were expecting in your research. You may be tempted to alter your data or results slightly, especially if it appears to be a minor detail. But if everyone altered their data and results how could we trust or verify research that comes from UM?
+Maybe you forgot about an exam and need some extra time to prepare. It can be tempting to reach out to your instructor and falsely ask for a deferral on compassionate grounds. But in doing so, you risk an allegation of academic misconduct by committing academic fraud.
+Academic fraud has big implications, not just for you, but for everyone else at the institution.
+Other names for academic fraud include:
+falsification
+fabrication
+scientific fraud
+making up data
+changing data
+misrepresenting ideas
+submitting made-up data
+application fraud and forged documentation.
+Examples of academic fraud
+purchasing a term paper online or from someone else
+falsifying a death certificate or other document
+falsely claiming illness
+falsification of admission application
+forging a signature
+stealing other students' research ideas
+changing answers to a test after it has been grade
+claiming an assignment has been submitted when it has not been turned in.
+How to avoid academic fraud
+It takes courage to be honest. If you need help, reach out to counselling services or speak to trusted authority figure like your professor, your teaching assistant or your supervisor.
+Contract Cheating
+Contract Cheating is defined as "the outsourcing of academic work to a third party to produce work in whole or in part, whether or not payment or favour is involved, and submitting it as one’s own" (University of Manitoba, 2025) .
+Examples of Contract Cheating
+Purchasing an essay from an online "editing" service
+Offering goods or services to a friend in exchange for them finishing your assignment
+Exchanging assignments with another student
+Hiring a student who already took a course to complete an online quiz on your behalf
+How to Avoid Contract Cheating
+It is important that you complete your academic work independently. You can avoid contract cheating by effectively managing your time and talking to your instructor, or campus supports, if you need extra help.
+Unauthorised Content Generation
+Unauthorised Content Generation is defined as "the production of academic work, in whole or part, for academic credit, progression or award, whether or not any payment or other benefit is involved, using not explicitly approved or undeclared technological assistance" (University of Manitoba, 2025)
+Examples of Unauthorised Content Generation
+Using any AI tool to write part or all of an assignment without instructor permission
+Submitting an AI-generated essay, lab report, or reflection as if it were your own work
+Generating citations or references using AI without checking for accuracy or disclosing the use of AI
+Letting an AI tool paraphrase or rewrite portions of your text
+How to Avoid Unauthorised Content Generation
+Familiarize yourself with your course syllabus and know when AI use is not permitted in a course. If you are allowed to use AI, always follow your instructor's guidelines and complete your work using only the tools that are explicitly permitted. When using AI tools you must be transparent about how you used it. If you're unsure, talk to your instructor.
+Academic Integrity Meme Contest
+Students across UM submitted creative memes that highlight the importance of academic integrity in everyday student life. Check out some of the standout entries that sparked conversations about academic integrity!
+The Grand Prize winning entry from UM Student Elemin
+Show Caption
+Second place entry from UM student Jasmine
+Show Caption
+Third place entry from UM student Audrey
+Show Caption
+Honourable mention submitted by UM student Ava
+Show Caption
+Honourable mention submitted by UM student Ashley
+Show Caption
+Honourable mention submitted by UM student Faria
+Show Caption
+Academic integrity information for faculty and staff
+Request a workshop for your class
+Complete this form and the academic integrity team will come to your classroom to discuss expectations of academic integrity at UM.
+The Centre for the Advancement of Teaching and Learning
+The Centre for the Advancement of Teaching and Learning offers teaching resources to help instructors build expectations of academic integrity into assignments.
+Investigating academic misconduct
+Instructions and letter templates for investigating allegations of academic misconduct for academic administrators.
+Our Team
+Tiana Thomson
+Academic Integrity Coordinator
+204-480-1078
+Tiana.Thomson@umanitoba.ca
+Room 201 Tier Building
+University of Manitoba (Fort Garry campus)
+Chuping Chen
+Academic Integrity Coordinator
+204-474-9155
+Chuping.Chen@umanitoba.ca
+Room 200 Tier Building
+University of Manitoba (Fort Garry campus)
+Contact Us
+Academic Integrity
+Tier Building
+University of Manitoba (Fort Garry campus)
+Winnipeg, MB R3T 2N2 Canada
+AcademicIntegrity@umanitoba.ca
+Academic supports
+University 1
+Academic integrity
+How an academic misconduct investigation works
+Charge Ahead
+Academic advising
+Academic Learning Centre
+English Language Centre
+Student Advocacy
+The Libraries
+How to register using Aurora
+Orientation

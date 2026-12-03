@@ -1,0 +1,66 @@
+URL: https://libguides.macewan.ca/ai/cite
+Final URL: https://libguides.macewan.ca/ai/cite
+Title: Disclosing AI Use and Citing AI Tools - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Fetched: 2026-12-03
+
+Disclosing AI Use and Citing AI Tools - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Skip to Main Content
+MacEwan University Library
+Subject Guides
+Artificial Intelligence - Student Guide
+Disclosing AI Use and Citing AI Tools
+Artificial Intelligence - Student Guide
+Profiles
+Home
+AI Basics
+Ethical and Legal Considerations
+Toggle Dropdown
+Academic Integrity
+Accessibility
+Bias
+Cognitive Impacts
+Copyright
+Environmental Impacts
+Indigenous Knowledge
+Labour
+Privacy
+Reliability and Accuracy
+Generative AI Tools
+Effective AI Use
+Disclosing AI Use and Citing AI Tools
+Citing AI Tools in APA
+Citing AI Tools in Chicago
+Citing AI Tools in MLA
+Assessing Generative AI Outputs and Tools
+AI Literacy & Critical AI Literacy
+Toggle Dropdown
+Critical AI Literacy
+Anthropomorphism and AI Hype
+Critical AI Subcollection
+Turning Off Generative AI Features
+Small, Local, and Open-Weight Models
+AI Agents & Agentic AI
+Disclosing AI Use and Citing AI Tools
+Students should refer to their course outline or syllabus and talk to their instructor regarding expectations for AI attribution. Courses and instructors will differ in terms of what uses are permitted or not permitted, as well as how to acknowledge the use of AI tools and their output. Please review Disclosing AI Use .
+On the left-hand side menu are links to pages for current style guide recommendations, templates, and examples for citing and attribution of generative AI in APA , Chicago , and MLA . Please note that these guidelines may change.
+See below on this page for guidance on disclosing AI use in addition to or beyond citation.
+Disclosing AI Use
+Sometimes, you might use GenAI in the process of completing an assignment, but merely citing a tool doesn’t feel like it captures the whole process of how you used it. This is where disclosure or acknowledgement can also play a role in ethical academic conduct. When using GenAI, transparency is always recommended (see: Principles for Ethical Use of Generative AI at MacEwan University ).
+Talk to your instructor about their preferred approach to the disclosure of AI use. They may have a preferred template or format for how to include one in assignments where they permit AI use. Below, we have provided a basic AI disclosure example, and Kari D. Weaver's AI Disclosure (AID) Framework.
+Basic AI Disclosure Example
+Here is a basic example of an AI disclosure for an assignment. The student indicates which tool they used, when they used it, and how they used it to support their learning. They have chosen to provide an appendix to their assignment with full transcripts of their ChatGPT chats. Alternatively, they could provide stable, shareable links to those chats instead of an appendix with the full transcript.
+I acknowledge the use of ChatGPT ( https://chatgpt.com/ ) to help brainstorm keywords for my essay on the effects of play-centered therapy for children with autism. I entered the following prompts on April 28, 2026:
+What are related terms for play-centered therapy?
+What are related terms for autism?
+The output was used to find academic sources in the MacEwan Library database. A copy of the original output is attached in Appendix A of my assignment.
+The AI Disclosure (AID) Framework
+One resource that can help you with disclosing AI use in your assignments is Kari D. Weaver’s AI Disclosure (AID) Framework .
+Weaver’s AID Framework provides an overview of how to specify whether and, if so, how AI tools were used across different types of academic work.
+Here is an example AID Statement from Weaver:
+Artificial Intelligence Tool : Microsoft Copilot (University of Waterloo institutional instance); Conceptualization : Microsoft Copilot was used to identify key motor-performance fitness tasks in the development of the research question; Information Collection : I used Microsoft Copilot to find relevant journal articles and other sources; Visualization : I used Microsoft Copilot to create a graph comparing the different motor-performance fitness tasks included in my paper; Writing—Review & Editing : I used Microsoft Copilot to help break down my paragraph-long draft sentences into clearer, shorter ones.
+And here is a much simpler one, specific to MacEwan’s version of Copilot and only for Writing—Review & Editing:
+Artificial Intelligence Tool : Microsoft Copilot (MacEwan University institutional instance); Writing—Review & Editing : I used Microsoft Copilot to provide editorial guidance on reducing wordiness and increasing clarity in the draft of my report.
+Creating an AID Statement may seem complicated, so Weaver also designed a Statement Builder with fillable fields to ease disclosure.
+Last Updated: Dec 2, 2026 4:57 PM | Print Page
+Licensed under CC BY-NC | Details and Exceptions
+Login to LibApps

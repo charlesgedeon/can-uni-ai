@@ -1,0 +1,103 @@
+URL: https://guides.library.ualberta.ca/generative-ai/ethics
+Final URL: https://guides.library.ualberta.ca/generative-ai/ethics
+Title: Ethical Considerations - Using Generative AI - Subject Guides at University of Alberta Libraries
+Fetched: 2026-12-03
+
+Ethical Considerations - Using Generative AI - Subject Guides at University of Alberta Libraries
+University of Alberta Library Subject Guides
+University of Alberta Library Home
+Subject Guides
+Using Generative AI
+Ethical Considerations
+Search this Guide
+Search
+Using Generative AI
+Welcome
+Deciding Whether to Use AI
+Ethical Considerations
+Turning Off AI Features
+Which AI Tool to Use
+How to Use AI Tools
+Evaluating AI Content
+How to Cite AI
+Do you have feedback about this guide? Let us know!
+For all other questions, Ask Us .
+Ethical Considerations for Using Generative AI
+The development and ongoing use of genAI tools raise many ethical concerns. The issues outlined on this page can help you consider the ethical impacts of using AI.
+Jump to:
+Environmental Impacts
+Human Labour
+Accessibility
+Academic Integrity
+Copyright
+Privacy
+Bias
+Accuracy
+Questions to Ask
+Environmental Impacts
+GenAI models use significant amounts of energy and water and contribute to carbon emissions. Researchers and companies are exploring ways to make genAI more sustainable. It is still important to consider whether your use of AI is worth the environmental impact and to use AI tools efficiently.
+Learn more:
+Explained: Generative AI’s environmental impact (MIT News, 2025)
+Environmental Cost of Artificial Intelligence: Carbon, Water, and Land Footprints (United Nations University Institute for Water, Environment, and Health, 2026)
+Guide to Environmental Impacts of Artificial Intelligence (Ithaka S+R)
+Human Labour
+Training and moderating AI models requires human labour. AI companies tend to outsource data labeling (a key part of training a genAI model) to the Global South. Workers are paid low wages and exposed to disturbing content, often without mental health support.
+Learn more:
+Analysis: Long Hours and Low Wages: The Human Labour Powering AI’s Development (Ben Taylor, McMaster News, 2023)
+The Artificial Intelligence Illusion: How Invisible Workers Fuel the "Automated" Economy (International Labour Organization, 2024)
+Gruelling, Low-Paid Human Work Behind Generative AI Curtain (AFP, 2025)
+Accessibility
+GenAI tools can help make certain tasks more accessible. For some students with disabilities, these tools give valuable support for learning and research. For example, AI tools can simplify text, generate alt text for images, and break down projects into manageable steps. However, making education and academia more accessible requires more than automated tools. It also requires human effort and empathy.
+Many genAI tools charge for access or for premium features, and these subscription fees create barriers for those who can’t afford them.
+Learn more:
+Accessibility at the Library (U of A Library)
+“Without These Tools, I’d Be Lost”: How Generative AI Aids in Accessibility (Amanda Heidt, Nature, 2024)
+AI and Accessibility: Abdicating Engagement? (Alice Bennett, UNESCO, 2025)
+Academic Integrity
+University experiences help you develop the knowledge and skills you need for employment or further study. GenAI may support some parts of your learning, but it should not replace your own work. If you use genAI to create content without modifying it or contributing your own ideas, you are not developing your knowledge and skills. Submitting AI-generated content as your own work is academic misconduct. If you use genAI, you need to disclose which tool(s) you used and how you used them. If you plan to publish work that includes AI-generated content, check the publisher’s guidelines about what is allowed.
+Learn more:
+Academic Integrity + AI (U of A Student Success and Experience)
+Is AI Killing Academic Integrity? (Margot Aloccio, McGill Daily, 2026)
+Copyright
+Copyright law is still catching up with genAI, so many legal questions remain unresolved. Some of the key issues include:
+Under what circumstances it is legal to use copyrighted works to train AI models
+Under what circumstances users can upload copyrighted content into a genAI tool
+Under what circumstances AI-generated content can be protected by copyright, and if so, who owns it
+Who is legally responsible if AI-generated content infringes copyright
+For students, one of the biggest risks is to upload copyrighted material into an AI tool without permission. Another is to assume AI-generated content is free to use or publish without restrictions. Before submitting or sharing AI-generated content, make sure you understand the copyright implications.
+Learn more:
+Copyright Considerations Related to Generative AI (U of A Copyright Office, 2026)
+Copyright and Artificial Intelligence (Library of Parliament, HillNotes, 2025)
+Privacy
+Like other online services, genAI tools collect and store data about their users. Companies may collect your name, contact information, conversations, prompts, and uploaded files. Some of this information may be used to improve or train AI models.
+User data may also shared with third parties for marketing, analytics, or other purposes. To learn how a company is using your data, check their privacy policy and your settings. Avoid uploading sensitive information to genAI tools, including personal, confidential, or proprietary information.
+Learn more:
+Artificial Intelligence Data Safety Guidelines (U of A)
+Generative AI Tools for Students: Data Privacy Considerations (University of Calgary Library)
+Bias
+GenAI tools can produce biased content. Some bias comes from the data used to train the model. For example, a large language model trained on internet content may reproduce gender, racial, cultural, or other biases in that data. Bias can also come from the way users write prompts. The words, assumptions, or demographic cues in a prompt can affect the response. AI tools can also generate biased output in response to demographic cues. In addition, AI chatbots can be sycophantic , meaning they tend to agree with users instead of challenging inaccurate or biased ideas.
+Don't assume AI-generated content is neutral. Consider whose perspectives are represented and whose are missing. Ask yourself whether stereotypes or unfair assumptions are influencing the response.
+Learn more:
+When AI Gets It Wrong: Addressing AI Hallucinations and Bias (MIT Sloan Teaching & Learning Technologies)
+AI Gives More Praise, Less Criticism to Black Students (The Hechinger Report, 2026)
+AI Overly Affirms Users Asking for Personal Advice (Ula Chrobak, Stanford Report, 2026)
+Accuracy
+GenAI tools do not always explain where their information comes from or what data they were trained on. Even when an AI tool provides links to sources, its response may not accurately represent those sources. AI tools often make up information ( hallucinate ), even when they’re embedded in a search engine. To avoid using or spreading misinformation, verify the accuracy of AI-generated content .
+Learn more:
+OpenAI Admits AI Hallucinations are Mathematically Inevitable, Not Just Engineering Flaws (Gyana Swain, Computerworld, 2025)
+Largest Study of Its Kind Shows AI Assistants Misrepresent News Content 45% of the Time – Regardless of Language or Territory (BBC, 2025)
+When AI Gets It Wrong: Addressing AI Hallucinations and Bias (MIT Sloan Teaching & Learning Technologies)
+Questions to Ask
+The following questions can help you consider whether your use of a genAI tool is ethical:
+Have I weighed my intended use of genAI against the environmental/ecological impacts?
+What are the copyright implications of uploading others' content to this AI tool?
+What information is the AI tool collecting about me? How will the company use or share it?
+How will I verify the generated content to make sure it is accurate?
+How will I address the biases that may shape the generated content?
+Some text on this page was adapted from Ethical and Evaluative Use by Deakin University Library , which is licensed under CC BY-NC 4.0 . All image sources are listed in this image credits document.
+<< Previous: Deciding Whether to Use AI
+Next: Turning Off AI Features >>
+Last Updated: Sep 14, 2026 10:10 AM
+URL: https://guides.library.ualberta.ca/generative-ai
+Print Page
+Login to LibApps .

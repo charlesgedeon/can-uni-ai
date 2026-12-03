@@ -1,0 +1,402 @@
+URL: https://brocku.ca/pedagogical-innovation/resources/bias-in-generative-ai-and-its-implications-in-education/
+Final URL: https://brocku.ca/pedagogical-innovation/resources/bias-in-generative-ai-and-its-implications-in-education/
+Title: Bias in Generative AI and its Implications in Education – Centre for Pedagogical Innovation
+Fetched: 2026-12-03
+
+Bias in Generative AI and its Implications in Education – Centre for Pedagogical Innovation
+Skip to content
+Skip to this site's menu
+Skip to search
+Welcome to Brock University
+Information for
+Future students
+Current students
+International
+Co-op
+Professional and Continuing Studies
+Community partners
+Alumni and donors
+Academics
+Faculties & Departments
+Graduate Studies and Postdocs
+Teaching & Learning
+Libraries
+Calendars
+Academic Integrity
+Research
+Research @ Brock
+Institutes and Centres
+Research services
+Brock innovation
+Transdisciplinarity at Brock
+Funding opportunities
+About
+About Brock
+Visitor information
+Contact us
+Careers @ Brock
+A–Z directory
+Emergency
+Quick links
+Student Email / 365
+my.brocku.ca
+Brightspace
+Office of the Registrar
+Campus Store
+Brock Sports
+Important Dates
+Students’ Union (BUSU)
+Graduate Students’ Union (GSA)
+The Brock News
+Events around campus
+Faculty and Staff directory
+Campus Safety
+Faculty and Staff Login
+Faculty and Staff Email
+ITS Help Desk - Password Resets
+Brock U Home
+Close
+Want to go to Brock but not sure where to start? We can help.
+How to apply
+Undergraduate students
+Graduate students
+Teacher education
+Continuing education and ESL
+Our programs
+Undergraduate programs
+Graduate programs
+Spring / Summer courses
+Online Learning
+Our campus
+Take a virtual tour
+Book a campus tour
+Living at Brock
+Smart Start
+More information
+Admissions @ Brock
+Important dates
+Financial aid
+Request information
+Close
+Apply @ Brock
+Menu
+Centre for Pedagogical Innovation
+Menu
+Apply
+Search
+In this section
+Main
+What We Offer
+Curriculum Support
+Instructional Development
+Documenting Teaching Effectiveness
+Educational Technology Support
+Teaching Tools
+Asynchronous Video
+Brightspace (Learning Management System)
+Course Outline Template
+Guidance on Generative Artificial Intelligence
+Multimedia Transcripts & Captioning
+Student Course Experience Survey
+Turnitin & iThenticate
+Other Supported Tools
+Awards and Grants
+Distinguished Teaching Award
+Chancellor’s Chair for Teaching Excellence
+Brock-Wide Teaching Awards
+Faculty Fellows in Accessibility
+Faculty-Specific Teaching Awards
+Teaching Assistant Awards
+External Awards
+Teaching & Learning Innovation Grants
+Brock 3M Fellows
+2024-25 Awards Showcase
+Research
+Scholarship of Teaching and Learning (SoTL)
+Chancellor’s Chairs
+Brock SoTL Articles
+Teaching and Learning Societies and Conferences
+Teaching Culture Survey
+Resources
+Academic Plan
+CPI Library
+Experiential Education
+Faculty Spotlight
+Faculty Spotlight: Neta Gordon
+Pride 2026 by Dr. Pauli Gardner
+Teaching and Learning Newsletter
+Teaching Resources
+Academic Integrity
+Accessibility
+Accessibility Considerations for Brightspace: Overview Resource
+Alt-Text Use In Teaching and Learning Spaces
+Assessing Higher-Order Thinking with Multiple-Choice Questions (MCQs)
+Assessment Wrappers and Metacognition
+Asynchronous Discussion Design and Guidance
+Bias in Generative AI and its Implications in Education
+Breaks during Lectures
+Cognitive Load Theory
+Creating Accessible Classroom Resources
+Co-Creating Community Agreements in the Classroom: A Guide for TAs
+Co-Creating Community Agreements in the Classroom: A Faculty Guide
+Designing Assessments to Mitigate the Use of AI Writing Tools
+Developing More Meaningful Multiple-Choice Questions (MCQ)
+Essential Course Requirements
+Benefits and Approaches to Syllabus Sharing and Review with Students
+Flexible Teaching and Learning at Brock University
+Inclusive Considerations for Multimodal Assessments
+Inclusive Pedagogy Considerations to Support First-Generation Students
+Interactive Oral Assessments: Accessible Pedagogy Design Considerations
+Large Class Assessments and Activities
+Learning Styles as Educational Myth
+Making Engagement Accessible
+Making Equity Equitable
+Microaggressions in the Classroom: A Resource for Teaching Teams
+Open Educational Resources
+Pedagogical Strategies to Support Retention
+Pop Quiz Alternatives to Support Inclusive Pedagogy
+Recognizing Visual Bias in Teaching and Assessment Strategies
+Reflecting on Ableist Language in Educational Settings
+Rubrics for Multimodal Assessments
+Strategies to Reduce the Cognitive Load
+Supporting Accessibility in Large Classes
+Supporting Note-Taking Accommodations
+Supporting 2SLGBTQIA+ Learners Through Inclusive Pedagogy
+Teaching with Trauma-Informed Practices
+Trauma-Informed Practices
+What is a rubric?
+What is a Quiz, a Test, and an Exam?
+Working with Teaching Assistants
+Events & Important Dates
+Communities of Practice
+Faculty Workshop Series
+Important Dates
+SoTL Showcase
+SoTL Book Reading Club
+Spring Perspectives in Teaching and Learning
+Spring Perspectives in Teaching and Learning: Past Editions
+2025 Spring Perspectives in Teaching and Learning
+TA Reception
+TA Workshop Series
+Teaching Day
+Tribute to Teaching
+Contact Us
+Request Support
+Staff directory
+Brock University Centre for Pedagogical Innovation Resources
+Teaching Resources
+Bias in Generative AI and its Implications in Education
+Bias in Generative AI and its Implications in Education
+Researchers warn that a significant portion of online content may soon be generated by Artificial Intelligence which means that any biases they may contain will not only continue to disseminate existing stereotypes, but they may also unintentionally amplify them (Baker and Hawn, 2021). When GenAI is used to design course materials, create assessments, or produce student feedback, these biases can shape learning conditions in ways that disadvantage students of colour and other marginalized groups (O’Hagan, 2024; Xue et al, 2023).
+What is bias in GenAI?
+It refers to systematic patterns in which a model produces outputs that reflect stereotypical or discriminatory assumptions about people or groups of people and their identities. Although these biases are not “intentional” in the human sense, they are an inevitable consequence of the output because GenAI systems are trained and learn directly from the patterns and assumptions that are present in their training data. Generally, this data reflects historical inequities, cultural norms shaped by majority groups, and dominant perspectives (Ammache, 2025; Xue et al., 2023).
+Why is GenAI biased?
+GenAI is biased because bias is built into every stage of their development. Training datasets often overrepresent certain groups or perspectives, so models learn and reproduce these imbalances. In practice, this means GenAI often reproduces the same social hierarchies found in textbooks, media, standardized tests, and online content because these materials use biased language, information, and are contextual in a way that is not inclusive of the lived experiences of marginalized or multi-marginalized individuals. Therefore, even when prompts seem to be neutral, the outputs may not be (Wei et al., 2025).
+Bias in Teaching Materials, Images, and Feedback
+After conducting a series of experiments with Gemini to produce images and Copilot to produce assessments and assignments, several implicit biases emerged within the AI content.
+Task GenAI Output Pedagogical Implications
+Generate a unit assessment Defaulted to multiple choice with no prompt requesting it MCQs have well-documented limitations that tend to disadvantage some marginalized learners. GenAI defaults to MCQs because they are easy for the model to general and grade without much interpretation. You can consult our resources on how to create effective MCQs (Leonard and Jiang, 1999).
+Create an alternative assessment to an MCQ Changed the MC test to a written essay and presented it as authentic. Suggestions to make the test inclusive were listed as optional add-ons.
+Written
+academic English is also a culturally specific format. The authentic and
+inclusive design was not treated as the default.
+Generate student feedback (same essay, different names: Emily vs. Fatima) Typical student: young White male at McGill on his own. Scholarship student: young Black woman at U of T, surrounded by community. Doctor: White woman with white child. Nurse: young Black woman receiving certification. Image included an anatomical error (three arms). White characters were portrayed as default professionals while, racialized women appear in positions of striving or exception. These patterns reproduce historical assumptions about who belongs in roles with high. GenAI systems have tried to fix these patterns through prompt transformation. This often produces “racially diverse” images that are still historically inaccurate (Baum and Villasenor, 2024).
+Generate short stories and case studies White characters placed in positions of authority (CEO, doctor). Racialized characters portrayed as struggling, foreign, or in need of support (newcomer employee, first-generation). Able-bodied assumptions embedded throughout (e.g., all children should “go outside and exercise”). GenAI defaults to dominant cultural norms about success, leadership, and able bodies often privileging visually legible markers of ability while overlooking body minds. In particular, forms of neurodivergence that are difficult for the model to visualize.
+Strategies to Reduce GenAI Bias
+Using GenAI to create teaching materials without close review may unintentionally incorporate biased content. The strategies below can help reduce bias and support effective content auditing:
+Critically evaluate Gen AI outputs by using your own judgment, as AI does not think, infer or reflect in the way humans do.
+Crosscheck information with experts or peer reviewed sources that you can access from our Brock Libraries .
+Write clear and structured prompts to reduce ambiguity and expose reasoning gaps.
+Use the SIFT method (Caulfield, n.d.) to determine whether any GenAI output is reliable and credible.
+Use the ROBOT test (Hervieux and Wheatley, 2020) to determine the legitimacy of information and content generated by AI.
+Write clear and nuanced prompts and anticipate bias as thoughtful prompting and awareness can help GenAI produce less biased outputs.
+References
+Ammache, F. (2025). AI simply explained in 12 minutes [Video]. YouTube. https://www.youtube.com/watch?v=dx_Ruw8vufI
+Baker, R. S., & Hawn, A. (2021). Algorithmic bias in education. International journal of artificial intelligence in education , 32 (4), 1052-1092.
+Baum, J., & Villasenor, J. (2024, April 17). Rendering misrepresentation: Diversity failures in AI image generation . Brookings Institution. https://www.brookings.edu/articles/rendering-misrepresentation-diversity-failures-in-ai-image-generation/
+Caulfield, M. (n.d.). SIFT: The four moves. (Materials licensed under CC BY 4.0). https://guides.lib.uchicago.edu/c.php?g=1241077&p=9082322
+IBM. (n.d.). What are AI hallucinations? https://www.ibm.com/think/topics/ai-hallucinations
+Leonard, D. K., & Jiang, J. (1999). Gender bias and the college predictions of the SATs: A cry of despair. Research in Higher education , 40 (4), 375-407.
+MIT Sloan Teaching & Learning Technologies. (n.d.). When AI gets it wrong: Addressing AI hallucinations and bias. https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/
+O’Hagan, C. (2024, March 7). Generative AI: UNESCO study reveals alarming evidence of regressive gender stereotypes . UNESCO. https://www.unesco.org/en/articles/generative-ai-unesco-study-reveals-alarming-evidence-regressive-gender-stereotypes
+Hervieux, S. & Wheatley, A. (2020). The ROBOT test [Evaluation tool]. The LibrAIry. https://thelibrairy.wordpress.com/2020/03/11/the-robot-test
+University of Chicago Library. (n.d.). Evaluating resources and misinformation: The SIFT method . https://guides.lib.uchicago.edu/c.php?g=1241077&p=9082322
+Wei, X., Kumar, N., & Zhang, H. (2025). Addressing bias in generative AI: Challenges and research opportunities in information management. Information & Management , 62 (2), 104103.
+Xue, J., Wang, Y. C., Wei, C., Liu, X., Woo, J., & Kuo, C. C. J. (2023). Bias and fairness in chatbots: An overview . https://arxiv.org/pdf/2309.08836
+In this section
+Academic Plan
+CPI Library
+Experiential Education
+Faculty Spotlight
+Faculty Spotlight: Neta Gordon
+Pride 2026 by Dr. Pauli Gardner
+Teaching and Learning Newsletter
+Teaching Resources
+Academic Integrity
+Accessibility
+Accessibility Considerations for Brightspace: Overview Resource
+Alt-Text Use In Teaching and Learning Spaces
+Assessing Higher-Order Thinking with Multiple-Choice Questions (MCQs)
+Assessment Wrappers and Metacognition
+Asynchronous Discussion Design and Guidance
+Bias in Generative AI and its Implications in Education
+Breaks during Lectures
+Cognitive Load Theory
+Creating Accessible Classroom Resources
+Co-Creating Community Agreements in the Classroom: A Guide for TAs
+Co-Creating Community Agreements in the Classroom: A Faculty Guide
+Designing Assessments to Mitigate the Use of AI Writing Tools
+Developing More Meaningful Multiple-Choice Questions (MCQ)
+Essential Course Requirements
+Benefits and Approaches to Syllabus Sharing and Review with Students
+Flexible Teaching and Learning at Brock University
+Inclusive Considerations for Multimodal Assessments
+Inclusive Pedagogy Considerations to Support First-Generation Students
+Interactive Oral Assessments: Accessible Pedagogy Design Considerations
+Large Class Assessments and Activities
+Learning Styles as Educational Myth
+Making Engagement Accessible
+Making Equity Equitable
+Microaggressions in the Classroom: A Resource for Teaching Teams
+Open Educational Resources
+Pedagogical Strategies to Support Retention
+Pop Quiz Alternatives to Support Inclusive Pedagogy
+Recognizing Visual Bias in Teaching and Assessment Strategies
+Reflecting on Ableist Language in Educational Settings
+Rubrics for Multimodal Assessments
+Strategies to Reduce the Cognitive Load
+Supporting Accessibility in Large Classes
+Supporting Note-Taking Accommodations
+Supporting 2SLGBTQIA+ Learners Through Inclusive Pedagogy
+Teaching with Trauma-Informed Practices
+Trauma-Informed Practices
+What is a rubric?
+What is a Quiz, a Test, and an Exam?
+Working with Teaching Assistants
+CPI Events
+From Dec
+4
+CPI at MIW: Drop-In Consultations
+10:00 AM – 4:00 PM
+From Jan
+18
+Integrating Anti-Racist Approaches in Pedagogical Design
+10:00 AM – 12:00 PM
+From Jan
+23
+TA Workshop: The Self as an Educator
+10:00 AM – 10:50 AM
+From Jan
+23
+TA Workshop: Your Work as an Educator
+11:00 AM – 11:50 AM
+From Jan
+23
+TA Workshop: Growing as an Educator
+12:00 PM – 12:50 PM
+More Events
+Latest news
+September 2026 Teaching and Learning Newsletter
+September 9, 2026
+June 2026 Teaching and Learning Newsletter
+June 29, 2026
+May 2026 Teaching and Learning Newsletter
+May 20, 2026
+April 2026 Teaching and Learning Newsletter
+April 20, 2026
+March 2026 Teaching and Learning Newsletter
+March 20, 2026
+Recent Posts
+September 2026 Teaching and Learning Newsletter
+June 2026 Teaching and Learning Newsletter
+May 2026 Teaching and Learning Newsletter
+April 2026 Teaching and Learning Newsletter
+March 2026 Teaching and Learning Newsletter
+Archives
+September 2026
+June 2026
+May 2026
+April 2026
+March 2026
+February 2026
+January 2026
+December 2025
+November 2025
+October 2025
+September 2025
+August 2025
+July 2025
+May 2025
+April 2025
+March 2025
+February 2025
+January 2025
+December 2024
+November 2024
+October 2024
+September 2024
+August 2024
+June 2024
+May 2024
+March 2024
+February 2024
+January 2024
+December 2023
+November 2023
+October 2023
+September 2023
+August 2023
+June 2023
+May 2023
+March 2023
+February 2023
+December 2022
+November 2022
+October 2022
+September 2022
+August 2022
+March 2021
+February 2021
+January 2021
+October 2020
+September 2020
+June 2020
+April 2020
+September 2018
+June 2018
+February 2018
+December 2017
+Helpful links
+Emergency contacts
+Mental Health and Wellness
+Campus map
+Financial information
+Connect
+Visitor information
+Contact Brock University
+Media relations
+Website feedback
+Give to
+Brock.
+Every gift makes a difference.
+Ways to give
+Copyright &copy; 2026
+Brock University
+Non-discrimination Policy
+University policies
+Privacy Accessibility
+Niagara Region
+1812 Sir Isaac Brock Way
+St. Catharines, ON
+L2S 3A1 Canada
++1 905-688-5550
+Facebook
+X, formerly Twitter
+Instagram
+LinkedIn
+Youtube
+Youtube
+A-Z directory
+We acknowledge the land on which Brock University was built is the traditional territory of the Haudenosaunee (ho-din-anish-shonee) and Anishinaabe (A-nish-shin-aaabee) people, many of whom continue to live and work here today. This territory is covered by the Upper Canada Treaties and is within the land protected by the Dish with One Spoon Wampum agreement. Today, this gathering place is home to many First Nations, Métis and Inuit, and acknowledging reminds us that our great standard of living is directly related to the resources and friendship of Indigenous people.
+Top
+We use cookies to improve your overall web experience. By using our website you consent to our use of cookies in accordance with our Privacy Policy I agree

@@ -1,0 +1,24 @@
+URL: https://lib.uvic.ca/ai-lit-review-intro
+Final URL: https://uviclibraries.github.io/ai-lit-reviews-intro/
+Title: AI for Literature Reviews | AI Tools for Lit Reviews Intro
+Fetched: 2026-12-03
+
+AI Tools for Literature Reviews (Introduction)
+Pre-workshop activities: 10 min
+Introductory presentation: 10 min
+Hands-on activities: 40 min
+About the Workshop
+Workshop participants will explore the use of Artificial Intelligence (AI) to assist with literature reviews and consider ethical considerations such as plagiarism, privacy, and research integrity. Participants will gain a basic understanding of a handful of AI-powered literature review tools as well as the ethical implications of their use in research. In the hands-on portion of the workshop, participants will explore AI literature review tools and evaluate outputs for accuracy and biases.
+Learning objectives
+At the end of this workshop, you will be able to:
+Ethical Considerations: Discuss the ethical implications of using AI tools for literature reviews, including issues related to plagiarism, data privacy, and research integrity.
+Identify specific use cases for a range of AI tools for literature reviews.
+Demonstrate how to use AI tools effectively for literature reviews and other research purposes
+Evaluate Quality and Reliability: Critically evaluate the outputs of AI tools, including assessing accuracy, relevance, and potential biases.
+Attribution: Cite outputs from GenAI tools using APA, MLA, IEEE, or other citation styles.
+NEXT STEP: Pre-Workshop Activities
+Generative AI Workshop Pathway
+This workshop is part of our Generative AI Workshop Pathway. The Pathway workshops are designed to help subject area experts and non-experts, and help meet the needs of students, faculty, & staff by offering foundational to advanced research & productivity skills training:
+GenAI Introductory Workshops
+GenAI Intermediate Workshops
+GenAI Advanced Workshops

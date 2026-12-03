@@ -1,0 +1,47 @@
+URL: https://recherche.umontreal.ca/ressources/intelligence-artificielle/
+Final URL: https://recherche.umontreal.ca/ressources/intelligence-artificielle/
+Title: Intelligence artificielle en recherche - La recherche - Université de Montréal
+Fetched: 2026-12-03
+
+Intelligence artificielle en recherche - La recherche - Université de Montréal
+Passer au contenu
+Accueil
+Ressources pour les équipes de recherche
+Intelligence artificielle en recherche
+Intelligence artificielle en recherche
+Vous trouverez sur cette page des ressources spécifiques à l'usage de l'intelligence artificielle (IA) en recherche. Ces ressources sont complémentaires à celles présentées sur la page Ressources en IA pour l'enseignement et la recherche .
+Pour toutes autres questions, commentaires ou demande d'accompagnement en lien avec la recherche, nous vous invitons à communiquer avec le service Compas .
+Ressources
+Nom Catégorie Provenance
+Lignes directrices sur l'utilisation de l'intelligence artificielle dans l'élaboration et l'évaluation des propositions de recherche Subventions CRNSG, CRSH, IRSC et FCI
+Foire aux questions : utilisation de l'intelligence artificielle dans l'élaboration des propositions de recherche Subventions CRNSG, CRSH, IRSC et FCI
+Guide sur l'utilisation de l'intelligence artificielle générative Guide pratique Gouvernement fédéral
+Directive pour l'utilisation de l'intelligence artificielle (IA) générative Directive institutionnelle UdeM (SG)
+Exemples de renseignements et de documents par niveau de confidentialité Confidentialité UdeM (SG)
+Gouvernance des données - Intelligence artificielle Gouvernance des données UdeM (TI)
+Utilisation de l'Intelligence artificielle (IA) générative Guide pratique UdeM (TI)
+Utilisation responsable des outils d'IAg en contexte académique : Citer, signaler, déclarer et documenter Guide pratique UdeM (Bibs)
+Avis du C3R2 sur les enjeux éthiques de la recherche universitaire en IA et utilisant l'IA Éthique UdeM (BCRR)
+Formation
+Nom Catégorie Provenance
+Vers une IA Robuste - Raisonnante - Responsable
+IVADO offre un catalogue de formation continue en IA. Leur écosystème allie les milieux universitaires, industriels et institutionnels en développant une expertise de pointe en intelligence artificielle en la voulant robuste, raisonnable et responsable.
+Formation en ligne IVADO
+Les parcours Essentiel - Littératie de l'IA en milieu universitaire : au service de la pédagogie et de la recherche scientifique
+Le CPU offre une panoplie de formations proposées au personnel enseignant. Au programme, IA, pédagogie et activités d'enseignement aux cycles supérieurs.
+Formation en ligne CPU
+Formations IA des bibliothèques UdeM
+L'offre de formation des Bibliothèques en matière d'IA varie tout au long de l'année. Différents thèmes y sont abordés, notamment la gestion des données de recherche avec l'IA ainsi que les questions liées au droit d'auteur et à l'intelligence artificielle générative en contexte universitaire.
+Formation en ligne Bibs
+Formation - Intelligence artificielle
+Plusieurs formations en ligne sont offertes par l'UdeM et ses écoles affiliées sur EDUlib.
+Formation en ligne EDUlib
+Formation sur l'utilisation de l'IA générative à l'intention du personnel administratif
+Cette formation vise à présenter la directive institutionnelle relative à l’utilisation de l’intelligence artificielle générative à l’Université, ainsi que les principes encadrant son usage sécuritaire et responsable.
+Formation institutionnelle Faculté de l'apprentissage continu
+Intelligence artificielle et écriture scientifique Webinaire CHU Sainte Justine
+Outils et cas d'usage
+Nom Catégorie Provenance
+Copilot Outil IA générative UdeM (TI)
+Liste des outils d'IA générative autorisés Outil IA générative UdeM (TI)
+IAG spécialisés en recherche documentaire Outil IA générative Bibliothèques

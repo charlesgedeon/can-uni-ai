@@ -1,0 +1,102 @@
+URL: https://library.ulethbridge.ca/Generative_AI/Citing
+Final URL: https://library.ulethbridge.ca/Generative_AI/Citing
+Title: Acknowledging & Citing - Generative AI - Resources at ULethbridge Library
+Fetched: 2026-12-03
+
+Acknowledging & Citing - Generative AI - Resources at ULethbridge Library
+Skip to Main Content
+Generative AI
+Home
+AI Basics
+Generative AI Tools
+Effective AI Prompting
+Evaluating AI
+Acknowledging & Citing
+Help Guides Home
+Acknowledging & Citing Generative AI
+Students should refer to their course outline or syllabus and talk to their instructor regarding expectations for AI attribution. Courses and instructors will differ in terms of what uses are permitted or not permitted, as well as how to acknowledge the use of AI tools and their output. Please review Acknowledging Generative AI Use .
+Below are links to current style guide recommendations, templates, and examples for citing and attribution of generative AI in APA, MLA and Chicago. Please note that these guidelines may change.
+APA (7th edition)
+APA Style provides citation examples and advice for using and citing generative AI in this post: How to Cite Chat GPT (updated Sept. 15, 2025). APA recommends treating the organization that developed the model as the author.
+The following templates and examples use APA-style format as their basis.
+In-Text Citation
+Template
+(Author/Creator of AI model, Year of version used)
+Examples
+(OpenAI, 2025)
+(Black Technology LTD, 2025)
+Reference List Entry
+Template
+Author/creator of AI model. (Year of model). Name of model (Version of model) [Type or description of model]. https://xxxxx.
+Examples
+OpenAI. (2025). ChatGPT 5 [Large language model]. https://chat.openai.com
+Black Technology LTD. (2025). Stable Diffusion (Online version) [Image generator]. https://stablediffusionweb.com
+The APA style website also includes examples for citing specific chats : https://apastyle.apa.org/blog//cite-generative-ai-references
+In-Text Citation
+Template
+(AI Company Name, year)
+Examples
+(Anthropic, 2025)
+(Google, 2025)
+Reference List Entry
+Template
+AI Company Name. (year, month day). Title of chat in italics [Description, such as Generative AI chat]. Tool Name/Model. URL of the chat
+Examples
+Anthropic. (2025, May 20). Essential grammar topics for high school graduates [Generative AI chat]. Claude Sonnet 4. https://claude.ai/share/329173b2-ec93-4663-ac68-4f65ea4f166d
+Google. (2025, May 22). High school grammar concepts overview [Generative AI chat]. Gemini 2.5 Flash. https://g.co/gemini/share/a1306ce12929
+Chicago (18th edition)
+Chicago recommends only citing AI in a note (for the notes-bibliography system) or a parenthetical citation (for the author-date system) and not in a bibliography or reference list, unless you provide a publicly available URL (e.g., through a browser extension like ShareGPT or A.I. Archives ). This style treats the AI model as an author. Chicago Q&A
+Footnote or Endnote (Notes-Bibliography System)
+Template
+Note number. Author, description of prompt, publisher, date the text was generated.
+(Omit the prompt if it has been described in your text.)
+Example
+1. ChatGPT, response to “Explain how to make pizza dough from common household ingredients,” OpenAI, October 15, 2025.
+2. Stable Diffusion, image generated in response to "Pepperoni pizza" in a surrealist style, Black Technology LTD, October 15, 2025.
+In-Text Citation (Author-Date System)
+A parenthetical in-text citation should include any information not described in your text.
+Example
+(ChatGPT 5, October 15, 2025)
+(Stable Diffusion, October 15, 2025)
+MLA (9th edition)
+An MLA Style Center post includes guidance for using and citing generative AI. MLA does not recommend treating AI tools as authors, so citations should skip the author element.
+MLA suggests including the general link to the AI tool (e.g., chat.openai.com/chat). However, if you use a third-party linking tool like ShareGPT, MLA recommends using that link instead. How to cite Generative AI
+Example 1 – ChatGPT Paraphrase
+In-Text:
+("Describe the symbolism")
+Works Cited:
+“Describe the symbolism of the green light in the book The Great Gatsby by F. Scott Fitzgerald” prompt. ChatGPT , 13 Feb. version, OpenAI, 8 Mar. 2023, chat.openai.com/chat.
+Example 2 – ChatGPT Direct Quote
+In-Text:
+( "In 200 words" )
+Works Cited:
+“In 200 words, describe the symbolism of the green light in The Great Gatsby ” follow-up prompt to list sources. ChatGPT , 13 Feb. version, OpenAI, 9 Mar. 2023, chat.openai.com/chat.
+Example 3 – Citing Creative Visual Works
+Image caption:
+Fig. 1. “Pointillist painting of a sheep in a sunny field of blue flowers” prompt, DALL-E , version 2, OpenAI, 8 Mar. 2023, labs.openai.com/.
+Works Cited:
+“Pointillist painting of a sheep in a sunny field of blue flowers” prompt, DALL-E , version 2, OpenAI, 8 Mar. 2023, labs.openai.com/.
+NOTE: see MLA Handbook , section 1.7 for information on captioning illustrations.
+Example 4 – Quoting Creative Textual Works
+Works Cited:
+“Upon the shore . . .” Shakespearean sonnet about seeing the ocean. ChatGPT , 13 Feb. version, OpenAI, 8 Mar. 2023, chat.openai.com/chat.
+NOTE: For guidance on using descriptions and text from the work itself in the Title of Source element, see the MLA Handbook , 5.28 and 5.29.
+For more information on citing AI generated content see the MLA Style Center.
+Acknowledging Generative AI Use
+Sometimes, you might use generative AI in the process of an assignment, but won't directly quote or paraphrase the AI output within the assignment. Clarify with your instructor if they would like you to acknowledge the use of AI technologies even when the information is not included in the assignment. When using Gen AI transparency is always recommended.
+Credits
+Using Generative AI by University of Alberta Library is licensed under a CC-BY-NC 4.0 licence.
+Artificial Intelligence - Student Guide by MacEwan University Library is licensed under a CC BY-NC-SA licence.
+Ask
+US
+IM - NOW!
+EMAIL
+IN PERSON
+PHONE
+TEXT
+Book a Research Appointment
+Last Updated: Oct 16, 2026 12:45 PM
+URL: https://library.ulethbridge.ca/Generative_AI
+Print Page
+Staff Login
+Report a problem

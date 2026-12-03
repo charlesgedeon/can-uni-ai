@@ -1,0 +1,95 @@
+URL: https://libguides.macewan.ca/ai/cite/apa
+Final URL: https://libguides.macewan.ca/ai/cite/apa
+Title: Citing AI Tools in APA - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Fetched: 2026-12-03
+
+Citing AI Tools in APA - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Skip to Main Content
+MacEwan University Library
+Subject Guides
+Artificial Intelligence - Student Guide
+Citing AI Tools in APA
+Artificial Intelligence - Student Guide
+Profiles
+Home
+AI Basics
+Ethical and Legal Considerations
+Toggle Dropdown
+Academic Integrity
+Accessibility
+Bias
+Cognitive Impacts
+Copyright
+Environmental Impacts
+Indigenous Knowledge
+Labour
+Privacy
+Reliability and Accuracy
+Generative AI Tools
+Effective AI Use
+Disclosing AI Use and Citing AI Tools
+Citing AI Tools in APA
+Citing AI Tools in Chicago
+Citing AI Tools in MLA
+Assessing Generative AI Outputs and Tools
+AI Literacy & Critical AI Literacy
+Toggle Dropdown
+Critical AI Literacy
+Anthropomorphism and AI Hype
+Critical AI Subcollection
+Turning Off Generative AI Features
+Small, Local, and Open-Weight Models
+AI Agents & Agentic AI
+Citing AI Tools in APA
+In September 2025, APA updated its citation guidance for generative AI (GenAI), replacing its original post, " How to Cite ChatGPT ," with a 3-part series of blog posts:
+Citing generative AI in APA Style: Part 1—Reference formats
+Citing generative AI in APA Style: Part 2—AI as a search engine and AI integrated into common software
+Citing generative AI in APA Style: Part 3—Is AI “allowed” in APA Style?
+Part 1 concerns GenAI reference formats. The post goes over reasons for citing AI, APA reference formats for specific AI chats, APA reference formats for AI tools generally, and provides guidance on documenting AI prompts.
+Please read the full APA Part 1 post to fully understand use cases when you would want to cite a specific AI chat and when you would want to cite an AI tool generally. Below, find the templates for each use case.
+In-Text Citation (APA)
+Templates:
+Parenthetical citation: (AI Company Name, year)
+Narrative citation: AI Company Name (year)
+Examples:
+Parenthetical citation: (OpenAI, 2026)
+Narrative citation: Meta AI (2026)
+Reference List Citations (APA)
+Citing a Specific AI Chat
+Template:
+AI Company Name. (year, month day). Title of chat in italics [Description, such as Generative AI chat]. Tool Name/Model. URL of the chat
+Examples:
+Anthropic. (2026, September 2). Bloom’s taxonomy explained simply [Generative AI chat]. Claude. https://claude.ai/share/07980c5c-6fc5-48f7-b045-57011c7ae2d4
+Google. (2026, September 2). Understanding artificial narrow intelligence (ANI) [Generative AI chat]. Gemini. https://share.gemini.google/xEcAvUTOERDV
+OpenAI. (2026, September 2). Canada Covid economic impact [Generative AI chat]. ChatGPT. https://chatgpt.com/share/6a985f61-5d28-83e8-ab8f-7bdea697545e
+Citing an AI Tool Generally
+Template:
+AI Company Name. (year). Tool Name/Model in Italics and Title Case [Description; e.g., Large language model]. URL of the tool
+Examples:
+Anthropic. (2026). Claude [Large language model]. https://claude.ai/new
+Perplexity AI. (2026). Perplexity [Large language model]. https://www.perplexity.ai/
+Meta AI. (2026). Llama [Large language model]. https://huggingface.co/meta-llama/Llama-3.1-8B
+A Note About Tool Names, Models, and Version Numbers in AI Tool References (APA)
+Reflecting an attempt to come to terms with an emerging technology, APA 7 style is not entirely clear in distinguishing between tool names and models.
+For example, should you just cite Claude or Claude Sonnet? Or, as another example, should you cite ChatGPT or ChatGPT Luna? Gemini or Gemini Flash?
+As a rule of thumb: at the bare minimum cite the tool name , and then include the model, too, if you want to add more detail.
+APA 7 style states that version numbers are no longer required in APA references to AI tools because it is not always clear to the user which version they are using, however, “if you do find an AI with version information, you can include it in the reference, if desired—in parentheses and unitalicized—after the tool name/model.”
+Here are examples of citing a specific chat and citing a general tool that include tool names, models, and version numbers:
+Citing a Specific AI Chat with Tool Name, Model, and Version Number:
+Anthropic. (2026, September 2). Bloom’s taxonomy explained simply [Generative AI chat]. Claude Sonnet (5). https://claude.ai/share/07980c5c-6fc5-48f7-b045-57011c7ae2d4
+OpenAI. (2026, September 2). Canada Covid economic impact [Generative AI chat]. ChatGPT Luna (5.6). https://chatgpt.com/share/6a985f61-5d28-83e8-ab8f-7bdea697545e
+Citing an AI Tool Generally with Tool Name, Model, and Version Number:
+Google. (2026). Gemini Flash (3.6) [Large language model]. https://gemini.google.com/
+When in doubt, ask your instructor about the level of detail they would like you to include when citing an AI tool , as the level of detail required may vary by class. For example, knowing which model and version number might be more important in a Computer Science class than in an English class.
+Citing a Specific AI Chat Without a Shareable Link (APA)
+Though many of the major commercial models now provide “share” links, you may also still encounter an AI tool without link sharing capabilities.
+In that case, provide a retrieval date for when you accessed the tool and the generic URL to the tool as in the template below.
+Template:
+AI Company Name. (year). Title of chat in italics [Description, such as Generative AI chat]. Tool Name/Model. Retrieved month day, year, from https://generic_url.com
+Example:
+Deep AI. (2026). Dog on skateboard in Pop Art style [Generative AI image generation]. AI Image Generator. Retrieved September 3, 2026, from https://deepai.org/machine-learning-model/text2img
+Or, you may find it sufficient to disclose in your written text that you used a tool for a specific purpose, and then provide a general citation to the tool according to the general AI tool citation template:
+Deep AI. (2026). AI Image Generator [Generative AI image generator]. https://deepai.org/machine-learning-model/text2img
+Last Updated: Dec 2, 2026 4:57 PM | Print Page
+Licensed under CC BY-NC | Details and Exceptions
+Login to LibApps

@@ -1,0 +1,80 @@
+URL: https://www.ualberta.ca/en/centre-for-teaching-and-learning/resources/generative-ai/ai-at-the-u-of-a.html
+Final URL: https://www.ualberta.ca/en/centre-for-teaching-and-learning/resources/generative-ai/ai-at-the-u-of-a.html
+Title: Getting Started with AI | Centre for Teaching and Learning
+Fetched: 2026-12-03
+
+Home
+CTL Resources
+Teaching and Learning in the Context of AI
+Getting Started with AI
+In this section
+Teaching and Learning in the Context of AI
+Getting Started with AI
+AI and Course Design
+AI and Assessment
+Setting Expectations
+Getting Started with AI
+On This Page
+What is GenAI? | Supported AI tools | Interacting and building with AI | Cautions and limitations | Our world-leading research
+What is Generative AI (GenAI)?
+Generative AI (GenAI) is a type of artificial intelligence that creates new content — text, images, music, video and computer code — based on patterns learned from vast datasets.
+GenAI tools do not "understand" the text or media they generate. Their outputs rely on statistical probability rather than genuine reasoning or insight. When you work with GenAI, keep in mind that it:
+Reflects and amplifies biases present in its training data.
+May fabricate inaccurate information or fake citations that require careful double-checking.
+Is inherently unpredictable, meaning the exact same prompt can yield different results each time.
+Because of these limitations, always approach GenAI outputs with critical judgment and careful oversight.
+What can GenAI do?
+Early text-based models were limited to written words. Today's multimodal foundation models can process and generate text, audio, images, video and code simultaneously.
+This versatility opens up practical possibilities for your teaching and course design. For example, you can:
+Upload a video recording and request a concise text summary.
+Input your lecture notes and request a starting outline for slide presentations.
+Paste two academic articles and generate a simulated conversational podcast script between the authors.
+AI tools supported at the U of A
+Many GenAI platforms are available today, including Gemini, ChatGPT, Copilot and Claude. As a University of Alberta community member, you have access to Gemini through your U of A Google Workspace account. Our institutional agreement with Google includes privacy and security protections that commercial subscriptions do not provide, so we strongly recommend using Gemini for your university work.
+The protections and guarantees under our U of A Google Workspace license extend directly to these AI tools. In particular:
+Your GenAI interactions stay secure within the U of A cloud.
+Your chats and uploaded materials are never reviewed by humans or used to train AI models.
+Interacting and building with AI
+You don’t need to learn to write computer code to start using AI in your teaching. However, you do need to learn how to direct a highly capable and adaptable technology.
+The Google Gemini suite
+Members of the U of A community have access to Google Gemini : a suite of interconnected GenAI tools. You can interact with these tools in three main ways: Gemini, Gems, and Gemini Notebook.
+Gemini: Multi-purpose conversational collaborator
+At its core, Gemini functions as a conversational collaborator. You interact with it by asking questions, making requests, or uploading files — and asking Gemini to process, analyze or transform that information.
+The requests and instructions you give to Gemini are known as "prompts," and the clearer your prompts are, the better the outcomes. To keep your prompts focused and effective, follow this basic structure:
+Role: Begin by stating the role that Gemini should take. For example: “You are an expert guide on active learning.”
+Task: Describe the task or goal you want Gemini to pursue, using action verbs. For example: “Your goal is to help me brainstorm active learning activities for my course."
+Context: Provide Gemini with as much contextual information as you can. For example: "I am teaching advanced undergraduate microbiology. The course is in-person, I have 125 students and 2 TAs for support."
+Format: Tell Gemini what kind of interaction and what final outputs you want from it. For example: "Ask me questions about my learning outcomes until you have enough information to suggest some aligned active learning activities. I also want you to explain why you think your suggestions are a good match."
+Constraints: For some tasks, you may want to set limits or requirements for Gemini. For example: "Give me no more than 3 suggestions, only make suggestions that will work in a lecture theatre with immovable seats, and limit your explanations to 100 words."
+Test your prompt in Gemini. If you don't get the output you expected, refine your prompt and try again. Prompting is a skill that improves with practice — the more specific and intentional you are, the more clear, cohesive, and useful the results will be.
+Gems: Custom, purpose-specific AI assistants
+"Gems" take the general capabilities of Gemini and lock in your specific instructions. For instance, you might create and save a gem that helps students plan their approach to a final project — or a gem that plays the role of a patient, enabling students to practice their clinical assessment skills — or a gem that helps students clarify a draft without rewriting it for them.
+Building a gem is much the same as "prompting" Gemini (see above), except that you can save your pre-prompted 'flavour' of Gemini and share it with others.
+If you'd like to try building a gem, follow the instructions in this short guide and 3-minute video . You can also register for an upcoming AI Buildspace, where experienced colleagues will coach you along in a live workshop setting.
+Gemini Notebook: AI grounded in your sources
+Gemini Notebook — formerly called NotebookLM — is unique in that all of its responses are grounded in sources that you define — rather than the grand corpus of everything that Gemini has been exposed to. The sources you specify can include documents, websites, audio files, and more. You can then chat with these sources, ask for summaries, generate study guides, or create audio/video overviews that synthesize the material for you or your students.
+Learn more about getting started with Gemini Notebook , and explore use cases for teaching and learning . You can also register for an upcoming AI Buildspace, where experienced colleagues will coach you along in a live workshop setting.
+Cautions and limitations
+GenAI can offer value in teaching and learning, but it also introduces ethical and practical challenges. The issues summarized below warrant close attention from both new and experienced AI users.
+Fabrication
+GenAI can create content that appears plausible but is actually made up. This phenomenon — called "fabrication" or "hallucination" –happens because GenAI models are built to recognize and reproduce patterns, not necessarily to tell the truth. There are particular tools and approaches to using GenAI that significantly reduce the chances of fabrication, but it remains important to check and verify all GenAI outputs.
+Bias
+The datasets used to train GenAI models contain biases and harmful stereotypes, in part because the vast majority of the training corpora used for LLMs are heavily English-centric and Western-oriented.
+Because of this, GenAI can perpetuate and even amplify discriminatory views in its output. As an instructor, you have the opportunity to help your students recognize and challenge these biases, treating GenAI output as a starting point for critical thinking rather than an authoritative answer.
+Privacy
+When you use GenAI, you’re sharing a lot of data in the form of chats and uploaded materials. Under the U of A's agreement with Google, your interactions with Google GenAI tools are not appropriated for model development. Nevertheless, it is advisable to practice good data hygiene in any interaction with GenAI, as it is easy to accidentally include sensitive, proprietary, or private details without considering the risks.
+Review the AI Data Safety Guidelines for the University of Alberta for more guidance.
+Equitable access
+Although many GenAI tools start out free, the best features may be behind a paywall. This can create an unfair learning environment, where some students can afford pro versions while others cannot.
+To ensure a level playing field, all members of the U of A community have access to AI tools in the Google Workspace. Be mindful that not all students are equally experienced or open to using GenAI. If you intend to incorporate AI in your teaching, be ready to support student readiness and alternative pathways.
+Authorship and intellectual property
+GenAI blurs the lines of who "owns" a piece of work. When you or a student use AI to generate content, the result is a hybrid of human input and machine output. This makes accountability tricky. Some experts say we need to rethink our definition of plagiarism, especially since these models are trained on internet content without the original creators' permission.
+In your courses, you can help students navigate this by setting clear rules for how to attribute AI-assisted work. You should also be mindful about uploading copyrighted materials to GenAI, as some publishers forbid doing so.
+Visit the U of A Copyright Office offers further guidelines .
+Environmental and human impacts
+Human impacts: GenAI models often rely on invisible labour. Workers, often in the Global South, are paid low wages to label data or moderate disturbing content. This work can be mentally taxing and precarious.
+Labour impacts: There is already evidence that GenAI will disrupt labour markets. Certain kinds of entry-level jobs could vanish, making it impossible for beginners to get their foot in the door. When a company chooses scalable GenAI over human labour, job opportunities and pay are negatively impacted.
+Environmental impacts: Measuring the environmental impacts of AI is complicated. Model training, model usage, data centre operations, and computer hardware consume massive amounts of energy and resources. On the other hand, by optimizing energy systems, manufacturing, and supply chains, AI could offset some of its own environmental impacts. A 2025 special report of the International Energy Agency states: "Concerns that AI could accelerate climate change appear overstated, as do expectations that AI alone will address the issue." Notwithstanding the fact that AI mitigates some measure of its environmental impact on a regional scale, impacts are often concentrated at the local level.
+World-leading research
+The University of Alberta is home to the oldest and one of the largest computing science departments in Canada, with an international reputation for contributing to both the foundations and applications of computing. Our reputation in the field of artificial intelligence, in particular, is outstanding. The U of A ranks second in Canada and eighth in the world for AI research , and is making strides across numerous fields including reinforcement learning, finance, agriculture, health, ethics, and more.
+The Alberta Machine Intelligence Institute (Amii) was created in 2002 with significant investment from the Alberta government. Amii was named one of the three national institutes in Canada’s AI strategy in 2017. As part of that strategy, the U of A spun out a not-for-profit arm of Amii to translate scientific developments into industry applications and to help organizations harness AI to increase growth and competitiveness.

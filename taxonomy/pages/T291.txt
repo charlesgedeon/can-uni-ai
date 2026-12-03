@@ -1,0 +1,74 @@
+URL: https://www.uqac.ca/ressourcespedago/iag/
+Final URL: https://www.uqac.ca/ressourcespedago/iag/
+Title: Pictogrammes de déclaration des niveaux d’utilisation de l’intelligence artificielle générative (IAg) – Ressources pédagogiques
+Fetched: 2026-12-03
+
+Pictogrammes de déclaration des niveaux d’utilisation de l’intelligence artificielle générative (IAg)
+Avec l’essor de l’intelligence artificielle générative (IAg), il devient utile de clarifier son rôle dans la production de contenus. Dans un souci de transparence et de responsabilité, l’équipe pédagogique de l’accompagnement pédagogique en technologies éducatives (APTE) de l’UQAC a mis en place un système de pictogrammes permettant d’indiquer le niveau d’utilisation de l’IAg dans les productions.
+Télécharger l’infographie
+Pourquoi ce système ?
+En utilisant ces pictogrammes dans les productions, nous renforçons la précision et la transparence quant à l’implication de l’IAg.
+Cela permet de :
+Mieux informer les utilisateurs sur les spécificités de l’utilisation de l’IAg.
+Encourager la clarté et la responsabilité dans la production des contenus.
+Différencier les niveaux et types d’interventions pour une meilleure compréhension des pratiques employées.
+Comment utiliser ?
+Nous vous proposons de :
+Choisir dans cette page le pictogramme reflétant votre utilisation.
+Télécharger le format désiré (normal ou compact) et le placer dans votre production.
+Lorsque possible, faire pointer vers cette page: https://www.uqac.ca/ressourcespedago/iag/.
+Si vous le souhaitez, vous pouvez ajouter une explication de votre utilisation sous le pictogramme choisi, mais cela reste entièrement facultatif.
+Voici les détails des quatre niveaux:
+1. Aucune utilisation d’IAg
+Nom du pictogramme : Aucune utilisation
+Format compact :
+La production n’a bénéficié d’aucune intervention de l’IAg, que ce soit pour le texte ou les images.
+Format long :
+Aucune utilisation (200 x 82 px) →
+Aucune utilisation (500 x 204 px) →
+Format compact :
+Aucune utilisation (200 x 82 px) →
+Aucune utilisation (272 x 152 px) →
+2. Assistance limitée de l’IAg
+Nom du pictogramme : Assistance limitée
+Format compact :
+L’IA générative a été utilisée uniquement pour des suggestions ou des corrections mineures (orthographe, grammaire) ainsi que pour l’amélioration d’éléments visuels, tels que l’ajout d’un titre ou d’une légende, ou encore la traduction d’éléments présents dans une image.
+Format long :
+Assistance limitée (200 x 82 px) →
+Assistance limitée (500 x 204 px) →
+Format compact :
+Assistance limitée (200 x 82 px) →
+Assistance limitée (272 x 152 px) →
+3. Production partagée avec l’IAg
+Nom du pictogramme : Assistance partagée
+Format compact :
+Une contribution significative de l’IA générative est observée dans la création des contenus. Ces derniers ont été élaborés en partenariat avec l’IA générative, qui a joué un rôle important. Le contenu textuel a été en partie généré ou reformulé par celle-ci, tandis que les éléments visuels ont été majoritairement produits ou modifiés grâce à son intervention.
+Format long :
+Assistance partagée (200 x 82 px) →
+Assistance partagée (500 x 204 px) →
+Format compact :
+Assistance partagée (200 x 82 px) →
+Assistance partagée (272 x 152 px) →
+4. Production majoritairement assistée
+Nom du pictogramme : Assistance majeure
+Format compact :
+Les contenus sont principalement le fruit d’un travail automatisé par l’IAg, avec une intervention humaine minimale (presque intégralement généré par l’IAg).
+Format long :
+Assistance majeure (200 x 82 px) →
+Assistance majeure (500 x 204 px) →
+Format compact :
+Assistance majeure (200 x 82 px) →
+Assistance majeure (272 x 152 px) →
+Utilisation des pictogrammes
+Vous pouvez les utiliser librement, sans modification et sans obligation de citation.
+Lorsque possible, faire pointer vers cette page: https://www.uqac.ca/ressourcespedago/iag/.
+Licence du contenu
+Le texte de cette page est sous licence Creative Commons Attribution – Pas de modification 4.0 ( CC BY-ND 4.0 ).
+Vous pouvez le réutiliser et le partager, à condition d’en attribuer la source, sans modification.
+Pour citer :
+Services de la bibliothèque – Accompagnement pédagogique et en technologies éducatives (APTE). (2025). Pictogrammes de déclaration des niveaux d’utilisation de l’intelligence artificielle générative (IAg).
+Pictogrammes de déclaration des niveaux d’utilisation de l’intelligence artificielle générative (IAg)
+Déclaration d’utilisation de l’IAg
+Équipe pédagogique de l'APTE
+SBI - Conseiller pédagogique en technologie éducatives
+Étiquettes : Moodle_f

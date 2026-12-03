@@ -1,0 +1,195 @@
+URL: https://ai.usask.ca/documents/artificial-intelligence-principles.pdf
+Final URL: https://ai.usask.ca/documents/artificial-intelligence-principles.pdf
+Title: artificial-intelligence-principles.pdf
+Fetched: 2026-12-03
+
+USask’s Artificial Intelligence (AI) Principles and Guidelines
+Revised
+USask’s AI principles are intended to ensure ethical, effective, and responsible use of AI in
+ways that support USask’s mission, vision, values, and strategic objectives and maintain the
+trust and confidence of all stakeholders. These principles and guidelines are intended to
+guide our provision, support and use of AI tools to undertake research, teaching,
+administration and support services. Notably, some of these principles and guidelines may
+not apply when AI is the subject of research or teaching (e.g., research on or teaching about
+AI). These activities are governed through other university policies and practices and the
+rights and duties of academic freedom.
+The process of developing these principles and guidelines included examining influential
+examples of education-specific principles for Artificial Intelligence (AI) use including The
+Beijing Consensus on Artificial Intelligence and Educationi and the World Economic Forum’s
+Seven Principles for AI in Educationii. These frameworks are either grounded in or referenced
+against UNESCO’s Ten Core Principles for a Humanistic Approach to AI iii. With these
+international examples as reference points, the USask AI principles were developed through
+a robust and iterative process that involved engaging community members from across the
+institution. These AI principles and guidelines are inclusive, responsive and effective for the
+use of AI at USask.
+We will continue to engage in an ongoing responsive approach to evolving these AI principles
+and guidelines – considering feedback from the university community and advancements in
+AI technology – to ensure that AI use will remain effective, relevant, and aligned with the
+evolving needs and values of our university.
+These principles present our aspirations for use of AI in a rapidly changing landscape. As the
+members of USask’s community are supported in aligning their AI practices to these
+principles and guidelines, a culture of responsible and ethical AI will be fostered. Embracing
+our role of the university to be the critic and conscience of society around the use of AI,
+USask will make its principles and guidelines for AI use publicly available and provide timely
+access to updates as the principles and guidelines evolve over time.
+Ethical and Responsible Use
+1. Accountable. The intentional choices and actions of humans lead our AI use,
+ implementation and management. Humans are accountable for content they create with
+ AI. Our administrative, educational, and research uses of AI emphasize the enhancement
+ of human well-being and dignity and aim to support and enhance human capabilities.
+2. Inclusive. We respect diverse local and Indigenous knowledges in our use of AI by
+ drawing on individuals with varied cultural, disciplinary, and experiential backgrounds to
+ inform our understanding and shape our approach. We emphasize authentic
+ April 1, 2025
+ collaboration amongst individuals with diverse perspectives in decision making related
+ to AI infrastructure and use.
+3. Equitable. Because AI can produce content that is inaccurate and reflects bias inherent
+ in its training data, USask users of AI take deliberate action to limit the amplification
+ and/or reinforcement of social and academic inequalities in their use of content
+ produced by AI.
+4. Responsible. We strive to uphold equity and human rights in AI infrastructure decision
+ making. We aim to uphold USask’s responsibilities in ecological stewardship in the ways
+ we procure, build, and maintain AI infrastructure.
+Literacy
+5. Literate. We provide support for AI literacy development ensuring faculty, staff and
+ students have opportunity for effective and ongoing preparation to use AI ethically and
+ appropriately in teaching and learning, research, and administration. USask users of AI
+ have a responsibility to engage in learning about responsible, ethical and appropriate use
+ in their context.
+6. Accessible. AI applications that USask provides, endorses, and supports (e.g., to
+ produce text and images, to provide tutorial supports, to process applications, etc.) are
+ deployed in ways that facilitate equitable access for faculty, staff and student users. We
+ identify and implement AI applications that all faculty, staff, and students can easily use.
+Tool Use
+7. Transparent. When USask uses AI applications, we will be transparent about its use and assess
+ its alignment with the principles
+8. Compliant. We use AI in ways that comply with USask policy, practices and legal
+ requirements and the terms of use of the applications. AI applications that we build will
+ be trained on reliable, relevant, and ethically sourced data.
+9. Secure. AI use at USask will uphold rigorous privacy and security standards. We ensure
+ steadfast compliance with legal and ethical frameworks in the AI applications USask
+ provides, endorses and supports.
+Change and Innovation
+10. Innovative. All members of the USask community strive for responsible use of AI
+ applications to enhance learning and discovery. We recognize that innovation in the use
+ of AI involves making space for experimentation fuelled by creativity and curiosity and
+ that there will be innovations, challenges, and mistakes along the way. Errors and insights
+ that result from experimentation will be used as opportunities for growth.
+11. Evolving. The journey of AI integration is a continuous learning process requiring patience
+ and open-mindedness. We actively seek feedback from members of the USask
+ community as part of monitoring and evaluating the effectiveness and impact of the use
+ of AI related to institutional priorities and the changing landscape of AI technology. We
+ evolve these principles and guidelines, and our use based on the outcomes. ￼
+ April 1, 2025
+ AI guidelines: framework for implementation
+ ETHICAL AND RESPONSIBLE USE LITERACY MANAGING TOOL USE CHANGE AND INNOVATION
+TEACHING AND • Attend to Equity and Diversity: You • Familiarize Yourself: You should • Tool Approval and • Find Balance: You should guide
+LEARNING should encourage searching for diverse familiarize yourself with the Recommendation: You should learners in using AI tools and
+GUIDELINES FOR knowledges and caution that AI outputs fundamentals of AI, including its prioritize using AI tools approved by developing their own creative and
+EDUCATORS
+ are subject to inequities. benefits, limitations, and potential USask to protect equity, safety, and critical thinking skills. Focus on
+ • Promote Openness and Transparency: applications, as well as its social, security. When functionality needs uniquely human abilities in learning
+ You should demonstrate transparent use cultural, and ethical implications. for your course are better met by outcomes, instruction, and
+ of AI by acknowledging its uses where • Task-Specific Use: You should unapproved tools, you should assessment.
+ appropriate and fostering a culture of promote the use of specific AI tools recommend new tools to be • Set Expectations: You should
+ openness where students are encouraged for specific tasks in teaching and reviewed. discuss expectations with learners
+ to ask questions and disclose AI use. learning and integrate authentic • Weigh Implications: You should about appropriate AI use and its
+ • Protect Intellectual Property: You should uses of AI given your discipline. weigh implications for student impact on learning, including
+ not input students’ intellectual property • Keep Current: You should be aware learning needs (including accountability for any use of AI
+ into AI tools. You should avoid submitting of AI usage and its impact in relevant accommodation), course output, and disclosing AI use.
+ content that is not their own into any AI industry and community contexts. outcomes, and assessment • Responsibility: You are responsible
+ tool that uses inputs for training purposes security if you are considering for assessing student work,
+ or to improve performance. When using AI banning the use of AI for an feedback quality, and establishing
+ tools, you are responsible for the content assessment. Seek guidance about student grades, although you can be
+ you submit and complying with all best practices before making supported by AI.
+ applicable laws, research ethics, and decision about how to secure your • Consistency: You should
+ regulations. assessments. collaborate within your program to
+ apply concise and consistent
+ expectations for use of AI.
+TEACHING AND Use responsibly: Learn to: Protect yourself:
+LEARNING • Use AI to support your learning, not to • Recognize when and how you are • Choose tools that are USask
+GUIDELINES FOR replace or misrepresent your learning. using AI, and how this impacts your approved for your privacy and
+STUDENTS learning.
+ April 1, 2025
+ • Follow the rules laid out by instructors • Prioritize your creativity, critical security rather than other GenAI
+ about use of AI to act with integrity and thinking, and problem-solving skills, tools.
+ avoid academic misconduct. using AI to complement your • Safeguard your privacy and
+ • Seek clarification about expectations learning. security. Ensure you use a
+ early and often. • Explore the current and future use of unique username and
+ • Prioritize dialogue with your instructors AI in your field of study and potential password and avoid reusing
+ and peers over dialogue with workplaces. Research and choose your NSID and NSID password.
+ conversational AI. appropriate tools to leverage. • Avoid submitting content that is
+ • Identify when and how you are using AI, • Use a CLEAR framework to interact not your own into any AI tool
+ when appropriate, and use citation, with AI, refining what you do or ask that uses inputs for training
+ disclosure, and acknowledgement to obtain relevant and desired purposes or to improve
+ processes appropriately, given the results. Modify what you do or ask performance. When using AI
+ circumstances. using AI to increase accuracy, tools, you are responsible for
+ • Seek clarification about when its use is reduce bias, and improve quality of the content you submit and
+ appropriate because instructions may not AI outputs, and to evaluate the complying with all applicable
+ be explicit enough, and instructors may quality of what you receive from AI. laws and regulations. It is
+ not consider this until they are asked. • Verify the information provided by AI strongly recommended that you
+ • Expect to be asked by instructors about with credible sources and use it as a do not input personal
+ your process for producing content, supplement, rather than a information or confidential data
+ including your process for working with or replacement, for traditional search into an AI tool.
+ prompting AI. methods. • Advocate for AI policies across
+ • Act respectfully after considering the contexts that protect privacy,
+ ethics surrounding a range of AI uses in security, transparency and
+ your personal, academic, and environmental sustainability.
+ professional life.
+ADMINISTRATIVE • Attend to Equity and Diversity: You • Familiarize Yourself: You should • Each Tool Approval and • Find Balance: Managers should
+GUIDELINES should encourage searching for diverse familiarize yourself with the Recommendation: You should guide their staff in using AI tools as
+ knowledges and caution that AI outputs fundamentals of AI, including its prioritize using AI tools approved by complementary to their own skills
+ are subject to inequities. benefits, limitations, and potential USask to protect equity, safety, and and expertise.
+ April 1, 2025
+ • Promote Openness and Transparency: applications in your work, as well as security. When functionality needs • Set Expectations: Managers should
+ You should demonstrate transparent use its social, cultural, and ethical for your work are better met by discuss expectations with staff
+ of AI by acknowledging its uses, where implications. unapproved tools, you should work about appropriate AI use and its
+ appropriate, and fostering a culture of • Task-Specific Use: You should with ICT to determine next steps. impact on the work environment,
+ openness where staff are encouraged to promote the use of specific AI tools • Consider Implications: You should including accountability for any use
+ ask questions and discuss for specific tasks in administration consider the implications of using of AI output, and disclosing AI use as
+ appropriateness of AI use in different and integrate authentic uses of AI an AI tool before engaging. You needed.
+ scenarios. given your work. should be able to explain how the • Focus on Consistency: Staff should
+ • Protect Intellectual Property: Avoid • Keep Current: You should be aware benefits are outweighed by the collaborate within their units to apply
+ submitting content that is not your own of AI usage and its impact on the costs of use (monetary, concise and consistent expectations
+ into any AI tool that uses inputs for training work you do. environmental, etc.). for the use of AI.
+ purposes or to improve performance.
+ When using AI tools, you are responsible
+ for the content you submit and complying
+ with all applicable laws and regulations. It
+ is strongly recommended that you do not
+ input personal information or confidential
+ data into an AI tool.
+RESEARCH • Responsibility: Researchers are • Familiarize Yourself: Researchers • Consider Security: Researchers • Responsive: Each unit at USask
+GUIDELINES accountable for the integrity, quality, should familiarize themselves with consider the security of AI tools to should adapt these guidelines to
+ truthfulness, and accuracy of their the fundamentals of AI, including its prevent the leakage, accidental or provide discipline-specific guidance
+ benefits, limitations, and potential
+ output. otherwise, of confidential, for researchers, staff, and students,
+ applications, as well as its social,
+ • Attend to Equity and Diversity: cultural, and ethical implications. proprietary, or sensitive as needed.
+ Researchers recognize that AI outputs are information. • Engage: Researchers should actively
+ subject to bias, inequities, the generation • Content Submission: Researchers engage in monitoring and evaluating
+ of misleading information (e.g. literature avoid submitting content that is not the effectiveness and impact of the
+ references that do not exist), and other their own into any AI tool that uses use of AI in RSAW.
+ potential inaccuracies. inputs for training purposes or to
+ • Protect Data: Researchers recognize that improve performance. When using
+ data input into AI data processers may be AI tools, researchers are
+ accessed by others resulting in privacy responsible for the content they
+ April 1, 2025
+breaches and/or disclosure of confidential submit and complying with all
+information. applicable laws, research ethics,
+ and regulations.
+ • Transparency: Researchers should
+ be transparent about their use of AI
+ throughout the research lifecycle.
+ April 1, 2025
+Endnotes
+i
+ UNESCO (2019). Beijing consensus on artificial intelligence and education.
+https://unesdoc.unesco.org/ark:/48223/pf0000368303/PDF/368303qaa.pdf.multi
+ii
+ World Economic Forum (2024). Seven principles for AI in Education.
+https://www.weforum.org/agenda/2024/01/ai-guidance-school-responsible-use-in-education/
+iii
+ UNESCO (2021). Ten core principles for a human-centred approach to AI.
+https://www.unesco.org/en/artificial-intelligence/recommendation-ethics
+ April 1, 2025

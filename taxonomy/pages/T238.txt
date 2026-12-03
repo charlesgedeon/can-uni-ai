@@ -1,0 +1,72 @@
+URL: https://guides.library.utoronto.ca/image-gen-ai
+Final URL: https://guides.library.utoronto.ca/image-gen-ai
+Title: Home - Artificial Intelligence for Image Research - Research Guides at University of Toronto
+Fetched: 2026-12-03
+
+Home - Artificial Intelligence for Image Research - Research Guides at University of Toronto
+Skip to Main Content
+Search this Guide
+Search
+Artificial Intelligence for Image Research
+A guide on how to use Generative AI for image generation, editing, concept creation and development.
+Home
+Workflow - Concept Exploration
+Toggle Dropdown
+Introduction
+Concept Creation Workflow
+Permutation Prompting
+Workflow - Rendering
+Toggle Dropdown
+AI Rendering
+Inpainting
+Generative Fill for Photoshop
+Prompt Engineering
+How Generative AI Models Work
+Critically Evaluating AI Tools
+Toggle Dropdown
+Accuracy and Reliability
+Datasets, Bias, Discrimination
+Truth and Deepfakes
+Art, Artists, and Copyright
+Copyright + Citations
+Links to Image Generation AI Models
+Resources
+Introduction
+AI for Image Research in Art and Architecture
+AI-assisted image generation is revolutionizing the field of art and architecture as a tool, empowering users to create visuals of high quality in record time, and enabling artists and designers to explore concepts with ease.
+This guide seeks to:
+Educate budding artists and designers on how to use AI in image generation
+Teach AI image-generation workflows
+Understand how research outcomes differ between AI and traditional research methods
+How to think and critically evaluate AI art and images
+Understand the current discourse around AI and the dilemmas around it
+Quick Start
+Guide to Prompt Engineering
+AI for Concept Exploration
+AI Citations
+Critically Evaluating AI Tools
+Resources
+Creative Commons License
+This library research guide is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This means you are free to share, adapt, and build upon the content for non-commercial purposes, as long as you provide appropriate credit and distribute any adaptations under the same license.
+For more information about the terms of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1 .
+Artificial Intelligence for Image Research &copy; 2023 by Cathryn Copper is licensed under CC BY-NC-SA 4.0
+Next: Workflow - Concept Exploration >>
+Last Updated: Aug 21, 2025 9:39 AM
+URL: https://guides.library.utoronto.ca/image-gen-ai
+Print Page
+Login to LibApps
+Report a problem
+Subjects: Architecture
+Art
+Computer Science
+Images
+Landscape Architecture
+Tags: AI
+Artificial Intelligence
+Concept Creation
+Image Generation
+Midjourney
+Prompt Engineering
+Prompts
+Stable Diffusion
+chat loading...

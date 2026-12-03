@@ -1,0 +1,227 @@
+URL: https://bibliotheque.teluq.ca/Ressources_Sujet_Intelligence_Artificielle_Generative/Outils_Plateformes
+Final URL: https://bibliotheque.teluq.ca/Ressources_Sujet_Intelligence_Artificielle_Generative/Outils_Plateformes
+Title: Perplexity, ChatGPT, Google Gemini, Claude.ai et Mistral - Ressources par sujet / L'intelligence artificielle générative - Bibliothèque at TÉLUQ
+Fetched: 2026-12-03
+
+Perplexity, ChatGPT, Google Gemini, Claude.ai et Mistral - Ressources par sujet / L'intelligence artificielle générative - Bibliothèque at TÉLUQ
+Skip to Main Content
+Université TÉLUQ
+Bibliothèque
+Ressources par sujet
+Ressources par sujet / L'intelligence artificielle générative
+Perplexity, ChatGPT, Google Gemini, Claude.ai et Mistral
+Search this Guide
+Search
+Ressources par sujet / L'intelligence artificielle générative : Perplexity, ChatGPT, Google Gemini, Claude.ai et Mistral
+Qu'est-ce que c'est?
+Comment l’apprivoiser?
+Perplexity, ChatGPT, Google Gemini, Claude.ai et Mistral
+Outils basés sur l'IA
+Ressources sur l'IA
+Éthique et évaluations des sources IA
+Outils et plateformes à découvrir
+L'exploration du monde de l'intelligence artificielle générative (IA générative) passe par la pratique et l'expérimentation. Heureusement, de nombreux outils et plateformes en ligne vous permettent de vous lancer facilement et de créer vos propres contenus génératifs.
+Expérimenter avec les grands modèles
+Voici les principaux modèles d’intelligence artificielle utilisés; les plus notoires, universels et polyvalents que l’on retrouve sur le web. Comme le ferait un être humain omniscient, chacun s’efforcera de répondre le plus adéquatement possible aux questions qu’on lui posera.
+Perplexity
+Perplexity est un moteur de recherche conversationnel propulsé par l'IA. Lancé en 2022, il combine la puissance d’un moteur de recherche traditionnel avec un chatbot basé sur des LLM (notamment GPT-4 Turbo). Il génère des réponses argumentées, documentées et cite ses sources directement dans le texte. Perplexity est de plus en plus utilisé par des chercheur.es, étudiant.es et professionnel.les pour ses capacités analytiques.
+Principales fonctionnalités
+Recherche pilotée par l'IA:
+Les capacités de traitement du langage naturel lui permettent de comprendre les requêtes complexes, d'identifier les sources pertinentes et d'extraire des informations-clés.
+Réponses complètes et citations intégrées:
+Synthèse multisource avec transparence sur l’origine des informations.
+Recherche conversationnelle:
+Possibilité de poser des questions en langage naturel et de poursuivre la recherche sous forme de fil.
+Interface fluide:
+Disponible gratuitement avec version mobile, sans nécessité de créer un compte.
+Exploration basée sur des fils de discussion:
+Les fils de discussion aident les utilisateurs à organiser leurs recherches, à suivre leur progression et à relier des sujets connexes.
+Découverte collaborative:
+Les utilisateurs peuvent contribuer leurs connaissances, voter pour les réponses pertinentes et participer à des discussions.
+ChatGPT
+Développé par OpenAI, ChatGPT est un modèle conversationnel reposant aujourd’hui sur GPT-4 Turbo (avril 2024). Il est disponible en version gratuite (GPT-3.5) et en version payante (ChatGPT Plus). Il reste l’un des assistants IA les plus populaires au monde.
+Quelques points à garder à l'esprit
+Il est crucial d'être conscient de ses limitations concernant la base de connaissances et les biais potentiels pour l'utiliser efficacement.
+Base de connaissances à jour:
+La version GPT-4 Turbo est actualisée jusqu’à décembre 2023 et bénéficie d’un accès web intégré.
+Biais et limites:
+Comme tout grand modèle de langage, ChatGPT peut hériter des biais présents dans ses données d'entraînement. Il est important d'être critique envers les informations qu'il génère et de vérifier les faits, en particulier pour les sujets sensibles.
+Accessibilité:
+Il existe deux versions de ChatGPT : une version gratuite avec des limitations et une version payante (ChatGPT Plus) avec des fonctionnalités supplémentaires comme l'accès web pour une collecte d'informations plus complète.
+Multimodalité:
+ChatGPT Plus peut comprendre des images, écrire du code, analyser des fichiers, etc.
+Personnalisation:
+Intègre la mémoire des interactions, des instructions personnalisées et des GPTs personnalisés.
+Principales fonctionnalités
+IA conversationnelle :
+Il excelle dans l'interaction conversationnelle. On peut lui poser des questions, le relancer sur ses réponses et avoir un dialogue bidirectionnel sur divers sujets.
+Génération de texte :
+Il peut créer différents formats de texte créatif, notamment des poèmes, du code, des scripts, des morceaux de musique, des courriels et des lettres. Cela en fait un outil précieux pour les écrivains, les créateurs de contenu et toute personne cherchant de l'aide pour générer différents styles d'écriture.
+Apprentissage par renforcement :
+ChatGPT est un raffinement d'un modèle plus large, GPT-3.5, et est amélioré (further enhanced) grâce à une technique appelée apprentissage par renforcement avec feedback humain (RLHF). Cela signifie qu'il apprend et améliore ses capacités conversationnelles en interagissant avec les humains et en recevant des retours sur ses réponses.
+Google Gemini
+Successeur de Bard, Gemini est la plateforme IA développée par Google. Son modèle Gemini 1.5, introduit début 2024, excelle dans le traitement de longues entrées (jusqu’à 1 million de mots) et combine texte, code, image, audio et vidéo.
+Trois versions
+Gemini (gratuit):
+Accès au modèle de base via l’interface web et mobile.
+Gemini Advanced (abonnement payant via Google One AI Premium):
+Intègre Gemini 1.5 Pro avec des capacités de raisonnement et de mémoire avancées.
+Gemini Ultra:
+Version la plus avancée, réservée aux centres de données et aux entreprises. Elle n'est disponible que sur invitation et dans un contexte expérimental sécurisé.
+Principales fonctionnalités
+Compréhension du langage naturel (CNL) avancée:
+Gemini peut comprendre des requêtes complexes et conversationnelles, formulées en langage naturel.
+Génération de texte:
+Il peut générer différents types de contenu textuel, comme des résumés d'articles, des réponses à des questions, des scripts, etc.
+Recherche d'informations:
+Accès et traitement des informations provenant de la base de connaissances massive de Google pour fournir des réponses pertinentes.
+Multimodalité:
+Analyse de documents, compréhension d'images et intégration dans l’écosystème Google (Docs, Sheets, etc.).
+Déploiement:
+Accessible dans plus de 150 pays avec une interface francophone.
+Claude.ai
+Développé par Anthropic, Claude est reconnu pour son alignement éthique et ses réponses nuancées. La version actuelle (Claude 3, lancée en mars 2024) rivalise avec GPT-4 Turbo et Gemini 1.5 Pro.
+Principales fonctionnalités
+Génération de texte de haute qualité:
+Claude.ai excelle dans la création de textes variés, allant des réponses concises aux questions complexes à la rédaction de textes créatifs.
+< Excellente compréhension de textes longs: <
+Traitement de contextes jusqu’à 200 000 mots.
+Capacités de raisonnement:
+Il est capable de suivre des raisonnements complexes, d'identifier des contradictions et de fournir des explications cohérentes.
+Alignement éthique:
+Formé pour minimiser les réponses nuisibles, biaisées ou inexactes.
+Facilité d’accès:
+Disponible gratuitement (Claude 3 Haiku) et via abonnement pour les versions avancées (Claude 3 Opus).
+Flexibilité:
+Il peut être utilisé pour diverses tâches, telles que la traduction, la résumation, la réponse à des questions et la génération de code.
+Interface claire:
+Interface web simple d'utilisation avec archivage des conversations.
+Mistral
+Mistral est une jeune pousse (startup) française fondée en 2023, qui propose des modèles open source performants et légers. Elle se positionne comme une alternative européenne aux géants américains.
+Principales fonctionnalités
+Modèles open source:
+Mistral 7B, Mistral 8x7B et Mistral Next sont conçus pour être utilisés librement dans des environnements personnalisés.
+Performance compétitive:
+Mistral rivalise avec GPT-3.5 tout en restant très léger, idéal pour les déploiements privés.
+Multilingue:
+Très bon comportement en français et dans d'autres langues européennes.
+Accès via API ou intégrations:
+Déjà intégré dans certaines plateformes comme Perplexity ou Hugging Face.
+Comparaison des principaux outils et plateformes
+Fonctionnalité
+Perplexity
+Google Gemini
+ChatGPT
+Claude.ai
+Mistral
+Approche de la recherche
+Moteur conversationnel avec citations intégrées. Fournit une synthèse basée sur des sources web en temps réel.
+Recherche multimodale enrichie par les données de Google et l'intégration de ses services.
+Modèle conversationnel généraliste, axé sur la cohérence et la fluidité (recherche web disponible en tant qu'outil).
+Modèle conversationnel, avec un raisonnement contextuel et une grande fenêtre contextuelle (analyse de longs documents).
+Orienté vers un moteur conversationnel autonome : usage modulaire via API ou interfaces tierces.
+Spécialisation
+Réponse approfondie, synthétique et sourcée d'informations complexes, avec vérifiabilité.
+Multimodalité avancée (texte, image, audio, vidéo, partage d’écran), intégration forte avec les services Google.
+Création de texte, assistance, résolution de tâches complexes, tutorat et codage (via Code Interpreter / Advanced Data Analysis).
+Production textuelle responsable, cohérente et réfléchie, sécurité sur la sortie. Analyse de documents massifs.
+Modèles à paramètres entraînés accessibles publiquement (open-weight) performants, utilisés pour l'optimisation, la rédaction ou les agents IA.
+Accès et utilisation
+Version gratuite et Pro via web et mobile.
+Version web gratuite (Gemini Flash), Pro et Ultra (via Google One/Advanced). API Pro via Google Cloud (Vertex AI).
+Version web gratuite (GPT-3.5/GPT-4o limité), Plus et Team payants (avec GPT-4o/GPT-4-turbo). API payante.
+Accès gratuit à Claude 3 Haiku. Accès payant à Claude 3.5 Sonnet/Opus via abonnements (Pro) ou API.
+Via API (HuggingFace, Le Chat) ou plateformes partenaires. Certains modèles sont libres et à code source ouvert (open-source) en accès libre.
+Public cible
+Chercheurs, étudiants, utilisateurs curieux, professionnels exigeant des sources vérifiables.
+Grand public, professionnels, développeurs IA (forte intégration de l'écosystème Google).
+Grand public, entreprises, développeurs, chercheurs.
+Entreprises, développeurs, utilisateurs exigeant un modèle éthique et fiable pour l'analyse de texte sensible.
+Développeurs, chercheurs IA, entreprises utilisant des LLM libres et à code source ouvert (open-source) pour des solutions sur mesure.
+Points forts
+Transparence des sources, interface claire, suivi de fils de discussion efficace. Accès en temps réel.
+Multimodalité de pointe (texte + images + audio/vidéo), rapidité, intégration native avec Google Docs, Gmail, etc.
+Interface conviviale, large communauté, accès à des outils intégrés (DALL-E, Code Interpreter).
+Performances élevées sur le raisonnement logique et l'analyse contextuelle. Grand contexte (200k+ tokens).
+Performances élevées sur banc d'essai (benchmark), code libres et à code source ouvert (open-source), flexibilité d'intégration pour les développeurs. Très bon en français.
+Points faibles
+Moins créatif ou intuitif pour des requêtes non liées à la recherche ou des narratifs longs.
+Historique limité, accès aux modèles les plus puissants (Pro/Ultra) réservé à l'abonnement.
+Accès complet payant, limites occasionnelles sur la connaissance en temps réel pour la version gratuite.
+Modèles les plus puissants (Opus) souvent réservés aux États-Unis à l'origine. Accès complet souvent payant.
+Pas d'interface native unique (dépend des services tiers). Nécessite une expertise technique pour l'intégration.
+Prix
+Gratuit / Payant (Pro) pour accès aux modèles avancés.
+Gratuit (Flash) / Payant (Gemini Advanced/Ultra) pour les modèles Pro et Ultra.
+Gratuit (GPT-3.5/limité GPT-4o) / Payant (Plus/Team) pour GPT-4o/GPT-4-turbo.
+Accès gratuit à Haiku / Accès payant via abonnements ou API payante.
+Gratuit pour la version libre et à code source ouvert (open-source) / Payant via plateformes API tierces.
+Disponibilité
+Web (navigateur), iOS, Android.
+Web, intégration Google Workspace, Android/iOS.
+Web, application mobile, API.
+Web, API
+Libre et à code source ouvert (open-source) / API (HuggingFace, Le Chat, etc.).
+Performance
+Très bonnes pour la recherche contextuelle et la vérification des faits.
+Excellent pour l'usage quotidien, la multimodalité, et l'extension naturelle des fonctionnalités Google.
+Très bonne pour les tâches variées (écriture, code, synthèse). Le modèle de référence du marché.
+Excellente pour la rédaction, la logique et le raisonnement sur de très longs textes.
+Modèles tels que Mixtral 8x7B et Mistral Large, excellents résultats sur les tâches multilingues et logiques.
+Consultez la page web de la TÉLUQ consacrée à Étudier à l’ère de l’IA pour savoir comment mieux formuler vos requêtes dans une IA générative .
+Chercher dans le site
+S'inscrire à une formation
+S'inscrire à
+une formation
+Apprenez à mieux chercher
+Apprenez à mieux chercher
+Formations, guides et conseils pour de meilleurs résultats de recherche.
+Citations et bibliographies
+Citer l'Intelligence artificielle
+Citer et paraphraser
+Norme APA-Provost
+Éviter le plagiat
+Savoir rédiger et citer
+Liens d'intérêt
+Énoncé institutionnel sur l’utilisation de l’intelligence artificielle générative dans les activités d’évaluation des cours
+Étudier à l’ère de l’IA
+La nature de l'IAG
+Avantages et les limites de l’IAG
+Comment rédiger des requêtes de qualité avec l’IAG
+Initiation au vocabulaire de l'IA
+Last Updated: Apr 28, 2026 2:11 PM
+URL: https://bibliotheque.teluq.ca/Ressources_Sujet_Intelligence_Artificielle_Generative
+Print Page
+Login to LibApps
+Report a problem.
+À propos
+Nous joindre
+Connexion
+Trouver
+Outil de recherche Sofia
+Ressources par sujet
+Bases de données
+Revues électroniques
+Logiciels
+Réserve électronique
+Thèses et mémoires
+Publications des professeur.es
+R-libre
+Utiliser les services
+Prêt et consultation
+Documents imprimés
+Documents électroniques
+Numérisation de documents
+Prêt entre bibliothèques (PEB)
+Livres imprimés
+Articles et chapitres
+Cartes d'emprunt
+Aide à l'enseignement et à la recherche
+Suggestion d'achat
+Savoir chercher
+Savoir rédiger et citer
+FAQ
+Vous êtes
+Étudiant.e
+Professeur.e, chercheur.e, employé.e
+Diplômé.e

@@ -1,0 +1,97 @@
+URL: https://libguides.mcmaster.ca/acknowledge-gen-ai
+Final URL: https://libguides.mcmaster.ca/acknowledge-gen-ai
+Title: Introduction - How Do I Acknowledge Generative AI Use? - McMaster LibGuides at McMaster University
+Fetched: 2026-12-03
+
+Introduction - How Do I Acknowledge Generative AI Use? - McMaster LibGuides at McMaster University
+Skip to Main Content
+Search this Guide
+Search
+How Do I Acknowledge Generative AI Use?: Introduction
+A guide for acknowledging the use of generative artificial intelligence in coursework and research.
+Introduction
+Guide Overview
+Using Generative AI at McMaster
+Citing vs. Acknowledging Generative AI
+Why Acknowledge Generative AI Use?
+Saving / Sharing Generative AI
+Templates for Generative AI Use in Coursework
+1 - Checklist
+2 - Basic Descriptive
+3 - Detailed Descriptive
+4 - Analysis
+Usage Logbook for Generative AI
+Resources to Guide Generative AI Use in Research
+McMaster University
+Publishers
+Granting Agencies
+Professional Associations
+Feedback
+See also: Citing Generative AI
+This link opens in a new window
+Guide Overview
+Welcome to the guide for acknowledging the use of generative artificial intelligence in coursework and research.
+In this guide, you'll find the following sections:
+Introduction covers guidelines on using generative AI at McMaster , includes tips on when to cite or acknowledge generative AI , some reasons for acknowledging the use of generative AI , and strategies for saving and sharing generative AI activity.
+Templates for Generative AI use in Coursework includes four different templates (i.e., Checklist, Basic Descriptive, Detailed Descriptive and Analysis) designed to support students in describing how generative AI was used in their coursework.
+Usage Logbook for Generative AI provides a sample logbook for documenting and tracking your interactions with generative artificial intelligence.
+Resources to Guide Generative AI in Research provides guidance for researchers on the appropriate use and acknowledgement of generative AI in research activities, based on recommendations from McMaster, publishers, granting agencies and professional associations.
+Feedback can help us improve this guide. Please share your comments and suggestions.
+Using Generative AI at McMaster
+In the context of your coursework or research, it is important to verify if or when AI can be used with your instructors or research supervisors prior to integrating these tools into your work.
+Using generative AI when its use has not been explicitly permitted by your instructor or research supervisor may constitute a violation of McMaster’s academic integrity or research integrity policies. We encourage you to familiarize yourself with the guidelines on the use of generative AI at McMaster University .
+Unless otherwise stated in your course outline / syllabus or in writing by your research supervisor, you should assume that the use of generative AI is prohibited. If the use of generative AI has been approved by your instructor or research supervisor, then this guide can help you with acknowledging your use of generative AI.
+Citing vs. Acknowledging Generative AI
+Generative AI used in any context within a course or in research should be cited or acknowledged. Below are some tips to help you decide which type of attribution is most appropriate. If you are unsure whether to cite or acknowledge generative AI, check with your instructor or research supervisor.
+Citing
+Acknowledging
+Cite whenever you paraphrase, quote or directly reproduce any output of a generative AI tool in your own work. For example: text, images, video, data, etc.
+Acknowledge whenever you use a generative AI tool to support your work (i.e., as tutor, editor, coach, assistant). For example: revising text, proofreading, brainstorming or developing ideas, translating text, etc.​ ​
+Include the citation in both a Note ​(in-text, footnote or endnote) and Bibliography or Reference List. ​
+Include the acknowledgement in your text, in an appendix, or another suitable location [check with your instructor or research supervisor].
+To cite generative AI in your work using APA, Chicago, IEEE, MLA, or Vancouver style, consult the following guide:
+How Do I Cite Generative AI?
+To acknowledge the use of generative AI in your work, consult the templates, logbook and/or guidelines & policies in the following guide:
+How Do I Acknowledge Generative AI?
+Why Acknowledge Generative AI Use?
+By acknowledging your generative AI activity, you are:
+upholding academic integrity and research integrity by making clear which parts of a work are your own and where generative AI tools were used.
+promoting transparency by clearly communicating how generative AI tools contributed to the development of your work.
+supporting reproducibility by documenting the generative AI tools, models, and methods used, helping others understand and potentially replicate the process.
+encouraging accountability by taking responsibility for the content, accuracy and integrity of work produced with the assistance of generative AI.
+helping track AI’s impact on writing and research by documenting its role in the creation and development of a work.
+Saving / Sharing Generative AI
+If you are a student enrolled in a course or working with a research supervisor that permits the use of generative AI, this guide will help you acknowledge your use of these tools.
+Our goal is to provide succinct, easy-to-follow instructions for acknowledging your use of AI.
+In some cases, you may also be requested to share your generative AI activity in a methodology section or appendix. If needed, you can save your generative AI inputs and outputs using some of the following methods.
+Save or download as a web page or PDF file
+Copy and paste to a Text or Word file
+Export as a Word, PDF or Text file
+Take a screenshot
+Create a shareable link, e.g.:
+ChatGPT Shared Links
+Google Gemini - create a public page and link to share a prompt and response or an entire chat
+A.I. Archives - save discussions with ChatGPT, Gemini, Meta and Claude into a URL.
+Bing Image Creator - copy Share button URL or right click on an image > select Open Image in New Tab > copy the URL in the web browser's address bar (e.g., https://th.bing.com/th/id/OIG1.NDGDhQqxD8jL4iDrEK6Z?pid=ImgGn )
+Copy and paste AI-generated activity into a document, then create a shareable link to the file (e.g., Google , Microsoft )
+NOTE: Some of these shareable links may not be persistent or stable over time. To ensure future, long-term access to your AI activity, save or download a copy to your local device.
+Most coding harnesses and terminal user interfaces (TUIs), such as Claude Code and OpenCode , provide ways to save or export sessions. Since the method and format vary by tool (e.g., sessions may be saved as plain text, as structured files such as JSON), check the tool's documentation for instructions on saving or exporting sessions.
+Acknowledgement practices related to the use of generative AI are varied and evolving. Students are encouraged to check with their instructor or research supervisor to confirm the guidance provided here aligns with their expectations.
+Last Updated: Dec 1, 2026 8:21 AM
+URL: https://libguides.mcmaster.ca/acknowledge-gen-ai
+Print Page
+Login to LibApps
+Report a problem
+Subjects: "How Do I...?"
+Business
+Citing
+Generative AI
+Graduate Studies
+Tags: acknowledgement
+Artificial Intelligence
+declaration
+disclosure
+genAI
+Generative Artifical Intelligence
+LLMs
+Ask Chat is Offline - Send an Email

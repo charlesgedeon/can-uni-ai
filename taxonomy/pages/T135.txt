@@ -1,0 +1,297 @@
+URL: https://www.sfu.ca/content/dam/sfu/main/faculty-staff-dashboard/2025/Winter/Guidelines-for-using-AI-in-your-daily-work-at-SFU_Oct2025.pdf
+Final URL: https://www.sfu.ca/content/dam/sfu/main/faculty-staff-dashboard/2025/Winter/Guidelines-for-using-AI-in-your-daily-work-at-SFU_Oct2025.pdf
+Title: Guidelines-for-using-AI-in-your-daily-work-at-SFU_Oct2025.pdf
+Fetched: 2026-12-03
+
+Simon Fraser University
+Guidelines for using Artificial Intelligence
+in your daily work at SFU
+A resource for SFU Faculty and Staff developed by the AI in Operations
+Task Force.
+October, 2025
+Table of Contents
+Purpose of these guidelines .......................................................................................... 3
+Scope.......................................................................................................................... 3
+Introduction ................................................................................................................. 3
+Your responsibilities ..................................................................................................... 4
+How to responsibly use AI in your daily work ................................................................... 4
+ What is generative AI? ............................................................................................... 4
+ How GenAI collects and uses information ................................................................... 4
+ Best practices for personal or work use of GenAI ......................................................... 5
+Further resources......................................................................................................... 5
+ Knowledge base articles ............................................................................................ 5
+ Canvas course .......................................................................................................... 5
+ Information Security resources .................................................................................. 6
+ Privacy resources...................................................................................................... 6
+ Copyright resources .................................................................................................. 6
+ Checklists for managers ............................................................................................ 6
+Appendix A: Examples of using GenAI in your daily work .................................................. 7
+ Example 1: Summarizing meeting notes ...................................................................... 7
+ Example 2: Editing your content for tone and language suitable for a specific audience .. 9
+ Example 3: Writing draft documents ......................................................................... 10
+ Example 4: Analyzing data ....................................................................................... 12
+Purpose of these guidelines
+ • To promote the responsible use of Artificial Intelligence (AI) tools
+ • To ensure faculty and staff compliance with institutional and provincial regulations
+ regarding privacy, information security, and intellectual property.
+As AI tools are constantly evolving, these guidelines will continue to evolve.
+Scope
+ • The guidelines apply to activities performed by SFU faculty and staff other than
+ during teaching, learning, or research activities. For guidance on using AI tools in
+ teaching and learning, see latest updates here: Teach with AI
+ • For guidance on using AI in research activities involving human participants, please
+ contact the SFU Research Ethics Board: hreb@sfu.ca or see researcher resources
+ on human ethics.
+• If you are a supervisor, and your staff approach you about using an AI product, please
+ share the link to the Work with AI webpage.
+• If your inquiry cannot be answered through the resources on the AI at SFU webpages,
+ please email the relevant subject expert office below with your questions:
+ • Privacy queries can be sent to privacy@sfu.ca
+ • Information Security queries can be sent to information-security@sfu.ca
+ • Risk queries can be sent to risk_srs@sfu.ca
+ • Copyright queries can be sent to copy@sfu.ca
+Introduction
+Use these guidelines to:
+ 1. understand the risks of using AI-enabled software applications for work
+ 2. understand faculty and staff obligations in complying with relevant SFU policies,
+ particularly policies dealing with privacy, information security, and copyright
+ 3. see examples of how to safely use “generative AI” tools, a common and popular
+ type of AI tool.
+Your responsibilities
+Faculty and staff are responsible for the data they input into AI-enabled software tools and
+ensuring your actions align with university policies and guidelines. Before disclosing or
+entering personal or confidential information into software tool that says it uses AI, you
+should always check to ensure an SFU Privacy Impact Assessment (PIA) has been
+completed for the software tool. If a PIA has not been completed, or you are uncertain if a
+PIA has been completed for the particular tool you intend on using, check with your
+supervisor and explain to them how you are planning to use the AI software tool to ensure
+that your use complies with university policies and guidelines. You should always review
+the data that you are inputting into the AI tool to ensure that you are not disclosing any
+Confidential or Personal information (these terms are defined at the end of this document).
+For more information on PIAs visit the Privacy Impact Assessments page at the SFU
+Archives and Records Management (ARMD) website here.
+You are responsible for the results AI-enabled tools you use. After using AI software tools,
+you should always review the results from these tools to ensure that they are accurate,
+reliable and fair.
+How to responsibly use AI in your daily work
+What is generative AI?
+There are many types of Artificial Intelligence, but the one that appears frequently in
+current software applications is “generative AI”, also known as “GenAI”. GenAI tools are a
+specific type of AI that can generate new content. An application that uses GenAI can
+produce or summarize an email, a memo, a project plan, or pretty much any type of
+document. Most software applications that claim to increase your productivity by
+generating text or image-based content for you fall into this category. Common GenAI
+applications of this type are Microsoft Copilot and ChatGPT.
+How GenAI collects and uses information
+These types of applications are called “intelligent” because they learn from the
+information users give them. They are able to output content because they were “trained”
+on massive sets of textual and graphical content. These applications may also use the
+content you give to them in order to continue “learning” to generate better results.
+Therefore, users need to ensure that they never input Personal or Confidential information
+into GenAI tools that have not undergone a SFU Privacy Impact Assessment. If Personal or
+Confidential information is used to further train GenAI applications, that data may
+inadvertently end up being disclosed to other users of those applications both inside and
+outside of SFU.
+This presents serious risks including privacy law violations, reputational damage to the
+University and irreversible loss of control over the information disclosed.
+Best practices for personal or work use of GenAI
+Take responsibility: In all cases, remember that GenAI is just a tool, and that you are
+responsible for the data you input into it and for using the results it provides to you.
+Review for Personal or Confidential data and suitability: You should always review
+information and documents you are giving GenAI to ensure that you are not leaking any
+Personal or Confidential data and review the results from GenAI to ensure that they meet
+your needs.
+Review for accuracy: If you're using generative AI to help create content, make sure to
+double-check the results for accuracy, follow any relevant SFU policies or guidelines, and
+give credit to sources utilized when needed.
+Disclose use: When you use what GenAI has created, you should include a statement that
+says you used a GenAI application to assist in the preparation of the document or
+information, for example "GenAI was used to help create this document."
+Further resources
+Knowledge base articles
+Information Systems at SFU also provides a number of knowledge base articles on Copilot.
+Canvas course
+A Canvas course providing an Overview of Copliot at SFU is available for SFU faculty and
+staff.
+SFU is developing additional Canvas courses that cover more general topics including the
+limitations of AI, responsible use of AI and prompt literacy. When they are available, they
+will be added to the Work with AI webpage.
+Information Security resources
+ • See a list of Approved AI tools at SFU.
+ • Data Security Standard
+Privacy resources
+ • SFU’s Privacy Management Program
+Copyright resources
+ • Copyright at SFU
+Procurement resources
+ • Procurement at SFU
+Checklists for managers
+SFU employees who are seeking to test, procure, or implement new applications or new
+uses for existing applications that use AI are obliged to follow the processes defined by the
+SFU Privacy Management Program, the Office of Information Security, and the SFU
+Copyright Office:
+ • Privacy checklist
+ • Information Security checklist
+Appendix A: Examples of using GenAI in your daily work
+This general guidance is meant to help you make informed decisions when working with AI tools
+that have not been reviewed by the University. Separate guidance is provided for AI tools that
+have been reviewed and approved by SFU.
+See the examples below for business activities that can and cannot be processed with GenAI
+tools.
+These are labelled:
+ • red (stop, do not proceed)
+ • yellow (use caution, ask for someone to review what you are going to give GenAI)
+ • green (proceed). You won’t need to check with your supervisor before using approved AI
+ features for green-level tasks.
+In all cases, you should confirm there is no Personal or Confidential information in what you are
+providing to the GenAI tool that you are using.
+Example 1: Summarizing meeting notes
+GenAI can accept a document or text file and from it identify key decisions, action items, and
+important discussion points. Here are some examples:
+Safe use
+ Sample use Knowing and reducing the risks
+ Using GenAI to summarize the locally Manually review the generated summary
+ stored chat transcript from a routine to ensure the transcript is free of Personal
+ meeting where no Personal or Confidential or Confidential content.
+ information was discussed.
+Use with caution and consult before use
+ Sample use Knowing and reducing the risks
+ Using GenAI to summarize a meeting Either remove all mention of those
+ where attendees shared details about why opinions prior to using GenAI to create a
+ their colleagues missed the meeting. summary, or do not use GenAI at all.
+ This information involves informal opinions
+ that could be considered personal or
+ reputationally damaging.
+ If all such content is thoroughly removed
+ prior to using GenAI, the risk is reduced.
+ However, if used without first removing the
+ personal information, this could result in
+ unintended disclosure of interpersonal or
+ reputational information, especially if the
+ content is later shared or retained in the AI
+ enabled program.
+Stop: do not proceed
+ Sample use Knowing and reducing the risks
+ Using GenAI to summarize the notes you Such content should never be processed
+ took from a meeting with, for example, using AI-enabled tools that have not
+ SFU Organizational Health that includes undergone an SFU PIA.
+ discussions about a specific employee’s
+ illness and return to work schedule. This is a high-risk activity, as it involves
+ personal health information and
+ employment-related data, which are
+ protected under FIPPA.
+ Inputting such notes into GenAI, even for
+ summarization, may constitute an
+ unauthorized use or disclosure of Personal
+ information.
+Example 2: Editing your content for tone and language suitable for a
+specific audience
+GenAI can rewrite a document to adjust its tone (for example, formal, friendly, persuasive,
+etc.) to be better suited to a particular, identified audience. It can rewrite the entire
+document, make minor edits, or simplify the document. Some examples:
+Safe use
+ Sample use Knowing and reducing the risks
+ Using GenAI to change the tone of a As long as the proposal contains no
+ proposal to administrators that contains Personal or Confidential information, using
+ no Personal or Confidential information, so the tool to adjust tone or improve
+ it is more suitable to share with students, accessibility for different audiences poses
+ focusing on showing benefits to them. minimal privacy or compliance risk.
+Use with caution and consult before use
+ Sample use Knowing and reducing the risks
+ Using GenAI to rewrite a training document This is a moderate-risk scenario, with the
+ that is behind a departmental secure drive. risk level depending on what the source
+ document contains.
+ If the training material includes Personal or
+ Confidential information such as the
+ location of a shared departmental
+ password manager, using GenAI could
+ result in inadvertent exposure of that
+ information to non-SFU systems.
+ The risk can be mitigated by reviewing and
+ removing Confidential or Personal
+ information before use.
+ If the content is strictly procedural and
+ generic; the risk is lower.
+Stop: do not proceed
+ Sample use Knowing and reducing the risks
+ Using GenAI to rewrite a report on a Even if the intention is simplification, this
+ cybersecurity incident (which will likely content should never be processed by AI
+ contain Personal or Confidential enabled programs that have not undergone
+ information) so that it is easier to an SFU PIA unless the content has been
+ understand by a non-technical, general fully sanitized, preferably by security
+ audience. professionals.
+ Cybersecurity incident reports often
+ include highly Confidential information,
+ such as system vulnerabilities, user
+ credentials, internal procedures, or
+ Personal information.
+ Inputting this information into GenAI risks
+ violating SFU policies, and institutional
+ trust.
+Example 3: Writing draft documents
+Given clear instructions, GenAI can produce a basic first draft of a document, such as a
+memo, email, or report. Some examples:
+Safe use
+ Sample use Knowing and reducing the risks
+ Generating summaries of publicly Because the information is already
+ available policy documents or writing intended for public consumption or is
+ templates for general event invitations or general in nature (e.g., meeting templates),
+ meeting agendas. there are no confidentiality, privacy, or
+ compliance concerns associated with
+ using GenAI in this context.
+Use with caution and consult before use
+ Sample use Knowing and reducing the risks
+ Drafting a summary of departmental Careful manual redaction is required to
+ meeting notes ensuring to remove specific ensure compliance with privacy
+ Personal or Confidential information first. obligations.
+ While the general content may be safe,
+ there’s a potential for residual Personal
+ information, such as personal opinions,
+ names, or HR-related discussions, to be
+ included unintentionally.
+ The risk level depends on how thoroughly
+ the data is reviewed and anonymized
+ before being input into GenAI. The greater
+ the amount, or sensitivity, of Personal or
+ Confidential information input increases
+ the risk.
+Stop: do not proceed
+ Sample use Knowing and reducing the risks
+ Using GenAI to draft a memo to an Such usage may violate FIPPA, SFU
+ employee outlining steps to address a employment policies, or result in
+ disciplinary process or preparing reputational and legal consequences.
+ Confidential internal memos on budgeting,
+ layoffs, or strategic planning that include Using GenAI in this context creates a
+ specific personal or Confidential significant risk of unauthorized data
+ information exposure, especially if the AI model
+ retains, transmits, or reproduces parts of
+ the input.
+Example 4: Analyzing data
+You can use GenAI to provide basic summary statistics, identify trends or patterns in data,
+produce data visualizations, and produce predictions based on Excel or CSV files. Some
+examples:
+Safe use
+ Sample use Knowing and reducing the risks
+ Identifying trends in anonymized course This is generally considered safe, provided
+ evaluation data or producing basic that no individual responses or
+ summary statistics for institution-wide Confidential comments are included, and
+ budget categories. that budget summaries do not reveal
+ Confidential vendor, payroll, or unit-level
+ details unintentionally.
+Use with caution and consult before use
+ Sample use Knowing and reducing the risks
+ Summarizing financial data at the Manual review is essential to confirm that
+ department level. no Personal or Confidential content
+ remains.
+ If all Confidential and Personal information
+ is removed, the task becomes lower risk.
+Stop: do not proceed
+ Sample use Knowing and reducing the risks
+ Analyzing student academic records that Use of such data with AI enabled programs
+ include names, student IDs, or grades, or could result in unauthorized disclosure, re-
+ analyzing survey results that include direct identification, or FIPPA compliance
+ quotes or personal identifiers. breaches.
+ This information must be protected and
+ may not be used for AI-assisted
+ processing unless explicitly authorized and
+ properly safeguarded.

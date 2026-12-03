@@ -1,0 +1,87 @@
+URL: https://www.mcgill.ca/business-law/article/artificial-intelligence-systems-instruments-human-innovation-case-copyright-law-reform-canada
+Final URL: https://www.mcgill.ca/business-law/article/artificial-intelligence-systems-instruments-human-innovation-case-copyright-law-reform-canada
+Title: Artificial Intelligence Systems as Instruments of Human Innovation: The Case for Copyright Law Reform in Canada | McGill Business Law Platform - McGill University
+Fetched: 2026-12-03
+
+Artificial Intelligence Systems as Instruments of Human Innovation: The Case for Copyright Law Reform in Canada | McGill Business Law Platform - McGill University
+Offline
+Error loading page resources
+Please try to reload the page to display it correctly. For more information, see this article .
+'>
+McGill University
+McGill Business Law Platform
+Faculty of Law
+Enter your keywords
+Main navigation
+Home
+People
+Expertise
+Summer Academy
+Courses
+Engagement
+Blog
+Events
+Newsroom
+Home
+Artificial Intelligence Systems as Instruments of Human Innovation: The Case for Copyright Law Reform in Canada
+Human beings no longer hold the ultimate grasp over creation and innovation. Artificial intelligence (AI) is immersing itself into all sectors, posing a significant challenge to copyright law in many jurisdictions, such as the United States and Canada. The future place of AI systems in creating works worthy of copyright protection remains undetermined. Yet, the age of AI authorship has not yet gained a foothold in copyright law.
+Sarah Pimienta | 5 Apr 2022
+Add to calendar
+Facebook
+LinkedIn
+Tweet Widget
+What is AI and Copyright Law?
+The World Intellectual Property Organisation defines AI as a system capable of carrying out a task “considered to require human intelligence, with limited or no human intervention.” As Osgoode Hall Law School Professor Carys Craig describes in “ AI and Copyright ,” the copyright system “is the body of law that grants exclusive rights over works of authorship,” which includes the sole right to publish, reproduce, or perform the work. The exercise of attributing authorship – and subsequently, ownership – is essential to copyright law. Even if an AI system is the true author of a work, it will not necessarily receive the title of owner, the one who bears the copyright. Indeed, current copyright laws in the United States and Canada prohibit the granting of such a right.
+The American Context
+In February 2022, the Copyright Review Board of the United States Copyright Office , tasked with handling copyright applications, refused a claim for a work that was autonomously created by an AI system. In November 2018, Steven Thaler had filed an application to register an artwork, seeking ownership under the work-for-hire doctrine as the machine’s owner. His claim was refused in August 2019 because the work lacked “the human authorship necessary to support a copyright claim.” Now, in 2022,upon reconsideration, the Office refused to abandon “its longstanding interpretation of the Copyright Act, Supreme Court, and lower court judicial precedent that a work meets the legal and formal requirements of copyright protection only if it is created by a human author.”
+Within section 101 of the Copyright Law of the United States , a “work made for hire” is defined as a work produced by an employee within the scope of their employment, or a “work specially ordered or commissioned for use.” However, it requires that the parties expressly agree in writing to such an arrangement. Here, it becomes evident that an AI system is incapable of providing consent or signature. Although the standard to attract copyright protection is not difficult to attain, the barriers that exist for AI systems in U.S. copyright law are significant, and substantially limiting.
+The Canadian Context
+In a 2004 decision, CCH Canadian Ltd. v. Law Society of Upper Canada , the Supreme Court of Canada concluded that an original work must “be the product of an author’s exercise of skill and judgment,” and it cannot be characterised as “a purely mechanical exercise.” Similarly, the U.S. framework holds that for a design to be considered original, it must “be the result of the designer’s creative endeavor.” Although the Court in CCH Canadian Ltd. did not explicitly refer to AI systems, it is assumed that such systems would not meet the threshold required for originality under Canada’s Copyright Act .
+In 2019, Adam Basanta was subject to a copyright infringement claim on behalf of artist Amel Chamady. Basanta’s project used an AI system which was trained to identify patterns that were similar to existing images in a database of contemporary abstract art. However, the parties settled the case, leaving many questions unanswered regarding the place of AI in copyright law. These included, in particular, the following: What is Canada’s current approach to the granting of copyrights to AI-assisted works? What are the limits in Canadian jurisprudence for the copyrightability of artworks created with the assistance of AI systems?
+In July 2021, the Government of Canada launched A Consultation on a Modern Copyright Framework for Artificial Intelligence and the Internet of Things , whose goal was to gather expert information in anticipation of a review of the Copyright Act . The Consultation stated that, if used ethically, AI has the potential to drive productivity growth in the economy and to encourage investment in transformative technologies.
+AI’s Potential Implications for Copyright Law
+The Canadian government’s position – as demonstrated in their Consultation – that AI has the capacity to positively affect the economy enables us to question whether the continued denial of copyright protection to works created by AI systems may have the opposite effect , stifling investment in – and the creation of – innovative technologies. However, even if courts and regulatory bodies decide to vest copyright protection in such works, concerns arise relating to competing ownership claims where multiple parties are involved in the creation of the AI system, such as the investor, the creator of the technology, or the one who generated the code.
+Although there are varying levels of human intervention and assistance in an AI system’s work, these nuances have yet to be considered in the Canadian and American contexts. A revision of Canadian and U.S. copyright laws should include the possibility for AI-assisted works to be considered “original” and attribute authorship to the creator of the system, as difficult as it may be to determine who that legal person is. Because the individual is the one who conceptualizes and directs the development of the work, they should be attributed the right of ownership. This would also increase the potential for investment in AI technologies and promote innovation. For instance, section 9(3) of the UK’s Copyright, Design and Patent Act stipulates that in the case of a work “which is computer-generated, the author shall be taken to be the person by whom the arrangements necessary for the creation of the work are undertaken.” In this manner, the UK framework may serve as a model for U.S. and Canadian copyright law reform .
+The Case for Copyright Law Reform
+An argument can be made that AI-generated works meet the originality requirement , because systems develop a unique style as they build their databases, thus making it increasingly unlikely that any two machines would create the same work. Nevertheless, any copyright law reform is unlikely to grant the right of ownership to an AI system, precisely because there must always be a legal person to hold the copyright.
+Although we may rightly be a long way from granting legal personhood to AI systems and treating them as responsibility-bearing entities, any forthcoming copyright law reform in Canada and the U.S. should allocate the right of ownership to the creator of the AI system. This right will necessarily include a duty to be responsible for the actions of the system. Yet, it appears as if AI systems are – quite literally – lawless: they are not subject to constraints regarding reasonable behaviour, nor do they adhere to a code of ethics. As such, even if copyright laws were to be expanded as to grant copyright protection to AI-assisted works, it remains to be determined what level of fault may be required of the creator for the actions of its AI system. Should copyright law apply a regime of negligence, or perhaps one of strict liability?
+If copyright law were modified to assign responsibility for AI systems to their creators, this may push the limits of the concepts of foreseeability and fault. We find ourselves in a cyclical dilemma, in that such a rule of strict liability may stifle innovation and investment in AI technologies, which would ultimately have the same effect as a refusal to grant copyright ownership to creators.
+Although claims for copyright protection in the works of AI systems have been continuously rejected in favour of allowing copyright laws to function effectively, it is now high time for Canada and the U.S. to substantially reform their copyright laws to adapt to the dilemmas posed in the age of artificial intelligence.
+Any copyright law reform should develop out of a recognition that artificial intelligence is highly prevalent in the creation of works in all fields, and that it will undoubtedly continue to be employed for creative purposes. The Canadian Consultation ’s findings, which have yet to be published, will emerge out of the evidence provided by experts in the field of AI, and as such, it would be beneficial for such experts to be involved in the process of copyright law reform. In the Canadian context, the objectives of the government’s Consultation reveal that a failure to address the place of AI in copyright may be detrimental to innovation and the nation’s economy.
+Back to top
+Department and University Information
+Peer Zumbansen
+Elizabeth Carmichael Monk Chair in Business Law
+Faculty of Law, McGill University
+Chancellor Day Hall
+3644 Peel Street
+Montreal, Quebec
+Canada H3A 1W9
+Tel.: 514-398-1453
+Column 1 Quick Links Law Admissions - BCL/JD
+Law Admissions - graduate programs
+Law Student Affairs Office
+Graduate studies in law
+Law Career Development Office
+Nahum Gelber Law Library
+Column 2 Research units Centre for Human Rights & Legal Pluralism
+Centre for Intellectual Property Policy
+Fortier Chair in Int'l Arbitration & Commercial Law
+Institute of Air & Space Law
+Labour Law and Development Research Laboratory
+Oppenheimer Chair in Public International Law
+Column 3 Research units (cont'd) Paul-André Crépeau Centre for Private & Comparative Law
+Peter MacKell Chair in Federalism
+Private Justice and the Rule of Law
+Research Group on Health & Law
+Rule of Law and Economic Development
+Stikeman Chair in Tax Law
+Wainwright Fund
+This site (RSS)
+X
+McGill University
+Copyright &copy; 2026 McGill University
+Accessibility
+Cookie notice
+Cookie settings
+Log in

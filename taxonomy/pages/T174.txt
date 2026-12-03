@@ -1,0 +1,97 @@
+URL: https://guides.library.ualberta.ca/generative-ai/how-to-use
+Final URL: https://guides.library.ualberta.ca/generative-ai/how-to-use
+Title: How to Use AI Tools - Using Generative AI - Subject Guides at University of Alberta Libraries
+Fetched: 2026-12-03
+
+How to Use AI Tools - Using Generative AI - Subject Guides at University of Alberta Libraries
+University of Alberta Library Subject Guides
+University of Alberta Library Home
+Subject Guides
+Using Generative AI
+How to Use AI Tools
+Search this Guide
+Search
+Using Generative AI
+Welcome
+Deciding Whether to Use AI
+Ethical Considerations
+Turning Off AI Features
+Which AI Tool to Use
+How to Use AI Tools
+Evaluating AI Content
+How to Cite AI
+Do you have feedback about this guide? Let us know!
+For all other questions, Ask Us .
+How to Use Generative AI
+Many genAI tools are available today, including the examples on the Which Tool to Use page and Large language models (LLMs) that can run locally on your computer . These systems are trained using massive datasets. This training helps them recognize patterns and generate human-like text.
+Some genAI tools (such as Gemini or ChatGPT) require you to enter a text prompt. Others guide you through a series of prompts or ask you to upload a file, such as an image or document.
+Strengths and Limitations of Generative AI Tools
+GenAI may help you:
+Brainstorm research topics
+Edit and proofread
+Understand complex concepts
+Summarize information from your class or research notes
+Practice learning languages
+Generate ideas
+Keep in mind that genAI:
+Is limited by its knowledge base (for example, some tools can only access internet data).
+Gives different responses to the same prompt because its outputs are based on probability.
+May generate false information (AI hallucination).
+May generate biased information based on its training data.
+May not provide references/citations to sources, and cited sources may be inaccurate.
+Often produces generic text.
+Lacks any understanding of a subject area.
+Context Engineering
+Early guidance about genAI focused on prompt engineering : finding the best way to phrase a prompt to get the response you wanted. Today, AI developers like Anthropic recommend context engineering , which goes beyond the wording of a prompt.
+Context engineering means giving a genAI tool the information it needs to complete a task. This can include background information, examples, rules, instructions, or files. Instead of relying on one carefully worded prompt, you provide enough context to help the AI produce more accurate and useful responses.
+Context engineering examples
+Instead of only asking...
+Add essential context such as...
+"Write a summary"
+Source material, target audience, purpose, key points to highlight, desired length and tone
+“Create a search strategy”
+Research topic, assignment requirements, scope of project, types of sources needed
+"Help me narrow my research topic"
+Broad topic, discipline, assignment requirements, personal interests
+"Improve this video script"
+Target audience, project goals, style examples, project constraints, elements that should not change
+"Find problems with this idea"
+Goals, assignment or project description, specific concerns, criteria
+"Create study notes"
+Textbook chapters or class notes, topics needing extra focus, key vocabulary, preferred format (like flashcards, outlines, or slides)
+Prompt example: Using genAI to create a search strategy
+I’m writing a 2000-word literature review for a second-year psychology course. My research question is: How does climate anxiety affect the mental health of adolescents? I need to find peer-reviewed articles published in the last 10 years. List library databases where I could search, and give me some search strings to try.
+Tips for Using Generative AI
+Start a new chat for new topics
+Whenever you want to switch topics, open a fresh chat window. This prevents the AI from mixing up context from your previous questions.
+Ask for specific formats
+Include how you want the information presented. For example, you could ask for paragraphs, a list, a comparison table, an essay outline, a short summary, a multiple-choice quiz, or emojis.
+Personalization or memory features
+Tools like ChatGPT and Gemini can save information from past chats and use it to personalize future responses. You can usually pause or disable these features in the tool's settings.
+Control your chat history
+Most AI tools automatically save your past chats to help you pick up where you left off. Depending on the genAI tool you’re using, you may be able to delete old chats, turn off the history feature, or download a copy of your data.
+Protect your privacy
+Remember not to enter personal, private, or sensitive information into a genAI tool. For more information, see Ethical Considerations .
+Generative AI for Research
+Generative AI for Researchers Guide (University of Guelph Library)
+Learn how to use genAI to plan your research, work with data, and share and preserve research outputs within the research lifecycle.
+Running an LLM Locally
+While online services such as Gemini are more familiar, it is also possible (and increasingly easy) to run smaller genAI tools on your own computer. The processing is slower and not as powerful as the online services, but some tasks don’t need very powerful processors. For example:
+Optical character recognition
+Speech transcription
+Processing research data that is too sensitive to upload to an online service.
+Running your own genAI model is a good way to learn about the workings and the weaknesses of LLMs, because a small one is not as good at hiding its limitations as a large one.
+Free applications include:
+Ollama
+Software that lets you run genAI models on your own computer. It works with many free LLMs. For more information, visit What is Ollama and How Does It Work?
+ChainForge
+A tool for developing and testing genAI workflows. It allows you to run the same prompts simultaneously using a variety of local or online LLMs. You can use it to compare the effectiveness of different tools and settings for your needs.
+Help from the Digital Scholarship Centre
+Local processing is possible on most workstations or laptops, but it will be very slow on a machine that does not have enough processing power. The Digital Scholarship Centre provides help with running a local LLM. The DSC also has bookable workstations with AI-capable processors.
+Some text on this page was adapted from How to Use Generative AI by Deakin University Library , which is licensed under CC BY-NC 4.0 .
+<< Previous: Which AI Tool to Use
+Next: Evaluating AI Content >>
+Last Updated: Sep 14, 2026 10:10 AM
+URL: https://guides.library.ualberta.ca/generative-ai
+Print Page
+Login to LibApps .

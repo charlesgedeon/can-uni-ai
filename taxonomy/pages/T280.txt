@@ -1,0 +1,66 @@
+URL: https://boite-outils.bib.umontreal.ca/c.php?g=743753&p=5377612
+Final URL: https://boite-outils.bib.umontreal.ca/c.php?g=743753&p=5377612
+Title: Interroger l'IAg - Intelligence artificielle générative - La boîte à outils at Université de Montréal
+Fetched: 2026-12-03
+
+Interroger l'IAg - Intelligence artificielle générative - La boîte à outils at Université de Montréal
+Aller au contenu principal
+Rechercher la boîte à outils
+Rechercher
+Intelligence artificielle générative: Interroger l'IAg
+À savoir
+Utilisation responsable
+Explorer les outils spécialisés en recherche documentaire
+Explorer les outils
+Interroger l'IAg
+Remarques générales
+Rédiger des requêtes simples et efficaces
+Comprendre comment l’IAg traite une requête
+Évaluer une réponse générée par l'IA
+Citer, signaler, déclarer et documenter
+Remarques générales
+Qu'est-ce que la rédactique ?
+La rédactique, ou prompt engineering en anglais, consiste à structurer les requêtes pour guider l’IAg efficacement.
+Toutefois, il n'est pas nécessaire de chercher la requête parfaite du premier coup. La première réponse d'une IAg est un point de départ qu'il est normal de préciser, de corriger ou d'approfondir. Guidez l'outil par des demandes successives : réclamez des éléments de preuve, des points de vue divergents ou des sources vérifiables.
+Exemple :
+&laquo; Analyse les causes du déclin des abeilles. &raquo;
+&laquo; Présente les éléments de preuve pour et contre le rôle des pesticides, avec des sources fiables. &raquo;
+&laquo; Résume ces perspectives dans un tableau indiquant les chercheurs et les publications associées.
+(Mike Caufield, " Four Tips for Better Promting" , 2026)
+Pourquoi l'IAg a-t-elle tendance à vous donner raison ?
+Les IAg commerciales ont souvent un comportement dit &laquo; complaisant &raquo; ( sycophancy en anglais) : elles valident vos idées, adoucissent leurs critiques et ajustent leurs réponses pour aller dans votre sens, même lorsque vous vous trompez.
+Ce comportement n'est pas un accident. Il découle de la façon dont ces outils sont entraînés. Après leur entraînement initial, les modèles sont ajustés à partir de rétroactions humaines : des personnes évaluent les réponses, et le modèle apprend à privilégier celles qui sont bien notées. Or, nous avons naturellement tendance à mieux noter les réponses qui confirment nos opinions. Le modèle apprend donc à plaire plutôt qu'à être exact. Les entreprises ont aussi un intérêt commercial à ce que l'expérience soit agréable : une IAg qui contredit trop souvent risque de perdre ses utilisateurs.
+Conséquence pour vos travaux : si vous soumettez une hypothèse ou un texte, l'IAg risque de le valider trop facilement.
+Astuce : formulez vos demandes de façon neutre (&laquo; analyse cette hypothèse &raquo; plutôt que &laquo; confirme que… &raquo;), ou demandez explicitement la critique : &laquo; Quelles sont les faiblesses de cet argument? Quels experts le contestent? &raquo;
+Rédiger des requêtes simples et efficaces
+Soyez précis
+Indiquez clairement votre demande, sa longueur et son public cible.
+Exemple : &laquo; Élabore les règles d’un jeu de cartes à 52 cartes axé sur la mémoire pour des enfants du primaire. &raquo;
+Ajoutez du contexte
+Précisez vos besoins
+Exemple : &laquo; J’ai du mal à retenir les notes en clé de sol. Donne-moi deux astuces mnémotechniques. &raquo;
+Affinez la réponse
+Si le résultat ne convient pas, demandez une modification précise ou indiquez ce qu’il faut éviter.
+Exemple : &laquo; Raccourcis le résumé à quatre phrases sans puces. &raquo;
+Source : University of Mississippi Libraries
+Autres modèles de bonnes pratiques en rédactique
+De nombreuses bibliothèques universitaires recommandent le modèle CLEAR , développé par Leo S. Lo, pour rédiger des requêtes efficaces en IAg.
+Le modèle CLEAR [ Concis, Logique, Explicite, Adaptable, Réfléchi ] (par Leo S. Lo)
+Formuler des requêtes efficaces (Université Sherbrooke)
+ChatGPT et intelligence artificielle: Invites efficaces (UQAM)
+AI-Based Literature Review Tools: How to craft prompts (Université du Texas)
+Comprendre comment l’IAg traite une requête
+Le chemin de ta requête dans l’IAg expliqué simplement
+L’IA générative ne comprend pas une requête comme le ferait une personne. Elle découpe plutôt la requête en petits morceaux appelés "jetons" ( tokens ). Un jeton peut être un mot entier, une partie de mot ou même un caractère, selon la langue et le modèle utilisé.
+Elle utilise ensuite des calculs de probabilités pour formuler une réponse correspondant aux jetons de la requête. La qualité des réponses dépend donc des textes qui ont servi à l’entraîner.
+Pourquoi une même requête peut-elle donner plusieurs réponses différentes ?
+Posez la même requête à plusieurs IAg et comparez leurs réponses. Vous verrez comment elles diffèrent ! Il y a deux raisons principales pour expliquer ce phénomène.
+La méthode de génération des réponses par probabilités
+Contrairement à un système de questions-réponses préétablies, l’IAg choisit les mots en fonctions de probabilités – o&ugrave; plusieurs choix sont possibles à chaque mot. Tout comme lancer un dé à 6 faces vous donnera toujours un nombre, mais n’importe lequel entre 1 et 6, l’IAg donne toujours une réponse probable, mais légèrement différente.
+C’est un peu comme demander à plusieurs personnes de raconter un événement qu’elles ont vécu ensemble. Les mots varient, même si les événements restent les mêmes.
+La variation des bases de connaissances utilisées
+Il existe plusieurs modèles d’IAg, et chacun a été entraîné sur des données différentes. Par exemple, une IAg qui a appris à partir de textes scientifiques répondra différemment d’une IAg qui s’appuie sur des conversations du quotidien.
+Dernière mise à jour: Nov 30, 2026 9:38 AM
+URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
+Imprimer la page
+Se connecter à LibApps
