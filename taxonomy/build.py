@@ -1,7 +1,7 @@
 import sys,json,csv,re
 sys.path.insert(0,'/tmp/tag')
 from extract import *
-exec(open('taxonomy/dec.py').read())
+exec(open('taxonomy/decisions.py').read())
 c=json.load(open('taxonomy/cands.json'))
 res,pages=load()
 url={}
