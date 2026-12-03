@@ -1,0 +1,34 @@
+URL: https://carleton.ca/ai/policies-and-guidelines/
+Final URL: https://carleton.ca/ai/policies-and-guidelines/
+Title: Policies and Guidelines - Artificial Intelligence
+Fetched: 2026-12-03
+
+Policies and Guidelines
+Review policies and guiding documents on the use of AI from Carleton University, government agencies and more.
+AI Framework for Carleton University
+Following a comprehensive consultation process, Carleton has launched an AI framework for the university. This framework provides guidance on the use of AI at Carleton, ensuring that academics, staff and students are equipped with the knowledge and skills needed to use AI critically, effectively, responsibly and ethically.
+The framework builds on the university’s earlier work on AI guidelines, drawing from a variety of additional resources and incorporating the feedback that was collected from the Carleton community.
+AI is a rapidly evolving field, and so this framework is a living document. As the university gains experience with AI, the implementation guidance will be routinely reviewed and updated.
+AI Framework for Carleton University
+Download
+Policies and Guidelines
+Other Carleton Policies
+Carleton has a number of policies that tie into the use of AI, including:
+Acceptable Use of Information Technology and Email : Defines the university’s position on the provisioning, use operation and decommissioning of IT resources
+Data Protection and Risk Management Policy: Defines the requirements for classifying and protecting the university’s physical and digital data assets to mitigate security risks
+Adoption of Technology Enhanced Learning Resources: Establishes guidelines for the use of third-party digital learning resources in courses, ensuring they enhance student learning while considering affordability and accessibility
+Responsible Conduct of Research Policy (Section 5) : Promotes and facilitates the conduct of all research
+You can review these policies in full on the University Secretariat’s website.
+University Policies
+The Office of Research Ethics also provides Preliminary Guidance on the Use of Artificial Intelligence in Human Research .
+Remember, Microsoft Copilot is Carleton’s only approved GenAI platform because it offers Enterprise Data Protection and has successfully completed the university’s Data Protection Risk Assessment (DPRA) process . Learn more about AI data protection .
+Government Guidelines and Principles
+Principles for Responsible, Trustworthy and Privacy-Protective genAI
+Federal and provincial privacy authorities have launched a set of principles to advance the responsible, trustworthy and privacy-protective development and use of genAI in Canada.
+More info
+Guide on the Use of Generative Artificial Intelligence
+This document, prepared by the Government of Canada, provides guidance to federal institutions on their use of genAI tools.
+More info
+Ethics of Artificial Intelligence
+This website, prepared by UNESCO, provides a global standard for AI ethics, ensuring the protection of human rights and dignity through principles such as transparency, fairness and human oversight.
+More info

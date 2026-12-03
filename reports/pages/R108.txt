@@ -1,0 +1,217 @@
+URL: https://library.mtroyal.ca/ai
+Final URL: https://library.mtroyal.ca/ai
+Title: Guide to Generative AI for Academic Work - Artificial Intelligence - MRU Library Website at Mount Royal University
+Fetched: 2026-12-03
+
+Guide to Generative AI for Academic Work - Artificial Intelligence - MRU Library Website at Mount Royal University
+Skip to Main Content
+Enter Search Words
+Search
+Banner
+Guide to Generative AI for Academic Work
+Learn practical and critical skills for using GenAl in ways that support learning, research and academic work
+Guide to Generative AI for Academic Work
+Banner
+Definitions
+Do I Need to Use AI?
+Accessibility
+Ethical Considerations
+Ethical Considerations TABS
+footer to Ethical Considerations
+Types of GenAI Tools
+What you can do with GenAI
+What you can do with GenAI Further Reading
+AI Models
+GenAI vs Library Databases
+Definitions
+Artificial Intelligence: “Machines that imitate some features of human intelligence, such as perception, learning, reasoning, problem-solving, language interaction and creative work”
+(UNESCO,2022)
+Generative Artificial Intelligence (GenAI): “Generative AI, sometimes called gen AI, is artificial intelligence (AI) that can create original content such as text, images, video, audio or software code in response to a user’s prompt or request” (IBM, n.d.)
+AI Literacy: “The essential knowledge and skills needed to understand, interact with, and critically assess AI technologies. AI literacy includes the ability to use AI tools effectively and ethically, evaluate their output, ensure humans are at the core of AI, and adapt to the evolving AI landscape in both personal and professional settings.” (Digital Education Council, 2025)
+More information about using AI at MRU is available at AI@MRU .
+Further reading
+Digital Education Council, AI Literacy Framework (March 3, 2025)
+IBM, What is generative AI? (n.d.)
+Stephen Wolfram, What Is ChatGPT Doing … and Why Does It Work? (Feb 14, 2023)
+UNESCO, K-12 AI curricula: a mapping of government-endorsed AI curricula (2022)
+OECD, AILit Framework (2025)
+MRU, Framework for Responsible Artificial Intelligence (AI) (2026)
+Do I Need to Use AI?
+Do I need, or want, to use GenAI for my academic work?
+Before using any GenAI tool for course work, check your instructor’s AI policy (syllabus, D2L, or assignment instructions). Directions may vary per course or assignment.
+While GenAI tools offer assistance for work, school, and other daily tasks, you might be asking “do I need or even want to use it?” The answer might be “no,” depending on your task. Like any tool, AI has many use cases, but is not always necessary.
+Think about your own learning. What human skills, knowledge and ideas are important for you to learn at university? What actions, processes and tasks are key to your learning, and what could be offloaded to tools?
+GenAI tools may help augment learning, but they may also be manipulated or used in unethical ways, such as when a student knowingly uses them to bypass learning.
+It is every student’s responsibility to:
+Understand their instructors’ expectations for using, citing and acknowledging AI use
+Understand institutional policy on academic integrity
+Understand if, how and in what circumstances GenAI might be useful for their learning in a specific course
+For more guidance on following the Guidelines for AI Use in the Classroom at MRU , visit Student Learning Service’s AI and Your Learning webpage.
+For more help using GenAI tools for writing and research assignments, contact a Writing & Learning Strategist or Subject Librarian .
+Things you need to know about using GenAI tools for research
+Searching the Web or library database is often faster, more precise, and more transparent for academic research .
+GenAI does not “understand” content like people do. It predicts plausible responses based on statistical probability. It is not researching the way humans research a topic.
+You don’t always know what you’re searching or what sources are being used to generate GenAI content. GenAI outputs may present confident-sounding but incomplete or inaccurate responses.
+Training data used for these tools is often collected from the Internet without any assessment of its accuracy, representativeness, authenticity, or quality
+GenAI output must be verified and cross-checked against information from other credible sources .
+GenAI tools do not have access to most library-licensed resources, including subscription journal articles, ebooks, and databases.
+GenAI outputs are limited to publicly available digital information and may miss important scholarly context that has been developed over time and built on knowledge and information that is not found on the public Internet.
+It’s not a good idea to rely solely on GenAI output when researching a complex topic where knowledge of that topic may come from older, less popular, or non-digital sources of information
+GenAI tools can perpetuate existing human and systemic biases that are introduced throughout the processes of training, testing and use.
+GenAI output can “inherit and proliferate” (Zewe, 2023) biases in training data, including racism, ableism, and sexism, and can amplify misinformation.
+Further reading
+Scheuer-Larsen, “A nuanced view of bias in language models” (2023).
+Zewe, “Explained: Generative AI” (2023).
+Kay, “Bias in Generative AI - Risk and Solutions” (2025).
+Accessibility
+Generative AI tools can make learning more accessible by describing images, simplifying or reformatting complex text, breaking down tasks into smaller parts, or explaining concepts in alternative ways.
+However, not all GenAI tool interfaces meet accessibility standards for use with assistive technologies, which can be a barrier for users who rely on them. GenAI outputs may also reflect biases present in it's training data, and while its responses may sound authoritative, they are not always complete or correct.
+If you choose to use GenerativeAI tools to support your learning, you may need to experiment to find prompts and approaches that work best for your specific needs and learning style.
+Always verify AI-generated content against reliable sources, and follow your course policy on AI use.
+GenAI for Accessibility: Personal Accounts
+Milne, Can AI help boost accessibility? These researchers tested it for themselves. (2023)
+Pierrés et al. Exploring the role of generative AI in higher education: Semi-structured interviews with students with disabilities. (2025)
+Further reading
+Digital Education Council, AI Literacy Framework (March 3, 2025)
+IBM, What is generative AI? (n.d.)
+Stephen Wolfram, What Is ChatGPT Doing … and Why Does It Work? (Feb 14, 2023)
+UNESCO, K-12 AI curricula: a mapping of government-endorsed AI curricula (2022)
+OECD, AILit Framework (2025)
+MRU, Framework for Responsible Artificial Intelligence (AI) (2026)
+Ethical
+Considerations
+Indigenous Knowledge
+Environmental Impact
+Human Labour
+Academic and Research Integrity
+Privacy
+Copyright
+Indigenous Knowledge
+The growing global impact of generative AI tools call for increased critical examination of their educational, linguistic, economic, social, political, cultural, environmental, health, and legal impacts on Indigenous communities. As scholars and Knowledge Keepers have pointed out for many years, artificial intelligence can offer numerous benefits to Indigenous peoples (such as language protection and revitalization or Indigenous-led environmental conservation ), but its uses must come with proper human oversight and meaningful community involvement .
+To ensure that generative AI is used ethically and in a way that values, respects, and includes Indigenous peoples, users must adhere to responsive and responsible principles, learning about how AI relates to traditional knowledge, traditional cultural expressions, genetic resources, intellectual property rights, the public domain, Indigenous cultural sovereignty, Indigenous data sovereignty, and self-determination.
+Further reading
+Coffey & Tsosie (Stanford Law & Policy Review), Rethinking the Tribal Sovereignty Doctrine: Cultural Sovereignty and the Collective Future of Indian Nations (May 9, 2009)
+Indigenous Protocol and Artificial Intelligence Working Group (2019)
+MRU Copyright, Indigenous Knowledge (n.d.)
+Raine, et al. (The State of Open Data: Histories and Horizons), Issues in Open Data: Indigenous data sovereignty (2019)
+UNESCO, New report and guidelines for indigenous data sovereignty in artificial intelligence developments (December 11, 2023)
+United Nations, United Nations Declaration On The Rights of Indigenous Peoples (2007)
+Environmental Impact
+The potential benefits of generative AI to the environment are numerous, such as improved biodiversity monitoring, precision agriculture, and waste management, to name a few. However, building, training, and using generative AI models requires the use of a significant amount of energy and contributes to carbon emissions . It also consumes a lot of water for cooling. Researchers and companies are exploring ways to make generative AI more sustainable, but it is still important to consider whether your use of AI is worth the environmental impact and to use generative AI tools as efficiently as you can.
+Further reading
+Adam Zewe (MIT News), Explained: Generative AI’s environmental impact (January 17, 2025)
+Human Labour
+Training and moderating AI models requires human labour . AI companies tend to outsource data labeling (a key part of training a generative AI model) to the Global South, where workers are paid low wages and exposed to disturbing content, often without mental health support.
+Further reading
+Ben Taylor (McMaster), Analysis: Long hours and low wages: The human labour powering AI’s development (November 16, 2025)
+Uma Rani (International Labour Organization), The Artificial Intelligence illusion: How invisible workers fuel the “automated” economy (December 10, 2024)
+Academic and Research Integrity
+Academic Integrity is a commitment to six fundamental values: honesty, trust, fairness, respect, responsibility, and courage . These values are essential for upholding the quality of education and research within academia and ensuring that the work produced serves the broader public good with integrity and reliability. It is important to upload these values while using generative AI tools in academic and research contexts.
+Key considerations for the appropriate use of generative AI tools:
+Attribute and acknowledge generative AI use
+Refrain from presenting purely generated content as one’s own (i.e. plagiarism).
+Respect intellectual property rights by following copyright considerations when using generative AI tools
+Exercise caution when sharing personal, sensitive, or confidential data in generative AI tools
+Seeking guidance from instructors and supervisors by referring to course outlines and institutional policies/guidelines
+Privacy
+Like other digital tools, generative AI tools collect and store data about users. Signing up to use generative AI tools allows companies to collect data about you. These data can be used to make changes to tools to keep you engaged.
+User data may also be sold or given to third parties for marketing or surveillance purposes. When interacting with generative AI tools, you should not supply sensitive information, including personal, confidential, or proprietary information or data , unless you are using institutionally approved AI tools and platforms.
+Copyright
+Generative AI models rely heavily on large amounts of data during their training process and make use of that same material when producing outputs, often with human input but without oversight.
+When using generative AI tools, the goal should be a balance that carefully considers, as well as respects, the rights of creators and users.
+Creative Commons
+Creative Commons and similar open licences often allow for copying and reuse, which may make material suitable for use in generative AI tools. However, the license terms must still be followed. Learn more at FAQs on AI and CC Licenses.
+Library Licensed Content
+Generally, content available through LibrarySearch cannot be used in generative AI tools, as it is restricted by agreements between vendors and the library. However, in most cases tools approved by Mount Royal University are exceptions to this: they prevent content from being used for model training, making limited portions of content generally safe for academic use.
+If you are interested in pursuing a project that uses library-licensed products in combination with a generative AI tool, please contact MRU Library Collections mrulibcs@mtroyal.ca
+*To learn more, visit MRU Copyright Guide’s Generative AI Tools and Copyright Considerations
+This section was adapted from University of Alberta Library’s “Using Generative AI Guide” , licensed under CC BY-NC-SA 4.0 International License , and University of Saskatchewan Library’s “Generative Artificial Intelligence Guide” , licensed under CC BY-NC-SA 4.0 International License .
+Types of GenAI Tools
+Generative AI tools come in many forms and can produce text, images, sound, video, and more. Beyond creative applications, specialized research tools use generative AI to help surface, summarize, and synthesize information—such as web articles or academic literature. The tools below are grouped by how people typically use them.
+Note: This guide does not endorse any specific GenAI tools or guarantee their suitability for your academic needs.
+AI Chatbots
+Conversational AI tools that can perform a variety of different functions
+MRU APPROVED - Gemini (Google): gemini.google.com
+Note: To access MRU approved tools users must log into their institutional account.
+A general use AI chatbot best suited for users working in the Google ecosystem (like MRU), offering compatibility with Google Docs, Sheets, and Slides.
+ChatGPT (OpenAI): chatgpt.com
+A well rounded multi-modal tool advanced reasoning, image generation, and audio input/output.
+Copilot (Microsoft)
+Two versions:
+Copilot web chat: General AI chatbot similar to ChatGPT.
+Copilot for Microsoft 365: Similar functionality, but best suited for interacting with Microsoft 365 apps.
+A well rounded multi-modal AI (using ChatGPT technology) that integrates well with Microsoft 365 apps like OneDrive, Word, Excel, and PowerPoint.
+Claude (Anthropic): claude.ai
+It features a larger context window (i.e. the ability to process larger documents and datasets) and excels at computer programming.
+AI Search Engines
+Perplexity (Perplexity AI): perplexity.ai
+A conversational search engine rather than a chatbot, that prioritizes real-time web searches with inline citations.
+Semantic Scholar: semanticscholar.org
+It uses AI to map citations for scientific literature, to help users uncover relevant papers and influential studies.
+Consensus: consensus.app
+It is designed to answer yes/no research questions by aggregating results from peer-reviewed literature to provide a “consensus.”
+AI for Analysis and Review
+MRU APPROVED - Notebook LM: notebooklm.google
+Note: To access MRU approved tools users must log into their institutional account.
+This AI is grounded only in documents you upload to it, and uses your content to convert your reading list into audio podcasts to help you learn concepts.
+Elicit: elicit.com
+It automates the literature review process by extracting key information (like sample size, methods, or results) from several academic papers into one comparison table.
+AI for Multimedia Creation
+Midjourney (Midjourney, Inc.): midjourney.com
+Image generator known for its aesthetic, painterly style. Strong for illustration, concept art, and stylized visuals. Paid subscription only.
+Adobe Firefly (Adobe): firefly.adobe.com
+Image generator trained on licensed Adobe Stock content. The most commercially safe option, and integrated with Photoshop and other Creative Cloud tools.
+Runway (Runway AI): runwayml.com
+Video generator built for creative control, with tools for camera movement, reference images, and frame-level editing. Popular in film and professional video workflows.
+ElevenLabs (ElevenLabs): elevenlabs.io
+Voice synthesis and text-to-speech platform known for highly realistic AI voices. Also generates music through its ElevenMusic product.
+Why are some tools MRU approved?
+The university has reviewed and approved Google Gemini and Notebook LM for academic uses, which include such safeguards as not using your data to train generative AI models, not sharing your data with Google or any other third party, and not asserting ownership rights over any potential intellectual property generated by the tool.
+You can access MRU’s version of Gemini by logging in with your MRU email credentials. For more information about using AI tools at MRU, see the Guidelines For Everyday Use of AI .
+Further reading
+Ithaka, Generative AI Product Tracker (n.d.) [Living list]
+Futurepedia, All AI Tool Categories (n.d.)
+University of Victoria, The Scholarly Use of AI Tools (n.d.)
+University of Toronto, AI Academic Search Engine Comparison Chart (n.d.)
+Ethan Mollick (Medium), Using AI Right Now: A Quick Guide (Jun 23, 2025)
+Tay, The Blank Box Problem: Why It's Harder Than Ever to Know What to Type Into an AI Search Bar (2026)
+What you can do with GenAI
+Custom instructions
+Custom AIs
+Memory
+Photos & Files
+Image creation
+Web search
+Deep research
+Study guides/coach
+Project folders
+Web apps/services
+Custom instructions
+A setting where you describe to the AI how you would like it to respond to your questions.
+Examples
+Specify the writing tone (clear, upbeat, concise, etc.)
+How you like to be addressed (eg. by first name)
+Preferences for source types etc. (eg. high-quality web sources and peer-previewed studies)
+Custom AIs (Gems, GPTs, Skills, Labs, etc.)
+These are custom AI assistants you can use or build for a specific task, such as a resume builder, data analysis, or lab report coach.
+Typically, these custom AIs are a combination of custom-written instructions that describe the types of outputs you want plus any supporting documentation that you upload.
+Custom Gems in Google Gemini
+Custom GPTs in ChatGPT
+Memory
+A feature that lets the AI remember useful details across conversations, such as your program of study or preferred citation style. You can usually view, edit, or turn this memory off in settings.
+Attach/upload photos and files
+You can upload files such as PDFs, Word documents, slides, spreadsheets, or images so the AI can summarize them, extract key points, or answer questions about the contents.
+Caution: Uploading documents to an AI
+Review your class policy on AI usage before uploading materials. Avoid uploading lecture slides without permission, tests, or other students’ work.
+Avoid uploading copyrighted content (see the MRU Library copyright guide for students)
+Image creation
+You type a description of an image and the tool creates a new image.
+For example “a study desk at night with a laptop and a coffee mug.”
+Some tools also let you edit or extend existing images, Check to make sure you have permission to upload content to an AI tool. Permission can be directly from the artist, via a license (such as a CC license) , purchased license or fair dealing usage. See the copyright guide for more details.
+Web search
+The AI can search the public web in real time and include links to sources in its answer. This is useful for current events, or information that is recent or that changes frequently.
+Caution: Using AI for web search
+When finding a few articles on a common topic, AI web search may be sufficient. But for most academic research, library databases and library tools work better, especially when you need to be complete, accurate, and able to show your work.
+Many scholarly sources are not freely available on the open web, so AI chatbots won’t see them or be able to use them in their responses. AI tools don’t consistently indicate whether something is peer-reviewed. By contrast, Library tools provide access to licensed content and paywalled material.
+Library search tools provide more control over what sources are searched so that you can reproduce a search- useful for assignments and citations
+AI search results can vary over time, ranking is opaque, and citations are someti

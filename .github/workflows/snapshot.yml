@@ -1,0 +1,32 @@
+name: Rebuild data snapshot
+
+# Keeps assets/data-snapshot.js (the copy the page paints from first)
+# in step with data/*.csv whenever the CSVs change on main.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/*.csv"]
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/build-snapshot.js
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add assets/data-snapshot.js
+          if git diff --cached --quiet; then echo "Snapshot already current"; exit 0; fi
+          git commit -m "Rebuild data snapshot"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

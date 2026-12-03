@@ -1,0 +1,354 @@
+URL: https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf
+Final URL: https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf
+Title: AI-Framework-for-Carleton-University.pdf
+Fetched: 2026-12-03
+
+AI
+Framework
+for
+Carleton
+University
+AI Framework for Carleton University 2026
+Table of
+Contents
+ Background 03
+ Opportunities & Challenges 04
+ Purpose & Scope 06
+ Definitions 07
+ Guiding Principles 08
+ Implementation Guidelines 10
+ Immediate Next Steps 13
+ Governance 14
+ References 15
+ |2
+AI Framework for Carleton University 2026
+ Background
+ When generative artificial intelligence (GenAI) Offices of deans and vice-presidents
+ became widely available in 2022 [1], Carleton The Digital Steering Committee
+ University, like other post-secondary institutions, The university’s Working Group on AI in
+ began exploring its implications for education. In Teaching and Learning
+ early 2023, the provost convened a working FASS Faculty Board
+ group, chaired by the Vice-Provost (Academic The Office of the Associate Vice-President
+ and Global Learning). This group developed (Indigenous Teaching, Learning and
+ early guidelines and recommendations on the Research)
+ use of GenAI within teaching and learning for The Office of the Vice-President (Research,
+ Carleton’s community. The working group Innovation and International)
+ considered both the opportunities and Information Technology Services
+ challenges brought on by GenAI, including MacOdrum Library
+ academic integrity, ethical and privacy concerns. Carleton University Academic Staff
+ As AI technologies continue to develop and Association (CUASA)
+ become more common, the university began to The Student Government
+ consider the implications of the technology on
+ research and administrative work. Meanwhile, Carleton’s students, faculty and staff
+ were invited and encouraged to provide their
+ This framework aims to build on and extend the feedback via an online form that was open and
+ university’s earlier work. It draws from a variety promoted from November 2025 to February
+ of additional resources: The University of 2026.
+ Saskatchewan’s AI Principles and Guidelines
+ Revised, the Australian Framework for AI in This framework, shaped by the feedback
+ Higher Education, the Higher Education Strategy collected, is not a policy or governance
+ Associates’ (HESA) AI Observatory, a humanistic document. Rather, it is intended to support the
+ architecture for AI by Paul Tiyambe Zeleza, and Carleton community by providing general
+ both academic and non-academic publications in principles and guidance. It is a living document,
+ the post-secondary sector. and implementation guidance will evolve over
+ time. Any future institutional AI policies will be
+ The Office of the Vice-Provost (Academic & informed by these general principles. As the
+ Global Learning) led the development of the university gains experience with AI, the
+ initial draft framework, which was shared with implementation guidance will be routinely
+ several groups to gather feedback: reviewed and updated.
+[1] Open AI released ChatGPT to the public in November 2022.
+ |3
+AI Framework for Carleton University 2026
+Opportunities &
+Challenges
+ AI is affecting the way we work, learn, teach, research and complete operational and administrative
+ tasks. Many of the tools we rely on, such as document and spreadsheet applications, image editors,
+ learning management systems (LMS) and research databases, already include various AI features that
+ the university often cannot disable.
+ The university acknowledges the various valid concerns surrounding the negative effects of AI, including
+ but not limited to those on the environment, jobs, mental health, intellectual property, data sovereignty
+ and academic integrity (Cotton et al., 2024; Crawford, 2021). If used improperly, AI has been shown to
+ hinder cognitive skills, especially for novice learners (Grassini, 2023; Habib et al., 2024; Lin, 2025).
+ Additionally, there is a growing concern that the adoption of AI could have lasting effects on important
+ human traits like empathy, social and emotional intelligence, complex thinking, the ability to act
+ independently, and sense of purpose (Anderson & Rainie, 2025).
+ |4
+AI Framework for Carleton University 2026
+ Notwithstanding, the university must also Faculty members retain
+ recognize the potential AI has to support
+ effective teaching practices, deepen learning authority over pedagogical and
+ experiences, foster innovation (Mollick & Mollick, scholarly judgment within their
+ 2023; Mucharraz y Cano, Venuti, & Herrera
+ Martinez, 2023; UNESCO, 2023), enhance courses and research
+ accessibility for people with disabilities (Zhao, programs. Faculty members
+ Cox, & Chen, 2025) and make administrative
+ work more efficient (Al Naqbi et al., 2024). As AI can choose not to engage with
+ reshapes what we recognize as knowledge, how AI at all if they prefer.
+ students engage with learning and what
+ institutions can credibly verify, AI governance
+ and AI literacy become necessary (Zeleza, At the same time, the university
+ 2025). is committed to encouraging
+ In this context, the university must act innovation and will continue to
+ intentionally by promoting critical AI literacy support faculty members as
+ within our community and strategically they try to integrate the proper
+ integrating AI technologies where and when
+ appropriate. In doing so, the appropriate AI use and effective use of AI in their
+ will vary across disciplines and university teaching.
+ functions (teaching, learning, research,
+ operations/administration). AI integrations and
+ adoptions should not impose uniform models
+ that conflict with disciplinary and functional
+ norms. Any use of AI needs to consider
+ significant differences in how it can affect
+ novices in the discipline field versus experts,
+ between low- and high-risk AI use cases, and the
+ distinction between AI literacy and AI operational
+ fluency (Rogers & Carbonaro, 2025; Digital
+ Education Council, 2025).
+ |5
+AI Framework for Carleton University 2026
+ Purpose &
+ Scope
+ This framework provides guidance on the use of AI at Carleton University, ensuring that academics, staff
+ and students are equipped with the knowledge and skills needed to use AI technologies effectively,
+ responsibly and ethically. It imposes no obligations on university community members; however, its
+ general principles may inform the development of university AI policies and processes in the future.
+ The framework aligns with Carleton’s strategic priorities, Indigenous knowledge systems as outlined in
+ Kinàmàgawin Calls to Action, Indigenous Data Sovereignty in Research, the Coordinated Accessibility
+ Strategy, the EDI Action Plan and global ethical AI frameworks such as:
+ Frameworks set forth by federal and provincial governments
+ First Nations Ownership, Control, Access and Possession (OCAP) Principles
+ First Nations and AI, Chiefs of Ontario
+ Global Indigenous Data Alliance CARE Principles (collective benefit, authority to control,
+ responsibility and ethics)
+ OECD AI Principles
+ UNESCO’s Ethics of AI
+ The framework does not substantially address academic integrity. Instead, readers should refer to
+ existing resources, including guidelines and recommendations about the use of AI in teaching and
+ learning report by the Working Group on AI in Teaching and Learning and the university’s AI website.
+ |6
+AI Framework for Carleton University 2026
+ This framework uses the general term “artificial AI Technical Proficiency or
+ intelligence (AI)” in recognition that AI may Operational Fluency is the
+ continue to develop beyond its current types like knowledge and skill needed to
+ generative and agentic AI. It also uses effectively use AI technologies,
+ UNESCO’s definition [2] of AI; that is, “systems software and functionalities.
+ which have the capacity to process data and
+ information in a way that resembles intelligent Generative AI (GenAI) [4] is a subset
+ behaviour, and typically includes aspects of of AI that can generate content in
+ reasoning, learning, perception, prediction, response to a user’s prompt, such as
+ planning or control.” AI can take many forms, text, images, audio and code, based
+ such as adaptive learning systems, chatbots, on patterns learned from its training
+ predictive analytics, accessibility tools and data.
+ immersive technologies including augmented
+ and virtual reality (B.C. Post-secondary ethical
+ educational technology toolkit, 2025). Large Language Models (LLMs) are
+ machine learning models trained on
+ Agentic Artificial Intelligence is a large text datasets to learn patterns
+ form of artificial intelligence in language, enabling them to
+ developed to operate autonomously, generate, transform and analyze text
+ making its own decisions and taking through probabilistic prediction.
+ actions with minimal or no human
+ intervention to achieve specific goals Machine Learning [5] is a subfield of
+ (e.g. Perplexity Comet). AI that focuses on enabling
+ computer systems to learn from data
+ AI Literacy [3] refers to the by training algorithms on historical
+ knowledge and skills needed to data to observe patterns and make
+ understand, interact with, and predictions or decisions.
+ critically evaluate AI technologies. It
+ includes knowing how to use AI Predictive AI [6] combines traditional
+ ethically, understanding both statistical methods with machine
+ positive and negative impact learning algorithms to find data
+ associated with AI, questioning and patterns, analyze them and forecast
+ evaluating AI output, and adapting to future outcomes.
+ the changing AI landscape in both
+ personal and professional settings.
+ Definitions
+ [2] UNESCO (2021). Recommendation on the ethics of artificial intelligence
+ [3] Digital Education Council (2025). AI literacy framework.
+ [4] Stryker, C. & Scapicchio, M. (unknown), IBM.
+ [5] Bergmann, D. (unknown), IBM.
+ [6] Caballar, R. D. (unknown), IBM.
+ |7
+AI Framework for Carleton University 2026
+Guiding
+Principles
+ 1. Creativity & Innovation 2. Responsible & Ethical Use
+ Carleton is dedicated to continuous Carleton’s employees and students will utilize AI
+ improvement, lifelong learning and inclusivity. technologies in ways that are fair and equitable,
+ The university strives to create a campus while protecting private and sensitive data, and
+ experience that is forward-thinking and minimizing the risk of harm. The university will
+ responsive to the evolving needs of our promote AI literacy so that students, educators
+ community and society at large. To this end, the and staff can engage critically with AI
+ university aims to foster a safe and supportive technologies that are always in service of learning
+ environment where academics, staff and and human growth.
+ students can explore and experiment with AI
+ technology and voice their concerns about the The university will not use AI to reproduce,
+ use of AI. distribute or monetize the image, voice or
+ professional and academic work of faculty
+ 1.1 Literate & Empowered members and students without their explicit
+ Use AI to support creativity and innovation, authorization. The same applies to the use of AI to
+ not replace it. reproduce the image and voice of professional
+ Develop critical AI literacy across all roles at staff members.
+ the university.
+ Encourage experimentation and ongoing 2.1 Inclusive & Equitable
+ learning. Prioritize equity, accessibility and diverse
+ Examine the potential of developing AI epistemologies.
+ models based on Indigenous knowledge. Consider Indigenous ways of knowing in
+ assessing AI.
+ 1.2 Purposeful & Aligned Learn about and challenge AI-generated bias.
+ Integrate AI only where it enhances learning, Consider the environmental impact of AI
+ work or insight. technologies within Carleton-adopted systems
+ Ensure that AI use is tied to authentic and during the procurement process, with the aim
+ outcome-driven goals. of reduction and alignment with the
+ Link the use of AI to Truth and university’s sustainability goals, as well as with
+ Reconciliation. the university’s purpose to serve the public
+ interest.
+ |8
+AI Framework for Carleton University 2026
+ 2.2 Privacy-Respecting & Secure
+ Use only Carleton-approved tools for The outlined guiding principles
+ confidential, sensitive and institutional data. apply to the broader university
+ Recognize and respect the rights of Indigenous community, including
+ Peoples to control and protect Indigenous data
+ and knowledge. academics, students, student-
+ Uphold privacy and academic integrity employees, professional staff,
+ standards. contractors and service
+ Never use AI for surveillance.
+ partners. These principles are
+ 3. Human Agency & Transparency reflected across all areas of the
+ AI is a supplementary technology and should university through distinct
+ never replace human decision-making. Humans
+ remain responsible and accountable for all aspects responsibilities in research,
+ of their work: academics are responsible for the teaching, learning and
+ integrity of their research projects, course design
+ and the assessment and evaluation of their administration.
+ learners; students are responsible for learning
+ honestly, authentically and with integrity, as
+ outlined by Carleton’s Academic Integrity Policy;
+ and staff are responsible for the accuracy and
+ impact of their work and decisions.
+ Decisions about admission to programs, hiring,
+ tenure and promotion, and any other situations
+ where a person is being evaluated must be made
+ by humans and therefore cannot rely solely on AI.
+ 3.1 Human-Centered & Responsible
+ People - not AI - are responsible for the
+ outcomes of research, teaching, learning and
+ operations.
+ Maintain human judgment in feedback,
+ research, teaching, learning and decision-
+ making.
+ Respect the right to opt out of AI use.
+ Respect academic freedom and all provisions
+ of collective agreements for faculty, staff,
+ contract instructors and teaching assistants.
+ 3.2 Transparent & Explainable
+ Disclose the use of AI clearly and explain how
+ and why it was applied.
+ Foster an open and reflective culture around AI
+ engagement.
+ |9
+AI Framework for Carleton University 2026
+ Implementation
+ Guidelines
+ Implications of AI require the university to adjust its policies and processes, and create a practical set of
+ guidelines, including setting limits on AI (Zeleza, 2025). The following guidelines are intended for
+ employees and students who choose to use AI in their university-related work.
+ Teaching Curriculum
+ Make expectations for AI use clear in the Regularly review and update programs and
+ course outline and discuss them early in the courses to reflect the evolving impact of AI on
+ term, with reinforcement as required. disciplines, careers and society.
+ Use AI to support pedagogical goals, not Critically assess the relevance of program-
+ replace human interaction. level outcomes to ensure alignment with
+ Help students think about the impact of AI on employment trends, evolving skill sets,
+ the relevant discipline or field of study. employer expectations and technological
+ Design assessments that encourage advancements.
+ authentic work and reflection on AI. Integrate AI-related competencies and skills,
+ Foster conversations about AI’s role in such as ethical reasoning, critical evaluation
+ learning and society, including adverse and data literacy, across curricula to ensure
+ effects on environment, mental health, our graduates are equipped for the future.
+ biases, privacy, misinformation and the Integrating AI competences should account
+ impact of AI algorithmic biases. for variability in learner needs.
+ Embed AI competencies in teaching activities Include accessibility implications and the
+ and materials where appropriate to prepare experience of disabled people in curriculum
+ graduates for the use of AI and the discussions about AI ethics.
+ interpretation of AI-generated outputs Enhance the students’ awareness of issues
+ beyond university. such as copyright, rights to privacy, data
+ Balance developing learners’ creative and sovereignty and Indigenous data sovereignty.
+ critical thinking skills with the use of AI. Leverage Carleton’s commitment to
+ Contextualize AI activities to highlight the interdisciplinarity by fostering collaboration
+ importance of human skills and creativity. and integration across programs to bolster AI
+ Help students develop mindful habits around literacy and to help students navigate AI’s
+ AI to maintain a balanced relationship with ethical, societal and technical dimensions.
+ digital tools. Actively involve program and university
+ Ensure AI-enabled technologies and activities stakeholders (e.g. students, academics, alums
+ are accessible to all students, including those and industry) in the curriculum renewal
+ using adaptive technologies. process to ensure graduates are well-
+ Ensure the final evaluation of students’ work prepared to meet current and emerging job
+ is always done by the course instructor, market demands.
+ especially if AI was used to assist with
+ grading.
+ | 10
+AI Framework for Carleton University 2026
+ Learning Ensure confidential or sensitive research
+ Use AI as a learning aid, not as a means to data is used only with Carleton University-
+ shortcut the learning process. approved tools.
+ Reflect honestly on how AI impacts your Disclose AI use when drafting manuscripts,
+ learning and seek help when unsure about literature reviews or data summaries.
+ the use of AI. Consult and follow the guidelines on AI use
+ Learn how to critically evaluate AI outputs and disclosure provided by journals, funding
+ and develop critical understanding of the agencies and professional associations.
+ ethical and legal implications of inputs used Update policies for AI-assisted research.
+ to train LLMs.
+ Learn about Indigenous data sovereignty
+ principles and Indigenous AI models.
+ Follow the rules and guidelines about AI use
+ in the course outline and as laid out by the
+ course instructor. Seek guidance and
+ instruction from the course instructor about
+ AI use when expectations are not clear
+ before engaging with AI for course work.
+ Safeguard your private information and do
+ not share it with AI models. This can be
+ achieved by using AI technologies that have
+ been adopted by Carleton and have passed
+ an internal Data Privacy and Risk
+ Assessment review.
+ Review the Academic Integrity Policy and
+ your responsibilities and ask questions when
+ you are uncertain about academic-related
+ behaviours.
+ Verify the information provided by AI with
+ other sources and use it as a supplement
+ rather than a replacement for traditional
+ search methods.
+ Acknowledge any and all use of AI through
+ citations and AI disclosure statements.
+ Research
+ When appropriate, leverage AI technologies
+ to explore ideas, inform hypotheses, process
+ information, generate summaries or assist
+ with drafting grant applications.
+ Respect Indigenous data sovereignty
+ principles and Indigenous AI guiding ethics
+ and protocols.
+ Recognize and acknowledge that AI
+ technologies are inherently biased.
+ Validate AI outputs and remain accountable
+ for research accuracy.
+ | 11
+AI Framework for Carleton University 2026
+ Operations & Administration Explore developing and implementing a
+ Use AI to streamline repetitive tasks (e.g. course on AI literacy for all incoming first-
+ summarizing, drafting, data analysis), provided year students.
+ such tasks would not result in the disclosure Explore creating Carleton’s own AI-based
+ of sensitive or confidential information. technology for streamlining administrative
+ Ensure accessibility criteria guide the adoption processes while ensuring that all Carleton’s
+ of automation across the university. data are protected and kept within Carleton-
+ Protect institutional and sensitive data and use approved infrastructure.
+ only technologies approved by the university Ensure considerations of legislation and
+ for work-related information. regulations related to AI use (e.g. Bill 194:
+ Promote human-centered automation that Strengthening Cybersecurity and Building
+ supports rather than replaces human Trust in the Public Sector Act, 2024).
+ judgment. Ensure that financial and

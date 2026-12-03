@@ -1,0 +1,261 @@
+URL: https://www.sfu.ca/content/dam/sfu/main/SFU-Learning-and-Teaching-with-AI-Guidelines-Nov2025.pdf
+Final URL: https://www.sfu.ca/content/dam/sfu/main/SFU-Learning-and-Teaching-with-AI-Guidelines-Nov2025.pdf
+Title: SFU-Learning-and-Teaching-with-AI-Guidelines-Nov2025.pdf
+Fetched: 2026-12-03
+
+Learning & Teaching with
+ Artificial Intelligence Guidelines
+ Table of Contents
+BACKGROUND 2
+TERMS 3
+CHALLENGES 3
+DEVELOPMENT & CONSULTATION 4
+PRINCIPLES 4
+1. FOR THE GREATER GOOD 5
+2. ACADEMIC INTEGRITY 6
+3. UPHOLD PRIVACY 6
+4. EQUITABLE ACCESS 6
+5. TRANSPARENCY 7
+6. ACADEMIC FREEDOM 7
+7. DISCIPLINARY CONTEXTS 7
+GUIDELINES 8
+TEACHING & AI GUIDELINES 9
+LEARNING & AI GUIDELINES 12
+GRADUATE STUDENTS & AI GUIDELINES 14
+AI FRAMEWORK FOR UNIT LEADERS 16
+AI RESOURCE REQUESTS 20
+APPENDIX 22
+Background
+This document was drafted and approved by the Artificial Intelligence Learning and Teaching Task Force
+(AILTTF), which was launched in September 2024 in response to Senate’s call for university-level
+guidelines on Artificial Intelligence (AI) use for learning and teaching1. The AILTTF was part of SFU’s
+overarching AI Strategy Committee which is comprised of three other areas: Research, Operations, and
+External Engagement. A key goal for the AILTTF was to provide institutional guidance for when and how
+to use AI, as well as support for the learning and teaching community composed of undergraduate and
+graduate students, faculty instructors, sessional instructors and teaching assistants, university staff who
+support learning and teaching, as well as academic leaders within schools, programs, departments, and
+Faculties. The AILTTF, which included faculty, graduate students, and staff was chaired by Paul Kingsbury
+(AVPLT), advised by Parsa Rajabi, and comprised of five subcommittees:
+ 1. Academic Integrity (co-chaired by Agata Becalska and Arlette Stewart, Kevin O'Neil co-chaired
+ until December 31, 2024).
+ 2. Governance and Ethics (co-chaired by Dai Heide and Eryn Holbrook).
+ 3. Graduate Studies (co-chaired by Amir Shabani and Pamela Stern)
+ 4. Impact Assessment and Communication (co-chaired by Diana Cukierman and Lana Newton,
+ Kanthi Jayasundera co-chaired until January 15).
+ 5. Pedagogy and Teaching Innovation (co-chaired by Megan Robertson and Parm Gill).
+The work of the five subcommittees and the AILTTF was assisted by the leadership operational team of
+Fabiana Rassier, Shreyashi Sanyal, and, during summer 2024, Varundeep Chahal. Between September
+2024 and May 2025, the Task Force met 12 times in tandem with the subcommittees’ meetings with the
+following goals:
+ 1. Develop Artificial Intelligence principles and guidelines that address students’ and instructors’
+ uncertainties and concerns over academic integrity, governance, data privacy, intellectual
+ property rights, inequities, as well as the safe, accountable and transparent uses and
+ expectations of Artificial Intelligence in teaching and learning practices.
+ 2. Make recommendations on the development of processes and the provision of resources
+ including broad foundational training for instructors and students on the acceptable uses of
+ Artificial Intelligence in various disciplinary contexts, oversight and operational support for
+ the introduction of AI technologies into classrooms, and a governance structure that can
+ guide university decisions and policy amendments amidst the changing landscape of Artificial
+ Intelligence technologies.
+ 3. Suggest requirements for transparency statements on the uses of Artificial Intelligence in
+ research, exams, assignments, and theses and the provision of AI training available for
+ graduate students and supervisors.
+1 S.24-90 Memorandum submitted to Senate by the Senate Committee on University Teaching and Learning (SCUTL),
+“Generative Artificial Intelligence Policy Motion,” on May 23, 2024. Prepared by a SCUTL subcommittee, chaired by Parsa
+Rajabi; passed Senate meeting June 10th, 2024.
+ Simon Fraser University | 2 (Nov. 20, 2025)
+This document was authored through the collective work of all five subcommittees of the AILTTF, as well
+as extensive internal and external consultation. Internal feedback and discussion were facilitated
+through engagement with Deans, Associate Deans, Department Chairs and Directors, Student Services,
+the Library, Archives and Records Management , the Centre for Accessible Learning, the Indigenous
+Student Centre, the Centre for Educational Excellence, the Learning Experiences Assessment and
+Planning unit, the Office of the University Registrar, and senate committees (SCUS, SCUTL, SGSC), as well
+as many more contributors across the university community. External feedback was also sought from
+representative groups including the TSSU, SFUFA, GSS, SFSS. The work was also informed and inspired
+by guidelines and frameworks developed at other leading institutions including University of British
+Columbia, University of Victoria, the University of Toronto, the University of Calgary, the University of
+Michigan, Stanford, Harvard, Northeastern University, the University of Arizona, the University of
+Sydney, the University of California, and many others worldwide. Final edits to the document were
+undertaken by Paul Kingsbury (AVPLT) and AILTTF advisor Parsa Rajabi with the assistance of ChatGPT
+Pro.
+Terms
+Artificial Intelligence (AI) refers to computer systems designed to perform tasks or generate outputs
+that typically require human intelligence, such as reasoning, problem-solving, learning, decision-making,
+or natural language understanding. Generative AI (GenAI) is a specialized type of AI capable of
+generating original content, such as text, images, audio, or other media forms, traditionally produced
+through human cognitive processes. It operates primarily by leveraging advanced machine learning
+models trained on extensive datasets, enabling it to recognize patterns and generate novel outputs.
+Large Language Models (LLM) are a far-reaching technology that allow users to access generative AI
+models for a wide range of queries. The complexity of the queries they can handle often mirrors the level
+of difficulty found in some university homework, assignments, and exams.
+The term “Artificial Intelligence,” or abbreviation “AI” is used in this document rather than “generative
+AI” following the suggestion made in S.24-90 that “generative” be dropped from the motion wording
+because of the rapidly changing nature of AI and likely obsolescence of the term in the future.”
+Challenges
+Despite AI’s startling new and powerful capabilities, many teaching and learning challenges are borne
+out of the intensification of existing challenges rather than the generation of new ones. Exemplary here
+is the Academic Integrity sub-committee’s finding that the availability of AI tools did not create entirely
+new problems. Rather, the ubiquitous nature of AI tools only served to exacerbate existing vulnerabilities
+in the functioning of the academic integrity system, and limitations on how SFU defines and enforces
+academic integrity. The recommendations of the subcommittees attempt to address these larger
+concerns, as well as home in on the task of updating the Student Academic Integrity policy S10.01 and
+associated guidance to clarify foundational principles of academic integrity and how AI use may violate
+them.
+Of course, AI introduces new challenges as well. The rapid and uncertain pace of technological
+development makes it difficult to establish policies that remain relevant over time. Additionally, the
+ Simon Fraser University | 3 (Nov. 20, 2025)
+usefulness of AI tools for teaching and learning varies considerably across disciplines and educational
+levels, further complicating efforts to create cohesive guidance. Instructors and students also bring a
+wide range of perspectives, understandings, and experiences of using AI, resulting in diverse and
+sometimes conflicting attitudes toward its use. As such, we must navigate the complexities of when and
+how to appropriately incorporate AI tools in ways that respect the diverse needs and goals of our
+programs, students, and instructors. Guidelines must guide and empower, rather than constrain or
+compel how conversations might proceed at Faculty, unit, and classroom levels. Empowerment is
+important when considering the realities of workload pressures and time constraints for many
+instructors. That said, using AI to address instructor workload needs to be done with care to address the
+specific contexts of work such as student feedback, course grading, and course design.
+Development, Consultation & Senate Approval
+The principles and guidelines, which incorporated feedback from faculty and student representative
+groups (SFUFA, TSSU, SFSS, GSS, ISC, BSC), Senate committees (SCUS, SCUTL, SGSC), and academic
+leadership (e.g. Deans, Chairs and Directors), were approved by Senate on November 3, 2025. They
+incorporated minor feedback from Senate. In parallel, these guidelines will introduce a series of updates
+aligned with forthcoming amendments to the Student Academic Integrity policy S10.01, ensuring
+consistency across institutional policy frameworks (see Appendix I). The proposed amendments will be
+up for approval at the SCUS December 2025 meeting.
+To remain responsive to the evolving landscape of AI, it is essential that the guidelines undergo
+scheduled reviews and timely updates. This requires ongoing monitoring and evaluation of AI’s impact
+on teaching and learning, coordinated support and collaboration within the teaching community, and
+clear, sustained communication across the university. This will involve:
+ 1. Setting up mechanisms in AVPLT units for continuous evaluation of AI's impact on student
+ engagement, educational goals, leading to ongoing refinement and adaptation of AI guidance.
+ 2. Expanding AI-related resources and training through AVPLT units to help instructors apply AI tools
+ in constructive, responsible, and pedagogically sound ways that strengthen student learning and
+ skill building.
+ 3. Dedicating the AVPLT office and its units to the deployment of resources and SFU Central
+ Communications to key messaging and the navigation of AI guidelines.
+Principles
+The following principles seek to uphold the mission of the university amidst the perils and possibilities
+of AI. These principles support pedagogies of curiosity, accountability, independent thinking, and
+problem-solving in learning environments that uphold academic integrity, foster inclusivity, and align
+with university policies and legal requirements. Pedagogical goals and values must precede and support
+the use of AI technology. The guidance in this document is intended to provide clarity and boundaries to
+incite fruitful discussions that can begin by defining shared instructional values, educational goals for
+courses and departments, and the intended learning experiences that students are expected to develop
+and demonstrate. It is important to think of AI as one of many tools that can enhance pedagogy (i.e. not
+a required component for effective teaching).
+ Simon Fraser University | 4 (Nov. 20, 2025)
+1. For the Greater Good
+Artificial Intelligence is transforming how we learn and work. SFU recognizes its equity, and
+environmental challenges and commit to preparing future problem-solvers for the greater good of
+education, research, and society.
+All uses of AI in teaching, learning, and research must prioritize accountable and transparent decision-
+making, responsible practices, and the educational benefit of our community.
+Sustainability
+AI systems require significantly more electricity than typical digital technologies, placing substantial
+strain on energy resources and impacting sustainability at the intersection of ecology, economy, and
+society. Following SFU’s commitments to sustainability and climate, it is important to:
+ • Evaluate and transparently communicate the environmental impacts of AI technologies.
+ • Limit AI integration to applications that provide clear educational value and benefits to the
+ broader academic community.
+ • Continuously consider more sustainable alternatives or practices, balancing innovation with
+ responsible resource management.
+Indigenous Reciprocity
+Respect for Indigenous history, languages, and cultures is fundamental and must guide how knowledge
+is collected, represented, and shared. In alignment with our commitments to reconciliation and
+Indigenous collaboration, SFU asks we:
+ • Actively consult with Indigenous communities and governing bodies before engaging with AI
+ tools that directly involve or relate to Indigenous knowledges.
+ • Recognize and respect that Indigenous ways of knowing and being, traditional practices, and
+ cultural protocols may not inherently align with AI usage.
+ • Uphold Indigenous data sovereignty by ensuring all AI-related activities and courses involving
+ Indigenous data, content, materials, or participation follow the guidance of Indigenous
+ communities and, where relevant, align with OCAP principles. Where appropriate, obtain explicit
+ consent, and always respect their sovereignty over data and intellectual property.
+Responsible Integration
+Artificial Intelligence may be integrated into SFU’s teaching and learning environments in ways that are
+thoughtful, intentional, and consistent with institutional values. Responsible integration of AI requires
+accountable and transparent practices that reflect on its environmental, pedagogical, and social
+implications. Members of the SFU community are expected to:
+ • Prioritize safety, privacy, fairness, and inclusivity in all uses of AI for instruction, assessment, and
+ academic support.
+ • Clearly assess and communicate the intended benefits and potential limitations of AI tools within
+ specific educational and disciplinary contexts.
+ • Exercise care and deliberation when exploring new or unfamiliar AI technology, ensuring use
+ aligns with course goals, disciplinary standards, and SFU’s broader academic mission.
+ Simon Fraser University | 5 (Nov. 20, 2025)
+2. Academic Integrity
+Members of the academic community produce original work, cite sources accurately, and uphold fairness
+and honesty in their teaching, learning, and research.
+Academic integrity in the context of AI use requires that all members of the academic community
+produce original work, cite sources accurately, and uphold fairness and honesty in their teaching,
+learning, and research. Because AI tools are trained on large, often undocumented corpuses of data
+(without the knowledge of the authors), users may unintentionally plagiarize the ideas or words of
+others. To mitigate this risk, students and instructors must validate and take ownership of AI-generated
+content and ensure proper attribution.
+When AI tools are used (e.g., for outlining or editing), students and instructors should disclose how the
+tool was used and cite it appropriately, for example, in an acknowledgements section or teaching
+practices to model transparency. Student disclosures about not using AI may be appropriate when an
+instructor has said AI is not permitted. All instructional uses of AI must comply with privacy legislation,
+institutional policy, and copyright law, including FIPPA and SFU’s student academic integrity policy
+(S10.01).
+3. Uphold Privacy
+Secure the privacy of our teaching and learning community by thoroughly assessing the potential risks of
+Artificial Intelligence tools.
+Protecting the privacy and security of our university community is essential when integrating AI into
+teaching and learning at SFU. All AI tools must undergo SFU’s Privacy Impact Assessment (PIA) and
+receive institutional approval before they are used for instructional purposes.
+The PIA will help provide information about how and when data will be collected or used within AI
+systems, and explicit consent must be required. Data input into AI tools should be limited where possible
+to only what is necessary, avoiding sensitive personal information unless specifically approved. Clear
+communication regarding how data is managed, stored, and protected is required.
+4. Equitable Access
+Enhance learning by helping students leverage and benefit from Artificial Intelligence tools regardless of
+differences in language, identity, ability, or other demographic and socio-economic factors.
+In delivering an AI-enhanced education, the university should endeavour to remove barriers to access,
+wherever possible. Ensuring that students have equal access to AI tools promotes fairness and inclusivity
+and helps to bridge the digital divide. In instances where AI use is permitted, students should be able to
+easily access and use the tools required to complete their coursework. When designing AI-enabled
+courses, instructors should recommend free or university-funded tools. Students who do not wish to use
+AI tools for the completion of their course work should be given alternatives that foster an equivalent
+learning experience, where reasonable and feasible (see also “7. Disciplinary Contexts” below). For
+learning activities, instructors should be sensitive to students’ distinct ethical and cultural contexts by
+understanding that some students may have legitimate reasons for wishing to refrain from using AI.
+ Simon Fraser University | 6 (Nov. 20, 2025)
+5. Transparency
+Transparency in expectations for Artificial Intelligence use fosters a culture of trust, promotes fairness,
+and clarity in cases of misuse.
+Transparency is a key factor in building trust between instructors and students. When expectations
+regarding the permissible or restricted use of AI are clear, students can make informed decisions about
+their course work. A transparent approach to acceptable AI usage in the classroom fosters a culture of
+trust, promotes fairness and responsibility, and helps avoid negative repercussions. Instructors should
+be clear about their expectations for student use of AI tools in completion of their coursework and
+describe any alternatives, if available. Regardless of whether students are encouraged, discouraged, or
+prohibited from using AI, instructors should be explicit in their syllabi and other student-facing course
+materials about the purpose of asking students to engage in activities and assignments and pointing to
+how these align with learning and assessment.
+6. Academic Freedom
+Empowering instructors by promoting understandings of responsible Artificial Intelligence practices as
+defined by university policy, provincial and federal law.
+Academic Freedom is a core principle that ensures instructors have substantial autonomy regarding
+teaching methods, course content, assessments, and instructional tools, including AI. Academic freedom
+is, however, constrained by provincial, federal law and university policy. Instructors must ensure that
+their decisions concerning the use of AI for instructional purposes are consistent with these constraints
+and follow best practices.
+7. Disciplinary Contexts
+A thoughtful process for when and how to use Artificial Intelligence can be facilitated by involving open
+discussions within and between disciplines.
+This document does not strive to formulate a one-size-fits-all approach to AI at SFU. Different research,
+and disciplinary communities will likely have different expectations for the use of AI tools. In addition,
+different academic units at SFU and individual supervisory committees will make different
+determinations about the legitimate, pedagogically sound, and appropriate uses of AI tools. Deciding
+when and how to use AI should be a thoughtful process, involving open discussions within disciplines
+and between disciplines to promote informed interdisciplinary approaches to AI.
+ Simon Fraser University | 7 (Nov. 20, 2025)
+Guidelines
+The below guidelines are intended to serve as practical, flexible tools that support instructors and
+students by thoughtfully and transparently integrating AI into teaching and learning. Rather than
+prescribing rigid rules, they offer strategies that are informed by and articulate how the above principles
+can be achieved. We have identified three guideline areas because they directly speak to the needs,
+concerns, and responsibilities of three primary teaching and learning community members: instructors,
+undergraduate students, and graduate students.
+ Simon Fras

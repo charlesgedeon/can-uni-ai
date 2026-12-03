@@ -1,18 +1,14 @@
 #!/usr/bin/env node
 /* ------------------------------------------------------------------
-   build-snapshot.js — refresh the offline fallback copy of the sheet
+   build-snapshot.js — build the page's first-paint copy of data/*.csv
 
-   Run this occasionally (say, monthly) so the cached copy that ships
-   with the site doesn't drift too far from the live sheet:
+   Builds assets/data-snapshot.js from data/*.csv. The snapshot is what
+   the page paints first, before the CSVs themselves load.
 
-     1. In Google Sheets, File ▸ Download ▸ CSV for each of the four
-        tabs. Save them into data/ as institutions.csv, resources.csv,
-        insights.csv, prompts.csv (overwriting the copies there)
-     2. node tools/build-snapshot.js
-     3. Commit the updated assets/data-snapshot.js
+   A GitHub Action (.github/workflows/snapshot.yml) runs this whenever
+   data/*.csv changes on main, so you rarely need to run it by hand:
 
-   The site works fine without doing this — the snapshot is only what
-   visitors see while the live sheet is loading, or if Google is down.
+     node tools/build-snapshot.js
    ------------------------------------------------------------------ */
 
 const fs = require("fs");
@@ -49,7 +45,7 @@ const snapshot = { generated: new Date().toISOString().slice(0, 10) };
 for (const tab of TABS) {
   const file = path.join(ROOT, "data", tab + ".csv");
   if (!fs.existsSync(file)) {
-    console.error(`Missing data/${tab}.csv — download that tab from the sheet first.`);
+    console.error(`Missing data/${tab}.csv — it should be in the repo.`);
     process.exit(1);
   }
   snapshot[tab] = parseCsv(fs.readFileSync(file, "utf8"));
@@ -73,7 +69,7 @@ if (orphans.length) {
 
 const banner = `/* ------------------------------------------------------------------
    data-snapshot.js  —  GENERATED FILE, DO NOT EDIT BY HAND
-   Frozen copy of the Google Sheet, taken ${snapshot.generated}.
+   Copy of data/*.csv, taken ${snapshot.generated}.
    Regenerate with: node tools/build-snapshot.js
    ------------------------------------------------------------------ */
 `;

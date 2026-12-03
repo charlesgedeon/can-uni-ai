@@ -50,10 +50,11 @@
     <div class="panel">
       <h2>How it's put together</h2>
       <p class="prose">
-        The whole directory is one Google Sheet. Each row is a single published
-        document, tagged with who issued it, who it addresses, and what kind of
-        document it is. The site reads that sheet directly, so a correction goes
-        live on the next page load rather than waiting on a code change.
+        The whole directory is a set of plain CSV files kept
+        <a href="https://github.com/charlesgedeon/can-uni-ai/tree/main/data" target="_blank" rel="noopener noreferrer">in the site's repository</a>.
+        Each row is a single published document, tagged with who issued it, who it
+        addresses, and what kind of document it is. A monthly scan checks every link
+        and looks for new pages, and a correction goes live as soon as it's committed.
       </p>
       <p class="prose" style="margin-top:12px">
         Categories like <em>issued by</em> and <em>audience</em> are my reading of each

@@ -1,0 +1,135 @@
+URL: https://www.uregina.ca/generative-ai-hub/instructor-resources.html
+Final URL: https://www.uregina.ca/generative-ai-hub/instructor-resources.html
+Title: Instructor Resources | University of Regina
+Fetched: 2026-12-03
+
+Instructor Resources
+U of R Home
+Generative AI Hub
+Instructor Resources
+The University of Regina is committed to providing resources to assist in the responsible use of GenAI in teaching and learning, developing policies that uphold the principle of academic and research integrity, and identifying constructive applications of AI that can enrich student learning and experience.
+Who decides whether students are allowed to use GenAI in coursework?
+At the U of R, the decision of whether to allow the use of GenAI in student coursework ultimately rests with each instructor, based on their pedagogical and disciplinary expertise . However, instructors have a crucial role to play in mitigating potential misuse by educating students on what it means to use GenAI in an ethical and responsible way . For Instructors , t o be able to make informed decisions and to p rovide clear guidance to students about the responsible use of GenAI, it is essential that instructors develop , at least , basic AI literacy skills and familiarize themselves with the types, capabilities, and potential constructive uses and misuses of GenAI .
+Like instructors, students are also grappling with the complexities resulting from the rapid advancements in GenAI systems and the increasing integration of GenAI capabilities into widely used software and digital tools. Instru ctor s’ stated expectations and rules on student use of GenAI define what practices constitute academic misconduct in course assignments wi th res pect to Gen AI use . Students need their instructors to state thei r GenAI use expectations clearly and want to know thei r reasons for setting GenAI permissions or restrictions.
+Instructors are encouraged to take the following actions:
+Consider carefully whether GenAI use by students is appropriate in your course, in what ways it may be appropriate or not, and whether GenAI use can support, not undermine, the learning objectives of your course or specific assignments.
+Focus on uses of GenAI, rather than GenAI itself because the GenAI technology is now embedded in everyday apps and digital tools.
+Include in your course syllabi a clearly articulated statement on the use of GenAI for your course.
+For each assignment and other academic activities in your course,clearly l ay out the rules, boundaries, and expectations for student use of GenAI rather than relying solely on the general syllabus statement.
+Make sure to explain your reasoning for restricting or permitting GenAI use and provide a rationale focusing on the learning objectives of your course.
+Review your GenAI use expectations and rationale with students in class and remind students of your expectations at critical times, such as prior to an assignment due date.
+Require students to disclose when and how they have incorporated GenAI into their coursework (as permitted by the instructor). This promotes transparency and academic honesty.
+Model what you want students to do by transparently disclosing when and how you have used GenAI in your teaching material.
+What do instructors need to think about?
+Learning objectives
+Students use Gen AI-supported tools in many different ways, many of which instructors would likely support. For example, while most instructors would not want a student to generate an entire term paper using generative AI, few instructors would object to students using a GenAI tool to create a study plan for the course.
+A general prohibitive statement, such as “No GenAI is allowed in this course”, is not helpful to students, not least because GenAI is built into new and pre-existing software, apps, and tools (such as MS Word, Google Doc, web browsers, and many more) and thus difficult to avoid. We have an important responsibility, as educators, to teach students how to use these tools responsibly and effectively.
+However, students should not be using GenAI to undermine or circumvent the learning objectives of a course. A good pla ce for instructors to start is by identify ing the learning objectives of their assignments , and ask ing whether Gen AI tools can be used to support these learning objectives. If these tools can be used to support learning objectives, it is helpful for you to clearly explain to students how this might be accomplished. If there are learning objectives that would be undermined by the use of GenAI tools, it is also important to explain this to students so that they understand in what ways they are shortchanging their learning experience by using tools inappropriately. This avoids the ‘all or none’ mindset, which can be detrimental to student learning and may also create academic misconduct situations.
+Syllabus Statements and Assignment Instructions on GenAI use
+Sample overarching syllabus statements
+An overarching statement should be included in your syllabus explaining your general policy regarding the use of GenAI tools and writing assistance technology in student work. This statement is not intended to replace the specific guidance about GenAI use that should accompany each individual assignment.
+Completely prohibited
+The assessments in this course have been created with specific learning objectives in mind. The use of generative artificial intelligence (GenAI) tools including writing assistance tools such as Grammarly would undermine these objectives. Therefore, the use of GenAI including GenAI writing assistance tools is not allowed in any of the tasks required to complete the assessments in this course. Any use of GenAi tools may result in academic misconduct investigation.
+Writing assistance only
+The assessments in this course have been created with specific learning objectives in mind. The use of generative artificial intelligence (GenAI) tools to generate content would undermine these objectives. Writing assistance tools such as Grammarly that are powered by GenAI may help you to better express your ideas. Therefore , w hile the use of GenAI tools to generate content is not allowed in any of the assessments in this course, you are allowed to use writing assistance tools to enhance the quality of your own original written work on some assessments. It is your responsibility to review the requirements for each assessment in this course to determine whether and in what way writing assistance tools can be used. You must discuss with your instructor which tool you plan to use, and how you plan to use it before doing so.
+The use of GenAI tools in an assessment in a way that is not explicitly permitted may result in an academic misconduct investigation.
+Allowed for some tasks
+The assessments in this course have been created with specific learning objectives in mind. The use of generative artificial intelligence (GenAI) tools can support some of these objectives and undermine others. Therefore, the use of GenAI tools is allowed for completion of certain tasks in certain assignments provided that you transparently declare the use of these tools and describe what they were used for. It is your responsibility to review the requirements for each assessment in this course to determine whether and in what way GenAI tools can be used.
+The use of GenAI tools in an assessment in a way that is not explicitly permitted may result in an academic misconduct investigation.
+Transparency and Disclosure of GenAI Use
+A key component of responsible use of GenAI tools is to be transparent about which tasks were completed with the assistance of these tools, and how. Students need guidance in clarifying for instructors what they are claiming as their own work; that is, what should they be getting credit for doing? Getting in the habit of requiring a transparency statement to accompany all assignments submitted for evaluation is a good way to help instructors make this determination.
+It is highly recommended that instructors ask students to disclose and describe their use of GenAI (as permitted by the instructor) in sufficient detail. Below is an example of transparency format.
+“I acknowledge specific uses of GenAI to produce this assessment” [as permitted by the course instructor]
+Purpose:  To have a student (1) describe their permitted use in a way the instructor finds sufficient, and (2) formally confirm that they have not used GenAI in the ways an instructor has said are not permitted on an assessment.
+GenAI Transparency Framework
+Below is a list of potential headings for the GenAI transparency statement. For each heading as related to the assignment an d as permitted by the instructor , the student should name the tools used and explain how they were used.
+Adapted from: Weaver, K. (2024). The Artificial Intelligence Disclosure (AID) Framework: An Introduction. College & Research Libraries News , 85 (10), 407. doi : https ://doi.org/10.5860/crln.85.10.407
+Brainstorming
+Brainstorming refers to the generation, exploration, and testing of ideas, and the development of research questions, hypotheses, and potential arguments.
+Methodology
+The methodology is the approach taken to answer a research question, implement an application, conduct an inquiry, or produce creative works.
+Information Collection
+Information collection includes identifying , gathering, reviewing, annotating, and summarizing sources.
+Data Collection, Organization, and Management
+This includes creating surveys, interview questions, software, databases, etc. for collecting and organizing data.
+Data Analysis and Interpretation
+Data analysis and interpretation refers to deriving meaning and drawing conclusions from data, and can include statistical analysis, text analysis, thematic analysis, etc. to identify patterns and trends in the data.
+Writing - Structuring and Organization
+This includes drafting outlines, section headings, creating a table of contents, glossary, or index.
+Writing - Editing
+The revision and editing of the manuscript. This includes revising, reviewing, editing, and proofreading. It could include asking for feedback on a draft and incorporating suggestions into a final draft.
+Writing - Translation
+This refers to the translation of words from one language into another at any point in the writing process.
+Generation of Content
+This includes using AI tools to generate content (e.g., text, images, graphs) that will be incorporated into the assignment, whether modified or in its original form.
+Sample Assignments and Responsible GenAI Use
+Sample Assignment 1: Research Paper
+Instructions to students: The research paper will be on a topic closely related to the themes, questions, or ideas covered in the course. You must submit a paper proposal and obtain the instructor’s approval of your topic before you start to work on your paper. The paper proposal should outline the following: the main research question(s) you propose to investigate in your paper; the main hypothesis you will explore; the theoretical or conceptual framework of the research paper; a brief description of the main sections of the paper; and a preliminary bibliography.
+The research paper must draw on a substantial body of scholarly publications (books, book chapters, and journal articles). The use of relevant primary sources (e.g., documents and reports issued by governments, international organizations, and relevant non-governmental organizations) is encouraged but not required.
+The paper is expected to combine research findings with theoretical and conceptual skills and be clear about the methodology used.
+Learning objectives for this assignment
+Find relevant, high quality, credible sources
+Developing a research question or thesis statement
+Writing for a specialist audience
+Writing a literature review
+Learning good citation and referencing practices
+Learning to organize your arguments
+Learning to articulate arguments
+Provide evidence to support arguments
+Proofreading and polishing writing
+These learning objectives can be sorted into those that can be supported vs. undermined by AI tools:
+Learning objectives that may be supported by AI tools:
+Find relevant, high quality, credible sources
+Developing a research question or thesis statement
+Writing a literature review
+Learning good citation and referencing practices
+Proofreading and polishing writing
+Learning objectives that are undermined by AI tools:
+Writing for a specialist audience
+Learning to structure paper with headings and smooth transitions between ideas
+Learning to articulate arguments
+Provide evidence to support arguments
+Finally, for each task that can be assisted by an AI tool, indicate whether this is allowed keeping in mind the learning objectives for the assignment in question:
+What tasks are you allowed to use AI for?
+Finding sources : You may use AI tools to help you identify high quality sources. It is your responsibility to confirm the credibility of the sources you choose to use.
+Literature review : You may use AI tools to extract key points from sources, but you may not copy and paste the output of AI tools. You are responsible for verifying the accuracy and relevance of the key points identified by the tool.
+Developing research question : You may use AI tools to brainstorm ideas for research questions. It is your responsibility to critically evaluate these suggestions and formulate a research question in your own words. Be sure to include the text of the prompt you used in your brainstorming in your GenAI Transparency statement.
+Organizing citations : You may use AI tools developed for the purposes of managing and alphabetizing citations to sources using the [APA, MLA, Chicago…] format required in this course and for generating a [reference list, works cited page, bibliography…].
+Proofreading and polishing : You may use AI tools such as Grammarly or Microsoft Copilot to proofread and polish your writing. It is your responsibility to ensure that the text of your paper accurately reflects your ideas, arguments, and understanding of the topic at hand, and that the level of writing displayed in the paper reflects your own level of writing skill. There should be nothing in your paper, including words and phrases, you yourself would not use or do not understand.
+What tasks are you not allowed to use AI for?
+Writing for a specialist audience : You are not allowed to use AI tools to artificially enhance or adapt your writing for [researchers, artists, scientists, policy makers…] because the goal of this assignment is for you to gain practice in learning to write for a specialist audience.
+Learning to structure paper with headings and smooth transitions between ideas : You are not allowed to use AI tools to create headings or assist with the organization of subsections in this paper because one goal of this assignment is to give you practice with coming up with your own ideas for organizing a paper and learning to move from one idea to the next.
+Learning to articulate arguments : You cannot use an AI tools to articulate your arguments for you because this is an important part of the writing process, and one goal of this assignment is to give you practice in developing and supporting your arguments in your own words.
+Provide evidence to support arguments : You cannot use an AI tool to explain what evidence you are providing in support of your arguments as this is an important skill to develop as a writer and this assignment is intended to give you practice in doing this.
+If you choose to use GenAI tools for those tasks where AI tools are allowed, you must include the GenAI Transparency Framework as an Appendix in your assignment. You can find a resource on UR Courses to guide you through the components of this assignment.
+Note that use of AI tools for any purposes other than those identified above will be in violation of the University of Regina’s academic integrity policies.
+Y ou can learn more about how to maintain academic integrity in your work by visiting the Academic Integrity Hub and about how to use AI tools responsibly and effectively visit the GenAI Hub . Please see the course syllabus for more details about academic integrity in this course
+Sample Assignment 2: Computer Coding Assignment
+In this assignment, you will use generative AI to generate a simple working program which you will then modify in specific ways to enhance the program’s functionality (e.g., perform additional functions, use less memory, complete tasks more quickly). Retain a copy of this unmodified skeleton code. Then, make a copy of this code and add your modifications. Modifications are to be your own original code and cannot be generated by AI or copied from elsewhere. Be sure to clearly identify which code is yours by commenting your code in a way that clearly shows which code you wrote. It must be perfectly clear to any other user of the program and to your instructor what code you created and are therefore taking credit for as your own original work.
+In addition to the code, you will provide a 2 page write-up explaining the choices you made in the modifications to the code you completed, for example, which development environment you chose and why, which libraries and functions you called, and so on.
+Finally, you will need to prepare a 15-minute presentation that outlines your project and explains your contributions, and the rationale for your choices.
+Learning objectives for this assignment
+Practice writing original code
+Finding tools to assist with programming
+Gain experience in explaining the rationale for choices of libraries, functions, tools, etc. in writing
+Gain experience in explaining the rationale for choices in an oral presentation
+Gain experience in preparing visuals to accompany a presentation
+Gain experience in debugging code
+Learning objectives that may be supported by use of AI
+Finding tools to assist with programming
+Gain experience in preparing visuals to accompany a presentation
+Gain experience in debugging code
+Learning objectives undermined by use of AI
+Practice writing original code
+Gain experience in explaining the rationale for choices in an oral presentation
+Gain experience in explaining the rationale for choices of libraries, functions, tools, etc. when writing code
+What tasks are you allowed to use AI for?
+Finding tools to assist with programming : You may use an AI chatbot to get suggestions for what libraries, functions, or development environments might be helpful to you in achieving the goals of your project.
+Gain experience in preparing visuals to accompany a presentation : You may use generative AI tools to create images, flowcharts, graphs, etc. to help illustrate how your program works and the reasoning behind your choices.
+Gain experience in debugging code : You may use an AI chat bot such as ChatGPT to identify potential errors in the code you wrote.
+What tasks are you not allowed to use AI for?
+Practice in writing original code : To become a proficient programmer, it is essential to gain practice in writing your own original code. Using an AI tool to do it for you would undermine this learning objective.
+Gaining experience in explaining the rationale for choices in an oral presentation : It is important to practice clearly explaining your ideas to an audience in an oral presentation. Using an AI tool to generate a script for your presentation would undermine this goal.
+Gaining experience in explaining the rationale for choices of libraries, functions, tools, etc. when writing code : It is important for you to get comfortable with explaining the choices you make as a coder. Because you are the one making the choice of which libraries, functions, and development tools you decided to use to complete the assignment, this is not something you can have an AI tool do for you.
+Sample Assignment 3: Business Case Study Assignment
+In this assignment, you will assume the role of an Executive Director of a particular division in a company facing certain challenges (such as financial constraints, competitive pressures, or growth challenges). The instructor will provide the scenario with relevant data. You are instructed to identify the core problem, analyze the s

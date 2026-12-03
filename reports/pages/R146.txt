@@ -1,0 +1,62 @@
+URL: https://uqtr.libguides.com/ia
+Final URL: https://uqtr.libguides.com/ia
+Title: Accueil - IA générative - LibGuides at Université du Québec à Trois-Rivières
+Fetched: 2026-12-03
+
+Accueil - IA générative - LibGuides at Université du Québec à Trois-Rivières
+Aller au contenu principal
+Ressources complémentaires
+Chercher ce guide
+Rechercher
+IA générative : Accueil
+Accueil
+Usage de l'IA à l'UQTR
+ChatGPT et autres outils
+Bien utiliser les outils
+Citer le contenu généré
+Enjeux éthiques et biais
+Documentation
+Intelligence artificielle (IA)
+L’intelligence artificielle (IA) repose sur des théories et techniques permettant aux machines de simuler l’intelligence humaine, c’est-à-dire de raisonner, d’apprendre et d’agir d’une manière dite humaine.
+L’IA peut aussi traiter des données dépassant les capacités humaines d’analyse. Elle utilise des algorithmes pour extraire des informations, détecter des modèles et prendre des décisions automatisées.
+Elle se base sur deux systèmes :
+l’apprentissage automatique (machine learning)
+utilisation d’algorithmes pour extraire des informations, détecter des modèles et prendre des décisions automatisées
+les données lui sont fournies
+l’apprentissage profond (deep learning)
+utilisation de réseaux de neurones artificiels inspirés du cerveau humain
+le système apprend et s’adapte, le rendant capable d’effectuer des tâches particulières comme la reconnaissance visuelle
+il génère de nouveaux contenus
+Intelligence artificielle générative (IAG)
+L'Intelligence artificielle générative (IAg) est un domaine qui utilise l’apprentissage profond pour créer du contenu original. Voici une explication simplifiée :
+IAg et prompt engineering : L’IAg génère du texte, des sons ou des images en fonction d’un message-guide (ou prompt ) fourni par l’utilisateur. La requête peut être affinée lors d’une conversation, connue sous l’appellation technique prompt engineering .
+Modèles de langage : Les outils d’IAg, comme ChatGPT, reposent sur de grands modèles de langage. L’un des plus connus est le transformateur génératif préentraîné ( generative pretrained transformers ou GPT), qui prédit le mot suivant dans une séquence de mots.
+Évolution vers le multimodal : Au départ, les requêtes étaient uniquement textuelles. Mais maintenant, les grands modèles de langage peuvent également comprendre d’autres formes d’expression, comme des images, des vidéos ou de l'audio. Ce sont alors des modèles de langage multimodal.
+Attention, l’IA générative n’a rien d’humain. Elle est programmée pour répondre en langage naturel, qu’elle ne comprend pas, et les réponses elles-mêmes sont basées sur une probabilité statistique.
+Références
+Conseil supérieur de l’éducation et Commission de l’éthique en science et en technologie. (2024). Intelligence artificielle générative en enseignement supérieur : enjeux pédagogiques et éthiques. Le Conseil; La Comission. https://www.cse.gouv.qc.ca/wp-content/uploads/2024/04/50-0566-RP-IA-generative-enseignement-superieur-enjeux-ethiques.pdf
+Google Cloud Tech. (s. d.). Qu'est-ce que l'intelligence artificielle (IA) ?. cloud.google.com/learn/what-is-artificial-intelligence?hl=fr
+Commission nationale de l'informatique et des libertés. (2023, 16 mai). Intelligence artificielle : le plan d'action de la CNIL. https://www.cnil.fr/fr/intelligence-artificielle-le-plan-daction-de-la-cnil
+UQAM. (s. d.). Quelques bases pour débuter avec les outils d’intelligence artificielle. Enseigner à l'UQ&Agrave;M . https://enseigner.uqam.ca/ia/bases/
+École de technologie supérieure. (2024). Accueil . IA Générative : concepts de base, ChatGPT et plus. https://etsmtl.libguides.com/IAgenerative/accueil
+Gouvernement du Canada. (2024). Guide sur l’utilisation de l’intelligence artificielle générative. https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/guide-utilisation-intelligence-artificielle-generative.html
+Attention!
+Puisque le domaine de l'intelligence artificielle évolue rapidement, ce guide tente d'être en constante adaptation pour suivre ces changements. Le Service de la bibliothèque le mettra à jour régulièrement, mais n’hésitez pas à nous contacter pour tout signalement d’informations devenues obsolètes.
+Autres guides utiles
+Formations Ce lien ouvre dans une nouvelle fenêtre
+Rédiger et citer Ce lien ouvre dans une nouvelle fenêtre
+Accès rapide
+Formation – IA générative Ce lien ouvre dans une nouvelle fenêtre
+L'IA à l'UQTR Ce lien ouvre dans une nouvelle fenêtre
+Bibliothécaire
+Besoin d'aide ? Contactez votre bibliothécaire disciplinaire .
+Prochain: Usage de l'IA à l'UQTR >>
+Dernière mise à jour: Nov 6, 2026 11:33 AM
+URL: https://uqtr.libguides.com/ia
+Imprimer la page
+Se connecter à LibApps (réservé au personnel)
+Mots-clés: IA
+IA générative
+Intelligence artificielle
+Intelligence artificielle générative
+Sauf indications contraires, les contenus de ce guide créé par le Service de la bibliothèque de l'UQTR sont sous licence CC BY 4.0

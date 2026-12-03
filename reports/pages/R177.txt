@@ -1,0 +1,238 @@
+URL: https://ai.usask.ca/documents/faculty-usask-ai-literacy-framework.pdf
+Final URL: https://ai.usask.ca/documents/faculty-usask-ai-literacy-framework.pdf
+Title: faculty-usask-ai-literacy-framework.pdf
+Fetched: 2026-12-03
+
+USask AI Literacy Framework
+ AI Literacy (Digital Education Council, 2025): The essential knowledge and skills needed to understand, interact with, and critically assess AI
+ technologies. AI literacy includes the ability to use AI tools effectively and ethically, evaluate their output, ensure humans are at the core of AI,
+ and adapt to the evolving AI landscape in both personal and professional settings.
+ Dimension 1 Dimension 2 Dimension 3 Dimension 4 Dimension 5
+ Understanding Critical Thinking Ethical and Human-Centricity, Domain Expertise
+ AI and Data and Judgement Responsible Relationality, and
+ Teaching Expertise
+ Use Creativity Disciplinary Expertise
+ How do I evaluate How do I ensure AI is used How do I ensure humans How do I apply AI in a
+ How does AI work? ethically and responsible? remain at the core? speciﬁc context?
+ AI output?
+ General AI literacy for all Specialized AI literacy
+ tailored for speciﬁc domains
+Adapted for the University of Saskatchewan with permission from the Digital Education Council (DEC) 1
+ 5 AI Literacy Dimensions Defined
+ Literacy Dimensions Deﬁnition
+ Understanding AI and Data Encompasses understanding how AI systems work, the principles of data collection, processing, and interpretation, and the
+ implications of AI-generated output. Proﬁciency in this area enables individuals to critically engage with AI tools, assess their
+ How does AI work? capabilities and limitations, and make informed decisions about their use.
+ Critical Thinking and Focusses on the ability to evaluate AI-generated content, discern biases, and apply logical reasoning when using AI in decision-
+ making. It includes skills such as verifying sources, identifying misinformation, recognizing limitations in AI-generated insights,
+ Judgement
+ and ensuring that human judgment remains central to AI-supported processes. Critical thinking ensures that AI is used as a tool
+ How do I evaluate AI output? for augmentation rather than blind reliance.
+ Covers the ethical considerations and governance frameworks necessary for responsible AI adoption. It includes understanding
+ Ethical and Responsible AI Use
+ AI ethics principles (such as fairness, transparency, accountability, and privacy), recognizing potential risks (such as bias,
+ How do I ensure AI is used ethically and
+ discrimination, and misinformation), and implementing responsible AI use practices (such as modifying use based on
+ responsibly?
+ environmental impacts and respecting intellectual property). It also involves navigating regulatory and institutional guidelines to
+ ensure compliance and integrity in AI applications.
+ Human-centricity, Relationality, Emphasizes the importance of human skills in an AI-driven world, including empathy, adaptability, communication, lifelong
+ and Creativity learning, and mindset. As AI automates tasks, human-centred skills become critical in maintaining ethical decision-making,
+ fostering inclusive and diverse AI practices, and ensuring AI aligns with societal values. It also includes managing AI’s impact on
+ How do I ensure humans remain at the core?
+ human interactions and well-being in educational and professional environments.
+ Focusses on the specialized knowledge and skills required to understand, assess, and manage the impact of AI within a speciﬁc
+ Domain Expertise
+ academic or professional context. It includes the ability to critically evaluate AI applications within a given discipline, adapt AI
+ How do I apply AI in a speciﬁc context? tools to enhance professional practices, and navigate domain-speciﬁc ethical, regulatory, and operational challenges.
+Adapted for the University of Saskatchewan with permission from the Digital Education Council (DEC)
+ 2
+ USask AI Literacy Framework
+ Competency Level
+ Level 1 Level 2 Level 3
+ Dimension 1
+ Understanding AI AI and Data AI and Data AI and Data
+ and Data Awareness in Action Optimization
+ Dimension 2
+ Critical Thinking and Question Evaluate Challenge
+ Literacy Dimensions
+ Judgement AI Output AI Output AI Output
+ Dimension 3
+ Ethical and Understand Apply Responsible Shape Responsible
+ Responsible Use Risks Practices Practices
+ Dimension 4
+ Human-Centricity, Awareness of AI as Collaborative Develop Human-Centred
+ Relationality, and Human-AI Interaction Tool AI Practices
+ Creativity
+ Dimension 5
+ Applied AI AI Application in Strategic AI
+ Domain Expertise
+ Awareness Professional Contexts Leadership
+Adapted for the University of Saskatchewan with permission from the Digital Education Council (DEC)
+ 3
+ Dimension 1: Understanding AI and Data
+ Level 1 Level 2 Level 3
+ AI and Data Awareness AI and Data in Action AI and Data Optimization
+ Description Individuals develop a basic understanding of AI Individuals can select AI tools for real-world tasks, Individuals critically engage with AI systems, assess
+ concepts, how AI systems function, and the role of understand how AI models work, and assess the their technical capabilities, and strategically
+ data in AI decision-making. role of data in AI performance. integrate AI into decision-making.
+ Examples of ● Deﬁne AI and its key components (e.g. machine ● Explain how AI models process data and ● Compare different AI models and their
+ Competencies learning, automation). generate output. applications for a variety of tasks.
+ ● Identify common AI applications in daily life. ● Identify factors affecting AI performance, such ● Integrate AI into workﬂows for enhanced
+ ● Understand the basics of how AI processes as data quality. efficiency.
+ data to generate output. ● Understand how to apply AI tools to automate ● Communicate AI system capabilities and
+ or support professional tasks. limitations to others.
+ Examples of ● Engage with foundational AI training materials, ● Conduct comparative analysis of different AI ● Lead projects involving AI integration, ensuring
+ Actions for including introductory online courses or models to evaluate their accuracy and effective use of data pipelines and model
+ textbooks. limitations. selection.
+ Progression
+ ● Learn basic data concepts, such as structured ● Use AI-driven analytics tools (e.g. machine ● Lead discussions or training sessions on AI
+ vs. unstructured data, and how AI systems learning models, AI-powered data visualization, integration, ensuring stakeholders understand
+ process information. or automated reporting tools) to extract AI strengths and limitations.
+ ● Explore and experiment how AI systems use insights from datasets. ● Contribute to institutional or policy discussions
+ training data. ● Learn about data management systems and on AI and data governance.
+ ● Experiment with widely available AI tools how AI interacts with structured datasets. ● Develop strategies for handling large datasets
+ (e.g. AI chatbots, translation tools, and ● Work with datasets in AI applications, focusing and improve AI performance for the institution.
+ recommendation systems) to observe how on improving data quality for better AI
+ they function. performance.
+Adapted for the University of Saskatchewan with permission from the Digital Education Council (DEC)
+ 4
+ Dimension 2: Critical Thinking and Judgement
+ Level 1 Level 2 Level 3
+ Question AI Output Evaluating AI Output Challenge AI Output
+ Description Individuals can identify key evaluation criteria for Individuals critically assess AI-generated content Individuals demonstrate expertise in evaluating AI-
+ AI output and understand that AI-generated using established evaluation criteria and identify generated output with rigorous methodologies,
+ content may contain biases or errors. biases or inconsistencies. interrogating AI's reasoning processes, and assessing
+ AI's impact on human cognition.
+ Examples of ● Understand the importance of verifying AI- ● Apply evaluation frameworks to assess the ● Apply logical reasoning to understand how AI
+ Competencies driven insights with human judgement. validity of AI-generated insights. generates responses, analyze the strengths and
+ ● Understand basic evaluation criteria for ● Identify and articulate biases or weaknesses of different AI models and their
+ AI-generated content, such as accuracy, inconsistencies in AI-generated output. output, and effectively build upon them.
+ consistency, and source reliability. ● Compare AI-generated information against ● Effectively leverage AI capability to enhance critical
+ ● Identify a number of inconsistencies or biases multiple independent sources for veriﬁcation. thinking skills.
+ in AI-generated content. ● Recognize and manage the nuanced impacts of AI
+ in complex, high-stakes situations
+ Examples of ● Study introductory materials on AI reliability ● Develop structured evaluation rubrics for ● Conduct independent evaluation of AI tools,
+ Actions for and accuracy metrics. assessing AI-generated output in an academic comparing their output across multiple sources
+ Progression ● Compare AI-generated content with veriﬁed or professional setting. for consistency and accuracy.
+ sources to identify discrepancies. ● Conduct comparative studies of different AI ● Reﬁne evaluation methodologies based on
+ ● Engage in case studies where AI-generated models to assess reliability across domains. exposure to new AI advancements and emerging
+ information led to errors or misinterpretation. ● Engage in interdisciplinary discussions on AI best practices.
+ ● Explore AI tools to assess their reliability and evaluation methodologies. ● Publish assessments or research papers critically
+ accuracy. ● Start applying AI assessment frameworks to examining AI reliability in a speciﬁc domain.
+ real-world scenarios. ● Apply advanced AI evaluation frameworks to real-
+ world professional, research, or policy contexts.
+Adapted for the University of Saskatchewan with permission from the Digital Education Council (DEC)
+ 5
+ Dimension 3: Ethical and Responsible AI Use
+ Level 1 Level 2 Level 3
+ Understand Risks Apply Responsible Practices Shape Responsible Practices
+ Description Individuals understand fundamental AI ethics Individuals apply ethical principles and frameworks Individuals demonstrate expertise in evaluating,
+ principles and can recognize potential risks, such as to evaluate and mitigate risks associated with AI shaping, and advocating for ethical AI policies,
+ bias, misinformation, and discrimination. use in various professional and academic settings. governance frameworks, and institutional best
+ practices.
+ Examples of ● Deﬁne key AI ethics principles (e.g. fairness, ● Assess AI systems for compliance with ethical ● Critically evaluate ethical implications of AI
+ Competencies transparency, accountability, privacy). standards and legal frameworks. adoption at an institutional or societal level.
+ ● Recognize how AI systems can perpetuate bias ● Identify and mitigate risks related to bias, ● Contribute to the development of AI governance
+ and inequality. discrimination, and data privacy in AI frameworks and ethical AI policies.
+ ● Identify ethical concerns in AI-driven decision- applications. ● Provide guidance on ethical AI adoption in
+ making (e.g. hiring, surveillance, law ● Implement strategies to ensure fairness and professional, academic, or policy
+ enforcement). accountability in AI decision-making. environments.
+ Examples of ● Study introductory materials on AI ethics, ● Conduct ethical impact assessments for AI ● Draft or contribute to ethical AI guidelines
+ Actions for including case studies of ethical failures in AI. applications in an organization or research within an organization, academic institution, or
+ ● Reﬂect on personal experiences using AI tools setting. regulatory body.
+ Progression
+ and consider ethical implications. ● Engage in interdisciplinary discussions on ● Publish research, reports, or policy papers
+ ● Analyze a real-world case study where AI ethics responsible AI use across different sectors. analyzing ethical AI challenges and solutions.
+ were challenged, such as biased hiring ● Reﬂect on USask guidelines for the ethical ● Conduct workshops or training sessions on
+ algorithms or misinformation spread by AI implementation of AI in a professional or ethical AI adoption.
+ ● Engage in discussions on ethical dilemmas academic environment. ● Collaborate with AI ethics advisory groups or
+ involving AI decision-making. ● Apply ethical AI principles in project contribute to national or international policy
+ development or policy analysis. discussions.
+Adapted for the University of Saskatchewan with permission from the Digital Education Council (DEC)
+ 6
+ Dimension 4: Human-Centricity, Relationality, and Creativity
+ Level 1 Level 2 Level 3
+ Awareness of Human-AI Interaction AI as Collaborative Tool Develop Human-Centred AI Practices
+ Description Individuals have a foundational understanding of Individuals integrate human-centred skills into Individuals advocate for human-centred AI
+ how AI affects human decision-making, AI-assisted environments to promote responsible, approaches, ensuring AI remains a tool that
+ communication, and emotional intelligence. ethical, and inclusive AI use. complements rather than replaces human skills.
+ Examples of ● Recognize how AI inﬂuences human behaviour, ● Apply effective communication strategies and ● Develop AI-driven workplace or education
+ Competencies decision-making, and interactions. human-in-the-loop strategies when using AI policies that safeguard human agency in
+ ● Identify situations where AI may lack human tools in professional and educational settings. decision-making.
+ sensitivity (e.g. AI-generated feedback, ● Identify opportunities to enhance ● Establish guidelines for using AI in professional or
+ automated decision-making). human-centred skills and foster creative educational environments that ensure AI
+ ● Understand the importance of empathy and thinking with AI and propose strategies for complements, rather than replaces, human
+ adaptability in AI-augmented environments. continued development. interaction and creativity
+ ● Assess AI tools toensure inclusivity for ● Conduct empirical studies or pilots testing the
+ different user groups. impact of AI in human-centred roles
+ Examples of ● Observe how AI inﬂuences human interactions in ● Develop case studies on human-centred AI ● Lead research or policy development on the
+ Actions for customer service, education, or workplace practices and their impact in different role of emotional intelligence in AI-driven work
+ settings. industries. environments.
+ Progression
+ ● Reﬂect on personal experiences when using AI- ● Participate in collaborative projects where AI is ● Create training programs focused on
+ powered communication tools (e.g. integrated into human-driven balancing AI integration with human-centric
+ chatbots, virtual assistants). decision-making. skills.
+ ● Engage in discussions on the limitations of AI in ● Explore frameworks for ensuring that AI tools ● Engage with industry or academic
+ recognizing human emotions. respect social and cultural norms. stakeholders to deﬁne best practices for
+ ● Explore literature on the psychological and ● Analyze the impact of AI on workforce skills and human-AI collaboration.
+ social impact of AI in human interactions. creativity and propose strategies for ● Create reports or guides advocating for
+ maintaining essential human abilities. human-centred AI principles in education,
+ governance, or business.
+Adapted for the University of Saskatchewan with permission from the Digital Education Council (DEC)
+ 7
+ Dimension 5: Domain Expertise for Faculty in AI Literacy
+ Level 1 Level 2 Level 3
+ Applied AI Awareness AI Application in Professional Contexts Strategic AI Leadership
+ Description Individuals develop a basic understanding of how AI Individuals can effectively use AI tools to support Individuals develop advanced expertise in AI
+ is used in their speciﬁc ﬁeld and can identify tasks, optimize workﬂows, and improve decision- applications within their discipline, ensuring AI is
+ relevant AI tools and applications. making within their discipline. effectively integrated into strategic
+ decision-making.
+ Examples of ● Identify key AI applications relevant to a ● Select and apply AI tools that enhance ● Evaluate and reﬁne AI adoption strategies
+ Competencies speciﬁc domain (e.g. AI in medicine, law, efficiency and accuracy in a professional or within the ﬁeld, considering regulatory, ethical,
+ education, ﬁnance). academic setting. and operational constraints.
+ ● Recognize how AI is transforming professional ● Assess the strengths and weaknesses of AI ● Lead the implementation of AI-driven
+ roles and industry standards. applications within speciﬁc processes or parts innovations in a professional or academic
+ ● Understand the basic limitations of AI when of the value chain. context.
+ applied in a particular ﬁeld. ● Integrate AI insights into professional decision- ● Develop training materials or guidelines to
+ making while understanding AI’s role as a enhance AI literacy among peers and
+ complement to human expertise. colleagues in the ﬁeld.
+ Examples of ● Explore and experiment with domain-speciﬁc ● Implement AI-powered solutions in professional ● Conduct industry-level assessments of AI
+ Actions for AI tools. workﬂows, assessing their impact on efficiency adoption trends and their impact on
+ ● Participate in discussions or case studies and accuracy. professional practice.
+ Progression
+ related to AI applications in the ﬁeld. ● Compare multiple AI tools within the ﬁeld to ● Publish ﬁndings on AI applications in a
+ ● Engage in introductory training sessions determine best-ﬁt applications. particular ﬁeld through research, white papers,
+ focused on AI for a speciﬁc sector. ● Conduct small-scale research or pilot projects or industry reports.
+ testing AI solutions in a speciﬁc professional ● Participate in advisory or policy groups to
+ setting. inﬂuence AI adoption and governance at an
+ institutional level.
+Adapted for the University of Saskatchewan with permission from the Digital Education Council (DEC)
+ 8
+ AI Literacy for Faculty
+ Facilitating student critical thinking and learning
+ Promoting AI & digital literacy
+ Because we teach:
+ Top Skills for
+ Innovating pedagogy
+ Faculty need in
+ AI Literacy
+ Adaptability and responsiveness to change
+ Expertise in ethical and responsible AI
+Adapted for the University of Saskatchewan with permission from the Digital Education Council (DEC) 9
+ Dimension 5: Domain Expertise for Faculty in AI Literacy (continued)
+ Level 1 Level 2 Level 3
+ Foundational Applied AI Awareness AI Application in Teaching and Learning Strategic AI Leadership in Higher Education
+ Description Faculty develop a foundational understanding of Faculty integrate AI tools into their pedagogy to Faculty lead institutional AI adoption,
+ AI’s impact on higher education, their discipline, enhance student engagement, assessment, and contribute to AI curriculum development, and
+ and student learning. personalized learning while maintaining innovate pedagogy using AI-driven
+ academic integrity. methodologies.
+ Example of Competencies Example of Competencies Example of Competencies
+ Facilitating ● Identify how AI impacts the ability of ● Design learning activities that challenge ● Develop institutional strategies to
+ student critical students to think critically. students to critically assess AI-generated integrate critical thinking into the
+ thinking and ● Recognize how students engage with content. curriculum as a core academic skill.
+ learning AI-generated content and the risks ● Embed AI literacy into assignments, ● Embed AI-critical engagement into program
+ of over-reliance. requiring students to evaluate AI sources, assessments and learning activities.
+ ● Introduce AI-awareness activities to help biases, and reliability. ● Conduct research on AI’s impact on
+ students distinguish between AI-generated ● Teach students frameworks for verifying student cognitive development and critical
+ and human-generated content. AI-generated claims and distinguis

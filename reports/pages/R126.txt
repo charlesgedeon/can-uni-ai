@@ -1,0 +1,134 @@
+URL: https://plagiat-integrite.teluq.ca/etudier-ere-ia/
+Final URL: https://plagiat-integrite.teluq.ca/etudier-ere-ia/
+Title: Étudier à l’ère de l’IA – Parlons intégrité… et plagiat
+Fetched: 2026-12-03
+
+IA générative
+Avantages
+et limites
+Intégrité
+intellectuelle et IA
+Requêtes
+de qualité
+Utilisation
+éthique
+Jugement critique
+et citation
+Enjeux
+socioécologiques
+Étudier à
+l’ère de l’IA
+Qu’est-ce que l’IA générative ?
+Qu’est-ce que l’intelligence artificielle?
+L’intelligence artificielle est un large domaine d’études . Ce domaine englobe le développement de systèmes capables de simuler les facultés cognitives qu’on attribue habituellement aux humains comme se déplacer, percevoir, planifier et agir sur le monde.
+Une des branches de l’intelligence artificielle est le traitement du langage naturel , qui vise à permettre aux machines de « comprendre » et d’interpréter le langage humain. Cette branche inclut les grands modèles de langage conçus pour analyser et traiter le texte ou la parole, et pour y réagir, de manière similaire à un être humain.
+C’est la spécialité des outils d’intelligence artificielle.
+On dit qu’ils sont des outils d’intelligence artificielle « générative » parce que ces technologies sont en mesure de résumer, de traduire, de générer du texte cohérent adapté à différents contextes.
+Comment fonctionne l’intelligence artificielle générative, exactement?
+Prenons ChatGPT, Copilot et Gemini, les modèles de langage les plus répandus, bien qu’il en existe plusieurs autres. À la base de ces technologies se trouve un imposant corpus de données qui a servi à l’ entrainement de ces technologies, notamment des pages web, des articles de journaux, des livres, des romans, des revues scientifiques, tout ce qui est disponible sur Internet.
+Ensuite, une équipe humaine entraine ces outils pour qu’ils « apprennent » et traitent ces données. Ils ne pensent pas de manière rationnelle ou créative pour générer du contenu. Ils analysent. Comment les mots s’enchainent-ils dans les différents textes? Y a-t-il des structures récurrentes dans les données? C’est ce que les outils vont analyser, de manière à pouvoir répondre aux questions qu’on leur pose.
+Enfin, ces technologies utilisent différentes techniques pour créer de nouveaux contenus à partir des questions qui leur sont soumises par leurs utilisateurs sur une variété de sujets. Quand on leur demande de compléter une phrase ou de répondre à une question, ils vont décomposer la demande pour la comparer avec leurs données d’entrainement. Ils vont vous donner leur meilleure prédiction en tenant compte du contexte… mais sans vraiment « comprendre » ce contexte.
+Qu’est-ce qui explique la popularité des outils d’IA générative?
+Si nous prenons l’exemple de ChatGPT, il s’agit d’un robot conversationnel avancé qui offre une expérience de conversation et une assistance sur une variété de tâches complexes.
+Il crée la surprise générale lors de son lancement, en novembre 2022, car il permet de générer du langage humain à partir de n’importe quelle question, faisant de lui le premier outil d’IA accessible gratuitement au grand public, à partir d’appareils technologiques utilisés au quotidien (ordinateur, tablette, téléphone).
+L’engouement se poursuit lorsque la version la plus performante de ChatGPT est intégrée à Copilot et lorsque Google rend disponible au Canada son IA générative, Gemini, en février 2024.
+Les interfaces de ces outils sont très simples : une boite de saisie permet d’inscrire une phrase ou une question, et la réponse, sous la forme d’un texte cohérent, est produite presque instantanément sous nos yeux.
+Les outils sont non seulement conviviaux et performants, mais ils offrent une performance rapide… sans que les personnes qui les utilisent aient besoin de connaissances technologiques spécialisées.
+Est-ce qu’un outil d’IA générative fonctionne comme un moteur de recherche?
+ChatGPT, Copilot et Gemini ont l’apparence de moteurs de recherche, mais ils n’en sont pas. Ils fonctionnent différemment.
+Tout d’abord, vous interagissez avec un outil d’IA générative à l’aide de phrases en langage naturel et non à l’aide de mots-clés comme vous le faites avec votre moteur de recherche préféré.
+Attention : les outils d’IA générative ne sont pas programmés pour donner la réponse la plus exacte; ils sont programmés pour fournir la séquence de mots la plus probable comme réponse à la question de l’utilisateur en fonction du contexte donné.
+En outre, la qualité et la fiabilité des réponses fournies par ces logiciels peuvent varier : elles dépendent de la qualité des données d’entrainement et de la manière dont vous formulez votre question .
+Contrairement aux moteurs de recherche qui génèrent une liste de sites comprenant les mots-clés de la requête, les modèles d’IA générative peuvent générer du contenu texte, visuel, audio ou vidéo.
+Quels sont les différents outils d’IA générative les plus utilisés?
+Le domaine de l’IA générative est en pleine expansion, et la popularité des outils peut fluctuer selon les avancées technologiques. Il s’avère donc vain de fournir une liste exhaustive qui pourrait devenir rapidement obsolète.
+Pour trouver des outils pour répondre à vos besoins, nous vous suggérons :
+de consulter les outils et plateformes recensés par notre bibliothèque ;
+de taper « outils d’intelligence artificielle génératives » dans le moteur de recherche de votre choix.
+Quels sont les avantages et les limites de l’IA générative pour mon projet d’études?
+Quels sont les avantages de l’utilisation d’outils d’intelligence artificielle générative?
+Les grands modèles de langage ont été entraînés à partir d’une très grande quantité de données de textes écrits par les humains : par exemple, des pages web, des articles de journaux, des livres, des romans, des revues scientifiques, tout ce qui est disponible sur Internet. Ces données procurent des réponses sur des sujets variés.
+Ces outils bénéficient d’une énorme puissance de calcul , ce qui leur permet de traiter vos questions avec rapidité.
+Ils offrent aussi une interface conviviale , ce qui simplifie l’interaction avec ces outils de pointe, et ce, même pour les novices.
+Les outils d’intelligence artificielle sont polyvalents . Ils peuvent générer des textes dans une grande variété de formats, comme des listes, des plans, des résumés, des tableaux ou des exemples concrets.
+Enfin, ces outils sont en constant développement , ce qui garantit une amélioration continue de leurs performances.
+Quelles sont les limites actuelles de l’utilisation d’outils d’intelligence artificielle générative?
+En vous informant sur les limites de ces outils, vous les utiliserez de manière appropriée et critique.
+En effet, même les grands modèles de langage sont entrainés sur un imposant corpus de données, leurs réponses reposent entièrement sur la qualité de ces données.
+Or la qualité de ces données est imparfaite . Les outils sont limités aux informations dont ils disposent au moment de leur entrainement et certains d’entre eux n’accèdent pas au web en temps réel. Par conséquent, les réponses à vos questions pourront manquer de précision et de fiabilité .
+Aussi, puisque les données d’entrainement sont incomplètes et ne sont pas représentatives de l’ensemble des cultures et des perspectives humaines, les réponses à vos questions peuvent faire ressortir ces biais .
+De même, ce ne sont pas tous les outils qui sont en mesure de fournir les sources d’information utilisées pour produire leurs réponses. Par ailleurs, certaines données d’entrainement de ces outils sont protégées par les droits d’auteur .
+Si les outils d’intelligence artificielle générative bénéficient d’une grandiose puissance de calcul, cela se répercute inévitablement en coûts énergétiques et environnementaux .
+Même si les outils d’intelligence artificielle générative s’utilisent facilement et qu’ils ne nécessitent pas de compétences technologiques particulières, il demeure primordial de porter un jugement critique sur les réponses générées, car celles-ci pourraient être erronées, inventées ou hallucinées.
+Bien que ces outils polyvalents aient la capacité de produire une diversité de textes, ils ont souvent tendance à générer des contenus à portée générale . En effet, ces outils peuvent rester superficiels pour aborder des sujets ou des domaines spécialisés.
+Enfin, ces outils étant en développement rapide, cela complexifie leur encadrement, leur législation et leur utilisation responsable .
+Par ailleurs, sachez que lorsque vous utilisez un outil d’intelligence artificielle générative gratuit, le contenu de vos conversations peut être utilisé par la compagnie qui le développe. Ne partagez aucune information personnelle, confidentielle ou protégée par les droits d’auteur… afin d’éviter que celle-ci ne se retrouve dans la réponse de quelqu’un d’autre, dans quelque temps, quelque part dans le monde!
+Quelles utilisations puis-je faire d’un outil d’IA générative dans mon projet d’études?
+Dans le respect des orientations de votre professeur ou professeure, vous pourriez envisager d’utiliser un outil d’IA générative pour gagner en efficacité dans certaines étapes de la réalisation d’un projet.
+Au début : Un outil d’IA générative pourrait vous permettre d’éviter le syndrome de la page blanche en vous soutenant dans le développement de vos premières idées . Comme Internet, il pourrait vous aider à enrichir vos idées, à les comparer sous différentes perspectives, puis à les organiser. L’IA générative peut servir de point de départ pour planifier vos travaux de manière plus structurée.
+Pendant : Un outil d’IA générative pourrait vous assister dans plusieurs tâches telles que la synthèse de textes non protégés par les droits d’auteur . Il pourrait aussi contribuer à affiner votre compréhension en vulgarisant certains concepts difficiles, en vous exposant différents points de vue ou en vous donnant des exemples. Un outil d’IA générative pourrait traduire certaines expressions d’une langue à l’autre quand les subtilités vous échappent.
+À la fin : Un outil d’IA générative pourrait jouer le rôle d’un assistant éditorial. Ainsi, après votre rédaction, il pourrait être utilisé pour corriger des erreurs grammaticales ou améliorer la clarté de votre paragraphe. Il pourrait aussi jouer le rôle d’un compagnon d’études. Il pourrait résumer les informations clés sur un thème particulier et en vous questionnant pour valider vos connaissances .
+Lorsque vous choisissez les situations dans lesquelles vous utilisez un outil d’IA générative, optez toujours pour l’équilibre : développez vos compétences et soyez engagé dans vos apprentissages… sans tomber dans la dépendance de celui-ci.
+Sur quels aspects devrais-je faire preuve de vigilance lors de l’utilisation d’une IA générative dans mon projet d’études?
+Les limites actuelles des outils d’IA générative sont bien présentes et vous devez en tenir compte dans votre projet d’études.
+À l’entrée, dans la boite de dialogue : Prenez conscience des données que vous fournissez en dialoguant avec les outils. Pour agir en toute intégrité et responsabilité, évitez d’entrer des informations personnelles, confidentielles ou protégées par les droits d’auteur. De quelles informations parle-t-on exactement? Ce peut être un paragraphe apparaissant sur le site web de votre cours, le document PDF d’appoint rédigé par votre professeur ou professeure, ou encore les questions de votre travail noté ou d’examen . Pourquoi? Parce qu’on ne sait pas quel usage les compagnies propriétaires de ces outils en feront.
+À la sortie, dans les réponses générées : Remettez en question les contenus obtenus . Sont-ils précis, fiables et actuels? Semblent-ils contenir des informations incomplètes, erronées ou hallucinées? Semblent-ils présenter des biais ou des informations protégées par les droits d’auteur?
+Lorsque vous dialoguez avec un outil d’IA générative, il faut garder à l’esprit que vous n’interagissez pas avec une personne, mais avec un outil qui tente de prédire les contenus que vous recherchez sans en comprendre véritablement le sens.
+Attention de ne pas accorder une confiance exagérée à la machine, au détriment de votre propre jugement. Cette confiance pourrait vous amener à attribuer trop de crédit aux décisions prises par les outils d’IA générative et à être moins attentif et critique par rapport aux informations fournies (Conseil supérieur de l’éducation et Commission de l’éthique en science et en technologie (2024), citant Gratton,2020).
+D’où l’importance de faire appel à votre jugement critique … même si les outils paraissent fiables et que leurs réponses semblent renversantes de précision.
+Qu’est-ce que le plagiat à l’ère de l’IA?
+Qu’est-ce que l’intégrité intellectuelle?
+L’intégrité intellectuelle, c’est une attitude et une aptitude que l’on développe. Dans le cadre de vos études universitaires, elle se manifeste à travers votre capacité à démontrer un savoir-faire et un savoir-être lors de la réalisation de vos travaux, recherches et évaluations.
+L’intégrité intellectuelle va au-delà du règlement universitaire.
+Elle incarne les valeurs d ‘honnêteté, de confiance, de justice, de respect, de responsabilité et de courage .
+Vous faites preuve d’intégrité intellectuelle lorsque vous respectez les idées et les créations des autres sans en altérer le contenu tout en reconnaissant leur contribution et en citant vos sources. Vous faites preuve d’intégrité intellectuelle lorsque vous évitez les comportements à risque comme le plagiat et la tricherie.
+Qu’est-ce que le plagiat et la tricherie à l’ère de l’intelligence artificielle?
+Abordons ce qu’on entend traditionnellement par « plagiat » et « tricherie ».
+Le plagiat, c’est s’approprier le travail créatif ou les propos d’une autre personne. C’est s’inspirer de ses idées ou les exprimer dans ses propres mots en omettant de fournir adéquatement les références.
+Voici quelques exemples de comportements qui pourraient vous mettre à risque de plagiat.
+Traditionnellement
+À l’ère de l’IA
+S’attribuer des propos, des productions (que ce soit sous forme de texte, d’image, d’audio, de vidéo) et des idées d’autrui sans identifier clairement leur source originale.
+Copier-coller le contenu généré par un outil d’intelligence artificielle et le faire passer pour sien.
+Traduire un document en tout ou en partie sans le citer.
+Demander à un outil d’intelligence artificielle générative de reformuler ou de traduire l’idée originale d’un auteur et de la faire passer pour sienne.
+Soumettre un travail rédigé en tout ou en partie par quelqu’un d’autre.
+Utiliser une intelligence artificielle générative comme outil de rédaction, de générateur d’arguments ou de substitut à sa pensée.
+Produire un travail en copiant-collant les passages issus de plusieurs sources sans les citer ou les contextualiser correctement.
+Tromper la personne responsable de votre encadrement en assemblant ou en ajoutant une référence sans lien avec le contenu généré par un outil d’intelligence artificielle générative afin de vous approprier la création.
+La tricherie, c’est l’action de tromper ou de dissimuler . En contexte universitaire, cela se traduit par le fait de recevoir une assistance non autorisée, qu’elle soit individuelle ou collective, dans une activité d’évaluation.
+Voici quelques exemples de comportements qui pourraient vous mettre à risque de tricherie.
+Traditionnellement
+À l’ère de l’IA
+Profiter de l’aide non autorisée d’une personne ou de ressources pendant un examen en ligne.
+Utiliser un outil d’intelligence artificielle générative pendant un examen sans autorisation.
+Plagier ou tricher, c’est faire croire à la personne qui corrige que vous avez réalisé votre production.
+En somme, le plagiat et la tricherie empêchent votre professeur ou la personne responsable de votre encadrement d’évaluer vos véritables compétences.
+Qu’est-ce qu’un travail universitaire intègre?
+Un travail universitaire intègre respecte d’abord et avant tout les règles en vigueur . À l’Université TÉLUQ, c’est le Règlement disciplinaire sur l’intégrité intellectuelle qui s’applique.
+Un travail universitaire qui fait preuve d’honnêteté intellectuelle est un travail personnel qui reflète vos acquis, vos connaissances et qui vous distingue , vous, en tant que personne apprenante. Il exige une rigueur, tant sur le temps investi que sur les efforts déployés dans les lectures, la recherche, la rédaction et l’appui sur les sources. Votre travail fait entendre votre voix et il résulte de votre effort intellectuel .
+Prendre des raccourcis intellectuels nuit à la qualité des apprentissages : c’est tromper la personne responsable de votre encadrement et vous-même.
+L’Université TÉLUQ s’est dotée d’un énoncé institutionnel sur l’utilisation par les personnes étudiantes de l’intelligence artificielle générative dans les activités d’évaluation . Consultez l’énoncé pour en savoir plus.
+Comment puis-je m’assurer de remettre un travail intègre?
+Pour vous engager activement et de manière intègre dans votre projet d’études, voici quelques attitudes à adopter et certains comportements à éviter.
+Attitude responsable
+Comportement à risque
+J’ai préparé une production unique pour cette activité d’évaluation.
+J’ai recyclé un de mes travaux ou celui d’une autre personne.
+J’ai cité, de manière transparente et en utilisant les guillemets, les passages provenant d’autres auteurs en indiquant les références complètes dans le format attendu.
+J’ai copié-collé une partie du texte d’une autre personne ou d’un outil d’IA sans le mentionner et en le faisant passer pour mien.
+J’ai reformulé (paraphrasé), résumé ou traduit le texte en prenant soin de garder le même sens et en indiquant les références complètes dans le format attendu.
+J’ai reformulé, résumé ou traduit les idées d’une autre personne ou d’un outil d’IA sans le mentionner et en les faisant passer pour mien.
+J’ai utilisé un outil d’IA pour générer une liste d’idées, clarifier des concepts complexes, demander des conseils pour utiliser un logiciel, demander des commentaires pour améliorer mon propre travail ou vérifier si j’ai exploré toutes les avenues.
+J’ai utilisé un outil d’IA pour générer des réponses aux questions qui me sont posées dans une évaluation ou encore comme substitut à ma pensée.
+J’ai fait preuve de jugement en analysant et en critiquant les contenus générés par l’outil d’IA générative (hallucinations, faussetés, biais). J’ai choisi consciencieusement l’usage que j’allais en faire.
+J’ai copié-collé le contenu généré sans vérification, sans réflexion ou en apportant des retouches minimales.
+J’ai fait preuve de transparence en mentionnant de quelle manière j’ai utilisé les outils d’IA générative. J’ai conservé une trace de mes dialogues.
+J’ai dissimulé ou omis de mentionner l’usage que j’ai fait des outils d’IA générative.
+Est-ce que l’utilisation de l’intelligence artificielle générative est considérée comme une infraction aux études?
+Le Règlement disciplinaire sur l’intégrité intellectuelle tient compte de l’avènement de l’IA générative dans le monde de l’éducation et prévoit à cet effet une infraction liée aux études énoncée comme suit :
+Règlement disciplinaire sur l’intégrité intellectuelle
+« Utiliser totalement ou partiellement, de façon littérale ou déguisée, un texte, un tableau, une image, un exposé, un enregistrement ou toute autre création, généré par un système d’intelligence artificielle, à moins d’autorisation écrite par la personne professeure ou si cela est prévu dans les consignes, à l’occasion d’une activité d’évaluation. »
+Dit autrement, toute utilisation non déclarée ou non autorisée d’un outil d’IA générative pour réaliser une activité d’évaluation notée est considérée comme une infraction liée aux études et pourrait nuire à votre parcours universitaire.
+Ne supposez pas que tous les outils d’IA générative sont autorisés. En cas de doute, consultez les consignes de votre cours et n’hésitez pas à vous référer à la personne responsable de votre encadrement .
+Si le recours aux outils d’IA générative n’est pas expressément interdit, assurez-vous de respecter les conditions d’utilisation en vigueur à l’Université TÉLUQ en consultant l’ énoncé institutionnel sur l’utilisation de l’intellig

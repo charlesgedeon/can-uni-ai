@@ -1,0 +1,40 @@
+URL: https://www.uvic.ca/campus/artificial-intelligence/index.php
+Final URL: https://www.uvic.ca/campus/artificial-intelligence/index.php
+Title: AI at UVic - University of Victoria
+Fetched: 2026-12-03
+
+AI@UVic
+This site is a hub for guidance, resources and communities of practice that are exploring, developing and using artificial intelligence (AI) tools at UVic.
+AI tools include machine learning (ML), large language models (LLMs) and other generative AI models. They have the potential to accelerate and transform research, teaching and learning, and operations. At the same time, there are significant risks that come with the adoption of AI. People in the UVic community raised concerns about intellectual property rights, Indigenous data sovereignty, machine learning bias, academic integrity, environmental impacts and more.
+We've committed to supporting the use of AI in transparent, responsible, ethical and equitable ways. To that end, we're developing training, guidance, tools and evaluation criteria for AI tools. We've curated these resources which reflect both the innovative potential of AI and UVic's strategic goals and priorities.
+Guidelines
+Learning & teaching
+UVic has developed a position statement on AI in teaching and learning as well as a syllabus statement and resources for instructors.
+Guidelines for teaching & learning
+Research & innovation
+Generative AI is transforming the research landscape. UVic endorses Tri-agency Guidelines and is committed to monitoring the changing landscape and helping researchers navigate it.
+Guidelines for research & innovation
+Operations & administration
+Copilot, UVic's enterprise GenAI tool, can streamline routine tasks. But it must be used safely, responsibly, and in compliance with UVic's policies.
+Guidelines for administrative work
+Initiatives
+Microsoft Copilot
+University Systems is working on an initiative to make Microsoft's premium AI service, Copilot, available.
+Learn about Copilot and Copilot Chat
+Resources
+Guides & discussions
+Scholarly use of AI tools (UVic Libraries)
+Using AI in your work search (Career Services)
+Workshops & training
+Upcoming events and workshops (UVic Libraries)
+Prompt Engineering for GenAI (beginner-level course by UVic Libraries)
+Upcoming events and workshops on generative AI (UVic Libraries)
+Learning Central - courses provided by LTI
+may include training related to generative AI
+Governance & community
+UVic's AI Strategy Working Group
+Teaching and learning community of practice (LTI)
+Academic integrity
+Use of AI tools and implications for Academic Integrity (LTI)
+Read this before you use ChatGPT for your assignments (LTI: UVicLearn)
+Academic and Technical Writing Program (ATWP)'s AI tool guidelines

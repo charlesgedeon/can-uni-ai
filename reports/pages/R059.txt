@@ -1,0 +1,40 @@
+URL: https://www.ulaval.ca/technologies-de-linformation/systemes-dintelligence-artificielle/ia-etudes
+Final URL: https://www.ti.ulaval.ca/intelligence-artificielle/ia-et-etudes
+Title: IA et études | Technologies de l'information | Université Laval
+Fetched: 2026-12-03
+
+Technologies de l'information
+Intelligence artificielle
+L'IA générative dans les études
+Conseils pour la communauté étudiante
+Les outils d’IA générative peuvent être utiles pour enrichir vos connaissances, mais ne peuvent remplacer la valeur de vos efforts et de votre point de vue personnel dans vos travaux universitaires et vos évaluations.
+Les conseils qui suivent vous aideront à faire un usage éthique et responsable des systèmes d’IA, lorsqu’autorisés.
+Vérifiez que l'usage est autorisé
+Avant d’utiliser des outils d’IA générative dans vos cours et vos travaux, assurez-vous que la personne responsable l’autorise explicitement dans son plan de cours. Rappelez-vous que les règles peuvent différer d’un cours à l’autre. Dans le doute, vérifiez auprès de la personne responsable du cours.
+Faites preuve de transparence
+Si vous avez l’autorisation d’utiliser un outil d’IA dans un cours, faites-le en respectant les consignes données à cet effet par la personne responsable du cours. Mentionnez toute utilisation de l’IA générative en respectant les normes de citation spécifiques à ce type de contenu. Au besoin, vérifiez les attentes de la personne responsable si celles-ci ne vous semblent pas claires.
+Faites preuve de prudence
+Agissez avec précaution en matière de confidentialité et de respect du droit d’auteur lorsque vous utilisez un outil d’IA. Ne copiez ou ne téléversez jamais de renseignements personnels, d’informations confidentielles ou de contenus protégés par le droit d’auteur dans un système d’IA.
+Tenez compte des limites de l'IA générative
+Même si les outils d’IA peuvent générer du contenu convaincant, ils ne sont pas en mesure d’évaluer la qualité ou la justesse du contenu proposé. Ces outils sont souvent biaisés et proposent parfois des contenus erronés ou complètement faux, d’où l’importance d’évaluer les contenus générés en faisant preuve de pensée critique et de vigilance. Utilisez des sources fiables pour vérifier l’ensemble du contenu produit par l’outil d’IA avant de l’utiliser dans vos travaux ou tout document. Vous êtes responsable de vérifier et d’évaluer soigneusement la fiabilité de toutes les informations que vous utilisez dans la réalisation des activités liées à un cours.
+Priorisez votre apprentissage
+Bien que les outils d’IA générative puissent soutenir votre cheminement dans vos études, ces derniers ne peuvent atteindre à votre place les objectifs d’un cours ou développer les compétences requises. Assurez-vous que vous êtes vous-même en mesure de démontrer votre compréhension des contenus, dans le contexte d’une discussion sur le sujet par exemple, ou de mobiliser les compétences requises dans différents contextes.
+Le contenu du texte produit par l'Université McMaster a été adapté pour les besoins de l'Université Laval.
+Principes directeurs concernant l’IA dans l’enseignement et l’apprentissage
+Cinq principes concernant l’IA dans l’enseignement et l’apprentissage ont été rédigés pour soutenir la réflexion sur les enjeux et opportunités liés à la présence des outils d’intelligence artificielle. Ils s’adressent à la communauté étudiante ainsi qu’au corps professoral et enseignant.
+Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage (PDF)
+Formations et ressources
+Formations
+Exploiter l’intelligence artificielle générative , monPortail
+Utiliser les outils d’IA en recherche documentaire (Copilot, Elicit, Web of Science Research Assistant) , Bibliothèque
+Droit d'auteur et utilisation responsable
+Vidéo - L’IA et le Règlement disciplinaire à l’intention des personnes étudiantes , Bureau du droit d’auteur
+L’intelligence artificielle et le droit d’auteur , Bureau du droit d’auteur
+Outil d’aide à la décision - Est-ce que je peux utiliser un robot conversationnel? (PDF) , Bureau du droit d’auteur
+Pourquoi la sobriété numérique? (PDF) , Obvia
+Définition et vocabulaire
+Vidéo - L’intelligence artificielle générative , Service de soutien à l’enseignement
+Abécédaire de l’IA , Obvia
+Une intelligence artificielle bien réelle: les termes de l’IA , Office québécois de la langue française
+Accès gratuit à Copilot
+La version protégée de l’agent conversationnel Copilot est accessible aux membres de la communauté étudiante de l’Université Laval par le biais de la licence Microsoft Office 365. Consultez la page Copilot pour savoir comment vous connecter.

@@ -1,0 +1,26 @@
+URL: https://www.mcgill.ca/libraries/about/policies-and-notices/statement-ai
+Final URL: https://www.mcgill.ca/libraries/about/policies-and-notices/statement-ai
+Title: McGill Libraries Statement on Artificial Intelligence (AI) | Libraries - McGill University
+Fetched: 2026-12-03
+
+Introduction
+To facilitate a positive integration and in alignment with McGill University’s Recommendations on Generative AI (approved September 2023), McGill Libraries are committed to fostering the ethical and responsible use of AI. The purpose of this document is to share how McGill Libraries will support this through the provision of information literacy instruction, training on engaging with AI tools, and, where appropriate, thoughtful integration of these tools into teaching, learning, and research. Maintaining high standards of academic integrity and protecting the privacy of our users remain core to our activities.
+Challenges and Opportunities
+AI tools can provide a wide variety of opportunities for libraries and our users. These include expanding access to content, streamlining processes for collection management and enabling new forms of research and creativity with collections. However, we acknowledge that these potential benefits are also accompanied by a range of ethical challenges such as data protection issues, copyright infringement risks, equity of access, bias, and environmental impact.
+Support for Information Literacy
+McGill Libraries are dedicated to helping users develop information literacy and critical thinking skills to navigate both the opportunities and challenges that AI presents. Through instruction, expert guidance, and workshops, we proactively promote and advocate for the responsible use of AI with an informed approach. We also support and collaborate with instructors, students and researchers who wish to integrate AI tools into their work.
+Integration of AI in Third-Party Resources
+McGill Libraries provide access to a wide range of electronic resources, many of which include AI-powered features, such as AI-assisted searching. These functions are often automatically integrated into the platforms by the publishers and vendors. Similarly, AI-generated content may be provided by publishers and vendors. However, when local customization is possible, we consider the following factors before enabling any AI-related features or content:
+Quality of the AI: Has the publisher or vendor provided transparent information about the sources of data used to train the AI? Does the AI provide relevant and reliable information? Are citations available and correct? Are there any indications of bias or censorship?
+Privacy protection: Are conversations, chat history, or user information retained, used, or made available to third parties for AI-model training purposes?
+Environmental impact: Has the publisher or vendor disclosed any environmental impacts associated with the AI tool? Have they carried out any mitigation measures to offset the negative impact?
+Ethical considerations: Are there known concerns regarding labour conditions? Does it rely on the work of incarcerated individuals?
+Cost: Even if the AI-related features are deemed useful, is there an additional cost? Is it affordable and reasonable given our user needs and the additional values obtained?
+We recognize that not all information may be made available to us during the evaluation process. Nonetheless, these considerations guide our commitment to making informed, ethical, and responsible decisions.
+Feedback and Resources
+McGill Libraries aim to foster a positive integration of AI tools, where appropriate, in support of McGill University’s academic mission. Should you have any questions or concerns, please contact us.
+For general information on AI, please consult the AI library guide or reach out to your liaison librarian.
+For questions or concerns about library resources utilizing AI, please contact us .
+Visit the dedicated webpage for information on digital standards and governance for generative AI .
+Date: October 26 th , 2026
+Submitted to Library Council by the AI Working Group

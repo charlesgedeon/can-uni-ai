@@ -1,0 +1,51 @@
+URL: https://www.queensu.ca/ai/strategic-framework/guiding-principles-responsible-use
+Final URL: https://www.queensu.ca/ai/strategic-framework/guiding-principles-responsible-use
+Title: Guiding principles for the responsible use of generative AI | Artificial Intelligence
+Fetched: 2026-12-03
+
+Queen’s promotes the responsible use of generative AI across our community and has defined five guiding principles to help students, staff, and faculty make informed, effective decisions about integrating it into their work.
+Each principle below includes quick self-assessment questions to help users judge whether a use is prohibited, permitted, encouraged, or required. These checks confirm that benefits outweigh risks and that use aligns with responsible practice. People remain accountable for all artificial intelligence (AI) supported activity, and AI should enhance human work even when it automates routine tasks.
+In some cases, expert AI or algorithmic impact assessments may be needed to confirm that a use is safe and appropriate.
+If you are using internal or confidential data, use only Queen’s-approved AI tools like LibreChat and Microsoft Copilot with Queen’s single sign-on. If only general data is involved, external tools may be acceptable with caution.
+Expand All
+Collapse All
+Human-centric use
+Generative AI tools may change how people work across the university, but they do not alter the value or impact of that work. When used thoughtfully, they can support tasks and help shift effort toward higher priority activities. Community members remain responsible for ensuring that AI supports human judgment and capability rather than replacing it.
+Ask whether the use of AI in this context will:
+Increase productivity in a meaningful way.
+Create content or opportunities that strengthen human outcomes.
+Make or adjust decisions in a careful and accountable manner.
+Handle repetitive or tedious tasks so people can focus on other priorities.
+Safeguarding data
+The use of AI tools can introduce data security and privacy risks, and we must ensure that any benefits do not compromise the integrity or confidentiality of university information. Community members are responsible for understanding how their data is used, stored, retained, and disclosed, and for ensuring that appropriate safeguards are in place throughout the life of the system.
+Ask whether the use of AI involves:
+processing information classified as confidential or internal under the Queen’s Data Classification Standard ; if yes, use only Queen’s approved AI tools
+clear terms that specify who owns the data and information submitted
+clear terms that specify who owns any outputs created
+clear explanations of how the data, its processing, and the supporting systems will be protected
+Accuracy and fairness
+AI-generated output can contain bias, errors, or false information. Content must be reviewed and checked against reliable sources. Community members are responsible for the quality, accuracy, and appropriateness of any outputs or decisions that result from these systems and for ensuring they do not reflect gender, cultural, or other biases. Anyone using an AI tool is accountable for the outputs they choose to use.
+Ask whether the output will be reviewed for:
+accuracy and completeness to avoid misleading or false information
+relevance and appropriateness for the intended use
+freedom from gender, cultural, systemic, and other forms of bias
+Equally important is the quality of the input used to generate AI content. Community members are responsible for ensuring that the data they provide is accurate, relevant, appropriate, and free from discriminatory assumptions.
+Ask whether the input will be reviewed to ensure:
+no misleading or false information is included
+it is relevant and appropriate for the task
+it is free from gender, cultural, and other discriminatory bias
+Openness
+People will respond differently to the use of AI tools, and they should be informed when these tools are involved. Transparency supports trust and helps ensure that concerns are acknowledged. Community members are responsible for communicating openly about how they use AI to create content or make decisions that may affect others.
+Ask whether:
+there is a requirement to cite or disclose the use of AI for this purpose
+the outcomes or decisions produced have impacts for community members
+those affected have been informed that AI was used
+a process exists for community members to provide feedback on outcomes or decisions made with AI
+Accountability
+Accountability for the use of AI tools rests with community members. Responsible practice supports research impact, academic integrity, and effective operations across the university. Ongoing education and training help ensure that people make informed choices and use these systems appropriately. Community members are responsible for ensuring that their use of AI is ethical, necessary, and aligned with university values.
+Ask whether:
+the use of AI for this purpose violates any university policy
+it has been authorized or approved
+clear guidelines or instructions have been provided
+it supports or is integrated into an existing operational, research, administrative, or academic process
+training is required for you or others before using AI for this purpose

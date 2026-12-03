@@ -235,7 +235,7 @@ async function discover(inst) {
   })));
   fs.writeFileSync(path.join(OUT, "candidates.csv"), L.toCsv(rows));
 
-  // Recall against what's already in the sheet (only for institutions scanned).
+  // Recall against what's already in data/resources.csv (only for institutions scanned).
   const scanned = new Map(results.map(r => [L.fold(r.institution), r]));
   const checks = known.filter(k => scanned.has(L.fold(k.Institution))).map(k => {
     const r = scanned.get(L.fold(k.Institution));
