@@ -1,5 +1,5 @@
 import csv,os,re,json,sys,unicodedata
-ROOT='/home/user/can-uni-ai'
+import os as _o; ROOT=_o.path.dirname(_o.path.dirname(_o.path.abspath(__file__)))
 AI=re.compile(r'\b(AI|IA|IAg|GenAI|GAI|ChatGPT|LLMs?|Copilot)\b|artificial intelligence|intelligence artificielle|generative|générative',re.I)
 W=r'[\s\S]{0,%d}'
 T={

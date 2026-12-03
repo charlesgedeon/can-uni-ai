@@ -40,8 +40,8 @@ for grp,name,tag in NAMES:
             elif d.get('all') and i not in d.get('reject',[]) and c[tag].get(i):
                 sc,pid,u,s=c[tag][i][0]; ev=(pid,u,trim(s,tag))
         rows.append({'Institution':i,'Group':grp,'Tag':name,'Value':'Yes' if ev else 'Not found','Page ID':ev[0] if ev else '','URL':ev[1] if ev else '','Evidence (quote)':ev[2] if ev else '','Checked':'2026-12-03'})
-w=csv.DictWriter(open('/mnt/project-files/taxonomy/tags-2026-12.csv','w',newline=''),fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
-json.dump(rows,open('taxonomy/rows.json','w'),ensure_ascii=False)
+w=csv.DictWriter(open('taxonomy/tags-2026-12.csv','w',newline=''),fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+
 from collections import Counter
 cnt=Counter(r['Tag'] for r in rows if r['Value']=='Yes')
 for g,n,t in NAMES: print(f'{n:35} {cnt[n]:3}')
