@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Landing page directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm design review memo, the site's own maroon and Newsreader.
+   IDEA: a contact sheet — three prototypes laid side by side to choose from.
+   PICTURE: real screenshots of each working prototype.
+   COLOUR and TYPE: site tokens; white paper, maroon accent, serif titles.
+   LAYOUT: finding first, then three option cards, then what to do regardless. */
+:root{color-scheme:light dark;--bg:light-dark(#F6F4F2,#17130f);--card:light-dark(#fff,#221c18);--ink:light-dark(#1C1917,#f1ebe6);--ink2:light-dark(#453D38,#cfc5bd);--muted:light-dark(#6E635C,#a79c94);--line:light-dark(#E4DEDA,#3a312b);--maroon:light-dark(#8E1B1B,#e59a90);--tint:light-dark(#FBEEEE,#3a1f1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--maroon)}
+.top{background:#8E1B1B;color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(4vw,16px)}
+.top .wrap{padding-block:clamp(28px,4vw,52px)}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:500;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,1.4rem + 2.4vw,3rem);line-height:1.06;max-width:24ch}
+.lede{margin:14px 0 0;max-width:66ch;font-size:1.0625rem;color:rgba(255,255,255,.88)}
+.band{padding-block:clamp(28px,4vw,52px)}
+h2{font-size:1.75rem;line-height:1.15;margin-bottom:6px}
+.note{color:var(--muted);margin:0 0 22px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.opt a.shot{display:block;aspect-ratio:1366/820;overflow:hidden;border-bottom:1px solid var(--line);background:#fff}
+.opt img{width:100%;display:block}
+.opt .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.opt h3{font-size:1.375rem;line-height:1.2}
+.opt p{margin:0;color:var(--ink2);font-size:.9375rem}
+.opt dl{margin:0;display:grid;grid-template-columns:6.2rem minmax(0,1fr);gap:6px 10px;font-size:.875rem}
+.opt dt{color:var(--muted)}
+.opt dd{margin:0}
+.go{margin-top:auto;padding-top:6px}
+.go a{display:inline-block;background:#8E1B1B;color:#fff;text-decoration:none;font-weight:650;font-size:.9375rem;padding:11px 16px;border-radius:6px;min-height:44px}
+.rec{background:var(--card);border:1px solid var(--line);border-left:0;border-radius:16px;padding:22px 24px}
+.rec p{margin:8px 0 0;max-width:72ch;color:var(--ink2)}
+ul.fix{margin:0;padding-left:1.2em;max-width:74ch;color:var(--ink2)}
+ul.fix li{margin:8px 0}
+ul.fix b{color:var(--ink)}
+.foot{color:var(--muted);font-size:.875rem;padding-bottom:40px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1>Three ways to show why canuniai.ca matters in the first screen</h1>
+  <p class="lede">Today a visitor lands on a title, a search box and four filters. The reason the project matters (universities giving opposite answers to the same question) is two clicks away under Insights. Each prototype below puts it in the first screen for a different visitor. They're working pages with the real data and the full directory underneath, so click around.</p>
+</div></header>
+
+<main>
+<section class="band"><div class="wrap">
+  <h2>The three directions</h2>
+  <p class="note">Same site, same colours, a different first screen. The directory below each one is unchanged.</p>
+  <div class="grid">
+    <article class="opt">
+      <a class="shot" href="explore-a.html"><img src="assets/explore-shots/a.png" alt="Prototype A: headline 'Same question, opposite answers' with York and TMU quotes side by side"></a>
+      <div class="body">
+        <h3>A. Same question, opposite answers</h3>
+        <p>Leads with the contradictions. Tabs switch between four questions, each with two real quotes side by side, such as York and TMU on the silent syllabus.</p>
+        <dl><dt>Best for</dt><dd>First-time visitors, LinkedIn traffic, instructors</dd>
+            <dt>Bets on</dt><dd>The disagreement is the story</dd>
+            <dt>Trade-off</dt><dd>Needs a fresh pair of quotes when new contradictions turn up</dd></dl>
+        <p class="go"><a href="explore-a.html">Open prototype A</a></p>
+      </div>
+    </article>
+    <article class="opt">
+      <a class="shot" href="explore-b.html"><img src="assets/explore-shots/b.png" alt="Prototype B: 'What does your university say about AI?' with a report card for Toronto Metropolitan University"></a>
+      <div class="body">
+        <h3>B. What does your university say?</h3>
+        <p>Leads with a lookup. Pick any of 98 institutions and see its documents plus its position on the five disputed questions, or that it hasn't taken one.</p>
+        <dl><dt>Best for</dt><dd>Students, instructors, administrators checking their own campus</dd>
+            <dt>Bets on</dt><dd>People care most about their own institution</dd>
+            <dt>Trade-off</dt><dd>Most institutions show "not addressed" for most questions, which is honest but sparse</dd></dl>
+        <p class="go"><a href="explore-b.html">Open prototype B</a></p>
+      </div>
+    </article>
+    <article class="opt">
+      <a class="shot" href="explore-c.html"><img src="assets/explore-shots/c.png" alt="Prototype C: the Queen's quote with four headline numbers and a citation strip"></a>
+      <div class="body">
+        <h3>C. The briefing</h3>
+        <p>Leads with your strongest hook: the Queen's quote on agentic AI, four headline numbers, and a strip with the update date, open data and methods.</p>
+        <dl><dt>Best for</dt><dd>Journalists, senior administrators, policy people</dd>
+            <dt>Bets on</dt><dd>Numbers and a quotable line build authority</dd>
+            <dt>Trade-off</dt><dd>Goes stale fastest, and says least to a student</dd></dl>
+        <p class="go"><a href="explore-c.html">Open prototype C</a></p>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="rec">
+    <h2>My recommendation: A, with B's lookup behind its button</h2>
+    <p>A explains why the project matters in about five seconds, and it works for every kind of visitor. Its "What does your university say?" button would open B's lookup instead of just scrolling to the directory, so a visitor goes from "universities disagree" to "here's where mine stands" in one step. C's numbers are better used in LinkedIn posts, on the About page, and as a press page for journalists.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Worth doing whichever direction you pick</h2>
+  <ul class="fix">
+    <li><b>Retire the "Something to notice" prompts.</b> They were written before the December rescan and some now contradict the insights. One says only a handful of institutions mention environmental impact, while the current insight counts more than 20.</li>
+    <li><b>Make the tagline say why, not what.</b> "Every published generative-AI policy… in one place" describes the tool. Something like "Where Canadian universities agree, and where they give students opposite answers, on AI" says why it's worth reading.</li>
+    <li><b>Fix the clipped header on phones.</b> On a phone the title and the Directory link run off the left edge. It's a one-line CSS fix, already made on the prototype branch.</li>
+  </ul>
+</div></section>
+</main>
+<footer class="wrap foot">Prototypes built 3 December 2026 from the repo's data/*.csv. Every quote comes from the insights published on the site, which were checked against the source pages that day.</footer>
+</body>
+</html>

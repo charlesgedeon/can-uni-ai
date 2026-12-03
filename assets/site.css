@@ -98,7 +98,7 @@ ul { margin: 0; padding: 0; }
 .masthead__inner {
   display: flex; flex-wrap: wrap; align-items: center;
   justify-content: space-between; gap: 18px;
-  padding: 22px 0 20px;
+  padding-block: 22px 20px;
 }
 .masthead__title { text-decoration: none; color: #fff; display: block; }
 .masthead__title h1 {
@@ -546,7 +546,7 @@ table.cmp-table td li { margin-bottom: 4px; }
    ================================================================== */
 .foot {
   border-top: 1px solid var(--line);
-  padding: 26px 0 40px; margin-top: 40px;
+  padding-block: 26px 40px; margin-top: 40px;
   font-size: .8125rem; color: var(--muted);
   display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
 }
@@ -566,7 +566,7 @@ table.cmp-table td li { margin-bottom: 4px; }
 
 @media (max-width: 700px) {
   .wrap { padding: 0 14px; }
-  .masthead__inner { padding: 16px 0 14px; gap: 12px; }
+  .masthead__inner { padding-block: 16px 14px; gap: 12px; }
   .masthead__right { width: 100%; justify-content: space-between; }
   .nav { gap: 0; margin-left: -11px; }
   .nav a { padding: 6px 9px; font-size: .8125rem; }
