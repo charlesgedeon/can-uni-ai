@@ -1,166 +1,247 @@
 Insight ID,Order,Emoji,Title,Summary,Body (Markdown),Publish
-I001,10,📘,How many unis call it a ‘policy’ vs ‘guidelines’?,"The short answer: almost none call it a *policy*. Across Canadian universities, GenAI documents are overwhelmingly framed as guidelines, guidance, or principles rather than as a single, institution-wi","> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+I001,10,📘,How many unis call it a ‘policy’ vs ‘guidelines’?,"Still very few call it a policy, and where real policies now exist they mostly govern staff, IT and procurement rather than the classroom.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
 
-**The short answer:** almost none call it a *policy*. Across Canadian universities, GenAI documents are overwhelmingly framed as **guidelines, guidance, or principles** rather than as a single, institution-wide AI policy.
+**The short answer:** still very few. Only 9 of the 197 documents in this directory are policies. The rest are guidelines, guidance, principles, statements and resource hubs. What has changed since mid-2025 is that genuine, numbered, approved policies now exist, and they mostly govern **staff, IT systems and procurement rather than the classroom**.
 
-This wording choice is not accidental. It reflects a pattern where AI is treated primarily as a **pedagogical issue**, with flexibility left to instructors, rather than as a rigid compliance framework.
+### 🏛️ Real policies, aimed at operations
 
-### 📌 “Policy” is the exception
+- [University of Regina, OPS-080-050](https://www.uregina.ca/policy/browse-policy/policy-ops-080-050.html): an *Operations* policy approved by the President in May 2025, addressed to all university employees.
+- [Wilfrid Laurier University, Policy 9.6](https://wlu.ca/about/governance/assets/resources/9.6-use-procurement-and-developmnt-of-generative-artificial-intelligence.html): covers the use, **procurement and development** of GenAI, approved in May 2025, with an impact assessment process for new tools.
+- [SAIT, AD.2.15.3](https://www.sait.ca/assets/documents/about-sait/policies-and-procedures/administration/ad-2-15-3-use-of-ai-technologies-at-sait.pdf): sits under the Board's acceptable-use policy for computing resources (May 2025).
+- [Université de Montréal, Directive 10.70](https://secretariatgeneral.umontreal.ca/public/secretariatgeneral/documents/doc_officiels/reglements/administration/adm10_70-Directive_utilisation_IA_generative.pdf): a directive for **administrative staff**, last amended in May 2026.
 
-- [University of Ottawa (Faculty of Medicine / Graduate Studies)](https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage)
-- [MacEwan University](https://www.macewan.ca/about-macewan/teaching/resources/generative-ai/)
-- [Western University](https://ai.uwo.ca/Guidance/index.html)
-- [Simon Fraser University](https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html)
+### 🎓 The teaching exception
 
-When “policy” appears, it is usually tied to **institutional governance, risk, or compliance** rather than classroom practice.
+- [Trinity Western University, Series A 2-30](https://www.twu.ca/sites/default/files/2026-02/Series%20A%202-30%20Use%20of%20Generative%20AI%20in%20Teaching%20and%20Learning.pdf) is a Senate-approved policy on GenAI in teaching and learning. It permits use within limits: AI must not subvert critical thinking or substitute for a student's personal involvement in producing their work.
 
-### 🧩 “Guidelines” are the dominant framing
+### 🏫 Policy at the department level
 
-- [University of Waterloo](https://uwaterloo.ca/generative-ai/ai-use-principles-and-guidelines)
-- [Concordia University](https://www.concordia.ca/ctl/tech-tools/teach-with-technology/guidelines-gen-ai.html)
-- [Algoma University](https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/)
-- [Trent University](https://www.trentu.ca/ai-trent/ai-guidance/guidance-faculty)
-- [Thompson Rivers University](https://aieducation.trubox.ca/)
+Where the word ""policy"" reaches students, it is often a department or program speaking: [Acadia History and Classics](https://history.acadiau.ca/departmental-ai-policy.html), [Acadia Law and Society](https://laws.acadiau.ca/program-info/artificial-intelligence.html) and [Brandon English](https://www.brandonu.ca/english/acceptable-ai-use).
 
-These documents are often described as *living* or *iterative* resources and are commonly authored by teaching & learning units or libraries.
+### 🧩 Guidelines are still the default
 
-### 🧠 Some go even softer: “principles” and “recommendations”
+Most institutions still publish guidelines, often described as living documents: [Concordia](https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html), [UBC](https://genai.ubc.ca/guidelines-for-all-uses-of-genai-in-teaching-learning/), [UFV (January 2026)](https://www.ufv.ca/media/assets/teaching--learning-centre/forms/AI-Guidelines-21-01-2026.pdf) and [SFU (November 2025)](https://www.sfu.ca/content/dam/sfu/main/SFU-Learning-and-Teaching-with-AI-Guidelines-Nov2025.pdf).
 
-- [University of British Columbia](https://genai.ubc.ca/guidance/principles/)
-- [University of Calgary](https://teaching-learning.ucalgary.ca/resources-educators/generative-ai-teaching-and-learning)
-- [York University](https://www.yorku.ca/teachingandlearning/gen-ai/)
-- [University of Guelph](https://www.uoguelph.ca/vpacademic/avpa/generative-ai-teaching-and-learning/)
+### 🆕 Two newer labels: ""framework"" and ""balises""
 
-**Quick mental model:**
- *Policy* = laws of the land · *Guidelines* = rules of the house · *Principles* = how we want to think about it.",Yes
-I002,20,✍️,Who actually writes GenAI guidance at Canadian universities?,"One of the clearest patterns in the dataset is who is tasked with authoring GenAI guidance. Rather than being owned by a single office, responsibility is distributed across several institutional actor","> **Disclosure:** This insight reflects synthesis by **ChatGPT 5.2** across the resources in this directory, using URL patterns and known institutional units to infer authorship.
+Since 2025 a third genre has appeared: the institution-wide **framework** ([Carleton](https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf), [Alberta](https://www.ualberta.ca/en/artificial-intelligence/artificial-intelligence-framework.html), [Mount Royal](https://www.mtroyal.ca/AI/framework-responsible-ai.htm), [Concordia](https://www.concordia.ca/provost/about/areas/ai-engagement-framework.html)). Quebec universities prefer **balises** (guideposts): [UQAT](https://www.uqat.ca/resources/pdf/uqat/ia/balises-utilisation-ia.pdf), [Sherbrooke](https://www.usherbrooke.ca/ssf/enseignement/intelligence-artificielle-ia/outils/balises-dutilisation-des-outils-diag), [INRS](https://inrs.ca/wp-content/uploads/REF-2025-Balises-utilisation-responsable-IA-etudes-20251010.pdf). See *From teaching tips to institutional frameworks* below.
 
-One of the clearest patterns in the dataset is **who** is tasked with authoring GenAI guidance. Rather than being owned by a single office, responsibility is distributed across several institutional actors.
+**Quick mental model:** *Policy* = rules for the institution's own systems and staff · *Framework* = the institution's stated position · *Guidelines* = rules of the house for each course · *Principles* = how we want to think about it.",Yes
+I002,20,✍️,Who actually writes GenAI guidance at Canadian universities?,"Teaching centres and libraries write most of it, but provosts, senates and IT departments are now taking a larger share.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
 
-### The three most common authors
+**The short answer:** teaching centres and libraries still write most of it, but central leadership, governance bodies and IT departments are taking a bigger share as guidance hardens into policy.
 
-- **Teaching & Learning units:** often framing AI through pedagogy, assessment design, and instructor autonomy.
-- **Libraries:**especially where AI intersects with research literacy, citation, and student-facing use.
-- **Provost or central academic offices:** typically when guidance is tied to institutional strategy or academic integrity.
+### 📊 Who issued the 197 documents in this directory
 
-Less commonly, guidance is authored at the **faculty or school level** (for example, in medicine or graduate studies), usually where AI use has discipline-specific stakes.
+- **Teaching & Learning centres:** 54
+- **Libraries:** 44
+- **University-wide / unattributed:** 44
+- **Provost or academic leadership:** 29
+- **Academic integrity offices:** 15
+- **Faculties or schools:** 9
+- **IT services:** 2
 
-**Why this matters:** who writes the document often signals *how AI is being framed*—as a teaching practice issue, a research skills issue, or a governance concern—long before the word “policy” ever appears.",Yes
-I003,30,🌱,The environment: from hidden cost to strategic pillar,"The short answer: most universities barely mention the environmental footprint of generative AI but the ones that do, do so very deliberately.","> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+*These counts come from the directory's own ""Issued By"" field.*
 
-**The short answer:** most universities barely mention the environmental footprint of generative AI but the ones that do, do so very deliberately.
+### What each author tends to emphasise
 
-Across Canadian institutions, environmental impact is usually treated as an *implicit* concern (if it appears at all). Only a small subset explicitly acknowledge that “the cloud” has a physical footprint, powered by data centres that consume significant amounts of electricity, water, and raw materials.
+- **Teaching & Learning centres** frame AI through course design, assessment and instructor choice.
+- **Libraries** write most of the student-facing material: citation, research literacy, and increasingly the ethics (environment, labour, Indigenous knowledge).
+- **Provosts and senates** write when there is something to decide: detectors, misconduct, or a formal framework. Examples are [Memorial's Senate statement](https://mun.ca/senate/media/production/memorial/administrative/senate/media-library/reports/Statement%20on%20Generative%20AI.pdf) and [Queen's Provost statements](https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements).
+- **IT services** appear when the question is which tools are safe to use, as in [McGill IT's AI guidelines](https://www.mcgill.ca/it/ai/ai-guidelines).
+
+**Why this matters:** who writes the document still signals how AI is framed. Since 2025, more of it is owned centrally, by provosts, senates and boards, which tends to bring firmer and more uniform rules.",Yes
+I003,30,🌱,The environment: from hidden cost to strategic pillar,"Environmental cost has gone from a rare mention to a standard item: more than 20 institutions now raise it, and several turn it into a rule of use.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
+
+**The short answer:** this is no longer a rare mention. More than 20 institutions in the directory now raise the environmental cost of generative AI, and a growing number go beyond awareness to tell people to **use less**.
 
 ### 🚰 Making energy visible
 
-- [University of New Brunswick (UNB)](https://lib.unb.ca/guides/artificial-intelligence-ai-undergraduate-students) explicitly warns that data centres require enormous amounts of energy and water for cooling, noting that a single generative AI query can consume far more energy than a standard Google search.
+- [University of New Brunswick](https://lib.unb.ca/guides/artificial-intelligence-ai-undergraduate-students) explains that ""the cloud"" means physical data centres that need raw materials, energy and water, and produce electronic waste.
+- [University of Guelph](https://guides.lib.uoguelph.ca/GenAIStudents) lists ""increased electricity demand and water consumption"" among the basic risks students should know about.
+
+### 🇫🇷 Quebec's *sobriété numérique* (digital restraint)
+
+The clearest new pattern comes from Quebec, where institutions ask for **restraint**, not just awareness:
+- [UQAM](https://enseigner.uqam.ca/ia-enseignement/principes/) asks users to learn about the environmental footprint and favour *sobriété numérique*.
+- [UQAT's balises](https://www.uqat.ca/resources/pdf/uqat/ia/balises-utilisation-ia.pdf), adopted in June 2026, ask the whole community to practise digital restraint and weigh the environmental impact and alternatives before using AI.
+- [Université de Sherbrooke](https://www.usherbrooke.ca/intelligence-artificielle/ia-udes/principes-directeurs-pour-utilisation-des-sia) says to choose the right tool: if a search engine or an everyday tool can do the job, use that instead of generative AI.
+- [INRS](https://inrs.ca/les-etudes/services-ressources-etudiants/utilisation-responsable-de-lintelligence-artificielle/) and [UQAR](https://www.uqar.ca/luniversite/intelligence-artificielle/) both list environmental impact as something to weigh in responsible use.
+
+### ⚖️ From advice to expectation
+
+- [Cape Breton University](https://www.cbu.ca/about-cbu/artificial-intelligence-at-cape-breton-university/) makes it an **employee expectation** to stay mindful of AI's footprint, naming energy demand, data centre emissions and e-waste.
+- [SFU's November 2025 guidelines](https://www.sfu.ca/content/dam/sfu/main/SFU-Learning-and-Teaching-with-AI-Guidelines-Nov2025.pdf) ask that AI integration be limited to applications with clear educational value, citing its climate commitments.
+- [University of Windsor](https://www.uwindsor.ca/ai/305/generative-ai-students) advises using AI only when necessary, and for the minimum amount needed.
+- [Wilfrid Laurier](https://students.wlu.ca/academics/support-and-advising/academic-integrity/gen-ai-student-resource-hub.html) reminds students that ""every use of gen AI has an environmental cost"".
 
 ### 🌿 Sustainability as strategy
 
-- [Kwantlen Polytechnic University (KPU)](https://www.kpu.ca/generative-ai) lists **Sustainability** as one of its five Generative AI Strategic Commitments, stating that AI adoption decisions should be informed in part by analysis of environmental impact.
-
-### ⚡ Mitigation over avoidance
-
-- [University of British Columbia (UBC)](https://genai.ubc.ca/guidance/principles/) includes *Mitigating Ecological Impacts* in its GenAI principles, advising users to favour vendors that leverage renewable energy to offset the significant electricity demands of AI systems.
+- [Kwantlen Polytechnic University](https://www.kpu.ca/generative-ai) still lists **Sustainability** among its five Generative AI Strategic Commitments.
+- [UBC](https://genai.ubc.ca/guidance/principles/) keeps ""Social and Environmental Impact"" in its principles.
 
 ### ⚖️ Environmental impact as an ethical issue
 
-- [University of Prince Edward Island (UPEI)](https://sites.google.com/view/instructional-resources/guidance-on-using-generative-ai-in-teaching-and-learning)
-- [Concordia University](https://www.concordia.ca/ctl/tech-tools/teach-with-technology/guidelines-gen-ai.html)
-- [Wilfrid Laurier University](https://researchcentres.wlu.ca/teaching-and-learning/building/generative-ai-in-teaching-and-learning.html)
+[Concordia](https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html) and [UPEI](https://sites.google.com/view/instructional-resources/guidance-on-using-generative-ai-in-teaching-and-learning) list environmental costs alongside labour, bias and intellectual property as reasons for caution.
 
-These institutions reference environmental costs alongside other ethical risks such as labour exploitation, bias, and data governance, positioning energy use and carbon footprint as part of AI’s broader ethical profile.
+**Context:** research on the marginal environmental impact of generative AI is active and contested, with debates about efficiency gains, rebound effects and vendor transparency. The guidance mostly does not engage with those numbers. It treats the impact as real and asks for proportionate use.",Yes
+I004,40,🧠,"Consciousness: the “math, not magic” defence","Universities treat AI consciousness as a misconception to correct, and the newer guidance goes further by policing the vocabulary we use about AI.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
 
-**Context:** The environmental impact of data centres long predates generative AI. Cloud computing, streaming, and large-scale digital infrastructure have raised similar concerns for over a decade. Today, there is active—and sometimes contentious—research on the marginal environmental impact of generative AI, including debates about efficiency gains, rebound effects, and limited vendor transparency.",Yes
-I004,40,🧠,"Consciousness: the “math, not magic” defence",The short answer: universities generally don’t treat “AI consciousness” as a live possibility to plan for — they treat it as a misconception to correct. The guidance focuses heavily on de-anthropomorp,"> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+**The short answer:** universities still treat ""AI consciousness"" as a **misconception to correct**, not a possibility to plan for. The newer guidance goes a step further and questions the vocabulary itself, because words like *hallucinate*, *reason* or *imagine* invite people to treat these tools as minds.
 
-**The short answer:** universities generally don’t treat “AI consciousness” as a live possibility to plan for — they treat it as a **misconception to correct**. The guidance focuses heavily on **de-anthropomorphizing** these tools so students don’t trust them too deeply (or mistake fluency for understanding).
+### 🚫 ""Not sentient"" (and not doing your thinking)
 
-### 🚫 “Not sentient” (and not doing your thinking)
+- [Vancouver Island University](https://wordpress.viu.ca/ciel/2023/09/01/what-does-ai-mean-in-your-classroom/) is explicit: ""AI is not sentient. It cannot reason, analyze or think critically. That means that we have to do that work for it.""
 
-- [Vancouver Island University (VIU)](https://wordpress.viu.ca/ciel/2023/09/01/what-does-ai-mean-in-your-classroom/) is explicit: AI is not sentient, cannot reason, and cannot think critically, meaning humans still have to do that work.
+### 📊 ""Fancy math"", not understanding
 
-### 🧍‍♂️ Anthropomorphism warnings
+- [BCIT](https://libguides.bcit.ca/AI-learning) calls a chatbot ""fancy math predicting what word is most likely to come next"".
 
-- [Capilano University](https://cte.capilanou.ca/generative-ai/) warns against attributing human-like qualities to LLMs, especially when we describe them with verbs like “reason,” “create,” or “imagine.”
+### 🧍 Watching our words
 
-### 📊 “Predictive text” framing: probability, not understanding
-
-- [University of Winnipeg](https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html) emphasizes how these systems generate plausible next words from patterns, a statistical process, not comprehension.
-- [McGill University](https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning) similarly frames LLMs as tools that can sound confident while being wrong, reinforcing the need for verification and judgement.
-
-### 👤 “Human-in-the-loop”: the accountability anchor
-
-- [Queen’s University](https://www.queensu.ca/provost/teaching-and-learning/statements-guidelines-and-resources/teaching-and-learning-statements) reinforces that responsibility and academic judgement remain with the human user, regardless of how polished the output looks.
-- [Western University](https://ai.uwo.ca/Guidance/index.html) similarly emphasizes informed, accountable use, treating AI as an assistive system, not an authority.
+- [Capilano University](https://cte.capilanou.ca/generative-ai/) warns that describing LLMs with verbs like ""reason"", ""create"" or ""imagine"" anthropomorphizes them.
+- [UQAM](https://enseigner.uqam.ca/ia-enseignement/principes/) tells users to treat AI tools as **assistants for specific tasks, not as someone to chat with amicably**, precisely to resist anthropomorphism.
+- [Université de Montréal's library](https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag) prefers *fabulation* (confabulation) to ""hallucination"", calling the latter a distant and anthropomorphic analogy.
+- [MacEwan University](https://libguides.macewan.ca/ai/ethical/academic_integrity) has a dedicated library section on ""Anthropomorphism and AI Hype"".
 
 ### 🔭 A future-facing counterpoint (from industry)
 
-Interestingly, Microsoft AI CEO Mustafa Suleyman argues that what he calls *“seemingly conscious AI”* is approaching, not because machines are truly conscious, but because they may soon be able to **convince people** they are. His essay is here: [Seemingly conscious AI is coming](https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming).
+Microsoft AI CEO Mustafa Suleyman argues that *""seemingly conscious AI""* is approaching. His point is not that machines will be conscious, but that they may soon **convince people** they are: [Seemingly conscious AI is coming](https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming).
 
-**Why this matters for universities:** Conversations about “AI consciousness” can feel speculative or philosophically distant from classroom realities. But higher education is uniquely positioned to shape how future generations interpret human-like AI: what it means to trust it, how to resist misplaced authority, and how to build literacy that separates *appearance* (fluency, emotion, confidence) from *capability* (reasoning, evidence, accountability).
+**Why this matters for universities:** the vocabulary work above is a practical answer to Suleyman's worry. If systems become more convincing, the defence is a literacy that separates *appearance* (fluency, emotion, confidence) from *capability* (reasoning, evidence, accountability).
 
-**Notable omission:** most guidance focuses on current technical limitations rather than the longer-run social dynamics that could emerge if “seeming conscious” systems become common. This is especially true in education, where authority, dependency, and identity formation are already high-stakes.",Yes
-I005,50,🪶,Indigenous data sovereignty: whose data is AI allowed to learn from?,"The short answer: Indigenous Data Sovereignty is emerging as a critical, but still highly specialized, component of Canadian university AI guidance. While many institutions include land acknowledgemen","> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+**Notable omission:** the guidance still focuses on today's technical limits rather than on the social dynamics, such as dependency, trust and companionship, that could emerge as these systems feel more human.",Yes
+I005,50,🪶,Indigenous data sovereignty: whose data is AI allowed to learn from?,"Indigenous data sovereignty has moved from a handful of pioneers to around 15 institutions, and from awareness to concrete rules such as consult first or leave the data out.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
 
-**The short answer:** Indigenous Data Sovereignty is emerging as a critical, but still highly specialized, component of Canadian university AI guidance. While many institutions include land acknowledgements, only a small number explicitly address how Indigenous knowledge should, or should not, be used in AI systems.
-
-Where it does appear, Indigenous Data Sovereignty reframes AI not as a neutral tool, but as a data governance challenge, one that raises questions of consent, control, and the historical extraction of knowledge.
+**The short answer:** Indigenous Data Sovereignty has moved from a handful of pioneers to around **15 institutions** in the directory. It has also moved from awareness to concrete instructions: consult first, ask permission, or leave the data out.
 
 ### ⚠️ The core conflict: AI training vs Indigenous rights
 
-- [Concordia University](https://www.concordia.ca/ctl/tech-tools/teach-with-technology/guidelines-gen-ai.html) explicitly warns that AI models can appropriate Indigenous languages, knowledge systems, and worldviews without free, prior, and informed consent, leading to bias, misrepresentation, or erasure.
-- [Kwantlen Polytechnic University (KPU)](https://www.kpu.ca/generative-ai) highlights how AI systems can reproduce systemic inequities, reinforcing the need for decolonial and anti-racist approaches in AI adoption.
+- [Concordia University](https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html) warns that GenAI can appropriate Indigenous languages, knowledge systems and worldviews without free, prior and informed consent.
+- [University of Manitoba's guiding principles](https://umanitoba.ca/governance/sites/governance/files/2025-06/ai-guiding-principles-2025-06-25_0.pdf) commit the university to Indigenous data sovereignty and to preventing ""colonial extractivism"" in the use or development of AI.
 
-### 🚫 Explicit protocols and “no-go” zones
+### 🚫 Explicit protocols and ""no-go"" zones
 
-- [KPU](https://www.kpu.ca/generative-ai) provides one of the clearest directives in the dataset: avoid using AI to generate, reproduce, or distribute Indigenous knowledge without explicit permission.
-- The same guidance requires users to respect Indigenous protocols and community-specific data governance, even when information is publicly accessible.
-- [University of British Columbia (UBC)](https://genai.ubc.ca/guidance/principles/) advises consultation with its Indigenous Guiding Network when reviewing AI outputs for cultural bias or potential human rights impacts.
+- [Kwantlen Polytechnic University](https://www.kpu.ca/generative-ai) tells users to respect Indigenous protocols and community data governance, and to avoid using AI to generate, reproduce or distribute Indigenous knowledge without explicit permission.
+- [Saint Mary's University](https://studio.smu.ca/ai-in-teaching-and-learning) lists culturally significant Indigenous knowledge among the things never to enter into AI tools.
+- [University of Alberta's framework](https://www.ualberta.ca/en/artificial-intelligence/artificial-intelligence-framework.html) says respecting data sovereignty ""may mean not including these data"" at all.
+- [UBC](https://genai.ubc.ca/guidance/principles/) tells users to consult its Indigenous Guiding Network when reviewing AI output for bias.
+- [SFU's November 2025 guidelines](https://www.sfu.ca/content/dam/sfu/main/SFU-Learning-and-Teaching-with-AI-Guidelines-Nov2025.pdf) ask people to consult Indigenous communities and governing bodies **before** using AI tools with Indigenous knowledges, recognising that cultural protocols ""may not inherently align with AI usage"".
 
-### 🧭 Decolonization as a strategic commitment
+### 🏛️ Institutional commitments
 
-- [KPU](https://www.kpu.ca/generative-ai) names **Justice** as one of its five Generative AI Strategic Commitments, explicitly centering decolonial and antiracist practices in AI adoption.
-- [Saint Mary’s University](https://studio.smu.ca/ai-in-teaching-and-learning) classifies culturally significant Indigenous knowledge as sensitive data that must not be entered into AI tools, alongside medical and biometric information.
-- [Simon Fraser University (SFU)](https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html) emphasizes incorporating Indigenous perspectives into research ethics, shaping how AI is governed at the institutional level.
+- [OCAD University](http://www.ocadu.ca/about-ocad-u/artificial-intelligence-ocad-u) commits to advancing Canadian **and** Indigenous data sovereignty for responsible AI.
+- [Cape Breton University](https://www.cbu.ca/about-cbu/artificial-intelligence-at-cape-breton-university/) ties its AI position to its relationships with Mi'kmaw communities, stating that any engagement with AI must respect Indigenous knowledge systems.
+- [UNBC](https://www.unbc.ca/provost/guidance-ethical-and-responsible-use-genai-grad-studies-unbc) requires graduate research using AI to respect Indigenous research protocols and data sovereignty.
+- [KPU](https://www.kpu.ca/generative-ai) names **Justice** as a strategic commitment, centring decolonial approaches in AI adoption.
 
-### 📚 Building literacy through external frameworks
+### 📚 Building literacy
 
-- [NSCAD University](https://library.nscad.ca/AI) directs users to the *Indigenous Protocol and Artificial Intelligence Position Paper* as foundational reading.
-- [Concordia University](https://www.concordia.ca/ctl/tech-tools/teach-with-technology/guidelines-gen-ai.html) points faculty toward the UN’s work on Indigenous Peoples’ rights in the age of AI and its internal Decolonization and Indigenization Hub.
+- [NSCAD University](https://library.nscad.ca/AI) points users to the *Indigenous Protocol and Artificial Intelligence Position Paper*.
+- [Mount Allison University](https://libraryguides.mta.ca/genai) highlights Abundant Intelligences, an Indigenous-led research program building AI from Indigenous knowledge systems.
 
-**What the dataset suggests:** A quiet but meaningful shift is underway, from treating Indigenous knowledge as reusable “content” to treating it as **governed data**. In this framing, permission is not implied by access, and AI use is constrained by community-defined sovereignty rather than institutional convenience.",Yes
-I006,60,🧩,"Mental health: is AI reducing stress, or quietly amplifying it?","The short answer: conversations about mental health and generative AI are more fragmented than discussions of academic integrity, but clear patterns are emerging. Across the dataset, AI is increasingl","> **Disclosure:** This insight was drafted from notes generated using **NotebookLM**.
+**What the dataset suggests:** the shift from treating Indigenous knowledge as reusable ""content"" to treating it as **governed data** is now visible in frameworks and governance documents, not only in teaching guides.",Yes
+I006,60,🧩,"Mental health: is AI reducing stress, or quietly amplifying it?","Mental health is still mostly addressed indirectly, through decisions about detection, trust and human connection, though a few institutions now name it outright.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
 
-**The short answer:** conversations about mental health and generative AI are more fragmented than discussions of academic integrity, but clear patterns are emerging. Across the dataset, AI is increasingly linked to student anxiety, the pressure of surveillance, and concerns about social isolation.
+**The short answer:** this is still one of the thinnest topics in the directory. Mental health is mostly addressed **indirectly**, through decisions about detection, trust and human connection. A few institutions now name it outright.
 
-Rather than treating mental health as a standalone topic, most universities address it indirectly, through decisions about AI detection, classroom trust, workload pressure, and the preservation of human relationships in learning.
+### 🗣️ Now named directly
 
-### 👁️ Anxiety, surveillance, and false accusation
+- [UQAR](https://www.uqar.ca/luniversite/intelligence-artificielle/) lists effects on ""mental and physical health"", alongside learning and social relationships, as reasons for prudent use.
+- [Carleton's AI Framework](https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf) names mental health among the valid concerns about AI's negative effects.
 
-- [McGill University](https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning) explicitly advises against the use of AI detection tools, warning that false positives can lead to wrongful accusations and create a negative classroom climate, resulting in unnecessary stress and anxiety for students and instructors alike.
-- [Ontario Tech University](https://tlc.ontariotechu.ca/nexthub/artificial-intelligence/for-instructors/index.php) frames the rise of AI detection as an “arms race,” raising concerns about whether the educator’s role becomes one of trust or one of surveillance, a tension with psychological and relational consequences.
+### 👁️ Anxiety, surveillance and false accusation
 
-### 📚 AI use as a signal of pressure, not just misconduct
+- [McGill University](https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning) discourages AI detectors partly because false accusations ""create unnecessary stress and anxiety for all involved"".
+- [UNBC's library guide](https://libguides.unbc.ca/ai) calls technological detection ""an arms race that we cannot win"" and asks instructors to revise their teaching instead.
+- See *AI detectors: a near-consensus ""no""* below for how widespread this position has become.
 
-- [Ontario Tech University](https://tlc.ontariotechu.ca/nexthub/artificial-intelligence/for-instructors/index.php) notes that students’ self-reported reasons for academic misconduct, now including AI misuse, often stem from performance pressure, high-stakes assessment, and overwhelming workload.
-- [Wilfrid Laurier University](https://researchcentres.wlu.ca/teaching-and-learning/building/generative-ai-in-teaching-and-learning.html) points educators toward scholarship linking generative AI, temporality, and anxiety, highlighting how the pursuit of speed and immediacy can intensify stress rather than relieve it.
+### 🤝 Human connection vs isolation
 
-### 🤝 Human connection vs social isolation
+- [Kwantlen Polytechnic University](https://www.kpu.ca/generative-ai) commits to maintaining ""meaningful human connections in AI-enhanced environments"".
+- [Toronto Metropolitan University](https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/) stresses human relationships, reciprocity and the social dynamics of learning.
 
-- [Kwantlen Polytechnic University (KPU)](https://www.kpu.ca/generative-ai) names “Experience” as a strategic commitment, explicitly aiming to maintain meaningful human connections in AI-enhanced learning environments.
-- [Toronto Metropolitan University (TMU)](https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/) emphasizes reciprocity, care, and the social dynamics of learning, cautioning against letting AI displace relational aspects of education.
-- [University of Regina](https://ctl.uregina.ca/generative-ai-at-the-university-of-regina) acknowledges the uncertainty surrounding AI and commits to approaching it with curiosity, care, and humanity.
+### 🧩 When things go wrong
 
-### 🧠 When AI reduces anxiety, not increases it
+- [TMU](https://torontomu.ca/academicintegrity/ai) builds its misconduct process around ""a non-adversarial conversation between the student and the instructor"".
 
-- [Bishop’s University](https://ubishops.libguides.com/AI-Research) notes that AI can act as a judgment-free space for students who feel shy or embarrassed asking questions, potentially helping them build confidence before engaging with instructors or peers.
-- [Saint Mary’s University](https://studio.smu.ca/ai-in-teaching-and-learning) suggests that AI can boost confidence in writing and communication, functioning as an always-available assistant rather than a replacement for human feedback.
+### 🧠 When AI reduces anxiety
 
-### 🧩 Managing distress when things go wrong
+- [Bishop's University](https://ubishops.libguides.com/AI-Research) notes that students who are shy or embarrassed to ask questions can get answers ""free of embarrassment or judgment"".
 
-- [Queen’s University](https://www.queensu.ca/provost/teaching-and-learning/statements-guidelines-and-resources/teaching-and-learning-statements) provides guidance on supporting students in distress, emphasizing compassion, de-escalation, and referrals to care services during difficult classroom conversations.
-- [TMU](https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/) advises instructors to approach suspected AI misuse through non-adversarial, educational conversations to reduce conflict and stress.
+**What the dataset suggests:** mental health shows up less as a policy topic and more as an outcome of other decisions, about surveillance, trust and human contact. Those decisions quietly shape whether AI becomes a stressor or a support.",Yes
+I007,70,🕵️,AI detectors: a near-consensus “no”,"Nearly 20 institutions now discourage or prohibit AI detectors, citing unreliability, false accusations, bias and student privacy.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
 
-**What the dataset suggests:** Mental health appears in AI guidance less as a standalone policy issue and more as an environmental outcome. Decisions about surveillance, trust, workload, and human connection quietly shape whether AI becomes a stressor or a support in students’ lives.",Yes
+**The short answer:** on AI detection, Canadian universities are closer to agreement than on almost anything else. Nearly 20 institutions in the directory discourage or prohibit AI detectors. The reasons are unreliability, false positives, bias against some writers, and the privacy and intellectual property of student work.
+
+### 🚫 The firmest positions
+
+- [Concordia University](https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html) has not approved any AI detector, so staff and faculty may not use one, citing privacy law.
+- [UBC](https://academicintegrity.ubc.ca/chatgpt-faq/) says no detector has passed its Privacy Impact Assessment as of Fall 2026, so instructors should not submit student work to one.
+- [University of Guelph](https://www.uoguelph.ca/vpacademic/avpa/generative-ai-teaching-and-learning/) issued a memo explaining why it does not authorize detection tools to detect and prosecute misconduct.
+- [UPEI](https://sites.google.com/view/instructional-resources/spotlights/guidance-on-gen-ai) says detector output **cannot** be used to substantiate allegations of academic dishonesty.
+- [UQAT's balises](https://www.uqat.ca/resources/pdf/uqat/ia/balises-utilisation-ia.pdf), adopted by its board in June 2026, state that teaching staff do not use them because they are ""very unreliable"".
+
+### 👎 Strongly discouraged
+
+[Queen's](https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements), [McGill](https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning), [Manitoba](https://umanitoba.ca/centre-advancement-teaching-learning/integrity/artificial-intelligence), [Calgary](https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources), [Calgary (graduate)](https://grad.ucalgary.ca/current-students/important-resources-and-supports/graduate-ai-guidelines), [UNBC](https://www.unbc.ca/provost/guidance-acceptability-using-generative-ai-coursework), [TMU](https://torontomu.ca/academicintegrity/ai), [Saint Mary's](https://studio.smu.ca/s/SMUFacultyGuidelinesontheUseofGenerativeAI_FINAL_SEPT2026.pdf), [Capilano](https://cte.capilanou.ca/generative-ai/guidelines-for-faculty/) and [Windsor](https://www.uwindsor.ca/ai/303/generative-ai-faculty) all advise against them. Windsor says they should not be used as evidence. Saint Mary's says its integrity officers don't find detector evidence compelling on its own.
+
+### ⚖️ The nuanced middle
+
+- [Mount Royal University](https://www.mtroyal.ca/AboutMountRoyal/TeachingLearning/AcademicDevelopmentCentre/ClassroomAndCurriculum/artificial-intelligence.htm) licenses Turnitin's AI detector but warns it is unreliable. Its [classroom guidelines](https://www.mtroyal.ca/AI/guidelines-ai-use-classroom.htm) give students the right to opt out of having their work uploaded to detection tools.
+- [Memorial's Senate](https://mun.ca/senate/media/production/memorial/administrative/senate/media-library/reports/Statement%20on%20Generative%20AI.pdf) discourages detectors and allows their results as evidence, but never as the **only** evidence.
+
+### ➡️ What they recommend instead
+
+Almost every one of these pages redirects effort to **assessment design**: in-class work, process-based assignments, oral check-ins and clear course-level rules.
+
+**Why this matters:** in 2023 detectors were the obvious answer. Three years on, the sector has largely concluded that the cost of false accusations outweighs what detectors catch, and has shifted the problem to how assessments are built.",Yes
+I008,80,🤖,Agentic AI: when the tool does the coursework,"A few universities have started writing rules for AI agents that act on a student's behalf, and Queen's treats agent-completed coursework as contract cheating.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
+
+**The short answer:** the newest topic in the directory. A few universities have started writing about **agentic AI**: tools that act on a user's behalf by navigating websites, logging into systems and completing multi-step tasks. The early positions are firm.
+
+### 🎓 ""Functionally indistinguishable from contract cheating""
+
+[Queen's University's statement on agentic AI](https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements) (May 2026) is the most developed so far:
+- Using an agent to complete coursework is ""functionally indistinguishable from contract cheating"": ""the departure lies in the delegation"".
+- It admits that misuse ""will not be identifiable after the fact"" for most instructors, and that the durable answer lies in assessment design.
+- It leaves room for teaching *with* agents, where configuring and critically evaluating them is itself the learning goal.
+
+### 🔐 An IT rule as well as an integrity rule
+
+- [Brock University](https://brocku.ca/teaching-learning/wp-content/uploads/sites/30/TLPC-November-2026-principles-for-assessment-in-the-era-of-AI-Final.pdf?x59734) reports that since August 2025, using ChatGPT's agent mode or other agentic tools to access Brightspace breaks Brock's **IT Acceptable Use Policy**, on top of the academic integrity policy.
+
+### 📖 Defining the term
+
+- [UFV](https://www.ufv.ca/teaching-and-learning/artificial-intelligence/) and [UPEI](https://sites.google.com/view/instructional-resources/spotlights/guidance-on-gen-ai) now explain the difference between generative AI, which creates content, and agentic AI, which takes actions.
+- [Carleton's AI Framework](https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf) defines agentic AI and frames its guidance broadly enough to cover it.
+- [MacEwan](https://libguides.macewan.ca/ai/ethical/academic_integrity) and [UVic](https://libguides.uvic.ca/AI_Tools) libraries have added sections or workshops on AI agents.
+
+**Why this matters:** most guidance was written for chatbots, where the student still decides what to prompt, revise and submit. Agents remove that last human step, which is why the early responses lean on IT policy and assessment redesign rather than on detection.",Yes
+I009,90,🏛️,From teaching tips to institutional frameworks,"Between 2025 and 2026, AI guidance hardened: many institutions moved from teaching-centre web pages to board- or senate-level frameworks, principles and policies.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
+
+**The short answer:** between 2025 and 2026, guidance hardened. The early wave of teaching-centre web pages written in 2023 is giving way to formal, dated, approved documents: frameworks, guiding principles and *balises*, issued by provosts, senates and boards.
+
+### 🗓️ The recent wave, by date
+
+- **May 2025:** [Regina](https://www.uregina.ca/policy/browse-policy/policy-ops-080-050.html), [Laurier](https://wlu.ca/about/governance/assets/resources/9.6-use-procurement-and-developmnt-of-generative-artificial-intelligence.html) and [SAIT](https://www.sait.ca/assets/documents/about-sait/policies-and-procedures/administration/ad-2-15-3-use-of-ai-technologies-at-sait.pdf) approve operational AI policies.
+- **June 2025:** [University of Manitoba's AI guiding principles](https://umanitoba.ca/governance/sites/governance/files/2025-06/ai-guiding-principles-2025-06-25_0.pdf) are published through university governance.
+- **October 2025:** [INRS](https://inrs.ca/wp-content/uploads/REF-2025-Balises-utilisation-responsable-IA-etudes-20251010.pdf) publishes *balises* for responsible AI use in studies.
+- **November 2025:** [SFU](https://www.sfu.ca/content/dam/sfu/main/SFU-Learning-and-Teaching-with-AI-Guidelines-Nov2025.pdf) issues its Learning and Teaching with AI Guidelines.
+- **January 2026:** [UFV](https://www.ufv.ca/media/assets/teaching--learning-centre/forms/AI-Guidelines-21-01-2026.pdf) updates its AI Guidelines.
+- **April 2026:** [Carleton](https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf) publishes its AI Framework.
+- **May 2026:** [Queen's](https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements) adds a statement on agentic AI.
+- **June 2026:** [UQAT](https://www.uqat.ca/resources/pdf/uqat/ia/balises-utilisation-ia.pdf) adopts its *balises* by board resolution.
+- **September 2026:** [Saint Mary's](https://studio.smu.ca/s/SMUFacultyGuidelinesontheUseofGenerativeAI_FINAL_SEPT2026.pdf) finalizes its faculty guidelines.
+- **November 2026:** [Brock](https://brocku.ca/teaching-learning/wp-content/uploads/sites/30/TLPC-November-2026-principles-for-assessment-in-the-era-of-AI-Final.pdf?x59734) issues principles for assessment in the era of AI.
+
+Also added to the directory in December 2026: [University of Alberta's Framework](https://www.ualberta.ca/en/artificial-intelligence/artificial-intelligence-framework.html), [Mount Royal's Framework for Responsible AI](https://www.mtroyal.ca/AI/framework-responsible-ai.htm), [Concordia's AI Engagement Framework](https://www.concordia.ca/provost/about/areas/ai-engagement-framework.html) and [Queen's Guiding Principles](https://www.queensu.ca/ai/strategic-framework/guiding-principles-responsible-use).
+
+### 🔁 What changes when guidance becomes a framework
+
+- **Scope widens:** frameworks cover research, operations and procurement, not just courses.
+- **Ownership centralises:** the issuer moves from a teaching centre to a provost, senate or board.
+- **AI literacy becomes a goal:** institutions name the skills students and staff should gain, not only the rules.
+- **Course-level choice survives, for now:** [Queen's](https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements), for example, still has instructors decide whether and how AI may be used in each course.
+
+**What to watch:** whether the next wave turns frameworks into enforceable policies, and whether instructor discretion survives that step.",Yes
