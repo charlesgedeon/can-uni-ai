@@ -15,6 +15,21 @@ shows how each topic has moved over time.
 
 ---
 
+## 2026-12-03 (later): Four contradictions added
+
+**Basis:** the full text of 188 fetched pages in `reports/pages/`, compared side by side on specific questions instead of tallied by theme. Every quote was checked word for word by script against the fetched text. No existing insight changed, so no archive file was needed.
+
+- **I010 The silent syllabus: new.** York allows documented AI use when the syllabus is silent. TMU, Capilano, UFV and ÉTS forbid it, uOttawa (Medicine, graduate) treats it like peer help, and McGill sets no default. UNBC gives both answers on one page.
+- **I011 Is Grammarly AI?: new.** It is exempt at Calgary (graduate) and Carleton, possible misconduct at TMU, an automatic zero in a Lethbridge sample statement, and both at once on Regina's page.
+- **I012 Can AI help grade?: new.** Positions range from "a grade is a human decision" (Guelph) and "advised not to" (TMU, UQAM) to "you can be supported by AI" (USask) and "give better feedback" (Saint Mary's).
+- **I013 Can students say no to AI?: new.** Brock, Carleton and UFV support opting out, while UNBC asks for a reason and UPEI leaves it to the instructor.
+
+The four new insights are ordered first on the page.
+
+**Considered and left out:** "same act, different offence" (Queen's vs UFV on contract cheating). On a second look, both treat unauthorized use as misconduct and only name it differently.
+
+---
+
 ## 2026-12-03: December refresh
 
 **Basis:** the 197 resources in `data/resources.csv` (61 from July plus 136 added in
