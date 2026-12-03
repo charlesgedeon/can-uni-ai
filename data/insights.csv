@@ -245,3 +245,85 @@ Also added to the directory in December 2026: [University of Alberta's Framework
 - **Course-level choice survives, for now:** [Queen's](https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements), for example, still has instructors decide whether and how AI may be used in each course.
 
 **What to watch:** whether the next wave turns frameworks into enforceable policies, and whether instructor discretion survives that step.",Yes
+I010,5,🤐,"The silent syllabus: allowed at York, banned at TMU","When a course outline says nothing about AI, Canadian universities give opposite answers. One university gives both on the same page.","> **Disclosure:** Written 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every quote below was checked word for word against the fetched page. Earlier versions of insights are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
+
+**The short answer:** it depends entirely on where you study. When the syllabus is silent, documented AI use is allowed at one university and forbidden at the next. One institution gives both answers on the same page.
+
+### ✅ Allowed unless banned
+
+- [York University](https://www.yorku.ca/teachingandlearning/gen-ai/for-students/), under its Senate Academic Conduct Policy: ""By default, any documented use of GenAI is not a breach of academic integrity unless that use has been explicitly prohibited by the instructor.""
+
+### 🚫 Banned unless allowed
+
+- [Toronto Metropolitan University](https://torontomu.ca/academicintegrity/ai): ""Unless explicitly stated by the instructor, students should assume that using AI to complete assessments is prohibited.""
+- [Capilano University](https://cte.capilanou.ca/student-resources/generative-ai-faq-for-students/): ""Generative AI should only be used in a course when an instructor has given explicit permission.""
+- [University of the Fraser Valley](https://www.ufv.ca/teaching-and-learning/artificial-intelligence/): ""Students should not use AI for generating or completing assigned tasks unless explicitly permitted by the instructor within their course.""
+- [ÉTS](https://etsmtl.libguides.com/IAG): its academic offences regulation ""interdit leur usage sans autorisation explicite de l'enseignant ou de l'enseignante"" (forbids their use without the instructor's explicit permission).
+
+### 🤝 Something in between
+
+- [University of Ottawa, Faculty of Medicine graduate studies](https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage): ""If no specific policy exists for class work, the use of generative AI or consultation will be considered similar to peer assistance.""
+- [McGill](https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning) refuses to set a default: ""There should be no default assumption as to the use of generative AI tools.""
+
+### 🔀 Both answers on one page
+
+[UNBC's provost guidance](https://www.unbc.ca/provost/guidance-acceptability-using-generative-ai-coursework) tells instructors that if the syllabus is silent, ""students might reasonably assume its use is not restricted."" The same page tells students: ""Unless otherwise stated, students should assume use of GenAI might be restricted.""
+
+**Why this matters:** most integrity cases start in courses where nobody spelled out the rules. The same unlabelled, documented use of ChatGPT is fine at York and a possible integrity case at TMU, two universities in the same city.",Yes
+I011,6,✏️,"Is Grammarly AI? Exempt at Calgary, an automatic zero elsewhere","Universities don't agree on whether grammar checkers and translators count as AI, so the same tool is exempt in one course and an offence in another.","> **Disclosure:** Written 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every quote below was checked word for word against the fetched page. Earlier versions of insights are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
+
+**The short answer:** no one agrees. Rules on AI depend on what counts as AI. For everyday writing tools like Grammarly, Canadian guidance points in every direction, sometimes within the same university.
+
+### 🚫 Counted as AI, and possible misconduct
+
+- [Toronto Metropolitan University](https://torontomu.ca/academicintegrity/ai) lists ""Grammarly, Quillbot, ChatGPT, ParaphraserAI, DeepL Translator, Google Translate"" as tools professors might consider misconduct on a graded assessment.
+- A sample statement published by [the University of Lethbridge's teaching centre](https://www.ulethbridge.ca/teachingcentre/ai-not-allowed-course-outline-statements) opens ""From Grammarly and ChatGPT, to features that you can't turn off in other programs, AI is hard (but not impossible) to avoid these days"". It ends ""I will therefore treat any use of AI as an academic offense, including an automatic zero on the assignment.""
+- [The University of Guelph's library](https://guides.lib.uoguelph.ca/GenAIStudents) files it with generative AI: ""Text: ChatGPT, Grammarly, Jasper"".
+
+### ✅ Exempt, or allowed without disclosure
+
+- [University of Calgary graduate guidelines](https://grad.ucalgary.ca/current-students/important-resources-and-supports/graduate-ai-guidelines) restrict AI in academic writing ""with the exception of spell-checkers like Grammarly"".
+- [Carleton's sample syllabus statements](https://carleton.ca/ai/sample-syllabus-statements/) allow grammar and spell checking with Grammarly, Word Editor or Copilot, and add: ""It is not necessary to document the use of AI for the permitted purposes listed above.""
+
+### 🔀 Both, on one page
+
+[University of Regina's instructor resources](https://www.uregina.ca/generative-ai-hub/instructor-resources.html) offer one sample that says tools ""including writing assistance tools such as Grammarly would undermine these objectives"". Another sample on the same page says ""You may use AI tools such as Grammarly or Microsoft Copilot to proofread and polish your writing.""
+
+**Why this matters:** almost every student uses a grammar checker, and many can't switch off the AI features built into their software. A rule that hinges on an undefined word puts the risk on the student. Course outlines that name specific tools, rather than just ""AI"", are clearer.",Yes
+I012,7,🧮,Can AI help grade? From “a human decision” to “give better feedback”,Some universities tell instructors not to use AI for grades or feedback. Others promote it as a way to give better comments.,"> **Disclosure:** Written 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every quote below was checked word for word against the fetched page. Earlier versions of insights are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
+
+**The short answer:** most of the debate is about students using AI. On instructors using AI to grade, Canadian universities disagree just as sharply.
+
+### 🛑 Don't
+
+- [University of Guelph](https://otl.uoguelph.ca/teaching-assessment-resources/teaching-context-ai/provisional-recommendations-use-generative-ai): ""Substantive academic evaluations should never be made independently by AI: a grade is a human decision at this University"".
+- [Toronto Metropolitan University](https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/): ""Instructors are advised not to use GenAI tools to generate formative or summative feedback directly on student assessments or to generate quantitative grades."" The first risk it lists is ""The erosion of trust between faculty/contract lecturers and students"".
+- [UQAM](https://enseigner.uqam.ca/ia-enseignement/conseils-ressources/) publishes a guide titled ""Pourquoi le corps enseignant devrait éviter d'utiliser les outils d'IA pour l'évaluation de l'apprentissage"" (why teaching staff should avoid using AI tools to assess learning).
+
+### ⚖️ Feedback maybe, grades no, or only with approval
+
+- [University of Windsor](https://www.uwindsor.ca/ai/303/generative-ai-faculty): AI ""should not be used to provide grades (letter or numeric) for student work"". Feedback may be acceptable under conditions, and ""Students should have the ability to opt-out of receiving AI generated feedback.""
+- [University of Ottawa, Faculty of Medicine graduate studies](https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage): ""Approval from the course coordinator is required for the use of AI/LLMsupport in grading coursework, assignments, or exams by teaching assistants, grading assistants, or instructors.""
+
+### ✅ Go ahead
+
+- [University of Saskatchewan](https://ai.usask.ca/responsible-use/educator-guidelines-for-ai.php): ""You are responsible for assessing student work, feedback quality, and establishing student grades, although you can be supported by AI.""
+- [Saint Mary's University](https://studio.smu.ca/ai-in-teaching-and-learning): ""Give better feedback: AI tools can help you provide personalized comments on student work.""
+
+**Why this matters:** students at Windsor can opt out of AI feedback, while a Saint Mary's page encourages instructors to use it. If instructors are held to a lower bar than students, it undercuts the case for student disclosure rules. The same goes for leaving instructors no bar at all.",Yes
+I013,8,✋,Can students say no to AI?,"When a course requires AI, some universities let students opt out of any AI activity. Others ask for a reason or leave it to the instructor.","> **Disclosure:** Written 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every quote below was checked word for word against the fetched page. Earlier versions of insights are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
+
+**The short answer:** it depends where you enrol. As more instructors build AI into assignments, a new question appears: what about the student who doesn't want to use it?
+
+### ✅ Opt out, no questions asked
+
+- [Brock University](https://brocku.ca/pedagogical-innovation/resources/guidance-on-chatgpt-and-generative-ai/) asks instructors to include ""A statement that students may opt out of any GenAI activity and that alternatives are available"", and to ""allow students to opt-out without penalty"" when use is optional.
+- [Carleton's AI Framework](https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf) makes it a principle: ""Respect the right to opt out of AI use.""
+- [UFV's January 2026 guidelines](https://www.ufv.ca/media/assets/teaching--learning-centre/forms/AI-Guidelines-21-01-2026.pdf): ""Provide alternative means to complete assignments that meet learning outcomes to students who opt out of using AI.""
+
+### ⚖️ Only with a reason, or with the instructor's approval
+
+- [UNBC](https://www.unbc.ca/provost/guidance-acceptability-using-generative-ai-coursework): ""Students might only reasonably expect an instructor to provide an alternative assignment to one requiring GenAI use upon request if they can present clear and reasonable rationale as to why they are not able to use the tool"". The example given is access issues.
+- [UPEI](https://sites.google.com/view/instructional-resources/guidance-on-using-generative-ai-in-teaching-and-learning): ""With the approval of the course instructor, students may opt out of learning activities or assessments that require the use of Generative AI, if opting out will not compromise the learning objectives of the course.""
+
+**Why this matters:** students object to AI for privacy, environmental, ethical and religious reasons. At Brock that is enough. At UNBC, the wording asks for a reason the student is *not able* to use the tool, which a principled objection may not meet.",Yes
