@@ -1,0 +1,269 @@
+URL: https://macewan.ca/c/documents/ai-best-practices-guidelines.pdf
+Final URL: https://www.macewan.ca/c/documents/ai-best-practices-guidelines.pdf
+Title: ai-best-practices-guidelines.pdf
+Fetched: 2026-12-03
+
+AI BEST PRACTICES GUIDELINES
+ OFFICE OF GENERAL COUNSEL
+ September 2024
+OFFICE OF GENERAL COUNSEL AI Best Practices Guidelines
+Table of Contents
+Introduction............................................................................................................................ 3
+ What is AI? ........................................................................................................................... 3
+A. RESPONSIBLE AI PRINCIPLES ............................................................................................. 4
+ Principle 1: Inclusive growth, sustainable development, and well-being................................... 4
+ Principle 2: Human-centered values and fairness................................................................... 4
+ Principle 3: Transparency and explainability........................................................................... 4
+ Principle 4: Robustness, security, and safety.......................................................................... 5
+ Principle 5: Accountability .................................................................................................... 5
+B. UNDERSTANDING THE RISKS WITH AI................................................................................. 5
+ Accuracy and Effectiveness ................................................................................................... 5
+ Bias and Non-discrimination ................................................................................................. 6
+ Safety and Security ............................................................................................................... 6
+ Privacy ................................................................................................................................. 7
+ User Experience.................................................................................................................... 7
+ Explainability........................................................................................................................ 8
+ Knowledge Transfer & Transparency ....................................................................................... 8
+ Ethics .................................................................................................................................. 8
+ Intellectual Property and Liability ........................................................................................... 9
+ Regulatory Uncertainty.......................................................................................................... 9
+C. GUIDELINES ON THE RESPONSIBLE USE OF AI...................................................................10
+ CHECKLIST #1: Use of publicly available AI (consumer or general-purpose AI solutions) ..........11
+ CHECKLIST #2: Use of procured or embedded third-party vendor systems ..............................15
+ CHECKLIST #3: Designing AI systems ...................................................................................18
+ CHECKLIST #4: Guidelines for third-party consultants using AI...............................................21
+ 2
+OFFICE OF GENERAL COUNSEL AI Best Practices Guidelines
+How to read this document 1: There is a lot of genuine excitement and curiosity about AI
+systems. To help better understand how to use AI systems responsibly, including generative AI, we
+have prepared this document that outlines a series of best practices for you to incorporate into your
+day-to-day work when using AI systems.
+Introduction
+Artiﬁcial intelligence is changing the world. For many of us at MacEwan University, there is a desire
+to embrace the use of emerging technologies within a framework of informed and responsible
+innovation. In addition, the Teaching and Learning Committee of the General Faculties Council
+formed a working group, Artiﬁcial Intelligence/Academic Integrity (AI2). This working group
+published its ﬁnal report on November 15, 2023. This report included 12 recommendations for the
+University’s approach to generative AI.
+What is AI?
+ An artiﬁcial intelligence system (or “AI system”) refers to a technological
+ system that, using a model, makes inferences in order to generate output,
+ including predictions, recommendations, or decisions. 2
+New technologies such as AI systems have the potential to signiﬁcantly improve the world.
+However, it is also important to be aware of the risks involved in using these systems. This
+document offers guiding principles for responsible AI use, outlines known AI-related risks, and
+provides helpful guidance for using AI responsibly. This document contains the following:
+ A. Responsible AI principles: This section summarizes a set of guiding principles that should
+ be considered when designing, developing, and using AI solutions.
+ B. Risks relevant to the use of AI: This section summarizes the key risks when using AI
+ solutions. It covers risks such as accuracy, bias and non-discrimination, liability,
+ intellectual property, privacy, and explainability.
+ C. Responsible AI guidelines: This section provides guidance in the following four contexts to
+ help operationalize responsible AI:
+ 1. the use of publicly available AI solutions;
+ 2. use of third-party vendor systems (including both AI procurement and embedded AI
+ systems);
+ 3. designing AI systems; and
+ 4. third-party consultants using AI.
+1This document was prepared with assistance from INQ Consulting.
+2Champagne, F.-P. (2023). Letter to Mr. Joël Lightbound, M.P. regarding proposed amendments to the Digital
+Charter Implementation Act, 2022. In Letter.
+https://www.ourcommons.ca/content/Committee/441/INDU/WebDoc/WD12751351/12751351/MinisterOfIn
+novationScienceAndIndustry-2023-11-28-Combined-e.pdf
+ 3
+OFFICE OF GENERAL COUNSEL AI Best Practices Guidelines
+A. RESPONSIBLE AI PRINCIPLES
+AI systems are not inherently neutral, perfect, or fair. To reduce harm and boost the social beneﬁts
+of AI, we need to adopt ethical practices when we design, develop, and use these systems.
+There are several ethical frameworks already available to help understand and think through AI
+ethics and impact, such as the EU’s Ethics Guidelines for Trustworthy AI 3, IEEE Ethically Aligned
+Design 4, and NIST’s AI Risk Management Framework 5. Other global standards organizations such as
+the International Organization for Standardization (ISO) have also developed standards for the
+responsible management of AI systems, as demonstrated by ISO/IEC 42001 6 (Artiﬁcial Intelligence
+Management System).
+There is no ‘one-size ﬁts all’ ethical framework, but a good starting point is the OECD’s Responsible
+AI Principles. 7 These principles serve as the backbone for many legislative efforts worldwide,
+including Canada’s Bill C-27 Part III 8 and the European Union’s AI Act 9. These principles have been
+adapted from the OECD principles.
+Principle 1: Inclusive growth, sustainable development, and well-being
+Individuals should responsibly manage AI to beneﬁt people and the planet. This includes enhancing
+human capabilities, promoting creativity, including underrepresented groups, reducing inequalities,
+and protecting the environment, fostering overall growth, well-being, and sustainability.
+Principle 2: Human-centered values and fairness
+AI developers must respect laws, human rights, and democratic values throughout the AI lifecycle.
+This includes ensuring freedom, dignity, privacy, equality, diversity, fairness, and labour rights.
+Appropriate mechanisms should be implemented to maintain these values.
+Principle 3: Transparency and explainability
+AI developers should commit to transparency and responsible disclosure about AI systems. They
+should provide clear information to:
+3 Ethics guidelines for trustworthy AI. (2019, April 8). Shaping Europe’s Digital Future. https://digital-
+strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai
+4 The IEEE Global Initiative on Ethics of Autonomous and Intelligent Systems. (2018). Ethically aligned design.
+In A Vision for Prioritizing Human Well-being With Autonomous and Intelligent Systems (Version 2-For Public
+Discussion). https://standards.ieee.org/wp-content/uploads/import/documents/other/ead_v2.pdf
+5 Raimondo, G. M., Locascio, L. E., U.S. Department of Commerce, & National Institute of Standards and
+Technology. (2023). Artiﬁcial Intelligence Risk Management Framework (AI RMF 1.0). In NIST AI 100-1 [Report].
+https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+6 ISO/IEC 42001:2023. (n.d.). ISO. https://www.iso.org/standard/81230.html
+7 OECD AI Policy Observatory Portal. (n.d.). https://oecd.ai/en/ai-principles
+8 Bill C-27, An Act to enact the Consumer Privacy Protection Act, the Personal Information and Data
+Protection Tribunal Act and the Artiﬁcial Intelligence and Data Act and to make consequential and related
+amendments to other Acts, 1st Sess, 44th Parl, 2021 (second reading April 24, 2023).
+https://www.parl.ca/legisinfo/en/bill/44-1/c-27
+9 Regulation - EU - 2024/1689 - EN - EUR-LEX. (n.d.). https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+ 4
+OFFICE OF GENERAL COUNSEL AI Best Practices Guidelines
+ • foster a general understanding of AI;
+ • inform individuals about their interactions with AI;
+ • help those affected by AI understand its outcomes; and
+ • enable those negatively impacted by AI to challenge its outcomes with understandable
+ information about the decision-making process.
+Principle 4: Robustness, security, and safety
+AI systems must be robust, secure, and safe throughout their lifecycle, functioning correctly under
+normal and adverse conditions without posing unreasonable risks. Developers should ensure
+traceability of datasets, processes, and decisions to analyze outcomes and respond to inquiries. A
+continuous risk management approach should be applied to address risks like privacy, security,
+safety, and bias.
+Principle 5: Accountability
+AI developers should be accountable for the proper functioning of AI systems and for upholding
+these principles, based on their roles and the context in which they operate.
+ Guiding questions to evaluate risk:
+ 1. How accurate are the AI system’s predictions compared to the accepted true values?
+ 2. What methods are used for continuous testing and monitoring of the AI system’s performance?
+ 3. How does the system maintain its performance under various conditions?
+B. UNDERSTANDING THE RISKS WITH AI
+The use of AI systems comes with risk, including legal, reputational, operational, ﬁnancial and
+ethical concerns, due to the potential scale and complexity of harm. Not all AI systems are the
+same. Some pose minimal risk, while others, like facial recognition or biometric processing, carry
+higher risks and need more oversight. Here are some risks associated with AI systems:
+Accuracy and Effectiveness
+Accuracy is deﬁned as the "...closeness of results or observations, computations, or estimates to
+the true values or the values accepted as being true," while robustness is described as "...the ability
+of a system to maintain its level of performance under a variety of circumstances." 10 Continuous
+testing and monitoring are essential to evaluate AI system validity and ensure consistent
+performance. The accuracy and robustness of AI systems are important considerations for
+assessing the reliability of outputs and usefulness of their application. Some applications of AI
+need a high degree of accuracy whereas others can support lower levels.
+10International Organization for Standardization & International Electrotechnical Commission. (2022).
+ISO/IEC TS 5723:2022(EN) Trustworthiness — Vocabulary. Online Browsing Platform (OBP). Retrieved July 5,
+2024, from https://www.iso.org/obp/ui/#iso:std:iso-iec:ts:5723:ed-1:v1:en
+ 5
+OFFICE OF GENERAL COUNSEL AI Best Practices Guidelines
+Bias and Non-discrimination
+Bias can manifest without any deliberate intention to be prejudicial or discriminatory in a harmful or
+unlawful way. Within the context of an AI solution, bias can be categorized into at least three
+types: 11
+1. Systemic bias which arises from datasets, organizational norms, processing, and broader
+societal factors.
+2. Human-cognitive bias which refers to how individuals or groups perceive and process
+information from AI systems.
+3. Computational or “algorithmic bias” refers to the “…application of an algorithm that compounds
+inequalities in socioeconomic status, race, ethnic background, religion, gender, disability, sexual
+orientation, and ampliﬁes inequalities...” 12
+ Guiding questions to evaluate risk:
+ 1. How are datasets evaluated to ensure they are representative and unbiased?
+ 2. What steps are taken to mitigate human-cognitive biases in AI system use?
+ 3. How is the AI system tested and adjusted to prevent algorithmic bias?
+Safety and Security
+AI systems are tailored to adapt to the data environments to which they are exposed. This
+adaptability means that alterations to these environments can considerably impact the behaviour
+of AI systems, occasionally leading to unforeseen outputs. Additionally, AI systems, especially
+those exposed to the public, can be targets of cyber attacks, potentially leading to harmful
+consequences.
+ Guiding questions to evaluate risk:
+ 1. What measures are in place to protect the system for cyber threats?
+ 2. How is the AI system monitored for unexpected or harmful outputs?
+ 3. How does the system adapt to changes in its data environment?
+11 Raimondo, G. M., Locascio, L. E., U.S. Department of Commerce, & National Institute of Standards and
+Technology. (2023b). Artiﬁcial Intelligence Risk Management Framework (AI RMF 1.0). In NIST AI 100-1
+[Report]. https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+12 Panch, T., Mattie, H., & Atun, R. (2019). Artiﬁcial intelligence and algorithmic bias: implications for health
+systems. Journal of Global Health, 9(2). https://doi.org/10.7189/jogh.09.020318
+ 6
+OFFICE OF GENERAL COUNSEL AI Best Practices Guidelines
+Privacy
+The privacy implications of AI has been raised by several privacy commissioners in Canada:
+ “…uses of AI that are based on individuals’ personal information can have serious
+ consequences for their privacy. AI models have the capability to analyze, infer, and
+ predict aspects of individuals’ behaviour, interests, and even their emotions in
+ striking ways. AI systems can use such insights to make automated decisions about
+ individuals…Such decisions have a real impact on individuals’ lives, and raise
+ concerns about how they are reached, as well as issues of fairness, accuracy, bias,
+ and discrimination.” 13
+AI systems are often trained on large datasets containing personal information14 implicating various
+privacy laws and practices. AI systems may also collect and use personal information to deliver and
+improve the product, raising concerns about secondary uses of personal information.
+Throughout the assessment process, it is important to understand how personal information is
+handled and protected and to ensure that any personal information used to train AI models is as
+accurate as necessary for the purposes for which it is to be used. Transparency is essential for
+understanding the decision-making process, especially when the decision directly impacts an
+individual. Finally, it is crucial to comply with Alberta’s Freedom of Information and Protection of
+Privacy Act 15, the Personal Information Protection Act 16 and all other relevant privacy laws.
+ Guiding questions to evaluate risk:
+ 1. How is personal information protected and managed?
+ 2. How can we ensure compliance with privacy laws and regulations?
+ 3. How are individuals informed about the AI system’s data collection and use practices?
+User Experience
+If an AI solution does not perform as expected, it could result in inappropriate solutions, decisions,
+or recommendations resulting in an overall poor experience for those using or interacting with the
+AI system. Such errors may result in harm, cause friction in the user experience, and exacerbate an
+erosion of trust.
+ Guiding questions to evaluate risk:
+ 1. How frequently does the AI system perform as expected without error?
+ 2. What support is provided to users to address errors or issues?
+ 3. How is transparency maintained to build and maintain user trust?
+13
+ Office of the Privacy Commissioner of Canada. (2020, November 12). A Regulatory Framework for AI:
+Recommendations for PIPEDA reform. https://www.priv.gc.ca/en/about-the-opc/what-we-
+do/consultations/completed-consultations/consultation-ai/reg-fw_202011/
+14 Ibid.
+15 Freedom of Information and Protection of Privacy Act, RSA 2000, c F-25.
+16 Personal Information Protection Act, SA 2003, P-6.5.
+ 7
+OFFICE OF GENERAL COUNSEL AI Best Practices Guidelines
+Explainability
+The inner workings of an AI system or model can be hard or impossible to explain. When a system's
+internal workings are not transparent, it's called a ‘black box’. Some AI systems may not need
+explainability if they don't make decisions requiring human understanding. However, the inability to
+interpret how an AI makes decisions or recommendations should be weighed against its use
+context.
+ Guiding questions to evaluate risk:
+ 1. How are the AI system’s decision-making processes made understandable?
+ 2. In what contexts is explainability most critical, and how is it ensured?
+ 3. What methods are used to interpret and explain the AI system’s outputs?
+Knowledge Transfer & Transparency
+Users need to understand AI systems' limitations and best practices. AI can sometimes produce
+outputs that are ﬁctional or incorrect but seem factual, known as 'hallucinations.' Proper guidance
+on usage is essential. Even if not legally required, organizations might choose to inform individuals
+about AI's data use as an ethical practice, including notices about data collection and usage.
+ Guiding questions to evaluate risk:
+ 1. What training and resources are provided to users to understand the system?
+ 2. How are the AI system’s limitations and best practices communicated?
+ 3. How are users educated about potential inaccuracies or hallucinations in outputs?
+Ethics
+Ethical considerations for AI include data ethics and AI ethics. Data ethics involve the respectful
+and secure handling of personal and conﬁdential information. AI ethics focus on the responsible
+use of data for training AI systems and selecting systems that are explainable, traceable, and
+secure. AI systems should be rigorously tested to avoid discrimination and ensure consistent,
+unbiased performance.
+ Guiding questions to evaluate risk:
+ 1. How is sensitive information handled by the AI system?
+ 2. What ethical guidelines govern the use and training of the AI system?
+ 3. How is the AI system tested and monitored to ensure it remains non-discriminatory?
+ 8
+OFFICE OF GENERAL COUNSEL AI Best Practices Guidelines
+Intellectual Property and Liability
+Generative AI poses risks related to intellectual property. AI-generated content, such as text,
+images, or music, may unintentionally infringe on copyrights, leading to legal issues and ﬁnancial
+liabilities. Inadequately trained AI systems, like chatbots, can spread incorrect information, risking
+reputational damage and legal liability if users rely on this misinformation.
+ Guiding questions to evaluate risk:
+ 1. How is AI-generated content validated to ensure it does not infringe on intellectual property rights?
+ 2. Who is liable for errors or misinformation generated by the AI system?
+ 3. How is the training data sourced and veriﬁed for compliance with intellectual property laws?
+Regulatory Uncertainty
+The changing landscape of AI regulation presents challenges for organizations. While the EU has
+made strides with the Artiﬁcial Intelligence Act 17, other regions lack comprehensive frameworks.
+This uncertainty complicates compliance and investment decisions, leading to hesitation in
+adopting AI solutions due to potential future legal issues.
+For instance, in anticipation of the above-noted Artiﬁcial Intelligence Act 18, m

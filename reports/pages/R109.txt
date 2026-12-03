@@ -1,0 +1,99 @@
+URL: https://www.nvit.ca/students/services/library/artificial-intelligence/
+Final URL: https://www.nvit.ca/students/services/library/artificial-intelligence/
+Title: Artificial Intelligence - NVIT
+Fetched: 2026-12-03
+
+Artificial Intelligence - NVIT
+Hit enter to search or ESC to close
+Search
+Close Search
+Artificial Intelligence
+What is AI ?
+Artificial intelligence are computer programs capable of performing tasks with human-like intelligence. They have been used in all kinds of fields, from video games to manufacturing. Apps like Alexa or Siri, auto-correct on your phone, and voice-to-text programs are all examples of artificial intelligence that you may encounter in your daily life.
+Generative AI , like the popular programs ChatGPT and DALL-E, are programmed to ‘learn’ a particular dataset – text in ChatGPT, visual images in DALL-E – by analyzing patterns and relationships in the data, and then produce new content based on the data they have received. For example, ChatGPT can be asked for a summary of a story or a cover letter, which it will produce based on reading previous examples of the requested product; DALL-E can produce a new image based on a particular painter’s style or mimicking a certain medium (oil paint, pastels, etc.), based on images it has previously analyzed.
+Using AI
+How can you use AI in your studies appropriately?
+First and foremost, if you want to use AI tools in your work, make sure that your instructor has approved it, and make sure that you only use it in the ways they specifically approve. If you are allowed to use AI, make sure to cite it properly.
+Generative AI can be a helpful tool for studying. For example, you can ask ChatGPT to generate quiz-like questions or explain concepts in simpler language. However, you cannot upload material written by your instructors to ‘teach’ the AI what you want without the permission of those instructors. If you generate explanations or summaries, it is your responsibility to make sure that the generative AI accurately explains the topic.
+You may also be able to generate content for the express purpose of discussing the material critically, for example in an essay on poetry or a discussion of a particular artist’s style. However, this use again should only be done with the knowledge and permission of your instructor, and it is critical that you cite the source properly.
+Using AI tools without permission or citation is an academic violation. It can fall under the categories of cheating, plagiarism, and copyright infringement, all of which have serious academic and possibly legal consequences.
+Assessing AI Content
+There are a few things to consider when looking at AI-generated content. Firstly, generative AI can often create content that seems plausible or trustworthy, but you should always double-check for factual accuracy. Since the AI relies on the information it finds or is given in order to create new data, it will also display the biases of its original input – if the majority of information on a particular topic is biased towards a particular gender, race, political entity or so on, that bias will appear in the AI-generated content too.
+AI may also be selective, especially if a lot of the information needed to generate content requires subscriptions or other paywalls – such as the wide array of information available on the library databases, which would be generally inaccessible to an AI search algorithm. This can result in vague, repetitive content, or even outright contradictory statements. AI-generated content will often use incorrect or even completely made-up citations, so make doubly sure to check that quoted sources exist and have been cited correctly.
+MERRITT CAMPUS
+Office of the Registrar
+Nicola Valley Institute of Technology
+4155 Belshaw St.
+Merritt, BC V1K 1R1
+Fax: 250-315-0107
+METRO VANCOUVER CAMPUS
+Office of the Registrar
+Nicola Valley Institute of Technology
+4355 Mathissi Pl.
+Burnaby, BC V5G 4S8
+Fax: 604-412-5496
+Citing Generated Content
+If you are permitted to use generative AI (e.g. ChatGPT) in your assignment, make sure to follow the instructions on how exactly you can use it and to acknowledge its use. We highly recommend that you include the following information when using AI generated content in your work:
+Written acknowledgment of the generative AI tool used and for what purpose
+The prompt(s) used to generate the content
+A note about your modifications
+In-text citation and bibliographic citation
+Include the original output with your submission
+In the past, content created by ChatGPT could not be replicated, because an identical prompt will not produce the same response as before. This means that your instructor would not have been able to verify the result your original prompt created. There are now third-party tools such as ShareGPT and AI Archives that allow you to share the original output. These tools create an archive of the output and a custom link to it. You can include this link instead of or in addition to a screenshot or printout of the output when citing. ChatGPT now also has a link-sharing feature, but the link will not work anymore if you delete a conversation from your account.
+Here are two examples of written acknowledgements, but please check with your instructor about their preferences.
+Example
+I acknowledge the use of ChatGPT (https://chat.openai.com/) to generate materials for background research and self-study for this assignment. I entered the following prompts on 7 March 2023:
+“Write a 100 word summary about the history of Kwantlen Polytechnic University. Add two references.”
+The original output was adapted and modified for the final response. A copy of the original output is attached with my assignment .
+Example
+I acknowledge the use of ChatGPT (https://chat.openai.com/) to refine the academic language and accuracy of my own work. I submitted my entire essay and entered the following prompts on 7 March 2023:
+“Improve the academic tone and accuracy of language, including grammatical structures, punctuation and vocabulary.”
+The original output was adapted and modified for the final response. A copy of my original essay and a copy of the original output are attached with my assignment.
+For examples of how to cite AI-generated content, visit Kwantlen’s excellent guide on APA and MLA citation.
+Privacy & Security
+As with any computer program, you should take a good look at any AI tool’s terms of use and privacy policies, so that you are clear about what happens with any data you provide. As an example, here are the Terms of Use and Privacy Policy from ChatGPT:
+Terms of Use
+If you are “under 18 you must have your parent or legal guardian’s permission to use the Services” (Registration and Access section)
+You are “responsible for all activities that occur using your credentials” (Registration and Access section)
+You must not “represent that output from the Services was human-generated when it is not” (Usage Requirements section)
+this means that any content created using ChatGPT that you submit for your assignment must be identified as having been created by ChatGPT
+The output that is generated “may not be unique” (Content section)
+The output that is generated “may in some situations result in incorrect Output that does not accurately reflect real people, places, or facts” (Content section)
+You should “evaluate the accuracy of any Output as appropriate for your use case, including by using human review of the Output” (Content section)
+Privacy Policy
+OpenAI collects personal information you provide. This includes your name, contact info, payment info, files you upload, messages you send, and activities on related social media accounts
+OpenAI collects personal information automatically when you use the service. This includes log data (your IP address, date, etc.), usage data (what you did), device information (what you used), and cookies (websites you visited)
+OpenAI states that they “may provide your Personal Information to third parties without further notice to you”. These third parties include vendors, other providers, law enforcement, and affiliates
+Any technology or app carries the risk of cyberattacks or data breaches; ChatGPT has already had at least one such breach ( article here) , and it is likely that other AI tools will have similar breaches in the future.
+BC's Indigenous Public Post-Secondary Institute
+Experience the NVIT Difference
+Nicola Valley Institute of Technology
+Empowering learners by strengthening voice and identity through education.
+Merritt Campus
+4155 Belshaw St.
+Merritt, BC
+V1K 1R1
+Vancouver Campus
+4355 Mathissi Pl.
+Burnaby, BC
+V5G 4S8
+Institutional Information
+• Institutional Policies
+• Collective Agreement
+• FAQs
+Community
+• Support NVIT
+• Careers
+• Alumni
+• News & Events
+Connect With Us
+Email: info@nvit.ca
+Hot Line: 1-877-682-3300
+© 2026 Nicola Valley Institute of Technology. Website Design by Purple Pig . Sitemap
+Official Fall 2026 Final Exam Schedule is now available.
+✖
+Close Welcome Bar
+Lewis Cheng
+x
+Dr. Cheng received his PhD of History at Peking University. He has also taught at the University of South Carolina, Columbia College, and other post-secondary institutions, and was a full professor at Beijing Normal University.
+Dr. Cheng has been invited to give speeches at many universities and conferences in Asia, Europe, Australia, and North America.

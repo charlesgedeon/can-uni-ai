@@ -1,0 +1,97 @@
+URL: https://www.mcgill.ca/it/ai/ai-guidelines
+Final URL: https://www.mcgill.ca/it/ai/ai-guidelines
+Title: AI Guidelines | IT Services - McGill University
+Fetched: 2026-12-03
+
+AI Guidelines | IT Services - McGill University
+Offline
+Error loading page resources
+Please try to reload the page to display it correctly. For more information, see this article .
+'>
+McGill University
+IT Services
+Connect. Learn. Innovate.
+Enter your keywords
+Main navigation
+Home
+Support
+Resources for... Quick login
+A hybrid workplace
+Students
+Faculty/Researchers
+Staff
+News & alerts Announcements
+Articles
+Services
+Training
+Information Security
+AI
+Governance & policies IT Governance
+IT Policies
+Cloud Services
+About us Who we are
+Vision and mission
+Strategic Plan
+Annual Report
+IT Project dashboard
+McGill.CA / IT Services / AI
+Section menu
+What is Artificial Intelligence (AI)?
+AI Governance
+AI Guidelines Guide: AI label for AI-generated content
+Using AI features in web browsers
+Build your AI skills
+Glossary
+AI Guidelines
+As AI tools become increasingly integrated into academic, research and administrative workflows, McGill is committed to promoting their responsible, ethical, and secure use.
+By following these guidelines, our community can explore the benefits of AI responsibly.
+Creating web or digital content
+Teaching and learning
+Using Microsoft Copilot
+Other resources
+Digital Standards Guide
+McGill’s Web Governance Framework
+McGill Visual Identity: AI-generated images
+Guide: AI label for AI-generated content
+Generative AI for teaching and learning at McGill
+Use of Generative AI for research
+Microsoft Copilot and general guidelines for using generative AI tools
+Government of Canada: Guide on the use of generative AI
+Government of Canada: Accessible and Equitable Artificial Intelligence Systems
+(French) Déploiement et intégration de l’intelligence artificielle en enseignment supérieur
+AI & Sustainability FAQ
+Visit the McGill Approved and Rejected Cloud Services for the full list of approved and rejected Cloud Services or visit the list of available AI tools at McGill.
+Best practices for general AI use
+Mitigate potential privacy concerns by removing personally identifying information (e.g., names, email addresses, phone numbers). For example, when writing a prompt to draft an email to Joe Smith, replace "Joe Smith" with "XYZ."
+AI may produce results that are imperfect or inaccurate. It is the user's responsibility to diligently review the responses and generated content to confirm accuracy.
+Users should employ their own or publicly available content and avoid situations where the copyright holder has not given permission. Read more about copyright at McGill . For content displayed on McGill's public websites, including content created with generative AI, refer to the Digital Standards Guide and McGill's Web Governance Framework.
+It is always wise to be careful with the use of sensitive or restricted material with any tool. For use cases that involve sensitive or restricted data, please submit a general request form . As we explore and gather more use cases, we may expand and clarify how to use AI responsibly.
+Personal Health Information (PHI) and Payment Card Industry (PCI) data remain forbidden for use .
+Go back to AI home page.
+Back to top
+Department and University Information
+IT Services
+Mail | Shipping
+680 Sherbrooke St. West, Suite 1600, Montreal, Quebec, Canada, H3A 2M7
+Walk-in | IT Support
+McLennan Library, 3459 McTavish St.
+How to reach the IT Service Desk
+How to request IT equipment loans
+McGill University is located on land which has long served as a site of meeting and exchange amongst Indigenous peoples, including the Haudenosaunee and Anishinaabeg nations. McGill honours, recognizes and respects these nations as the traditional stewards of the lands and waters on which we meet today.
+Get IT help?
+Column1
+Column2 Related websites Information Security
+Medicine Information Technology (MedIT)
+Service Point
+Teaching and Academic Programs (TAP)
+Two-Factor Authentication
+Web Services
+Workday (HR)
+McGill IT on Twitter
+LinkedIn
+McGill University
+Copyright &copy; 2026 McGill University
+Accessibility
+Cookie notice
+Cookie settings
+Log in

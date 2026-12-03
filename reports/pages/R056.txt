@@ -1,259 +1,101 @@
-URL: https://cpu.umontreal.ca/fileadmin/cpu/documents/enseignement-apprentissage/enseigner-numerique/ia/utiliser-iag/GUI_PIM_Usages-IAg.pdf
-Final URL: https://cpu.umontreal.ca/fileadmin/cpu/documents/enseignement-apprentissage/enseigner-numerique/ia/utiliser-iag/GUI_PIM_Usages-IAg.pdf
-Title: GUI_PIM_Usages-IAg.pdf
+URL: https://enseigner.uqam.ca/ia-enseignement/principes/
+Final URL: https://enseigner.uqam.ca/ia-enseignement/principes/
+Title: Principes orientant les usages des outils d’IA générative à l’UQAM | Enseigner à l'UQAM | UQAM
 Fetched: 2026-12-03
 
-Guide d’usages de l’intelligence
- artificielle générative (IAg)
-pour des tâches pédagogiques en
- enseignement supérieur
-Remerciements
-Ce projet a été financé par le
-Partenaires du PIM concertés
-Isaac Laplante, Conseiller pédagogique au Collège Ahunstic
-Stéphane Alarie, Conseiller pédagogique au Cégep de Rosemont
-Florent Michelot, Professeur adjoint à l’Université Concordia
-Reginald Fleury, Chargé de cours à l’Université du Québec à Montréal (UQAM)
-Yves Munn, Chargé de projets pédagonumériques à l’UQAM
-David di Pietro, Concepteur pédagogique à l’école des Hautes Études Commerciales (HEC)
-Bruno Poellhuber, Professeur à l’Université de Montréal (UdeM)
- Coordination Conception Médiatisation Collaboration
- Claude Martel Marie Seye Félix Labbé Chabbot Gabrielle Girard
- Mohamed A. Ali Benali Yuniel Travieso Gonzalez
- Guylaine Gauthier Maude Belleville
- Charles Lambert
- Nancy Chaput
- Vincent Laberge
-Contributions
-Karine Joly, Joëlle Varin, Robert David, Karine Rolland, Simon Blais Longtin, Fabien Brinjean, Francis Brosseau,
-Fernando Calderon, Alexandre Gingras, Josée Paradis, Juan Carlos Mildenberger, Thien Sa Hoang, Monique
-Vasseur, Pierre Mailhot, Sébastien Lemieux, Francis Fortin, Guillermo R Aureano, Martin Gagnon, David Buetti,
-Luc Panneton, Quentin Devaux, Olivier Fontaine, Benjamin Albouy
-L’intelligence artificielle a été utilisée pour de l’idéation, pour reformuler certaines phrases et pour
-générer certains exemples de requêtes.
- C’est dans un esprit de partage et de collaboration que nous rendons cette ressource disponible à la
- communauté de l’enseignement supérieur. Vous pouvez l’adapter ou la modifier selon vos besoins, à
- condition de ne pas en faire un usage commercial, en indiquant que votre œuvre est une version adaptée
- ou modifiée de celle-ci, et en la diffusant sous la même licence CC BY-NC-SA.
-TABLE DES MATIÈRES
-INTRODUCTION....................................................................................................................................... 5
- Contexte ............................................................................................................................................................... 6
- Pourquoi ce guide sur l’intelligence artificielle générative (IAg)? ...................................................................... 6
- Présentation du guide ....................................................................................................................................... 6
- Qu’est-ce qu’un usage « judicieux » de l’IAg? .................................................................................................. 6
- Démarche de conception du guide ................................................................................................................... 8
- Identification des exemples judicieux d’utilisation de l’IAg ............................................................................... 8
- Organisation des usages de l’IAg selon la pratique pédagogique.................................................................... 8
-CLÉS DE LECTURE DES USAGES ..................................................................................................... 10
- Présentation des fiches d’usage ..................................................................................................................... 11
- Structure des fiches d’usage ........................................................................................................................... 11
- Types d’utilisation de l’IAg ............................................................................................................................... 13
- Fonctionnalités ................................................................................................................................................ 14
- Démarche d’intégration des usages ............................................................................................................... 15
- La démarche en trois étapes........................................................................................................................... 15
- Tableau synthétique des usages..................................................................................................................... 18
- Glossaire des termes de l’IAg à comprendre ................................................................................................ 19
-USAGES DE L’IAG OBSERVÉS EN ENSEIGNEMENT SUPÉRIEUR ................................................ 21
- Rédiger des objectifs d’apprentissage ........................................................................................................... 22
- Situer son cours dans le programme ............................................................................................................. 24
- Adapter son cours à son public ...................................................................................................................... 26
- Planifier des activités d’apprentissage actif .................................................................................................. 28
- Élaborer un plan de cours ............................................................................................................................... 30
- Mettre en place une évaluation diagnostique ................................................................................................ 32
- Concevoir des questions d’examen ............................................................................................................... 34
- Concevoir des simulations professionnelles ................................................................................................ 36
- Produire des études de cas spécialisées....................................................................................................... 38
- Illustrer son propos pédagogique avec du contenu fictif ............................................................................ 40
- Concevoir des activités interactives .............................................................................................................. 42
- Produire des présentations visuelles ............................................................................................................. 44
- Illustrer ses ressources d’enseignement et d’apprentissage ...................................................................... 46
- Concevoir des formats de ressources d’apprentissage engageants ......................................................... 48
- Produire un scénarimage pour clarifier ses attentes ................................................................................... 50
- Produire des vidéos pédagogiques ................................................................................................................ 52
- Améliorer la qualité d’une ressource ............................................................................................................. 54
- Rendre ses ressources plus inclusives et accessibles ............................................................................... 56
- i
-Développer l’esprit critique et une littératie de l’IAg .................................................................................... 59
-Favoriser la rétention des concepts ............................................................................................................... 61
-Développer les compétences professionnelles et interpersonnelles ......................................................... 63
-Développer les compétences langagières et culturelles.............................................................................. 65
-Développer les compétences réflexives et argumentatives ........................................................................ 67
-Proposer du tutorat de cours .......................................................................................................................... 69
-Répondre aux questionnements non disciplinaires ..................................................................................... 71
-Créer une grille d’évaluation à échelle descriptive ....................................................................................... 74
-Corriger des travaux à réponse ouverte ........................................................................................................ 76
-Formuler des rétroactions ............................................................................................................................... 78
-Rédiger des rapports d’évaluation ................................................................................................................. 80
-Références ............................................................................................................................. 82
- ii
-INTRODUCTION
- 5
-Introduction
-Contexte
-Pourquoi ce guide sur l’intelligence artificielle générative (IAg)?
-L’intelligence artificielle générative (IAg) transforme rapidement le contexte éducatif par son impact
-sur la façon de produire des contenus pédagogiques, d’enseigner, d’apprendre et d’évaluer, et même
-sur la réflexion pédagogique. Dans l’enseignement supérieur, cette technologie suscite à la fois des
-attentes liées à l’innovation pédagogique et des préoccupations éthiques, méthodologiques et
-institutionnelles (Conseil supérieur de l’éducation et Commission de l’éthique en science et en
-technologie, 2024).
-Présentation du guide
-Dans une perspective de partage et de mutualisation, le Centre de pédagogie universitaire (CPU) de
-l’Université de Montréal a produit ce guide à destination de la communauté de l'enseignement
-supérieur, et particulièrement aux établissements universitaires et collégiaux membres du Pôle
-interordres de Montréal (PIM) qui a soutenu cette réalisation. Il vise à fournir des exemples concrets et
-responsables d’intégration de l’IAg dans les tâches pédagogiques en enseignement supérieur. Ces
-exemples, nommés « usages », doivent être envisagés comme des pistes à tester, puis à adopter s’ils
-respectent les balises institutionnelles de l’établissement concerné:
- • D’améliorer la qualité de l’enseignement;
- • D’adapter les activités et les ressources pour mieux répondre à la diversité des besoins
- d’apprentissage des étudiants et étudiantes;
- • De faciliter la mise en œuvre de pratiques pédagogiques complexes.
-Le présent guide est composé d’une introduction pour contextualiser et expliciter l’orientation prise.
-Celle-ci est suivie d’une section d’aide à la lecture qui présente la façon de lire et d’intégrer les
-usages. Un glossaire des termes de l’IAg présents dans ce guide est proposé dans cette section, ainsi
-qu’un tableau synthétique des usages pour en faciliter la consultation. Ces usages sont regroupés
-dans la dernière section sous forme de fiches.
-Qu’est-ce qu’un usage « judicieux » de l’IAg?
-Dans ce guide, un usage renvoie à l’utilisation d’un outil d’IAg en soutien à la réalisation de tâches
-pédagogiques.
-Un usage de l’IAg est jugé judicieux lorsqu’il est perçu par la personne utilisatrice comme un levier et
-non comme un substitut à l’expertise humaine. Cela signifie qu’elle reste consciente de la manière
-dont l’outil d’IAg est utilisé : elle est capable de déterminer les tâches réalisées par l’outil et celles
- 6
-accomplies par un être humain. Cette conscience lui permet de garder le contrôle sur la production et
-de choisir de déléguer certaines tâches à l’outil. Le produit généré par l’IAg fait systématiquement
-l’objet d’une validation, cela demeure central pour assurer la pertinence et la qualité des contenus
-générés. On parle ici d’agentivité humaine.
-L’IAg, utilisée comme outil, soutient la personne enseignante dans sa réflexion pédagogique et
-peut également réduire la charge liée aux tâches complexes telles que rédiger des objectifs
-d’apprentissage ou créer une grille d’évaluation à échelle descriptive. L’IAg peut permettre un gain de
-temps qui sera réinvesti dans d’autres tâches, comme le développement de la relation entre les
-personnes enseignantes et étudiantes, notamment en contexte de grandes cohortes.
-Utiliser l’IAg pendant le cours avec ou par les personnes étudiantes peut être judicieux si cela s’inscrit
-dans une démarche d’alignement entre les choix pédagogiques, les objectifs d’apprentissage et les
-contextes spécifiques d’enseignement (UNESCO, 2025). L’IAg peut offrir de nombreuses possibilités
-pour l’apprentissage, à condition que son utilisation maintienne l’effort d’apprentissage requis et
-permette le développement des processus cognitifs. En d’autres mots, l’outil ne doit pas accomplir
-une tâche à la place de la personne étudiante si cette tâche permet de développer une compétence
-visée.
-Un usage judicieux implique aussi une vigilance éthique. Même si les usages présentés ne détaillent
-pas toujours les mécanismes mis en place, leur sélection repose sur les principes suivants :
- • Une utilisation transparente et responsable de l’IAg;
- • Une sobriété numérique, en limitant l’usage aux étapes les plus pertinentes;
- • Une attention au respect des droits d’auteur et à la protection des données.
-Par exemple, lorsque des outils d’IAg permettant la génération augmentée par récupération (RAG)
-sont utilisés, les ressources fournies doivent appartenir à la personne ou être libres de droits. Sinon,
-elles doivent être accompagnées du consentement des auteurs ou autrices et ne contenir ni données
-sensibles ni informations permettant d’identifier un individu.
-Finalement, le terme judicieux impliquait aussi que les usages sélectionnés aient un potentiel de
-transférabilité dans un contexte autre que le contexte original de sa mise en œuvre.
- 7
-Introduction
-Démarche de conception du guide
-Identification des exemples judicieux d’utilisation de l’IAg
-Pour fournir des exemples judicieux d’utilisation de l’IAg dans la production de ressources
-pédagogiques, le CPU s’est appuyé sur:
- • Les projets d’accompagnement menés à l’Université de Montréal;
- • Une enquête auprès de la communauté de pratique « IAg et pédagogie » de l’UdeM;
- • Des travaux de recherche récents sur les outils d’IAg.
-De plus, des personnes enseignantes et conseillères pédagogiques de HEC, du Collège Ahunstic, de
-l’Université Concordia, du Cégep de Rosemont et de l’UQAM ont également été consultées afin de
-mettre en perspective les usages à l’UdeM et d’enrichir les tâches pédagogiques concernées. Chaque
-usage retenu repose sur des témoignages croisés et s’accompagne d’une réflexion critique sur sa
-valeur pédagogique.
-Des entretiens de groupe focalisés organisés avec des personnes de l’Université de Montréal utilisant
-l’IAg dans leur pratique pédagogique ont permis de dégager les éléments nécessaires au succès de
-ces usages. Différentes personnes intervenantes ont ainsi collaboré pour la conception de ce guide :
-personnes enseignantes, orthopédagogues, professionnelles de la médiatisation, coordonnatrices de
-stages, bibliothécaires et conseillères pédagogiques.
-Organisation des usages de l’IAg selon la pratique pédagogique
-Une fois collectés, les usages ont été analysés au regard de la pratique pédagogique. Les tâches
-pédagogiques liées aux usages mobilisent en effet les compétences et apprentissages
-incontournables du Référentiel de compétences pédagogiques à l’intention du personnel enseignant
-universitaire (Centre de pédagogie universitaire, 2025). À ce titre, les usages ont été classés en
-quatre composantes complémentaires et interdépendantes de la pratique pédagogique dans
-l’enseignement supérieur, définies par le schéma ci-après. Certains usages peuvent néanmoins
-relever de plusieurs composantes.
- 8
- Composante de la pratique pédagogique
- Planification Conception Intervention Évaluation
-La planification d’un La conception L’intervention L’évaluation des
-cours consiste pédagogique inclut pédagogique comprend apprentissages
-notamment à l’élaboration des activités l’action d’enseigner, concerne le fait de
-déterminer les et ressources d’évaluation que ce soit en classe ou statuer et de faire des
-intentions et les et d’apprentissage. à distance (en temps rétroactions sur le
-objectifs réel ou en mode niveau d’acquisition des
-d’apprentissages du asynchrone), ainsi que objectifs
-cours, les moyens l’encadrement et la d’apprentissage visés,
-d’évaluation qui communication avec les ou des compétences
-permettront d’en valider personnes étudiantes. attendues.
-l’atteinte et les
-méthodes
-pédagogiques utilisées
-à chaque séance.
- 9
-CLÉS DE LECTURE
- DES USAGES
- 10
-Clés de lecture des usages
-Présentation des fiches d’usage
-Structure des fiches d’usage
-Les usages sont présentés sous forme de fiches, avec des éléments récurrents pour se repérer. Certains
-éléments sont détaillés dans les sections suivantes. Les fiches font généralement deux pages. Sur ces deux
-pages, on retrouve le titre de la tâche pédagogique pour laquelle un outil d’IAg peut être utilisé et la composante
-de la pratique enseignante reliée.
-La première page d’une fiche présente :
- 1 : le type d’utilisation de l’IAg, illustré au moyen
- d’une icône (voir ci-dessous Types d’utilisation de
- l’IAg) ;
- 2 : la catégorie de l’IAg, illustrée au moyen d’une
- icône (voir ci-dessous Catégories d’IAg).
- 3 : le contexte d’application, qui désigne le
- contexte de réalisation de la tâche et d’utilisation
- de l’IAg pour mener cette tâche à bien ;
- 4 : les conditions de succès, soit les éléments à
- considérer pour faire un usage judicieux de l’IAg
- dans ce contexte ;
- 5 : des exemples d’avantages et de limites de
- l’utilisation de l’IAg ;
- 6 : Une section de bonnes pratiques, colorée,
- peut se trouver sur l’une des pages, pour
- concrétiser l’usage proposé par une illustration
- issue des témoignages collectés, par un exemple
- de requête à bonifier et adapter selon le besoin,
- ou encore un modèle de rédactique pour bien
- formuler des requêtes.
- 11
-La ou les pages suivantes d’une fiche présentent :
- 7 : En noir, les fonctionnalités nécessaires de
- l’outil d’IAg choisi pour réaliser la tâche, sous
- forme de barre d’icônes latérale, sur la marge de
- gauche.
- 8 : Une procédure pour bien utiliser l’IAg dans la
- réalisation de la tâche.
- 12
-Types d’utilisation de l’IAg
-Afin d’accompagner les personnes enseignantes et professionnelles de l’enseignement supérieur à
-prendre conscience de leur manière d’utiliser l’IAg, et ainsi à garder une forme d’agentivité, le tableau
-suivant présente trois types d’utilisation de l’IAg. Chaque type reflète une posture différente vis-à-vis
-de l’outil d’IAg, selon qu’elle est utilisée pour exécuter une tâche purement formelle, pour soutenir un
-processus réflexif ou pour concevoir du contenu pédagogique de façon collaborative. Ces distinctions
-permettent de situer le niveau d’intégration de l’IAg et de garder le contrôle sur les choix
-pédagogiques.
-Les types d’utilisation sont suivis d’une courte définition et d’exemples. Il est pertinent de clarifier que
-ces trois éléments reposent sur l’expérience vécue par les personnes consultées. Ainsi, une utilisation
-peut correspondre à un type d’utilisation pour une tâche pédagogique, et relever d’un autre type
-d’utilisation pour une tâche différente. C’est le rôle de l’IAg dans l’exécution de la tâche globale qui
-permet d’identifier son type d’usage.
- Type d’utilisation Définition Exemple
- L’IA est utilisée pour améliorer une Dans l’usage « Illustrer ses ressources d’enseignement et
- production existante, uniquement d’apprentissage », l’IAg génère des images qui illustrent le
- sur la forme ou la présentation. propos pédagogique, la personne enseignante développe le
- propos pédagogique sous un autre format.
- Utilisation formelle
- L’IAg est utilisée pour soutenir la Dans l’usage « Planifier des activités d’apprentissage actif »,
- réflexivité sans produire l’IAg génère des idées d’activités, la personne enseignante
- directement le livrable final. Elle les sélectionne et les développe.
- sert à explorer, clarifier ou
- S
+Principes orientant les usages des outils d’IA générative à l’UQAM
+Introduction
+Cette page présente cinq principes grâce auxquels l’UQAM souhaite baliser l’usage des outils d’intelligence artificielle générative (ci-après, IA générative) afin d’accompagner et d’orienter les membres de sa communauté.
+Ces principes s’appuient sur le « Cadre de référence issu des travaux de l’Instance de concertation nationale sur l’IA en enseignement supérieur » publié par le ministère de l’Enseignement supérieur du Québec; sur le rapport « Intelligence artificielle générative en enseignement supérieur » du Conseil supérieur de l’éducation (CSE) et de la Commission de l’éthique en science et en technologie (CEST); sur le « Référentiel de compétences en IA pour les enseignants » de l’UNESCO, ainsi que sur plusieurs autres ouvrages qui se retrouvent dans la section références au bas de la page. Ils sont le fruit d’une réflexion collaborative qui prend appui sur les quatre valeurs de l’UQAM que sont l’accessibilité, l’engagement, l’audace et l’ouverture.
+À travers ces principes, l’UQAM vise à guider les pratiques et à orienter les usages des outils d’IA générative dans les activités réalisées au sein de l’établissement. À ce titre, l’Université soutient les initiatives qui mobilisent ces outils dans un esprit d’assistance et se donne comme mandat d’analyser les diverses possibilités d’accès à ces technologies pour sa communauté, tant du côté des infrastructures et de la sécurité que du soutien pédagogique et technologique.
+Version intégrale (PDF, 171 Ko)
+Tout au long de cette section, l’expression « communauté uqamienne » fait référence aux personnes étudiantes, aux professeures et professeurs, aux personnes chargées de cours, ainsi qu’au personnel cadre et de soutien de l’UQAM.
+Agir avec transparence et intégrité
+Valeurs d’engagement et d’ouverture
+Les membres de la communauté sont invités à faire preuve d’intégrité et sont encouragés à agir en toute transparence dans leur utilisation des outils d’IA générative. Cela suppose une déclaration claire et explicite concernant leur utilisation dans toutes les activités, dans le but de préserver l’intégrité académique et de garantir l’honnêteté intellectuelle.
+Selon ce principe, l’ensemble des membres de la communauté uqamienne sont invités à :
+Vérifier, selon le contexte, les principes d’utilisation des outils d’IA générative et y adhérer ;
+Respecter le droit des autrices et des auteurs, en ne téléversant pas leurs contenus protégés sans leur autorisation dans un outil d’IA générative non paramétrable ;
+Faire preuve de transparence dans le processus de production, notamment en déclarant leur utilisation des outils d’IA générative dans leurs réalisations ;
+Mentionner l’utilisation des outils d’IA générative au même titre que les autres sources.
+Plus spécifiquement, les personnes étudiantes sont encouragées à :
+Respecter les normes relatives à l’éthique de la recherche documentaire, au plagiat, à la confidentialité et à la propriété intellectuelle ;
+Utiliser les outils d’IA générative dans le respect du plan de cours, des consignes spécifiques à chaque évaluation et du Règlement n o 18 sur les infractions de nature académique ;
+Démontrer leurs apprentissages et distinguer leur apport de celui des outils d’IA générative dans une production évaluée.
+Plus spécifiquement, les professeures et professeurs, et personnes chargées de cours sont encouragés à :
+Agir comme modèles positifs d’intégrité et de transparence auprès des personnes étudiantes ;
+Exposer clairement dans le plan de cours leurs attentes et exigences relativement aux usages des outils d’IA générative ;
+Expliciter leurs attentes et exigences relativement aux usages des outils d’IA générative pour la rédaction des mémoires, des thèses et des essais ;
+Clarifier, dans les consignes spécifiques à chaque évaluation, les modalités d’utilisation des outils d’IA générative ;
+Mentionner l’utilisation des outils d’IA générative dans leurs projets de recherche et de création dans le respect des politiques des organismes subventionnaires et des consignes de publication.
+Faire preuve d’autonomie et d’esprit critique
+Valeur d’engagement
+Les membres de la communauté sont encouragés à faire preuve de pensée critique et à conserver le contrôle de leurs usages à l’égard des outils d’IA générative le cas échéant. Ce principe implique de développer un doute systématique et un regard critique quant à la validité des contenus et de l’impact de leurs usages à court, moyen et long termes. Il conduit aussi à garder la maîtrise de leurs choix et à cultiver leur autonomie intellectuelle.
+Selon ce principe, l’ensemble des membres de la communauté uqamienne sont encouragés à :
+S’interroger sur la fiabilité, les biais, les préjugés, les normes et les limites des différents outils d’IA générative ;
+Développer une posture critique vis-à-vis des réponses générées en les examinant, en les confrontant à d’autres sources et en rejetant celles qui sont erronées ou inappropriées ;
+Rester autonomes dans la formulation, l’analyse et la synthèse de leurs idées en prenant leurs propres décisions sans laisser l’outil d’IA générative décider à leur place ;
+Utiliser des outils d’IA générative comme des assistants pour des tâches précises et non simplement pour échanger amicalement, afin de contrer la tendance à prêter à ces outils des capacités proprement humaines (anthropomorphisme) ;
+Assumer la responsabilité des contenus générés par les outils d’IA générative (validité des informations, responsabilité légale et éthique) en validant et en corrigeant ces contenus ;
+Adopter une posture critique et s’interroger sur l’influence de l’utilisation des outils d’IA générative sur leur raisonnement.
+Plus spécifiquement, les personnes étudiantes sont encouragées à :
+Valider la pertinence de l’utilisation des outils d’IA générative selon le contexte et les exigences académiques ;
+Porter une attention à l’exactitude, aux biais potentiels et au respect des droits en matière de propriété intellectuelle dans le contenu généré ;
+Valider la concordance entre le contenu généré et des sources fiables ;
+Utiliser les outils d’IA générative avec parcimonie et non de manière systématique, particulièrement pour des tâches qui demandent une activité cérébrale complexe ;
+Utiliser les outils d’IA générative comme des assistants en s’assurant de préserver leur autonomie, leurs savoirs et leurs savoir-faire.
+Plus spécifiquement, les professeures et professeurs, et personnes chargées de cours sont encouragés à :
+Agir comme modèles critiques vis-à-vis des outils d’IA générative et accompagner les personnes étudiantes dans leur questionnement à l’égard des usages de ces technologies dans leur champ disciplinaire ;
+Encourager le développement du discernement, de l’esprit critique et du comportement responsable des personnes étudiantes face aux outils d’IA générative ;
+Assumer l’entière responsabilité de leur matériel pédagogique et de recherche, que celui-ci ait été créé en toute autonomie, produit par une tierce partie, étayé par des outils d’IA générative ou inspiré d’autres sources ;
+Engager un dialogue ouvert avec les personnes étudiantes au sujet de leur pouvoir d’agir sur leurs propres pratiques numériques.
+Cultiver les usages réflexifs, créatifs et formateurs
+Valeurs d’audace et d’ouverture
+Les membres de la communauté sont invités à explorer le potentiel des outils d’IA générative avec curiosité et créativité et de manière réfléchie. Ce principe reconnaît que l’IA générative est une réalité de notre époque et qu’elle devrait être au service de l’apprentissage, de l’avancement des connaissances, du développement professionnel et de la réussite étudiante. Il valorise l’adaptabilité des usages divers, tant dans les pratiques pédagogiques et professionnelles que dans la qualité des expériences d’apprentissage et de recherche. Il encourage le développement d’une littératie de l’IA par des formations et engage l’Université à accompagner la communauté dans cette transformation numérique.
+Selon ce principe, l’ensemble des membres de la communauté uqamienne sont encouragés à :
+Développer une littératie de l’IA afin de mieux comprendre son fonctionnement et ses implications sociales ;
+S’engager dans une réflexion continue à propos des impacts à long terme des outils d’IA générative sur leurs pratiques ;
+Considérer les outils d’IA générative comme des leviers potentiels pour enrichir les expériences d’apprentissage et professionnelles ;
+Expérimenter différents outils d’IA générative.
+Plus spécifiquement, les personnes étudiantes sont encouragées à :
+S’engager activement dans leurs apprentissages lorsqu’elles utilisent l’IA générative comme outil d’assistance et éviter de lui déléguer la réalisation d’une tâche qui vise à développer leurs compétences ou l’utiliser d’une manière qui favorise le développement de celles-ci ;
+Garder une posture réflexive lorsqu’elles expérimentent les possibilités offertes par l’IA générative dans leur domaine d’études.
+Plus spécifiquement, les professeures et professeurs, et personnes chargées de cours sont encouragés à :
+Tenir compte des écarts d’accès, de disparités de littératie ou des usages numériques en proposant, le cas échéant, des outils ou des pratiques accessibles à toutes et à tous ;
+Décider de la pertinence d’intégrer les outils d’IA générative dans leurs cours et leur encadrement et justifier leur choix en cohérence avec les compétences et objectifs d’apprentissage visés ;
+Soutenir les usages exploratoires, créatifs et réflexifs, à travers des activités d’apprentissage, de formation et de recherche qui favorisent la curiosité et la littératie de l’IA générative ;
+Penser leurs stratégies d’enseignement, d’encadrement et d’évaluation pour que l’utilisation, le cas échéant, des outils d’IA générative soutienne l’engagement et le développement des compétences des personnes étudiantes ;
+Communiquer clairement aux personnes étudiantes les compétences essentielles à leur domaine de formation pour que, le cas échéant, leurs usages des outils d’IA générative ne se fassent pas au détriment du développement de celles-ci, mais, au contraire, le favorisent ;
+Réfléchir à leurs pratiques évaluatives pour s’assurer que les compétences enseignées restent manifestes, même en présence d’outils d’IA générative ;
+Veiller à l’intégration d’une littératie de l’IA générative dans les programmes d’études afin de développer les habiletés des personnes étudiantes à les utiliser dans leur milieu ou contexte professionnel futur ;
+Prendre part à la mise à jour continue de leurs connaissances sur les outils émergents et leurs implications pédagogiques.
+Favoriser des usages respectueux des personnes et de l’environnement
+Valeurs d’accessibilité, d’engagement et d’ouverture
+Les membres de la communauté qui utilisent les outils d’IA générative sont invités à le faire dans le respect des personnes, des diversités humaines et de l’environnement. L’utilisation de ces technologies doit soutenir, sans jamais la supplanter, la qualité des relations interpersonnelles qui fondent l’expérience employée, pédagogique ou de recherche. Ce principe repose sur une attention portée à la dignité, à l’équité, à l’inclusion et à la bienveillance. Il appelle à des pratiques respectueuses du vivant et à une conscience éthique des impacts sociaux et environnementaux de l’IA générative.
+Selon ce principe, l’ensemble des membres de la communauté uqamienne sont encouragés à :
+Favoriser des usages des outils d’IA générative qui enrichissent et préservent les relations sociales et soutiennent la qualité des interactions humaines ;
+Respecter la diversité des personnes et être attentifs au fait que les outils d’IA générative génèrent des contenus qui ne sont pas neutres et qui peuvent renforcer des préjugés ou des discriminations existantes (biais algorithmiques) ;
+S’informer sur l’empreinte environnementale produite par l’utilisation des outils d’IA générative et privilégier une sobriété numérique ;
+Exercer leur jugement si l’utilisation d’un outil d’IA générative va à l’encontre de leurs valeurs ou crée un malaise.
+Plus spécifiquement, les personnes étudiantes sont encouragées à :
+S’assurer que l’utilisation d’un outil d’IA générative ne se substitue pas aux interactions humaines essentielles à leur parcours de formation.
+Plus spécifiquement, les professeures et professeurs, et personnes chargées de cours sont encouragés à :
+Maintenir la relation pédagogique humaine comme socle fondamental de leurs activités d’enseignement, de recherche et de création, même en intégrant des outils d’IA générative ;
+Mettre de l’avant des conditions d’utilisation des outils d’IA générative qui respectent les valeurs de justice sociale, d’équité et d’inclusion envers les personnes étudiantes ;
+Demeurer vigilants face aux biais algorithmiques et sensibiliser les personnes étudiantes à leurs impacts ;
+S’assurer que les outils d’IA générative ou plateformes proposées soient, le cas échéant, accessibles à toutes et tous, et accompagner les personnes étudiantes dans leur appropriation.
+Adopter une posture de responsabilité et de sécurité
+Valeur d’engagement
+Les membres de la communauté sont invités à faire une utilisation responsable des outils d’IA générative. Ce principe appelle à développer une posture vigilante et soucieuse de la sécurité des données sensibles et des retombées de ces usages. L’utilisation des outils d’IA générative ne dispense pas les personnes de leurs responsabilités. Elles demeurent entièrement imputables des décisions prises, des actions menées et des conséquences qui en résultent, y compris lorsque celles-ci s’appuient sur des recommandations ou des contenus générés par ces outils.
+Selon ce principe, l’ensemble des membres de la communauté uqamienne sont encouragés à :
+Adopter des pratiques sécuritaires et responsables et sensibiliser les autres à le faire, notamment :
+Vérifier les conditions d’utilisation et les paramètres de confidentialité des outils d’IA générative avant de les utiliser ;
+Choisir des outils d’IA générative adéquats selon les besoins de protection des renseignements personnels et le respect de la vie privée ;
+S’abstenir de téléverser des documents, incluant des évaluations et des documents protégés par la propriété intellectuelle, dans des outils d’IA générative sans le consentement des personnes titulaires des droits ;
+Anonymiser les données fournies et s’assurer de ne pas saisir des renseignements personnels, confidentiels ou sensibles dans des outils d’IA générative.
+Contenu complémentaire
+Veilles et nouveautés sur les outils d’intelligence artificielle générative
+Quelques bases pour débuter avec les outils d’intelligence artificielle
+Enjeux associés à l’utilisation des outils d’intelligence artificielle générative
+Les potentiels pédagogiques de l’utilisation des outils d’intelligence artificielle générative
+Conseils, ressources et formations pour mieux utiliser les outils d’intelligence artificielle générative

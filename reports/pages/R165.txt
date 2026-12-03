@@ -1,0 +1,94 @@
+URL: https://umanitoba.ca/governance/sites/governance/files/2025-06/ai-guiding-principles-2025-06-25_0.pdf
+Final URL: https://umanitoba.ca/governance/sites/governance/files/2025-06/ai-guiding-principles-2025-06-25_0.pdf
+Title: ai-guiding-principles-2025-06-25_0.pdf
+Fetched: 2026-12-03
+
+UM Artificial Intelligence - Guiding Principles
+ October 1, 2025
+ UM Committee on Artificial intelligence
+Introduction
+“Artificial Intelligence is an area of computer science that develops algorithms and
+systems that perform tasks that typically require human intelligence, such as perception,
+reasoning, learning and decision-making. Rather than being a single entity, AI is more
+accurately represented as a network of interconnected fields and subfields. This means
+that there is no single AI technology, but rather a range of different techniques and
+approaches that are used to solve different problems.” AI includes the following fields:
+machine learning, deep learning, natural language processing, computer vision, and
+generative AI. (Adapted from Demystifying Artificial Intelligence (DDN2-A14, Loukrati M,
+2023) In the context of higher education, it is generative AI that is typically being discussed.
+“Generative AI is a type of artificial intelligence that generates new content by modelling
+features of data from large datasets that were fed into the model. While traditional AI
+systems can recognize patterns or classify existing content, generative AI can create new
+content in many forms, including text, image, audio, or software code.” (Government of
+Canada, ITSAP.00.041)
+There are many potential applications for the use of AI in the context of higher education which
+include: enhancing teaching, supporting admission processes, enhancing accessibility, elevating
+the research capacity, optimizing business processes, and providing individualized student-
+centric learning opportunities. In the same way, there are potential harms of implementing AI in
+higher education, including possible AI system-output bias towards systematically
+disadvantaged and marginalized groups, data and privacy insecurity, academic integrity
+concerns, a potential lack of transparency on decision-making involving AI, and possible AI
+responses that are inaccurate or misleading.
+UM is a research-intensive university with learning as its central mission. It is therefore
+appropriate for UM to explore the opportunities for the use of AI by faculty, students, and staff,
+and the institution. As with any new technology, practices, or operations, this exploration
+should take place within the context of guiding principles to maximize success and minimize
+harms.
+ 1
+UM Guiding Principles for the use of AI
+Intellectual Integrity
+Intellectual integrity is core to UM. Faculty, students, and staff are expected to uphold the
+highest academic standards and trust. Such standards must also be maintained in the context of
+the use of AI. Ultimately, intellectual integrity fosters a culture of honesty, fairness, and respect
+for knowledge.
+Human-Centered Approach
+Human relationships are essential in the context of higher education; therefore, a human-
+centred approach to the use of AI at UM is also critical. AI should augment human capabilities,
+not replace them. AI should provide opportunities to foster collaboration and innovation.
+Human characteristics of ethical considerations, trust and transparency are crucial for effective
+and responsible use of AI. Ultimately, it is humans that guide the use of AI towards meaningful
+and beneficial outcomes.
+Responsible Behaviour
+Faculty, students, and staff at UM are responsible for their behaviour related to AI. This
+behaviour should include prioritizing ethical use, integrity, and transparency in the
+development, refinement, and use of AI. It is crucial to maintain human oversight of AI systems
+to optimize beneficial outcomes and prevent misuse.
+AI Literacy and Training
+The core mission of UM is education and, as such, UM has the responsibility to foster the
+development of AI literacy within its community. In this way, users, and those impacted by AI,
+have the necessary skills to make informed choices about the responsible use of AI and the
+impact of AI in their academic journey, careers, and lives.
+ 2
+Privacy and Data Security
+UM must ensure that appropriate risk assessments and operational controls are implemented
+so that our UM data (including that of students, faculty, and staff) is not compromised, that
+privacy is maintained for our user community, and that intellectual property is protected.
+Intellectual Property and Copyright
+UM supports and defends the principles and legislation related to the protection of intellectual
+property of its faculty, students, and staff. Use of copyrighted materials with AI systems must be
+done in accordance with the Copyright Act or by permission of the rights holders. UM commits
+to monitoring the evolving standards related to protection of intellectual property as it relates
+to the use of AI and informing UM faculty, students, and staff about changing requirements.
+Environment and Sustainability
+UM seeks to be a leader in campus sustainability and demonstrates its leadership through
+integration of sustainability principles into its strategic plans and operations. The infrastructure
+that supports AI systems can be electricity and water intensive. UM will seek to preferentially
+select enterprise AI systems from providers that not only minimize energy requirements but
+also prioritize sustainability practices.
+Accessibility and Fairness
+UM commits to ensuring that, where AI is required for teaching and learning, there are no
+barriers for student access to systems resulting from disability, socio-economic disadvantage, or
+other factors related to systematically disadvantaged and marginalized groups. In addition, UM
+will continue to assess any enterprise AI systems to ensure that such AI software does not
+unfairly discriminate against individual or groups. UM also commits to Indigenous data
+sovereignty and the prevention of biasing and misrepresentation of Indigenous knowledge, and
+colonial extractivism in the use or development of AI.
+ 3
+Risk and its Mitigation
+UM recognizes there are internal and external risks associated with the use of AI and seeks to
+eliminate or optimally reduce harms. These risks include but are not limited to exposure of
+personal or institution data to third parties, copyright infringement, and loss of reputation
+resulting from processes or decisions that rely on AI. UM will continue to review enterprise AI
+systems within the context of data governance and UM governing documents to minimize risk
+to faculty, students, and staff.
+ 4

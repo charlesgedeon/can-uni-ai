@@ -1,0 +1,138 @@
+URL: https://gov.viu.ca/sites/default/files/viu-statement-on-genai-11-27-23.pdf
+Final URL: https://gov.viu.ca/sites/default/files/viu-statement-on-genai-11-27-23.pdf
+Title: viu-statement-on-genai-11-27-23.pdf
+Fetched: 2026-12-03
+
+Academic Integrity and Generative Artificial Intelligence:
+ Context, Considerations, Emerging Best Practices
+What is Generative Artificial Intelligence?
+ Generative Artificial Intelligence (GenAI) refers to computer systems that have been designed to
+ perform tasks that mimic human intelligence. These tasks include creating images, texts, code,
+ and music. GenAI systems use algorithms and neural networks to generate new outputs based
+ on patterns and relationships in existing data.
+VIU’s Position on Use of GenAI
+ The Office of the Provost worked with faculty members, the Centre for Innovation and
+ Excellence in Learning, and the General Counsel and University Secretary, to review the use of
+ GenAI tools in learning and teaching at VIU.
+ GenAI is a type of technology tool that can be useful in learning and teaching at VIU and beyond,
+ provided it is used appropriately within the context of individual courses and assignments.
+ Faculty will continue to make decisions about whether, and to what extent, they adopt and/or
+ allow the use of technology tools in their teaching practice. This includes GenAI tools, provided
+ that use aligns with VIU data privacy and security guidelines, VIU’s policy and procedures on
+ Responsible Conduct of Research (Policy 31.10 and Procedures 31.10.001 and 31.10.002), and
+ VIU’s policy and procedures on Academic Integrity (Policy 96.01 and Procedure 96.01.001).
+ • More information on privacy considerations is available through the Privacy Office;
+ • More information on data security is available through Secure I.T.
+ • More information on GenAI use in learning, teaching and assessment practices is
+ available through the Centre for Innovation and Excellence in Learning;
+ • More information on GenAI use in research is available through the Office of
+ Scholarship, Research, and Creative Activity;
+ • More information on GenAI use in graduate studies is available through the Office of
+ Grad Studies.
+ As the GenAI landscape is constantly evolving and changing, VIU will regularly review
+ developments in order to respond and adapt to technological changes, emerging government
+ legislation, and developing industry standards.
+Considerations:
+ Privacy and Security
+ GenAI tools pose privacy risks for VIU students and employees. In order to mitigate these risks
+ and comply with the BC Freedom of Information and Protection of Privacy Act (FIPPA) and
+ adhere to its underlying principles, instructors must consult the Privacy Office to determine if a
+ 1
+Privacy Impact Assessment is necessary. Further, there are measures that must be addressed
+when presenting students with GenAI tools. Specifically, instructors must:
+ • Disclose what the tool is, why it is being used, what data are collected through using the
+ tool, how this data will be used, and what students can do to opt out of their data being
+ collected; and
+ • Ensure that equivalent alternative assignments are available for students who opt out of
+ registering for third-party tools
+Teaching and Learning
+GenAI tools can be useful for faculty and students in the context of teaching and learning. They
+have the greatest potential for benefit when their use is explicitly aligned with learning
+outcomes and individual students’ learning goals. Learning Outcomes and goals will vary
+according to discipline, level of study, and individual students’ approaches to learning. Decisions
+to include GenAI tools are best made and communicated in specific learning and teaching
+contexts.
+Assessment
+Whether GenAI is used in assessments is dependent on the learning context and the purpose of
+the assessments. Assessments provide insights into the extent to which students have acquired
+the knowledge and skills taught at VIU. They also serve as tools to guide students in their
+exploration of information, skill development, and knowledge expansion. Clarity about learning
+context and the specific purpose of individual assessments is the first step in making decisions
+about whether, and to what extent, GenAI tools will support stated learning goals.
+Creativity and Skill Development
+GenAI tools use algorithms and neural networks to generate new outputs based on patterns and
+relationships in existing data. This process can be leveraged in a variety of ways for creativity
+and skill development, depending on individual learning and teaching contexts. As with any tool,
+the skills associated with using GenAI tools to generate good outputs require practice. Once
+developed, these skills can be applied when using GenAI in a variety of contexts, including
+outside of academic study. Use of GenAI is becoming increasingly common and may be a skillset
+worth considering alongside other skills that students learn while studying at VIU.
+Academic Integrity, Responsible Conduct of Research, and Ethics Considerations
+Inappropriate use of GenAI tools in the learning and teaching context is covered by VIU’s policies
+and procedures on Academic Integrity (Policy 96.01 and Procedure 96.01.001) and Responsible
+Conduct of Research (Policy 31.10 and Procedures 31.10.001 and 31.10.002). The introduction
+of GenAI tools provides an additional opportunity to remind students of the crucial importance
+of gaining foundational learning skills, the intrinsic value of education, the importance of
+responsible research conduct, and to consider the ethical lens through which they view the
+world. Students benefit from early introduction to relevant tools related to their disciplines,
+ 2
+ including GenAI, and the opportunities, limitations, and pitfalls associated with them (including,
+ but not limited to, bias, intellectual property, resource use, accessibility, and equity).
+Best Practices for Incorporating GenAI Tools: Faculty
+ • Design assessments that involve critical thinking, creativity, and processes that cannot easily be
+ replicated by GenAI tools. For instance, assignments that require the practical application of
+ disciplinary knowledge and skills in real time could be a component of any assessment. If
+ research is part of their course of study, review section two of Procedure 31.10.001
+ (Responsible Conduct of Research) to best navigate expectations.
+ • Trust that students are academically honest by default, provided they know your expectations
+ and have a clear understanding of their assignments. Studies generally indicate that academic
+ misconduct in universities is the exception, not the rule.
+ • Provide students with a choice of tools for completing assignments. If any assignment requires
+ students to register for GenAI tools, provide alternative assignments for students to choose
+ from.
+ • Provide students with clear guidelines and instructions for proper use of GenAI tools in your
+ course – including what tasks the tools can be used for, how to interact responsibly with the
+ system, and how to interpret its responses within the context of your discipline. If use is not
+ permitted, make that clear in the course outline. See ‘What does AI look like in your classroom?’
+ • Emphasize the importance of ethical use at every opportunity.
+ • Clarify the strengths and limitations of available tools as part of developing a perspective on
+ digital literacy that can be carried into students’ professional lives. See BC post-secondary digital
+ literacy framework.
+ • Use GenAI as a learning tool, emphasizing its supporting role in the development of specific skills
+ associated with specific Learning Outcomes.
+ • Use GenAI tools to enhance teaching and learning. For example, such tools can be used to
+ answer questions or provide low-level feedback to students so that faculty time can be used for
+ more meaningful feedback and interactions with students.
+ • Encourage critical thinking and skepticism regarding the responses provided by GenAI tools.
+ • Consider including specific reflective tasks in assignments to foreground critical assessment of
+ GenAI produced content.
+ • Encourage collaboration and discussion among students when using GenAI tools.
+ • Educate students on academic integrity, specifically on Policy 96.01. Consider orientation
+ sessions, class discussion, and the broader support available through support services like the
+ VIU’s Writing Centre.
+ 3
+ • Consider the specific learning goals of each of your assignments to establish where GenAI might
+ support the learning process, and where it distracts from it. See ‘Generative AI and Assessment’
+ • Educate students on the privacy and data security implications of using GenAI tools so that they
+ can use them safely. More information on privacy is available through the Privacy Office and on
+ data security through Secure I.T.
+ • For those directly working with graduate students, review the Western Canadian Deans of
+ Graduate Studies recommended practices to advise graduate students on the use of AI in
+ graduate research and writing. See ‘Use of AI in Graduate Studies’
+Best Practices for Using GenAI Tools: Students
+ • Consult with your professors or graduate supervisors before you use GenAI tools for research,
+ assignments and/or exams and quizzes: some assignments may allow the use of GenAI tools,
+ while others may prohibit use of them.
+ • Learn and understand the capabilities and limitations of GenAI tools so you can use them
+ responsibly and effectively.
+ • Review with a critical eye any content you create using a GenAI tool. These tools are known to
+ make factual errors, invent data, introduce and reinforce bias, and reproduce information
+ without respect for intellectual property.
+ • Plan to be transparent and accountable in your assignments. You are responsible for all of your
+ work, whether or not you have used a GenAI tool. If you have been permitted to use GenAI
+ tools, you must verify the accuracy and credibility of results, and cite your sources appropriately.
+ • Be prepared to do the work – and leave yourself enough time to do it. GenAI tools can be used
+ for a variety of learning tasks, when permitted by your professors. However, no tool replaces
+ the critical thinking, creative problem solving, and research skills that are central to a university
+ education – and there are no shortcuts to developing these skills.
+ 4

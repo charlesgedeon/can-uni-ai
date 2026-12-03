@@ -1,0 +1,248 @@
+URL: https://enseigner.ulaval.ca/system/files/public/numerique/intelligence-articielle/principes-directeurs.pdf
+Final URL: https://www.enseigner.ulaval.ca/system/files/public/numerique/intelligence-articielle/principes-directeurs.pdf
+Title: principes-directeurs.pdf
+Fetched: 2026-12-03
+
+Principes directeurs
+concernant l’intelligence artificielle
+dans l’enseignement et l’apprentissage
+ « Principes directeurs concernant l’intelligence artificielle dans l’enseignement
+ et l’apprentissage », ©par Université Laval, 2026, est sous licence CC BY 4.0.
+Comment citer cette oeuvre : Université Laval (2026). Principes directeurs concernant l’intelligence
+artificielle dans l’enseignement et l’apprentissage. https://doi.org/10.5281/zenodo.22836995.
+Sous licence CC BY 4.0.
+Vous êtes autorisé à :
+ • Partager — copier, distribuer et communiquer le matériel par tous moyens et sous tous
+ formats pour toute utilisation, y compris commerciale.
+ • Adapter — remixer, transformer et créer à partir du matériel pour toute utilisation,
+ y compris commerciale.
+ • L’Offrant ne peut retirer les autorisations concédées par la licence tant que vous
+ appliquez les termes de cette licence.
+Selon les conditions suivantes :
+ • Attribution — Vous devez créditer l’Œuvre, intégrer un lien vers la licence et indiquer
+ si des modifications ont été effectuées à l’Oeuvre. Vous devez indiquer ces informations
+ par tous les moyens raisonnables, sans toutefois suggérer que l’Offrant vous soutient
+ ou soutient la façon dont vous avez utilisé son Oeuvre.
+ • Pas de restrictions complémentaires — Vous n’êtes pas autorisé à appliquer des
+ conditions légales ou des mesures techniques qui restreindraient légalement autrui
+ à utiliser l’Oeuvre dans les conditions décrites par la licence.
+Crédits photos
+Page 3 : Université Laval / Photographe : Claudine Trudel
+Page 4 : Adobe Stock
+Page 6 : Université Laval / Photographe : Dany Vachon
+Page 7 : Université Laval / Photographe : Dany Vachon
+Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage 2
+Préambule
+ Le déploiement de systèmes fonctionnant grâce à l’intelligence artificielle (IA) générative oblige
+ les établissements d’enseignement supérieur à effectuer une réflexion sur les impacts potentiels
+ de ceux-ci sur les activités d’enseignement et d’apprentissage. L’Université Laval s’est engagée dès
+ l’hiver 2023 dans une réflexion sur les enjeux pédagogiques liés à l’utilisation de systèmes d’IA (SIA1),
+ plus spécifiquement de systèmes fonctionnant grâce à l’IA générative.
+ Lors d’un sondage réalisé en juin 2023 auprès de l’ensemble de la communauté de l’Université Laval,
+ de nombreuses personnes ont souligné la nécessité que soient proposées, par la direction de notre
+ établissement, des balises pour encadrer l’utilisation de SIA dans les activités d’enseignement
+ et l’apprentissage. Malgré le fait qu’une posture d’ouverture se dégageait des réponses au sondage,
+ plusieurs personnes ont exprimé des préoccupations et des questionnements, concernant par exemple
+ l’intégrité intellectuelle et professionnelle, les impacts potentiels de l’utilisation de SIA sur la qualité
+ de la formation (en termes de compétences développées) et l’importance de préserver la place de
+ l’humain dans la relation pédagogique.
+ En réponse à ces préoccupations et au souhait que des balises claires soient proposées, le Vice-rectorat
+ aux études et aux affaires étudiantes (VREAE) a formé, en novembre 2023, un groupe de travail composé
+ de membres de la communauté étudiante, du corps professoral et du personnel administratif,
+ dont le mandat était de proposer à la communauté enseignante et étudiante des principes concernant
+ l’intelligence artificielle générative dans l’enseignement et l’apprentissage.
+ Les principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage
+ entendent offrir un certain nombre de pistes de réflexion en lien avec les préoccupations exprimées
+ par la communauté enseignante et étudiante.
+ 1
+ L’acronyme « SIA » utilisé dans ce document fait référence aux logiciels ou applications qui fonctionnent grâce à des algorithmes d’IA (voir la définition proposée dans
+ le glossaire de la Déclaration de Montréal). Cet acronyme général désigne aussi, sans s’y limiter, les SIA fonctionnant grâce à l’IA générative et permettant de générer
+ des contenus textuels, visuels, etc. Lorsqu’il est plutôt question du domaine d’étude que constitue l’intelligence artificielle, l’abréviation « IA » sera conservée, tout comme
+ elle est conservée dans le titre du document pour en limiter la longueur. Enfin, des termes spécifiques comme « grands modèles de langage » et « agents conversationnels »
+ pourraient être utilisés au besoin par souci de rigueur terminologique.
+ Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage 3
+Objectifs et portée
+ Afin de soutenir la communauté enseignante et étudiante dans la prise de décisions éclairées quant à
+ l’utilisation de SIA, les principes directeurs répondent aux objectifs suivants :
+ • Orienter la réflexion concernant l’IA dans l’enseignement et l’apprentissage, en cohérence avec
+ la mission, la vision et les valeurs de l’Université Laval.
+ • Guider les membres du corps professoral et du personnel enseignant et les personnes étudiantes
+ dans leurs activités d’enseignement et d’apprentissage, afin de les aider à déterminer si
+ l’utilisation de SIA est pertinente et de favoriser un climat de confiance dans un contexte
+ d’accélération de l’innovation technologique en IA.
+ • Soutenir le développement d’une culture d’utilisation de SIA qui place l’humain au cœur de la
+ relation pédagogique, qui vise une posture d’exploration critique, qui encourage l’intégrité et la
+ transparence, et qui valorise la collaboration et l’interdisciplinarité.
+ Il importe de mentionner que les présents principes ne constituent pas un cadre réglementaire ni
+ normatif. Découlant de la mission, de la vision et des valeurs de notre institution, ils visent plutôt à
+ orienter et à baliser la réflexion quant aux enjeux liés à l’utilisation de SIA dans l’enseignement et
+ l’apprentissage, le tout en cohérence avec les politiques, règlements et normes actuellement en vigueur.
+ Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage 4
+Processus de rédaction et d’actualisation
+ Les principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage
+ s’inspirent de plusieurs sources : Cadre de référence issu des travaux de l’Instance de concertation
+ nationale sur l’IA en enseignement supérieur (ministère de l’Enseignement supérieur), Intelligence
+ artificielle générative en enseignement supérieur : enjeux pédagogiques et éthiques (Conseil supérieur
+ de l’éducation et de la Commission de l’éthique en science et en technologie), Prêt pour l’IA : Répondre au
+ défi du développement et du déploiement responsable (Conseil de l’innovation du Québec), Orientations
+ pour l’intelligence artificielle générative dans l’éducation et la recherche (UNESCO), etc.
+ La première version des principes (août 2024) résulte d’un large exercice de consultation électronique
+ des communautés enseignante et étudiante (réalisé à l’hiver 2024), ayant permis de s’assurer que
+ les principes répondraient adéquatement aux questions, aux préoccupations et aux réflexions de
+ la communauté. Bien qu’aussi neutres et intemporels que possible, les principes sont depuis lors
+ actualisés chaque printemps par le Comité-conseil consultatif permanent sur l’IA en enseignement
+ et apprentissage si celui-ci en voit la nécessité, afin qu’ils tiennent compte des besoins et des
+ préoccupations de la communauté universitaire. Ils évoluent en fonction de notre compréhension
+ croissante du fonctionnement des SIA et des considérations éthiques, pédagogiques, législatives et
+ sociales qui y sont associées. Le Comité-conseil consultatif permanent sur l’IA en enseignement et
+ apprentissage est composé de membres des communautés étudiante et enseignante, et de membres
+ du personnel administratif en soutien à l’enseignement et à l’apprentissage.
+ Au printemps 2025, les principes ont été actualisés une première fois, afin d’inclure plus clairement
+ la réalité des études supérieures, notamment le processus de rédaction d’un mémoire ou d’une thèse.
+ Le présent document résulte de l’exercice d’actualisation 2026.
+ Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage 5
+Vue d’ensemble des principes
+ Les principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage
+ abordent l’IA en tant qu’objet d’enseignement et les SIA dans une perspective d’innovation
+ technologique ; le domaine de l’IA peut donc être vu comme un élément de contenu d’un cours
+ et les SIA peuvent constituer des appuis technologiques soutenant l’enseignement et l’apprentissage.
+ Les principes concernent tant les études de premier cycle que les études des cycles supérieurs.
+ Par ailleurs, ils ne sont pas indépendants les uns des autres. Ils sont plutôt interreliés voire
+ interdépendants. Ils doivent donc être envisagés dans leur globalité et leur lecture doit se faire en
+ tenant compte de manière simultanée des cinq axes de réflexion complémentaires qu’ils constituent.
+ Les principes directeurs sont au nombre de cinq :
+ • Principe 1 : Primauté de la relation humaine
+ • Principe 2 : Ouverture, exploration et formation
+ • Principe 3 : Utilisation éclairée et responsable
+ • Principe 4 : Intégrité et transparence
+ • Principe 5 : Intelligence collective et collaboration
+ Le premier principe établit d’entrée de jeu la position de l’Université Laval concernant l’importance de
+ préserver la place centrale de l’humain dans la relation pédagogique. Le deuxième principe met l’accent
+ sur la posture d’ouverture, qui est encouragée et considérée comme essentielle dans un contexte
+ d’accélération de l’innovation technologique. Le troisième principe soulève l’importance d’une posture
+ critique dans l’exploration de l’IA, alors que le quatrième affirme la nécessité d’une approche qui soit
+ transparente et intègre. Le cinquième et dernier principe rappelle la richesse que constituent
+ la collaboration et le partage, et rappelle que l’humain doit demeurer au cœur de la réflexion.
+ Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage 6
+Actualisation 2026
+ La version actualisée en 2026 s’inscrit dans la continuité des versions précédentes. Elle présente le
+ même nombre de principes et conserve leur structure générale, mais apporte des précisions et certains
+ ajustements visant à mieux traduire les responsabilités individuelles, collectives et institutionnelles liées à
+ l’utilisation des SIA.
+ Principaux changements
+ L’importance de la relation pédagogique est davantage mise en évidence afin de rappeler que
+ Principe 1 l’intégration des SIA doit préserver la qualité des interactions humaines au cœur de l’enseignement
+ et de l’apprentissage.
+ La dimension critique de l’exploration de l’IA est mise en évidence, afin de souligner l’importance
+ Principe 2 d’adopter une posture réflexive à l’égard des SIA. La nécessité de protéger et de maintenir le
+ développement des compétences rédactionnelles est désormais explicitement mentionnée.
+ Le titre « Prudence et utilisation éclairée » est remplacé par « Utilisation éclairée et responsable ».
+ Ce changement met l’accent sur la responsabilité, dans une perspective d’action et d’engagement.
+ Principe 3 La dimension collective et sociale est explicitée : le principe précise que les répercussions de
+ l’utilisation des SIA dépassent le cadre du cours ou du programme et engagent la responsabilité
+ collective des membres de l’Université envers la société.
+ Principe 4 Aucun changement significatif.
+ Les collaborations externes susceptibles de soutenir la réflexion sur la place des SIA en
+ Principe 5 enseignement supérieur sont désormais mentionnées. L’importance de protéger un « climat de
+ confiance et de collaboration » est explicitement affirmée.
+ Les responsabilités des différents groupes de la communauté universitaire sont précisées. Les
+ responsabilités individuelles sont réfléchies dans une perspective de responsabilité collective, pour
+ aller au-delà du simple respect d’un code de conduite individuel.
+ Des correspondances sont établies entre les responsabilités de la communauté enseignante et
+ celles de la communauté étudiante, notamment en matière de relation humaine et pédagogique,
+ d’intégrité et de transparence.
+ Tous les
+ Le VREAE est explicitement désigné comme responsable de plusieurs engagements institutionnels,
+ principes notamment la diffusion de l’information, la présence d’expertise et le développement de
+ collaborations interétablissements.
+ Le rôle structurant des programmes d’études est davantage explicité afin de soutenir la perspective
+ de responsabilité collective.
+ L’intégration des SIA est présentée comme devant être alignée aux objectifs des programmes et ne
+ devant pas être envisagée uniquement à l’échelle des cours.
+ Cette version actualisée représente donc une évolution significative de la manière dont l’Université Laval
+ envisage la présence des SIA en enseignement supérieur. Les membres du comité poursuivront leur
+ travail de réflexion en 2026-2027, afin de s’assurer que les principes directeurs demeurent le reflet des
+ valeurs des membres de notre communauté.
+ Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage 7
+Remerciements
+ Coordination et rédaction
+ • Marie-Hélène C.-Bouffard, directrice – Environnement numérique d’études, Service de soutien
+ à l’enseignement
+ • Marie-Ève Vachon-Savary, conseillère en pédagogie universitaire – IA et enseignement supérieur,
+ Service de soutien à l’enseignement
+ Membres du groupe de travail en 2024
+ Le Vice-rectorat aux études et aux affaires étudiantes tient à souligner l’engagement et la rigueur des
+ membres du groupe de travail qui ont contribué à la rédaction de la première version des principes
+ directeurs en 2024.
+ • Olivier Barbier, professeur titulaire et vice-doyen à la recherche et aux études supérieures par
+ intérim, Faculté de pharmacie
+ • Guillaume Latzko-Toth, professeur titulaire et vice-doyen aux études de 1er cycle, Faculté des
+ lettres et des sciences humaines
+ • Éric Martel, directeur adjoint – Formation à distance, Service de soutien à l’enseignement
+ • Sehl Mellouli, vice-recteur adjoint aux services à l’enseignement et à la formation tout au long
+ de la vie, Vice-rectorat aux études et aux affaires étudiantes
+ • Sonya Morales, gestionnaire du Bureau du droit d’auteur, Bibliothèque
+ • Nadia Naffi, professeure adjointe et titulaire de la Chaire de leadership en enseignement sur les
+ pratiques pédagogiques innovantes en contexte numérique, Faculté des sciences de l’éducation
+ • Fanja Lucie Raharinoro, Coordonnatrice des affaires pédagogiques, Association des étudiantes
+ et des étudiants de Laval inscrits aux études supérieures (AELIÉS)
+ • Jean-Nicolas Villiard, vice-président à l’enseignement et à la recherche, Confédération des
+ associations d’étudiants et étudiantes de l’Université Laval (CADEUL)
+ Autres remerciements
+ Le Vice-rectorat remercie également toutes les personnes ayant accepté de procéder à une relecture
+ fine des principes directeurs pour leurs précieuses pistes de réflexion, ainsi que l’ensemble des membres
+ de la communauté universitaire ayant participé à la consultation sur les principes en 2024. La richesse
+ et la rigueur des commentaires reçus ont grandement contribué au processus de rédaction de la version
+ finale des principes.
+ Enfin, le Vice-rectorat tient à souligner la contribution des membres du Comité-conseil consultatif
+ permanent sur l’IA en enseignement et apprentissage, dont l’expertise et les recommandations sont
+ essentielles pour veiller à l’actualisation et à la mise à jour en continu des principes directeurs.
+ Pour consulter la liste des membres du Comité-conseil, veuillez vous référer à la page Comité-conseil
+ consultatif permanent sur l’IA en enseignement et apprentissage.
+ Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage 8
+Principes directeurs
+Principe 1 : Primauté de la relation humaine
+L’Université Laval, en tant qu’établissement d’enseignement et de recherche, considère que
+la relation humaine est et doit rester au cœur de la relation pédagogique. Cette primauté
+constitue à la fois la condition qui doit guider tout recours aux systèmes d’intelligence
+artificielle (SIA) et la valeur à préserver activement tout au long de leur utilisation.
+En effet, une relation pédagogique solide favorise l’engagement dans les études et la réussite
+universitaire. Elle implique que les membres du corps professoral et du personnel enseignant et
+les personnes étudiantes puissent exercer leur agentivité et exprimer leur sensibilité dans leurs
+activités d’enseignement et dans leurs études. En cohérence avec les valeurs de bienveillance,
+de respect et d’inclusion qui fondent notre institution, aucune utilisation de SIA ne saurait se
+faire au détriment de la qualité de la relation humaine.
+ 1.1 Les membres du corps professoral et du personnel enseignant et les personnes étudiantes sont
+ collectivement responsables de protéger la primauté de la relation humaine et d’y consacrer les efforts
+ et l’engagement que celle-ci requiert.
+ 1.2 Les membres du corps professoral et du personnel enseignant exercent leur jugement professionnel
+ et font des choix en accord avec leurs valeurs, leurs convictions et leurs compétences concernant
+ l’utilisation de SIA dans les activités de formation, et ce, en cohérence avec le cadre que constituent
+ les orientations communes établies par la faculté, l’unité ou l’équipe-programme.
+ 1.3 Les personnes étudiantes exercent leur jugement et font des choix en accord avec leurs valeurs,
+ leurs convictions et leurs compétences concernant l’utilisation de SIA dans leurs études, et ce, dans
+ le respect du cadre établi par leur faculté, leur programme et les consignes spécifiques à chacune de
+ leurs activités de formation.
+ 1.4 Les modalités d’utilisation de SIA sont explicitées au plan de cours et expliquées aux personnes
+ étudiantes par les membres du corps professoral et du personnel enseignant, afin de soutenir la
+ compréhension du cadre pédagogique dans lequel s’inscrivent ces modalités.
+ 1.5 Les personnes étudiantes ont la responsabilité de consulter et de respecter les consignes et les
+ modalités d’utilisation des SIA, et elles ont la responsabilité de questionner la personne responsable
+ en cas d’ambiguïté à ce sujet.
+ Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage 10
+Principe 2 : Ouverture, exploration et formation
+Les membres du corps professoral et du personnel enseignant et les personnes étudiantes
+adoptent une posture d’exploration ouverte et critique de l’intelligence artificielle (IA)
+dans l’enseignement supérieur. L’Université Laval encourage l’exploration des enjeux et des
+possibilités de l’IA pour la formation créditée et non créditée. Elle soutient la communauté
+universitaire en s’engageant dans un processus de veille sur les développements en IA.
+Le principe d’ouverture, d’exploration et de formation favorise l’audace et le dynamisme de
+notre communauté dans un contexte d’accélération de l’innovation technologique et contribue
+au développement de personnes engagées et créatrices.
+ 2.1 La décision d’utiliser des systèmes d’IA (SIA) ou d’aborder le sujet de l’IA dans les activités de formation
+ relève des membres du corps professoral et du personnel enseignant, et s’appuie sur une exploration
+ des possibilités que les SIA offrent dans leur contexte disciplinaire, le tout en cohérence avec les cibles
+ d’apprentissage des activités de formation et des programmes d’études.
+ 2.2 L’Université Laval s’assure que ses programmes d’études intègrent une réflexion sur les enjeux et les
+ usages de l’IA alignée au domaine disciplinaire, et que les objectifs des programmes tiennent compte
+ de la place croissant

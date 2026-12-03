@@ -1,0 +1,46 @@
+URL: https://guides.library.mun.ca/ai
+Final URL: https://guides.library.mun.ca/ai
+Title: Home - Generative AI - Subject Guides at Memorial University of Newfoundland Libraries
+Fetched: 2026-12-03
+
+Home - Generative AI - Subject Guides at Memorial University of Newfoundland Libraries
+Memorial University Libraries
+Skip to Main Content
+Search this Guide
+Search
+Generative AI: Home
+A guide exploring generative AI tools, how they work, and how to critically evaluate their use.
+Home
+About this guide
+Definitions
+Deciding to use generative AI tools
+Toggle Dropdown
+AI in systematic, scoping, and rapid reviews
+Evaluating AI-generated content
+Ethical and scholarly considerations
+Privacy considerations
+Prompting best practices
+Transparency and citing generative AI
+AI and Memorial Libraries
+Additional resources
+Ask us
+About this guide
+Generative Artificial Intelligence is having a major impact on academia. This guide is intended to inspire conversation about generative AI tools, support informed decision making regarding their use, and encourage critical thinking and transparency when they are used. Generative AI tools can be powerful, but they come with myriad technical and ethical challenges, requiring critical human oversight, expertise, and active participation.
+This guide is a living document, regularly reviewed and updated by Memorial Libraries staff. Last update: October 2026.
+Please share your feedback on this guide . The Libraries’ AI Strategic Project Team reviews feedback to inform future updates and improvements to this guide.
+Looking for something to print? Download our printable version of this guide.
+Printable generative AI foundations guide (Sept. 2025)
+Definitions
+Artificial intelligence
+AI is a type of technology related to data science and machine learning. It includes "machines that imitate some features of human intelligence, such as perception, learning, reasoning, problem-solving, language interaction and creative work” ( UNESCO ).
+You likely encounter AI on a regular basis. Some examples include when you use a customer service chatbot for support online, when you ask questions to Alexa or Siri, when you receive custom recommendations on streaming service platforms, and when you receive directions from Google Maps.
+Learn more about different kinds of AI and related technology in this “family tree” created by The LibrAIry .
+Generative artificial intelligence
+Generative AI is a specific kind of AI that uses machine learning algorithms to produce or remix content, generating text, images, audio, video, or other formats. Commonly used tools such as ChatGPT, Microsoft 365 Copilot, Meta AI, and Google Gemini use generative AI.
+Large Language Models, or LLMs, are one kind of generative AI. These use algorithms to analyze and predict language patterns, generating a likely textual output in response to a prompt. They work like predictive text features that you may be familiar with when texting or emailing, but on a larger scale.
+The definitions on this page are adapted from the University of Alberta Library’s Using Generative AI guide . This material licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License .
+Next: Deciding to use generative AI tools >>
+Last Updated: Nov 18, 2026 2:34 PM
+URL: https://guides.library.mun.ca/ai
+Print Page
+Login to LibApps

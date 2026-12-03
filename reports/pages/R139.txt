@@ -1,0 +1,130 @@
+URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
+Final URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
+Title: À savoir - Intelligence artificielle générative - La boîte à outils at Université de Montréal
+Fetched: 2026-12-03
+
+À savoir - Intelligence artificielle générative - La boîte à outils at Université de Montréal
+Aller au contenu principal
+Rechercher la boîte à outils
+Rechercher
+Intelligence artificielle générative: À savoir
+À savoir
+Nouveaux outils IAg spécialisés en recherche documentaire
+Utiliser ce guide
+Formations en IAg
+Utilisation responsable
+Explorer les outils spécialisés en recherche documentaire
+Explorer les outils
+Interroger l'IAg
+Évaluer une réponse générée par l'IA
+Citer, signaler, déclarer et documenter
+Votre bibliothécaire
+Simon Blais Longtin
+Contact: Courriel
+Nouveaux outils IAg spécialisés en recherche documentaire
+L’arrivée de nouveaux outils d’IAg spécialisés en recherche documentaire , sous licence institutionnelle, ouvre la voie à des usages responsables, à la fois performants et sécurisés. Ces environnements encadrés favorisent l’exploration et l’analyse de l’information tout en respectant la confidentialité des usagers et les droits d’auteur.
+Nouvelles formations autoguidées sur ces outils :
+Consensus : développer ses réflexes de recherche avec l'IAg
+LeapSpace : explorer la littérature avec l'IAg
+Undermind : la recherche documentaire approfondie avec l'IAg
+Rediffusion de l'événement Vers une recherche documentaire augmentée : nouveaux outils et services IAg de pointe aux bibliothèques UdeM (21 mai 2026)
+Pour accéder à ces outils et vous y familiariser, vous pouvez consulter la section > &laquo; Explorer les outils spécialisés en recherche documentaire &raquo; ou la liste A-Z .
+Utiliser ce guide
+Ce guide propose des repères pour une utilisation responsable des outils d’intelligence artificielle générative (IAg) en contexte académique.
+Pour explorer et découvrir l’IAg, commencez par l’un de nos 6 grands thèmes :
+Utilisation responsable
+Explorer les outils spécialisés en recherche documentaire
+Explorer les outils
+Interroger l'IAg
+Évaluer une réponse générée par l'IA
+Citer, signaler, déclarer, documenter
+Pour intégrer l’intelligence artificielle dans votre enseignement à l’UdeM, consultez le site du Centre de pédagogie universitaire de l’UdeM, Enseigner et apprendre avec l’IA .
+Pour éclaircir les questions entourant le droit d’auteur et l’intelligence artificielle générative, consultez le Guide sur le droit d’auteur et adopter de bonnes pratiques en matière de respect des droits des créateurs.
+Formations en IAg
+Se former à l’intelligence artificielle générative avec les bibliothèques
+Curieuse ou curieux de mieux comprendre comment utiliser les outils d’IAg dans vos études, vos recherches ou votre enseignement ? Les bibliothèques de l’UdeM vous offrent des formations accessibles et structurées sur plusieurs aspects en IAg, qui allient réflexions critiques et conseils pratiques :
+Cours autoguidés sur l'IAg
+IAg: bonnes pratiques d'utilisation à l'université
+IAg : repérer la littérature scientifique
+Fiabilité de l'information : IAg et autres sources
+Droit d'auteur et IAg à l'université
+Différencier intelligence artificielle (IA) et intelligence artificielle générative (IAg)
+Source: inspiré de Service de soutien à l'enseignement de l'Université Laval. (2024). Intelligence artificielle générative . https://www.enseigner.ulaval.ca/ressources-pedagogiques/intelligence-artificielle-generative
+Voir une version texte accessible
+Intelligence artificielle :
+L’intelligence artificielle est présente dans nos vies depuis ses débuts, en 1950.
+Exemples :
+On la retrouve dans les cartes géographiques en ligne.
+On la met au défi dans les jeux vidéo, lorsqu’on joue « contre l’ordinateur ».
+Elle retouche les photos (par exemple, en reconnaissant les yeux rouges).
+Elle détecte les fraudes sur les cartes de crédit.
+Dans les montres intelligentes, elle détecte les chutes et trie les pourriels.
+Toutes les intelligences artificielles ne sont pas identiques. Sous le couvert de l’intelligence artificielle, on distingue : apprentissage automatique, apprentissage profond et, en sous-catégorie de l’apprentissage profond, l’intelligence artificielle générative.
+Apprentissage automatique
+L’apprentissage automatique (machine learning) utilise des algorithmes pour extraire des informations, détecter des modèles et prendre des décisions automatisées. Les données lui sont fournies par des humains.
+Exemples :
+Les plateformes de contenu analysent vos habitudes de visionnement pour suggérer des films, de la musique, des produits qui correspondent à ce que vous regardez.
+Les sites de magasinage vous font des suggestions personnalisées de produits complémentaires à votre achat.
+Les moteurs de recherche utilisent la recherche prédictive pour répondre à vos requêtes.
+Apprentissage profond
+L’apprentissage profond repose sur des systèmes de neurones artificiels inspirés du cerveau humain. Le système apprend et s’adapte, et devient capable d’effectuer des tâches particulières comme la reconnaissance visuelle.
+Exemples :
+Images : l’apprentissage profond se fait en soumettant au système des milliers d’images d’un objet afin qu’il puisse le reconnaître par lui-même. Par exemple, pour détecter certaines maladies en imagerie médicale, la machine a ingéré des milliers d’images de tumeurs cérébrales pour en identifier sur de nouvelles radiographies.
+Applications d’assistants vocaux : Siri, Alexa, Google Home.
+Autres exemples : la détection d’objets par les véhicules autonomes, la reconnaissance faciale, l’aide à la navigation automobile et la traduction automatique.
+Intelligence artificielle générative
+L’intelligence artificielle générative est une sous-catégorie de l’apprentissage profond.
+Une quantité massive de données sert à l’entraînement du réseau de neurones, qui devient alors capable de générer de nouveaux contenus (image, vidéo, audio, texte). Cette génération de contenu s’appuie sur un système de prédiction statistique : le réseau neuronal crée une modélisation du type de contenu demandé (un texte dans un langage donné, une image d’un certain type) et prédit la probabilité qu’une forme apparaisse à la suite d’une autre pour fournir le résultat le plus plausible possible.
+Pour un texte, par exemple, le système, appelé grand modèle de langage, prédit la probabilité qu’un mot donné soit suivi de tel mot, ou utilisé dans telle phrase.
+L’intelligence artificielle a considérablement évolué, et ce, de manière très rapide au cours des dernières années, surtout depuis le lancement de ChatGPT en novembre 2022. L’intelligence artificielle permet maintenant une « discussion » en langage naturel par l’intermédiaire d’un agent conversationnel comme ChatGPT.
+Exemples :
+Générateurs de texte (par exemple ChatGPT et Microsoft Copilot)
+Générateurs de contenu multimédia comme des images ou des vidéos
+Pour plus d’exemples d’outils, consultez la page Explorer les outils.
+Quelques définitions :
+Intelligence artificielle - IA (Artificial Intelligence - AI)
+L’intelligence artificielle est l’ensemble de sciences, théories et techniques dont le but est de reproduire par une machine des capacités cognitives d’un être humain. Les développements actuels visent à pouvoir confier à une machine des tâches complexes auparavant déléguées à un être humain. L’intelligence artificielle utilise différentes méthodes d’apprentissage pour fournir les résultats attendus ou générer des réponses.
+( Conseil de l’Europe, Glossaire sur l’intelligence artificielle )
+Intelligence artificielle générative - IAg (Generative Artificial Intelligence)
+L’intelligence artificielle générative est une notion large qui réfère aux systèmes d’IA entraînés sur la base de grandes quantités de données afin de générer de nouvelles données de manière autonome (textes, images, enregistrements sonores, vidéos, simulations, codes, etc.)
+(CNAI - Réseau de compétences en intelligence artificielle, Terminologie )
+Base de connaissances (Knowledge Base)
+La base de connaissances est l'ensemble des informations intégrées dans un système d'intelligence artificielle.
+( Grand dictionnaire terminologique )
+Apprentissage automatique (Machine learning)
+En intelligence artificielle, l’apprentissage automatique utilise les statistiques pour donner à l'ordinateur la capacité d'apprendre par lui-même, ou de proposer des réponses qui n’ont pas déjà été programmées, plutôt que de simplement exécuter une liste d’opérations préprogrammées. Ainsi, on donne à l’ordinateur des jeux de données qu’il modélise (d’o&ugrave; l’apprentissage), pour ainsi prédire, ou proposer, des réponses à partir de ce modèle.
+L'apprentissage automatique se divise en plusieurs catégories. Dans le cas de l’intelligence artificielle générative, on s’intéresse à l’apprentissage profond.
+( Coulombe et Drouin, 2022 )
+Apprentissage profond (Deep Learning)
+L’apprentissage profond est une forme avancée d’apprentissage automatique utilisant de grands réseaux de neurones artificiels dont la structure est inspirée de celle du cerveau humain. Ce réseau permet à la machine d’apprendre progressivement et efficacement à partir d’ensembles massifs de données.
+( Glossaire de l’Obvia )
+Grand modèle de langage – GML (Large language model - LLM)
+Un modèle de langage est une modélisation effectuée à partir d’un ensemble massif de données (des textes, des règles grammaticales, des dictionnaires, etc.). Pour le constituer, on utilise l’apprentissage profond.
+Les grands modèles de langage permettent à des agents conversationnels de répondre à des requêtes en langage naturel de façon syntaxiquement et sémantiquement correcte. Pour cela, la machine calcule la probabilité qu’un mot suive correctement l’autre, ou qu’une expression soit utilisée – des calculs qui comportent un grand nombre de paramètres, pouvant atteindre l'ordre du billion (10 12 ).
+( Grand dictionnaire terminologique )
+Rédactique (prompt engineering)
+La rédactique désigne ce qu’on appelle en anglais le prompt engineering , soit la formulation précise de requêtes ( prompt ) envoyées à un système d'intelligence artificielle, en particulier à un grand modèle de langage. Plusieurs techniques de rédactique ont pour but d’obtenir plus rapidement et plus efficacement des résultats pertinents.
+( Grand dictionnaire terminologique )
+Génération augmentée par récupération - GAR (Retrieval-Augmented Generation - RAG)
+La génération augmentée par récupération, ou RAG, est la technique qui consiste à améliorer ou augmenter les réponses des modèles d’IA générative en ajoutant des informations qui ne font pas partie de la base de connaissances sur laquelle le système a été entraîné.
+La RAG est nécessaire pour plusieurs raisons. D’une part, si elle n’est pas régulièrement alimentée avec des informations à jour, la base de connaissances d’entraînement peut devenir désuète, ce qui affectera la qualité des réponses. De plus, comme l’IA générative crée des modèles à partir des données de sa base de connaissances, et non des réponses à partir d’une liste donnée de connaissances préétablies, elle peut produire des réponses absurdes, ou hallucinations.
+Finalement, la RAG permet aussi une meilleure traçabilité de l’information.
+( Ministère de l’Économie, des Finances et de l’Industrie, France, 2024 )
+Fabulation de l'IA
+Dans le domaine de l’intelligence artificielle, plus particulièrement des robots conversationnels ou agents conversationnels, il s'agit d'une réponse manifestement fausse présentée comme un fait.
+Ce phénomène est parfois appelé &laquo; hallucination &raquo; par analogie lointaine et biais anthropomorphique avec d'autres phénomènes en psychologie humaine. Cependant, le terme &laquo; fabulation &raquo; est plus précis, car il désigne une histoire fantaisiste ou inventée présentée comme vraie, alors que le terme &laquo; hallucination &raquo; se rapporte plutôt à une perception sensorielle inexacte.
+Par exemple, un robot conversationnel qui inventera un chiffre d’affaires pour une entreprise sans avoir de données à ce sujet.
+( Grand lexique français de l'intelligence artificielle )
+Glossaires à explorer
+Comité sur l'intelligence artificielle (Europe), Glossaire
+Commission d’enrichissement de la langue française (France), Vocabulaire de l’intelligence artificielle
+Déclaration de Montréal IA responsable, Glossaire
+Hautes études commerciales de Montréal (HEC) - L’intelligence artificielle pour le monde des affaires en français, Glossaire
+Observatoire international sur les impacts sociétaux de l'IA et du numérique (Obvia), Glossaire
+Office québécois de la langue française, Une intelligence artificielle bien réelle : Les termes de l’IA
+Organisation des Nations unies pour l'éducation, la science et la culture (UNESCO), Glossaire de l'intelligence artificielle
+Réseau de compétences en intelligence artificielle (Suisse), Terminologie
+Dernière mise à jour: Nov 30, 2026 9:38 AM
+URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
+Imprimer la page
+Se connecter à LibApps

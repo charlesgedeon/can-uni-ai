@@ -1,0 +1,122 @@
+URL: https://libguides.viu.ca/c.php?g=188863&p=5359203
+Final URL: https://libguides.viu.ca/c.php?g=188863&p=5359203
+Title: Acknowledging AI Use - Citing Your Sources - VIU Library at Vancouver Island University Library
+Fetched: 2026-12-03
+
+Acknowledging AI Use - Citing Your Sources - VIU Library at Vancouver Island University Library
+Skip to Main Content
+Search this Guide
+Search
+Citing Your Sources: Acknowledging AI Use
+Resources to assist in citing your sources and managing references.
+About Citing Sources
+APA Style
+MLA Style
+Chicago Style
+ACS Style
+CSE Style
+Vancouver Style
+Indigenous Citation
+Citing Gov & Legal Docs
+Citing Data & Stats
+Citing Archival Sources | UBC
+This link opens in a new window
+Acknowledging AI Use
+Before Using AI-generated Content
+How should I acknowledge AI use?
+Citing AI: Style Guide Resources
+AI Tool Use Statement
+Prompt and output transcripts
+Process notes or reflections
+Version history
+AI disclosure framework for researchers
+Formatting a Hanging Indent
+DOI's
+This link opens in a new window
+Citation Generators
+Citation Management Tools
+This link opens in a new window
+About Copyright
+This link opens in a new window
+Before Using AI-generated Content
+If you are using any kind of AI tool, including text, image, audio, video generation or AI features built into search engines, tools, or other applications, you should understand how to be transparent in assignments. Examples include but are not limited to: ChatGPT, Microsoft Copilot, DALL-e, Grammarly, Gemini, Canva's AI, AI add-ons in Google Docs or Microsoft 365, etc. Before you do, keep in mind:
+Always check with your instructor to see if AI tools are permitted for your assignment to avoid academic integrity issues. If you're unsure if you should disclose the use of an AI tool, consider the role it played in your work. Tools that simply correct spelling or formatting are often considered standard writing aids. However, when an AI tool contributes ideas, generates text or media, rewrites content, summarizes information, or plays a larger role in creating your work, you should generally acknowledge its use. It's usually better to play it safe, be transparent and ask your instructor for guidance.
+If you are planning to use the tools in research, confirm with your supervisor(s) to see if there are additional ethical reviews that need to take place.
+Verify the information that AI tools produce, which can be inaccurate, biased or even made up (also known as hallucinated). This includes citations.
+Many AI tools have been trained on others' copyrighted intellectual property without proper attribution raising obvious ethical concerns.
+Learn more about VIU's Academic Integrity and Generative AI best practices .
+Learn more about Critical AI Literacy by taking the open VIULearn tutorial.
+Much of the material in this guide was developed with guidance from VIU's Centre for Innovation and Excellence in Learning. If you are an instructor interested in developing course or assignment expectations for AI use, visit CIEL's support page for Teaching with Generative AI.
+How should I acknowledge AI use?
+There are different ways to acknowledge generative AI use in your assignments. The approach you take depends on your instructor's expectations and the extent to which AI was used in your work. If you're unsure about what's required, always clarify with your instructor beforehand; they may have specific instructions not included in this list.
+You may be asked to provide one or more of the following:
+Citation
+AI tool use statement
+Documentation
+Prompts and outputs
+Process notes or reflections
+Version history
+Follow the guidance below for any of the approaches your instructor has asked you to use.
+Citing AI: Style Guide Resources
+If you've been asked to cite the AI tool in your work, each citation style will have its own guidance on how to do this. Check the tailored guidance in the links below:
+APA Style - Citing Generative AI This link opens in a new window
+MLA style - Citing Generative AI This link opens in a new window
+Chicago Style guide - Citing AI FAQ This link opens in a new window
+For a more exhaustive list of all the different citation styles, visit UBC's Citing AI guide.
+AI Tool Use Statement
+An AI tool use statement (sometimes called a disclosure, declaration or attribution statement) explains how you used AI in completing your work. Unlike a citation, which acknowledges a source, an AI tool use statement provides more detail and transparency about the role AI played in your learning process. Your instructor may ask you to include a brief statement that identifies:
+what tool you used;
+what you used it for;
+and what you did with the output, such as reviewing, revising, cross-checking claims, or deciding what to include.
+Template
+AI Tool Use Statement: I used [tool name] to [describe what you used it for] . I [describe your role in reviewing, revising, verifying, or working with the output] before including it in my final work.
+Example - Using AI
+AI Tool Use Statement: I used Microsoft Copilot to suggest ways to improve the clarity, organization and logical gaps in this paper. I reviewed and revised the suggestions for tone, voice, accuracy, and intended meaning before including any changes in the final essay.
+For a statement-builder tool, check out Tulane University Libraries' resource.
+Example - Not using AI
+A no-AI use statement is not typically required unless requested by your instructor or course policy. If no AI tools were used, you might consider including a brief statement to make your process clear and transparent.
+AI Tool Use Statement: I did not use generative AI tools in the process of writing this assignment. All research, writing, and revisions are my on work.
+Other attribution frameworks
+Some instructors may provide a specific template, attribution framework, badge or icon system that indicates the level of AI use. Always follow your instructor's directions for your course. Here are a few examples that you might see:
+Transparent Use of Artificial Intelligence by Martine Peters uses icons to indicate whether work was created without AI, created with AI assistance, or generated primarily with AI.
+AI Attribution Toolkit provides a framework for describing the respective roles of the human author and AI tools in creating a work.
+AI Flags provides simple, voluntary AI content labels that help users communicate how AI contributed to their work. The framework offers a clear and accessible way to disclose AI involvement and support transparency.
+Credtent Badge System provides a set of visual badges that can be used to communicate the extent of AI involvement in content creation. The badges support transparency by helping readers understand the relationship between AI-generated content and human contribution.
+Prompt and output transcripts
+You may be asked to include the prompt(s) you tried and the output(s) you received. This might appear as a separate Appendix at the end of your assignment. If you are dealing with a larger number of prompts, you might consider organizing things in a table format for easier reading, as suggested in University of Waterloo's chart documenting multiple prompts and outputs and the reflections/actions you took when you used AI.
+Example
+Prompt(s): "As a writing assistant, review the following paragraph for clarity and organization. Suggest revisions or possible gaps in my argument, but do not add new ideas or change my argument."
+Output(s): Copy/paste the generated output, export and attach the file (if available), or provide a screenshot. Because generative AI may produce a different response when the same prompt is entered again, save the actual output you received. Depending on the tool and whether a link is available, avoid relying only on a link, as AI outputs and links may not remain stable or accessible over time.
+Process notes or reflections
+Your instructor may ask you to briefly reflect on how you used AI as part of your work. This can help show the decisions you made rather than only the prompts and outputs you received. You may be asked to explain:
+how AI supported your work;
+which suggestions you accepted, changed, or rejected;
+how you checked the accuracy or usefulness of the outputs, potentially verifying with Library resources;
+and how your thinking, writing, or approach changed as you worked.
+Check out VIU CIEL's blog for more in-depth examples of this kind of writing.
+Check out University of Waterloo's chart to see how to include multiple prompts and outputs and the reflections/actions you took when you used AI.
+Version history
+Your instructor may ask you to provide a record of how your work developed over time. It's useful to keep timestamped brainstorming, notes, outlines, drafts, revisions and other materials that show your progress. You can:
+use or ask your instructor to review Version History in Microsoft 365 or Version History in Google Docs for previous versions;
+keep Tracked Changes or comments in Microsoft Word or Track Changes in Google Docs ;
+and use the "Save as" feature for earlier drafts in Microsoft Word or Download/Make a copy feature in Google Docs , labeling with clear file names or dates, ex. ResearchPaper_draft1-sept15.docx
+AI disclosure framework for researchers
+Researchers may need to provide more detailed information about how generative AI was used throughout the research and writing process. Disclosure requirements vary; always check the AI policies of the journal, publisher, funder, or other body relevant to your research.
+Reach out to the Scholarship, Research and Creative Activity office for more information.
+Artificial Intelligence Disclosure (AID) Framework This link opens in a new window
+Provides a structured way to document AI use across different stages of research, including conceptualization, data analysis, writing, translation, and project administration. Its online statement builder can be used to create a disclosure statement for inclusion with a paper or other research output.
+Last Updated: Oct 15, 2026 10:04 AM
+URL: https://libguides.viu.ca/citing
+Print Page
+Employee Login
+Report a problem
+Subjects: General
+Graduate Student Resources
+Interdisciplinary
+Trades & Applied Technology
+Tags: bibliographies
+citations
+citing_sources
+help
+reference_lists
+references

@@ -1,0 +1,69 @@
+URL: https://dal.ca.libguides.com/genai
+Final URL: https://dal.ca.libguides.com/genai
+Title: Home - Generative AI: A Guide for Dalhousie Students, Staff, and Faculty - LibGuides at Dalhousie University
+Fetched: 2026-12-03
+
+Home - Generative AI: A Guide for Dalhousie Students, Staff, and Faculty - LibGuides at Dalhousie University
+Skip to Main Content
+Dalhousie University Libraries
+LibGuides
+Generative AI: A Guide for Dalhousie Students, Staff, and Faculty
+Home
+Search this Guide
+Search
+Generative AI: A Guide for Dalhousie Students, Staff, and Faculty
+Home
+Welcome to Dalhousie's Libraries Guide on Generative Artificial Intelligence!
+On this guide
+Overview of GenAI
+GenAI @ Dal
+Ethics of GenAI
+Before you use GenAI
+Using GenAI
+Citing GenAI
+Information for teaching
+Authorship & scholarly publishing
+Modules, training & toolkits
+Guide Authors
+This guide was originally created by Abigail Boorsma and Taylor Brown as part of the Dalhousie Libraries Master of Information internship in summer 2025. Under the supervision of Dalhousie Copyright Librarian, Jaclyn Chambers Page.
+Questions?
+Contact your home library for more information on this topic:
+Dunn Law Library
+Kellogg Health Sciences Library
+Killam Memorial Library (Arts & Humanities, Social Sciences, Computer Science, Management, Sciences)
+MacRae Library (Agricultural campus)
+Sexton Library (Architecture, Planning & Engineering)
+or visit during service hours .
+Generative AI: A Guide for Dalhousie Students, Faculty, & Staff is licensed under Deed - Attribution-ShareAlike 4.0 International - Creative Commons , unless otherwise noted.
+Welcome to Dalhousie's Libraries Guide on Generative Artificial Intelligence!
+A s Generative Artificial Intelligence (GenAI) is rapidly transforming our daily lives, this guide is designed to help Dalhousie's students, staff, and faculty explore resources that go over how to effectively, efficiently, and responsibly, navigate GenAI in their work, teaching, learning, and research.
+While we're happy to answer questions about citing GenAI - and to consider adding any additional links you might want to suggest to this guide - please contact the Centre for Learning and Teaching with any other questions about using GenAI in learning and teaching.
+On this guide
+Overview of GenAI
+Defining GenAI; types of GenAI; GenAI glossaries.
+GenAI @ Dal
+Employee guidelines; Microsoft Copilot; academic integrity; learn & research.
+Ethics of GenAI
+Considerations; impacts; ethical AI assessment tool.
+Before you use GenAI
+Datasets; hallucinations; cognitive function; when to use GenAI.
+Using GenAI
+GenAI tools; evaluating AI; running a LLM locally; prompt engineering.
+Citing GenAI
+GenAI citing; citation managers; APA; MLA; Chicago; Vancouver; CSE.
+Information for teaching
+Syllabus statements; GenAI assessment design; AI detection tools.
+Authorship & scholarly publishing
+Academic integrity; copyright & IP; publisher policies.
+Modules, training & toolkits
+Links to further in-depth resources and information on AI.
+Last Updated: Sep 29, 2026 12:46 PM
+URL: https://dal.ca.libguides.com/genai
+Print Page
+Login to LibApps
+Subjects: Artificial Intelligence
+Generative AI
+Tags: artificial intelligence
+GAI
+genAI
+generative AI

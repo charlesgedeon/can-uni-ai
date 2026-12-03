@@ -1,0 +1,56 @@
+URL: https://www.utsc.utoronto.ca/ctl/using-genai-students
+Final URL: https://www.utsc.utoronto.ca/ctl/genai-students
+Title: GenAI for Students | Centre for Teaching and Learning
+Fetched: 2026-12-03
+
+Home
+Students
+GenAI for Students
+GenAI for Students
+Overview
+Welcome to the UTSC GenAI student page. This webpage is your comprehensive resource for understanding and using GenAI to ethically enhance your academic experience. Discover how GenAI can impact your learning and support your study habits. Access institutionally approved GenAI platforms that ensure reliability and safety. Learn best practices for using GenAI as a learning aid to maximize its benefits. Understand the ethical considerations and follow your instructor's specific guidelines for using GenAI, as these can vary from course to course. Lastly, explore student-specific support resources tailored to help you navigate and excel with GenAI platforms.
+If you have any questions or need further information on these supports, please reach out to us.
+Email us
+The Impact of GenAI on Learning
+GenAI is a type of artificial intelligence that can create new content such as text, images, music, and videos in a way similar to humans. It learns from extensive examples to understand patterns and uses this knowledge to generate original content. However, concerns exist about the authenticity of AI-generated content and the potential for misuse in spreading false information.
+As you know and have likely experienced, GenAI is disrupting, transforming, and reshaping learning practices in educational environments. This technology assists students with various tasks, including:
+Writing
+Providing quick spelling and grammar checks.
+Feedback
+Offering real-time feedback on assignments.
+Brainstorming
+Helping to explore topics or ideas.
+While GenAI offers significant benefits, it's crucial not to overly rely on it. Your voice and lived experiences are irreplaceable, and GenAI cannot mimic the depth and authenticity they bring.
+Selecting Generative AI Tools at U of T: Key Considerations and Resources
+When integrating Generative AI into classroom environments, it is essential to consider which tools are institutionally supported by the University of Toronto. Before using a Generative AI tool, consider factors such as security, privacy, and vendor accountability in relation to your specific teaching and learning needs. To understand which Generative AI tools operate within U of T's protected digital environment and which fall beyond the University's officially supported toolkit, review AI Tools Within and Beyond U of T’s Protected Environment .
+Coursework and GenAI: A Practical Guide for Students
+Before using GenAI tools for course work, check your syllabus and ask your instructor. Use these tools responsibly to support your learning, and not to shortcut skills that are important for you to practice on your own
+Coursework and GenAI: A Practical Guide for Students is an open-access course site for all U of T students and instructors, offering practical advice, examples, and guidance on using generative AI tools ethically and effectively in academic work.
+GenAI Platforms approved by the university
+MS CoPilot - walkthrough video
+Contact North's AI Tutor Pro - walkthrough video
+Best Practices
+Using GenAI as a Learning Aide
+Guidelines for using GenAI as a learning aide:
+General Overview of GenAI ppt
+Prompt Engineering ppt
+The Role of Sharing Lived Experiences in Enhancing Course Content
+Your Creativity Matters
+Ethical Considerations
+The following resources focus on the ethical use of GenAI, including data privacy and academic integrity:
+Ethical and Effective Ways to Use Generative AI for Learning
+GenAI and Research Writing for Scholarly Journals
+GenAI and Copyright Infringement
+Privacy and the Importance of Using Institutionally Approved GenAI Tools
+Understanding Bias and Accuracy in GenAI Tools
+GenAI Use in Courses
+It is important to review the syllabus for each course as permitted use of GenAI may differ across courses .
+Reviewing Your Course Syllabus for GenAI Policies
+Why You Should Talk to Your Instructors About GenAI
+Student Specific Support
+The following are specific GenAI supports for students:
+UTSC Academic Integrity Office
+Writing Support
+Math and Stats Support
+Facilitated Study Groups Program
+Email an Educational Technology team member
