@@ -145,6 +145,19 @@
    "text": "Academic Integrity\nAcademic integrity is more than just plagiarism and cheating. It means centering your academic journey around the core values of honesty, respect, fairness, and responsibility. At the University of Windsor, we expect our students, faculty, and staff to contribute to a positive environment where academic integrity is upheld in all of our work.\nThe University of Windsor advocates for academic integrity through honesty, education, and enforcement. We aim to create a positive learning environment where individuals learn from the resources and ideas of others while generating their own thoughts and conclusions. We adopt a neutral administrative role when academic misconduct is alleged to have occurred. We ensure that all members involved understand their rights and responsibilities under the Senate Bylaw 31: Academic Integrity and the Student Code of Conduct ."
   },
   {
+   "url": "https://www.uwindsor.ca/academic-integrity/welcome",
+   "tier": "context",
+   "source": "crawl",
+   "anchor": "Home",
+   "status": 200,
+   "finalUrl": "https://www.uwindsor.ca/academic-integrity/",
+   "kind": "html",
+   "title": "Academic Integrity",
+   "textLength": 886,
+   "aiMentions": 0,
+   "text": "Academic Integrity\nAcademic integrity is more than just plagiarism and cheating. It means centering your academic journey around the core values of honesty, respect, fairness, and responsibility. At the University of Windsor, we expect our students, faculty, and staff to contribute to a positive environment where academic integrity is upheld in all of our work.\nThe University of Windsor advocates for academic integrity through honesty, education, and enforcement. We aim to create a positive learning environment where individuals learn from the resources and ideas of others while generating their own thoughts and conclusions. We adopt a neutral administrative role when academic misconduct is alleged to have occurred. We ensure that all members involved understand their rights and responsibilities under the Senate Bylaw 31: Academic Integrity and the Student Code of Conduct ."
+  },
+  {
    "url": "https://www.uwindsor.ca/academic-integrity/306/student-resources",
    "tier": "context",
    "source": "crawl",

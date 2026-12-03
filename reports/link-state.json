@@ -522,8 +522,8 @@
   "checked": "2026-12-03"
  },
  "https://libguides.kpu.ca/genai/academic-integrity": {
-  "hash": "540e7447f1bc9338",
-  "len": 3699,
+  "hash": "8aa66cdd82f7d36a",
+  "len": 3698,
   "title": "Generative AI and Academic Integrity - Generative Artificial Intelligence - LibGuides at Kwantlen Polytechnic University",
   "checked": "2026-12-03"
  },
@@ -882,8 +882,8 @@
   "checked": "2026-12-03"
  },
  "https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources": {
-  "hash": "965f77ca7e78edd8",
-  "len": 19916,
+  "hash": "7c7847cd845c5225",
+  "len": 19952,
   "title": "AI Resources | Chancellor Cuthbertson Student Success Centre | University of Calgary",
   "checked": "2026-12-03"
  },
@@ -1137,6 +1137,12 @@
   "hash": "4aa2c99a4558d27f",
   "len": 22190,
   "title": "Guidance on Gen AI",
+  "checked": "2026-12-03"
+ },
+ "https://genai.ubc.ca/guidelines-for-all-uses-of-genai-in-teaching-learning/": {
+  "hash": "bfaa839e97e02014",
+  "len": 22003,
+  "title": "Guidelines for all uses of GenAI in Teaching & Learning - Generative AI",
   "checked": "2026-12-03"
  }
 }

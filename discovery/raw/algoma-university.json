@@ -7,11 +7,12 @@
   "library.algomau.ca"
  ],
  "sitemaps": 13,
- "sitemapUrls": 1991,
+ "sitemapUrls": 1992,
  "crawled": 122,
- "rawMatches": 14,
+ "rawMatches": 15,
  "allMatchedUrls": [
   "https://library.algomau.ca/ai-resources/",
+  "https://algomau.ca/academics/graduate-programs/master-of-applied-artificial-intelligence/",
   "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/",
   "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/using-generative-ai-responsibly/",
   "https://algomau.ca/academics/academic-integrity-office/",
@@ -33,6 +34,19 @@
    "textLength": 475,
    "aiMentions": 8,
    "text": "A collection of AI resources for both students and faculty.\nAlgoma University Policies and Guidelines\nGuidelines for the Responsible Use of Generative AI by Students\nGuidelines for the Responsible Use of Generative AI in Teaching and Learning\nExternal Resources\nAI learning modules (Concordia University)\nCentre for Artificial Intelligence Ethics, Literacy and Integrity (CAIELI, University of Calgary)\nResponsible AI tool selection for researchers (University of Birmingham)"
+  },
+  {
+   "url": "https://algomau.ca/academics/graduate-programs/master-of-applied-artificial-intelligence/",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://algomau.ca/academics/graduate-programs/master-of-applied-artificial-intelligence/",
+   "kind": "html",
+   "title": "Master of Applied Artificial Intelligence - Algoma University",
+   "textLength": 28220,
+   "aiMentions": 63,
+   "text": "Home > Academics > Graduate Programs > Master of Applied Artificial Intelligence\nMaster of Applied Artificial Intelligence\nAlgoma University’s Master of Applied Artificial Intelligence is a course-based master’s degree for graduates who want to understand AI and apply it in their own fields. A computer science degree is not required. You’ll learn how AI works, where it can help, and how to use it responsibly.\nWhat sets Algoma University’s Master of Applied Artificial Intelligence (MAAI) program apart is the recognition that some of the most exciting and useful AI applications are designed by people with expertise outside computer science who understand the real-world problems facing professional fields.\nAlgoma University’s MAAI program provide you with hands-on experience with machine learning, deep learning and large language models, learn to develop AI responsibly, and complete a two-term capstone project that addresses a real-world problem for an industry or community partner.\nChoose the track that fits your background:\nAccelerated Track (12 months, 30 credits): For applicants who have completed university-level coursework in both programming and mathematics or statistics.\nRegular Track (16 months, 36 credits): Begins with a preparatory term in Python, mathematics and statistics before you join the shared core curriculum.\nApply Now\nTuition Fees\nWhat You Can Expect\n1 / 5\nMaster Applied AI\nGain hands-on experience with machine learning, deep learning and large language models using tools widely used in industry, including Python, PyTorch, TensorFlow and leading LLM platforms. Every core course includes lab and studio time, allowing you to turn theory into practical, scalable AI solutions. Image suggestion: students coding together in a Brampton computer lab.\n2 / 5\nBuild AI Responsibly\nLearn to put people first. In the required Ethical and Human-Centred AI course, you'll audit models for bias, design privacy-preserving and accessible systems, and apply principles of Indigenous knowledge, data sovereignty and respectful community engagement. Image idea: a small-group discussion or seminar.\n3 / 5\nSolve Real Problems\nIn a two-term capstone, you'll team up with industry or community partners in sectors like healthcare, finance and automotive. Together you'll scope, build and deploy an AI solution to a real challenge, and you'll graduate with a portfolio that shows what you can do. Image idea: a student team presenting to a partner.\n4 / 5\nCommunicate with Impact\nAI only creates value when people understand it. Through the Graduate Seminar and partner presentations, you'll learn to explain complex AI concepts and their impact to non-technical audiences, connecting engineering teams with organizational leaders. Image idea: a student presenting at the front of a classroom.\n5 / 5\nStart Where You Are\nNo computer science degree? No problem. The Regular Track adds a preparatory term in Python and in mathematics and statistics for AI. It's delivered online, so you can build the groundwork before you join the core program. Image idea: a student studying on a laptop.\nPrevious Next\nWhat makes us unique?\nBuilt for career changers. The Foundations Track opens the high-demand field of AI to graduates from the sciences, social sciences and other quantitative disciplines.\nHuman-centred AI at the core. Responsible AI is taught as a required competency, not added at the end. You’ll learn to identify ethical risks, conduct bias audits and build inclusive syste"
   },
   {
    "url": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/",

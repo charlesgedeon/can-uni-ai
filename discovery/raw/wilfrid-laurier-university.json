@@ -10,9 +10,9 @@
   "academic-calendar.wlu.ca"
  ],
  "sitemaps": 9,
- "sitemapUrls": 8763,
+ "sitemapUrls": 8764,
  "crawled": 123,
- "rawMatches": 48,
+ "rawMatches": 49,
  "allMatchedUrls": [
   "https://library.wlu.ca/node/2097",
   "https://library.wlu.ca/help/tutorials/using-ai-tools-your-assignments",
@@ -40,6 +40,7 @@
   "https://researchcentres.wlu.ca/teaching-and-learning/teaching-together/2024-2025/ai-year-in-review.html",
   "https://researchcentres.wlu.ca/teaching-and-learning/teaching-together/2024-2025/ai-activities-and-assessments.html",
   "https://students.wlu.ca/academics/support-and-advising/academic-integrity/gen-ai-student-resource-hub.html",
+  "https://library.wlu.ca/index%2ephp/help/help/artificial-intelligence-and-libraries",
   "https://www.wlu.ca/about/governance/assets/resources/9.6-use-procurement-and-developmnt-of-generative-artificial-intelligence.html",
   "https://researchcentres.wlu.ca/teaching-and-learning/teaching-together/2024-2025/Fall%202024/generative-ai-in-the-classroom.html",
   "https://researchcentres.wlu.ca/teaching-and-learning/teaching-together/2024-2025/Fall%202024/gen-ai-in-the-sciences.html",
@@ -375,6 +376,19 @@
    "textLength": 15332,
    "aiMentions": 124,
    "text": "Home\nStudying and Academics\nAdvising and Support\nAcademic Integrity\nGen AI Student Resource Hub\nAs a Laurier student, you may be wondering:\nCan I use generative AI (gen AI) for my assignments?\nWhat are the risks?\nWhich tools are approved at Laurier?\nHow do I use gen AI responsibly?\nHow do I use gen AI with academic integrity?\nThis page will help you make informed decisions about if, when, and how to use gen AI in your learning process. The better equipped you are to think about gen AI, the better able you’ll be to use gen AI appropriately for your studying and learning goals.\nBefore using gen AI in any course, always check your course outline and your instructor’s expectations.\nIf your instructor has not clearly stated that gen AI is permitted, assume it's not. All Laurier students, staff and faculty are expected to follow Laurier's principles of use for gen AI .\nWhat is Generative AI?\nAI vs. Gen AI\nArtificial intelligence (AI) : Refers to machine-based systems that use data to generate outputs that influence physical or digital environments.\nGenerative AI : A type of AI that creates new content in the form of images, text, and audio, based on the data used for training.\nBefore You Use Gen AI, Ask Yourself Why\nOne of the benefits of gen AI is speed. It can create content in seconds.\nBut university isn't just about completing tasks. It's also about developing knowledge, skills, and a way of thinking.\nThe time and effort devoted to learning – the learning struggle – is a good thing.\nBefore using gen AI, ask yourself: Am I learning, or am I skipping the learning?\nRemember:\nIf a task feels too hard : You are building new skills. Learning often feels challenging before it feels doable.\nIf a task feels too time-consuming : Meaningful learning takes time. Quick answers don't always lead to lasting understanding.\nIf a task feels too tedious : Consider what skills your instructor wants you to practice. The process may be just as important as the final result.\nGen AI can support learning, but it shouldn't replace the thinking, practice, and reflection that help you grow.\nIf you want to discuss how gen AI tools can be used to support and complement your academic skill-building and learning, book an appointment or attend a workshop with the Student Success team.\nCan Gen AI Help Me?\nSometimes. If your instructor permits it, gen AI may support your learning in the following ways:\nGenerating Ideas\nGen AI may help you:\nList possible topic angles, generate questions to explore, and suggest themes or debates.\nDraft ideas for emails, reports, and marketing content.\nOffer alternative perspectives or approaches if prompted correctly.\nSupporting Your Study Strategies\nGen AI may help you:\nTranslate readings into different languages, making them easier to digest.\nCreate an audio version of notes or readings to review content.\nCreate study questions that promote deeper and more active learning strategies to move beyond memorization (see: Bloom's Taxonomy ).\nCreate additional practice problems and explain solution logic for difficult content.\nReview content in multiple formats to fit your study schedule.\nSupport Your Writing Process\nGen AI may help you:\nBrainstorm ideas and outlines to overcome writer's block.\nIdentify grammar errors, generate synonyms, and polish sentence structure.\nDemonstrate the expectations for different types of writing assignments.\nResearch\nGen AI may help you:\nGenerate search terms when doing online and library research.\nDevelop research"
+  },
+  {
+   "url": "https://library.wlu.ca/index%2ephp/help/help/artificial-intelligence-and-libraries",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "Artificial Intelligence and Libraries",
+   "status": 200,
+   "finalUrl": "https://library.wlu.ca/index%2ephp/help/help/artificial-intelligence-and-libraries",
+   "kind": "html",
+   "title": "Artificial Intelligence and Libraries | Laurier Library",
+   "textLength": 1508,
+   "aiMentions": 14,
+   "text": "Skip to sidebar after main content\nArtificial Intelligence and Libraries\nLanding page linking to library research resources on AI ethics, prompting, verification, lateral reading, and Microsoft Copilot.\nExpand All +\nCollapse All -\nDevelopers of artificial intelligence promise new ways of doing library research and new ways to explore knowledge.\nBut when does it live up to this promise and when does it disappoint?\nThese pages help you approach AI in library research with a discerning perspective, exploring ethics, prompting, verification, and tools such as Microsoft Copilot.\nBy learning to question, verify, and reflect on AI-generated information, you can navigate this evolving landscape with the care and wisdom your topics deserve.\nEthics and Artificial Intelligence in Library Research\nOverview of ethical AI use in library research, source verification, citation accuracy, copyright considerations, and AI attribution.\nPrompting and Library Research\nAddresses prompt writing that support scholarly source verification and addresses cautions in academic database searching.\nVerification with Lateral Reading\nOverview of AI errors and hallucinations, fact-checking with scholarly sources, and guidance on using and evaluating Gen AI tools.\nCopilot and Libraries\nOverview of Microsoft 365 Copilot for students, including its benefits, limits for library research, accuracy concerns, open access content, and Omni.\nPage Owner: Mark Weiler\nPage Feedback\nLast Updated: Tuesday, November 3, 2026 4:13 pm"
   },
   {
    "url": "https://www.wlu.ca/about/governance/assets/resources/9.6-use-procurement-and-developmnt-of-generative-artificial-intelligence.html",
