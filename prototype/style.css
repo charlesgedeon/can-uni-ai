@@ -141,3 +141,19 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .trow__bar span{display:block;height:100%;background:var(--maroon)}
 .trow__n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
 @media (max-width:600px){.trow{grid-template-columns:minmax(0,1fr) 2.5em}.trow__bar{grid-column:1/-1;grid-row:2}}
+
+/* home hero picture */
+.hero h1{text-wrap:balance}
+.dots-fig{margin:30px 0 0}
+.dots{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:7px;max-width:520px}
+.dot{aspect-ratio:1;border-radius:50%;border:1.5px solid var(--line-strong);background:transparent;display:block}
+.dot.on{background:var(--maroon);border-color:var(--maroon)}
+.dot:hover{transform:scale(1.25);transition:transform .1s}
+.dots-fig figcaption{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px;font-size:15px;color:var(--ink-2);align-items:center}
+.dots-fig .k{display:inline-block;width:11px;height:11px;border-radius:50%;border:1.5px solid var(--line-strong);margin-right:7px;vertical-align:-1px}
+.dots-fig .k.on{background:var(--maroon);border-color:var(--maroon)}
+.dots-fig .small{flex-basis:100%;font-size:13px}
+.sect{font-size:30px;margin-top:20px}
+.q .label{color:var(--muted);font-weight:500;font-size:14px}
+@media (prefers-reduced-motion:reduce){.dot:hover{transform:none}}
+.dot.st,.dots-fig .k.st{background:var(--ink);border-color:var(--ink)}
