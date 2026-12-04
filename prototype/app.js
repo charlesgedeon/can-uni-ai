@@ -128,7 +128,7 @@ function home() {
     </section>
     <figure class="card dots-fig">
       <p class="label">December 2026 snapshot</p>
-      <h2>${total} of 98 institutions publish guidance on generative AI</h2>
+      <h2>${total} of 98 institutions publish guidance on generative AI. Only ${stu.size} say students helped write it.</h2>
       <div class="dots">${dots.map(d => `<a href="#/u/${d.i.s}" class="dot${d.on ? " on" : ""}${d.st ? " st" : ""}" title="${esc(d.i.n)}" aria-label="${esc(d.i.n)}"></a>`).join("")}</div>
       <figcaption><span><i class="k on"></i><strong>${total}</strong> publish guidance</span><span><i class="k st"></i><strong>${stu.size}</strong> of them say students or the community helped shape it</span><span><i class="k"></i><strong>${none}</strong> have nothing public yet</span><span class="small">Each dot is one institution. Hover for its name, click to open it.</span></figcaption>
     </figure>
