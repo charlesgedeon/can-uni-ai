@@ -109,37 +109,34 @@ const PLAIN = {
 };
 function home() {
   const total = PUBLISHED.length, none = INSTS.length - total;
-  const c = count;
-  const findings = {
-    students: `Most write rules for students. Few asked students to help.`,
-    assessment: `Disclosure is the norm. Fewer help redesign assessment.`,
-    instructors: `Half give syllabus wording. Fewer offer training.`,
-    structure: `Committees are common. Formal policy is rare.`,
-  };
   const latest = INSIGHTS[0];
   const stu = instsWith(["Students or community consulted"]);
   const dots = INSTS.map(i => ({ i, on: PUBLISHED.includes(i), st: stu.has(i.n) })).sort((a, b) => (b.on + b.st) - (a.on + a.st));
   return `
   <div class="col">
     <section class="hero">
-      <p class="kicker">December 2026 scan · <a href="#/about">an experiment in AI reading AI policy</a></p>
-      <h1>Most Canadian universities now have AI guidance. Only ${c("Students or community consulted")} say students helped write it.</h1>
-      <figure class="dots-fig">
-        <div class="dots">${dots.map(d => `<a href="#/u/${d.i.s}" class="dot${d.on ? " on" : ""}${d.st ? " st" : ""}" title="${esc(d.i.n)}" aria-label="${esc(d.i.n)}"></a>`).join("")}</div>
-        <figcaption><span><i class="k on"></i><strong>${total}</strong> publish guidance on generative AI</span><span><i class="k st"></i><strong>${stu.size}</strong> of them say students helped write it</span><span><i class="k"></i><strong>${none}</strong> have nothing public yet</span><span class="small">Each dot is one of the 98 institutions tracked.</span></figcaption>
-      </figure>
+      <p class="kicker"><a href="#/about">An experiment in using AI to understand AI policies and guidelines in education.</a></p>
+      <h1>See how Canadian universities are approaching generative AI, in their own words.</h1>
+      <p class="lede">Writing or revisiting your institution's guidance? Look up a university, or find who is already doing something you're considering, with a quote and a link to the source for every point.</p>
       <div class="search" style="margin-top:30px">
         <label for="hq" style="position:absolute;left:-9999px">Search universities and topics</label>
-        <input id="hq" type="search" autocomplete="off" placeholder="Find your university, or a topic like syllabus"
+        <input id="hq" type="search" autocomplete="off" placeholder="Find a university, or a topic like syllabus"
           role="combobox" aria-expanded="false" aria-controls="hq-drop">
         <div id="hq-drop" class="drop" role="listbox" hidden></div>
       </div>
+      <p class="small" style="margin-top:10px">Or <a href="#/browse">browse all 98 institutions</a>.</p>
     </section>
-    <h2 class="sect">What that guidance does</h2>
-    <p style="color:var(--ink-2);margin:6px 0 18px">Four questions teaching and learning centres ask most. Each row counts institutions <strong style="color:var(--ink)">out of the ${total}</strong> that publish guidance. Click a row to read their exact wording.</p>
+    <figure class="card dots-fig">
+      <p class="label">December 2026 snapshot</p>
+      <h2>${total} of 98 institutions publish guidance on generative AI</h2>
+      <div class="dots">${dots.map(d => `<a href="#/u/${d.i.s}" class="dot${d.on ? " on" : ""}${d.st ? " st" : ""}" title="${esc(d.i.n)}" aria-label="${esc(d.i.n)}"></a>`).join("")}</div>
+      <figcaption><span><i class="k on"></i><strong>${total}</strong> publish guidance</span><span><i class="k st"></i><strong>${stu.size}</strong> of them say students or the community helped shape it</span><span><i class="k"></i><strong>${none}</strong> have nothing public yet</span><span class="small">Each dot is one institution. Hover for its name, click to open it.</span></figcaption>
+    </figure>
+    <h2 class="sect">What that guidance covers</h2>
+    <p style="color:var(--ink-2);margin:6px 0 18px">Four questions teaching and learning centres often ask. Each row counts institutions <strong style="color:var(--ink)">out of the ${total}</strong> that publish guidance. Click a row to read their wording.</p>
     ${CORE.map(d => `<section class="q">
-        <p class="label">${esc(d.label)} · ${esc(d.q)}</p>
-        <h2>${esc(findings[d.id])}</h2>
+        <p class="label">${esc(d.label)}</p>
+        <h2>${esc(d.q)}</h2>
         <div class="trows">${d.tags.map(t => ({ t, n: count(t.name) })).sort((a, b) => b.n - a.n).map(({ t, n }) => `
           <a class="trow" href="${link({ dim: d.id, tag: t.name })}">
             <span class="trow__txt">${esc(PLAIN[t.name] || t.name)}</span>
@@ -385,7 +382,7 @@ function about() {
   return `<div class="col"><div class="page-h"><h1>About</h1>
     <p class="lede">A plain record of what Canadian universities publish about generative AI in teaching, so that teaching and learning centres can see what peers are doing and stop reinventing documents that already exist three provinces over.</p></div>
     <section class="sec"><h2>How this is made</h2>
-      <p>This is an experiment: AI reading what universities say about AI. I run it on my own. Claude (Anthropic) finds the pages, reads them, tags them and pulls out the quotes. I set the questions and decide what counts, and I spot-check the results, but I don't review every tag. Expect mistakes. That's why every Yes carries a quote and a link, so you can check it yourself in one click, and <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">tell me</a> when it's wrong.</p>
+      <p>This is an experiment in using AI to understand AI policies and guidelines in education. I run it on my own. Claude (Anthropic) finds the pages, reads them, tags them and pulls out the quotes. I set the questions and decide what counts, and I spot-check the results, but I don't review every tag. Expect mistakes. That's why every Yes carries a quote and a link, so you can check it yourself in one click, and <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">tell me</a> when it's wrong.</p>
       <p>The site is organized around four questions that teaching and learning centres ask most. A tag shows <strong>Yes</strong> only when an institution's own public page says so. Otherwise it shows <strong>Not found</strong>, which means it wasn't found on the pages that were read, not that the institution doesn't do it. Nothing is scored or ranked.</p>
       <details><summary>The 16 tags and what counts as Yes</summary>${DIMS.map(d => `<p style="margin:14px 0 0;font-weight:600">${esc(d.label)}</p><p class="small" style="margin:0 0 4px">${esc(d.q)}</p>${d.tags.map(t => `<p style="font-size:15px">${esc(t.name)}: yes when a page ${esc(t.def)}.</p>`).join("")}`).join("")}</details>
       <details><summary>Frameworks the tags draw on</summary><p style="font-size:15px;margin-top:8px">Québec's 2025 ministry guide; B.C.'s draft model principles (2025); HEQCO's recommendations for Ontario universities (2025); Ho et al. (2026) on Canadian polytechnics and U15 universities; the Russell Group principles (2023); TEQSA (2024); the AI Assessment Scale (Perkins, Roe and Furze, 2024); Suchikova and Omelchuk (2026); Li et al. (2026); Chan (2023).</p></details>

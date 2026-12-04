@@ -157,3 +157,10 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .q .label{color:var(--muted);font-weight:500;font-size:14px}
 @media (prefers-reduced-motion:reduce){.dot:hover{transform:none}}
 .dot.st,.dots-fig .k.st{background:var(--ink);border-color:var(--ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 28px 24px;margin:8px 0 48px;box-shadow:0 1px 2px rgba(28,25,23,.04)}
+.card h2{font-size:26px;margin:4px 0 20px}
+.card .label{color:var(--maroon);font-size:13px;font-weight:600}
+.hero .kicker a{text-decoration:none;color:var(--muted)}
+.hero .kicker a:hover{text-decoration:underline}
+.hero{padding-bottom:36px}
+@media (max-width:600px){.card{padding:20px 16px}.dots{gap:4px}}
