@@ -327,3 +327,139 @@ I013,8,✋,Can students say no to AI?,"When a course requires AI, some universit
 - [UPEI](https://sites.google.com/view/instructional-resources/guidance-on-using-generative-ai-in-teaching-and-learning): ""With the approval of the course instructor, students may opt out of learning activities or assessments that require the use of Generative AI, if opting out will not compromise the learning objectives of the course.""
 
 **Why this matters:** Brock lists why students may want to avoid AI entirely: ""concerns around privacy and data exposure, ethics, the environment, bias and harm, accessibility, tool complexity, or even potential skill erosion"". At Brock, those concerns are enough. At UNBC, the wording asks for a reason the student is *not able* to use the tool, which a principled objection may not meet.",Yes
+I014,100,🗣️,Who gets a say when AI guidance is written?,"About a dozen institutions say students or the wider community helped shape their AI guidance, through working groups, surveys and joint committees.","> **Disclosure:** Written 3 December 2026 by Claude (Anthropic), working from the full text of the pages fetched that day for the directory's tag review. Every example below quotes the linked page.
+
+**The short answer:** 11 of the 75 institutions we reviewed say students or the wider community were consulted. They did it in three ways: seats at the table, campus-wide surveys, and student-staff committees that write the rules together.
+
+### 🪑 Students on the working group
+
+- [Université Laval](https://www.enseigner.ulaval.ca/system/files/public/numerique/intelligence-articielle/principes-directeurs.pdf) formed a working group in November 2023 made up of students, faculty and administrative staff.
+- [OCAD University](https://www.ocadu.ca/about-ocad-u/artificial-intelligence-ocad-u)'s committee included ""students, faculty and staff with an interest and expertise in AI and GAI.""
+- [Saint Mary's University](https://studio.smu.ca/ai-in-teaching-and-learning)'s guidelines were created by a joint subcommittee of student representatives, faculty and staff.
+
+### 📋 Asking the whole campus
+
+- [Trent University](https://www.trentu.ca/ai-trent/artificial-intelligence-trent/provosts-ai-working-group) surveyed students, faculty, instructional and non-instructional staff and administrators.
+- [Cape Breton University](https://www.cbu.ca/about-cbu/artificial-intelligence-at-cape-breton-university/) began its strategy with university-wide sessions with faculty, staff, students and administrators.
+- [Carleton University](https://carleton.ca/ai/policies-and-guidelines/) launched its AI framework ""following a comprehensive consultation process.""
+- [Concordia University](https://www.concordia.ca/provost/about/areas/ai-engagement-framework.html)'s working groups recommend actions ""based on their examination and consultation with community members.""
+- [Brock University](https://brocku.ca/teaching-learning/wp-content/uploads/sites/30/GSC-November-2026-principles-for-assessment-in-the-era-of-AI-final.pdf) lists its students' union and graduate students' association among those consulted on its assessment principles.
+
+### 👂 Consultation that changed the rules
+
+- [Mount Royal University](https://www.mtroyal.ca/AI/guidelines-ai-use-classroom.htm) found that many students had concerns about AI-generated feedback and course materials, and wrote that into its classroom guidelines.
+- [McGill](https://www.mcgill.ca/apc/files/apc/stl_genai_recommendations_2023.pdf)'s working group commissioned a report on how students actually use generative AI and what they think of it.
+
+### 🏫 In the classroom
+
+[York University](https://www.yorku.ca/unit/vpacad/academic-integrity/ai-technology-and-academic-integrity/) suggests instructors co-create class guidelines or a charter on AI use with their students.
+
+### 🌍 What's working elsewhere
+
+- In the UK, Jisc runs regular student forums on AI. Its [2025 report](https://www.jisc.ac.uk/reports/student-perceptions-of-ai-2025) found students want AI built into the curriculum, alongside concerns about ethics and equity.
+- [UCL](https://reflect.ucl.ac.uk/education-ai-innovation-andrew-williams-blog/?p=18) has run student-staff partnerships to co-design AI assessments.
+
+**Why this matters:** students live with these rules in every course. The institutions above show that consultation can be as simple as a seat on the committee or a campus survey, and that it changes what the guidance says.",Yes
+I015,110,🧑‍🏫,"Who trains the instructors, and who trains the students?","About 20 institutions offer AI training for instructors and about 20 offer AI literacy for students, and 14 do both.","> **Disclosure:** Written 3 December 2026 by Claude (Anthropic), working from the full text of the pages fetched that day for the directory's tag review. Every example below quotes the linked page.
+
+**The short answer:** 21 of the 75 institutions we reviewed offer AI workshops, consultations or communities of practice for instructors, and 22 offer AI literacy support for students. 14 do both, which means faculty and students are building skills at the same time.
+
+### 🤝 Both at once
+
+[Brock](https://brocku.ca/pedagogical-innovation/resources/guidance-on-chatgpt-and-generative-ai/), [Carleton](https://carleton.ca/ai/students/), [Concordia](https://library.concordia.ca/help/ai/index.php), [Memorial](https://www.mun.ca/citl/explore/generative-ai/), [Mount Royal](https://www.mtroyal.ca/AboutMountRoyal/TeachingLearning/AcademicDevelopmentCentre/ClassroomAndCurriculum/artificial-intelligence.htm), [Ontario Tech](https://tlc.ontariotechu.ca/nexthub/artificial-intelligence/for-instructors/index.php), [Saint Mary's](https://studio.smu.ca/ai-in-teaching-and-learning), [TRU](https://aieducation.trubox.ca/), [UBC](https://genai.ubc.ca/guidance/principles/), [Calgary](https://teaching-learning.ucalgary.ca/resources-educators/generative-ai-teaching-and-learning), [Toronto](https://teaching.utoronto.ca/teaching-uoft-genai/), [UFV](https://www.ufv.ca/teaching-and-learning/artificial-intelligence/), [Montréal](https://www.umontreal.ca/intelligenceartificielle/ressources-communaute-etudiante/) and [Laurier](https://library.wlu.ca/research/subject-guides/anthropology/ai-anthropology).
+
+### 🎓 For instructors
+
+- [Brock](https://brocku.ca/pedagogical-innovation/resources/guidance-on-chatgpt-and-generative-ai/) offers an asynchronous GenAI in Education course for instructors and a separate one for teaching assistants.
+- [Carleton](https://carleton.ca/tls/2025/ai-in-teaching-and-learning-developing-an-ai-strategy/)'s Hands-On AI workshop series centres on ""designing for depth, not detection.""
+- [Lakehead](https://www.lakeheadu.ca/teaching-commons/teaching-and-ai) and [Memorial](https://www.mun.ca/citl/explore/generative-ai/) run communities of practice on teaching with AI.
+- [Trent](https://www.trentu.ca/ai-trent/ai-guidance/guidance-faculty) will visit your next department meeting.
+
+### 📚 For students
+
+- [Mount Royal](https://www.mtroyal.ca/AboutMountRoyal/TeachingLearning/AcademicDevelopmentCentre/ClassroomAndCurriculum/artificial-intelligence.htm) offers a 3-hour AI literacy module in D2L.
+- [KPU](https://libguides.kpu.ca/genai/academic-integrity) awards a digital badge for its self-paced tutorial.
+- [Concordia](https://library.concordia.ca/help/ai/index.php)'s 15-minute modules explore when to use AI ""or not!""
+- [TRU](https://www.tru.ca/current/academic-supports/writing-centre/writing-centre-services/ai.html)'s writing centre books one-on-one ""Responsible Use of AI"" sessions.
+- [UFV](https://www.ufv.ca/teaching-and-learning/artificial-intelligence/) runs ""AI for All: Essentials for Students"", a 3-hour online course.
+
+### 🌍 What's working elsewhere
+
+UNESCO's [AI competency frameworks](https://unesco.org.nz/knowledge-hub/unesco-ai-competency-framework-for-students-and-teachers), published in 2024, come as a matched pair, one for students and one for teachers, so both groups can build the same skills in step.
+
+**Why this matters:** guidance only works when people know how to act on it. Pairing instructor training with student literacy means the conversation in class starts from shared ground.",Yes
+I016,120,🔁,Living documents: who promises to keep their AI guidance current?,"About 20 institutions commit to updating their AI guidance, and a few set dates: every spring, every term, or a fixed review year.","> **Disclosure:** Written 3 December 2026 by Claude (Anthropic), working from the full text of the pages fetched that day for the directory's tag review. Every example below quotes the linked page.
+
+**The short answer:** 19 of the 75 institutions we reviewed say their AI guidance will be reviewed or updated. Most call it a ""living document."" A handful go further and name a schedule.
+
+### 📅 A set schedule
+
+- [UQTR](https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC7759/O0006012376_principes_utilisation_IA_communaute_etudiante_UQTR.pdf)'s principles for students will be updated every term.
+- [Université Laval](https://www.enseigner.ulaval.ca/system/files/public/numerique/intelligence-articielle/principes-directeurs.pdf)'s guiding principles are revisited each spring by a standing advisory committee, when it sees the need.
+- [Trinity Western](https://www.twu.ca/sites/default/files/2026-02/Series%20A%202-30%20Use%20of%20Generative%20AI%20in%20Teaching%20and%20Learning.pdf)'s Senate policy lists a next review date of 2029.
+
+### 🏛️ Formal policy with a review built in
+
+[Queen's](https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements), [Trinity Western](https://www.twu.ca/sites/default/files/2026-02/Series%20A%202-30%20Use%20of%20Generative%20AI%20in%20Teaching%20and%20Learning.pdf), [UBC](https://genai.ubc.ca/guidance/principles/), [Regina](https://www.uregina.ca/policy/browse-policy/policy-ops-080-050.html) and [Montréal](https://cpu.umontreal.ca/iag/enseigner-avec-l-iag/) pair formal policy with a stated commitment to review it. Regina's policy says it ""must be reviewed regularly and maintained.""
+
+### 🌱 Living documents
+
+[Carleton](https://carleton.ca/ai/policies-and-guidelines/), [Concordia](https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html), [SFU](https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/teach-with-ai.html), [Saint Mary's](https://studio.smu.ca/ai-in-teaching-and-learning), [UVic](https://www.uvic.ca/learningandteaching/how-to/generative-ai/index.php), [Cape Breton](https://www.cbu.ca/about-cbu/artificial-intelligence-at-cape-breton-university/) and [Calgary (graduate)](https://grad.ucalgary.ca/current-students/important-resources-and-supports/graduate-ai-guidelines) all describe their guidance as a living document. UVic adds that it is meant to be ""reviewed and discussed regularly within the UVic community.""
+
+### 🌍 What's working elsewhere
+
+Australia's higher education regulator, TEQSA, published [Enacting assessment reform in a time of AI](https://www.teqsa.gov.au/guides-resources/resources/corporate-publications/enacting-assessment-reform-time-artificial-intelligence), which treats reform as an ongoing, institution-wide process rather than a one-time statement.
+
+**Why this matters:** AI tools change every few months. A stated review date tells instructors and students when to check back, and who is responsible for keeping the guidance current.",Yes
+I017,130,🔓,Who shares their AI guidance openly?,"13 institutions publish AI guidance under a Creative Commons licence, so other universities can adapt it, and Québec leads.","> **Disclosure:** Written 3 December 2026 by Claude (Anthropic), working from the full text of the pages fetched that day for the directory's tag review. Every example below quotes the linked page.
+
+**The short answer:** 13 of the 75 institutions we reviewed openly license at least some of their AI guidance. Five are in Québec, the most of any province.
+
+### ⚜️ Québec: principles and balises you can reuse
+
+- [Université Laval](https://www.enseigner.ulaval.ca/system/files/public/numerique/intelligence-articielle/principes-directeurs.pdf) licenses its guiding principles on AI in teaching and learning under CC BY 4.0.
+- [Université de Sherbrooke](https://www.usherbrooke.ca/ssf/enseignement/intelligence-artificielle-ia/outils/balises-dutilisation-des-outils-diag) offers its balises, including examples of how to put them in a course outline, as downloadable open educational resources (CC BY).
+- [UQTR](https://uqtr.libguides.com/ia)'s library guide and [McGill](https://www.mcgill.ca/gps/students/policies-and-guidelines/guidelines-using-generative-ai-research)'s graduate research guidelines are also openly licensed.
+
+### 📝 Syllabus and teaching resources
+
+- [UBC](https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/)'s guide to writing a generative AI syllabus statement is CC BY-SA.
+- [Manitoba](https://umanitoba.ca/centre-advancement-teaching-learning/um-academic-integrity-and-artificial-intelligence) and [Brock](https://brocku.ca/pedagogical-innovation/resources/bias-in-generative-ai-and-its-implications-in-education/) license teaching materials, including Brock's resource on bias in generative AI.
+- [Concordia](https://library.concordia.ca/help/ai/acknowledging-ai.php)'s guide to acknowledging AI use is CC BY-NC-SA, and Concordia's own syllabus statements are adapted from Manitoba's.
+
+### 📚 Library guides
+
+[McMaster](https://mi.mcmaster.ca/humans-vs-generative-ai/), [Mount Saint Vincent](https://libguides.msvu.ca/ai/teaching), [Nipissing](https://nipissingu.libguides.com/AI_In_The_Learning_Library), [TRU](https://libguides.tru.ca/artificialintelligence) and [UVic](https://libguides.uvic.ca/AI_Tools) all openly license their AI guides.
+
+### 🌍 What's working elsewhere
+
+UNESCO's [AI competency frameworks](https://unesco.org.nz/knowledge-hub/unesco-ai-competency-framework-for-students-and-teachers) are free to adapt, and many institutions build on the [AI Assessment Scale](https://arxiv.org/abs/2412.09029) by Perkins, Furze and colleagues, a five-level scale for how much AI an assignment allows.
+
+**Why this matters:** writing AI guidance from scratch is slow. Openly licensed guidance lets a small institution start from Laval's principles or UBC's syllabus guide and adapt them, as Concordia did with Manitoba's.",Yes
+I018,140,🧭,"Students, assessment, instructors, structure: who covers all four?","Five institutions show visible work on all four areas this directory tracks: bringing students in, rethinking assessment, supporting instructors, and governance.","> **Disclosure:** Written 3 December 2026 by Claude (Anthropic), working from the full text of the pages fetched that day for the directory's tag review. Every example below quotes the linked page.
+
+**The short answer:** five institutions show evidence in all four areas: [Brock](https://brocku.ca/pedagogical-innovation/resources/guidance-on-chatgpt-and-generative-ai/), [Carleton](https://carleton.ca/ai/policies-and-guidelines/), [Concordia](https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html), [Mount Royal](https://www.mtroyal.ca/AI/guidelines-ai-use-classroom.htm) and [Saint Mary's](https://studio.smu.ca/ai-in-teaching-and-learning). Each takes a different route.
+
+### 🏛️ Carleton: framework first
+
+Carleton launched an [institution-wide AI framework](https://carleton.ca/ai/policies-and-guidelines/) after a consultation process, calls it a living document, and backs it with a [Hands-On AI workshop series](https://carleton.ca/tls/2025/ai-in-teaching-and-learning-developing-an-ai-strategy/) for instructors.
+
+### 🔍 Concordia: guidance and culture
+
+Concordia's [teaching guidelines](https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html) prefer dialogue to ""a single prescriptive approach."" They are paired with a Provost-led [engagement framework](https://www.concordia.ca/provost/about/areas/ai-engagement-framework.html) and 15-minute student modules from the [library](https://library.concordia.ca/help/ai/index.php).
+
+### 📐 Brock: assessment principles
+
+Brock's [principles for assessment in the era of AI](https://brocku.ca/teaching-learning/wp-content/uploads/sites/30/GSC-November-2026-principles-for-assessment-in-the-era-of-AI-final.pdf) were developed with its student associations, alongside courses for instructors and TAs.
+
+### 🧑‍🤝‍🧑 Mount Royal and Saint Mary's: students at the table
+
+[Mount Royal](https://www.mtroyal.ca/AI/guidelines-ai-use-classroom.htm) wrote student concerns into its classroom guidelines and gives students the right to opt out of detection tools. [Saint Mary's](https://studio.smu.ca/ai-in-teaching-and-learning) had its guidelines written by a joint committee of students, faculty and staff.
+
+### 🌍 What's working elsewhere
+
+Australia's [TEQSA](https://www.teqsa.gov.au/guides-resources/resources/corporate-publications/enacting-assessment-reform-time-artificial-intelligence) frames AI as a whole-of-institution question, and UNESCO's [paired frameworks](https://unesco.org.nz/knowledge-hub/unesco-ai-competency-framework-for-students-and-teachers) put students and teachers side by side.
+
+**Why this matters:** most institutions are strong in one or two areas. These five show the areas reinforce each other: consultation shapes the rules, training helps instructors apply them, and students know what to expect.
+
+**A note on method:** ""not found"" means we did not find it on the pages we read, not that an institution doesn't do it. See *How we chose these tags* for the method.",Yes
