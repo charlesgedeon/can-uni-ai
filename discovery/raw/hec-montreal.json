@@ -4,10 +4,11 @@
  "base": "https://www.hec.ca/",
  "hosts": [
   "www.hec.ca",
-  "libguides.hec.ca"
+  "libguides.hec.ca",
+  "ia.hec.ca"
  ],
- "sitemaps": 4,
- "sitemapUrls": 14015,
+ "sitemaps": 7,
+ "sitemapUrls": 14017,
  "crawled": 41,
  "rawMatches": 50,
  "allMatchedUrls": [

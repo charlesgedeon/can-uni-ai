@@ -1,7 +1,8 @@
 # canuniai.ca — Canadian University AI Approaches
 
-A static directory of generative-AI policies, guidelines, and teaching resources
-published by Canadian post-secondary institutions. The content is four CSV
+An experiment in using AI to understand AI policies and guidelines in education:
+what Canadian post-secondary institutions publish about generative AI, read and
+tagged against 16 yes/no questions, with a quote and a link for every Yes. The content is four CSV
 files in `data/`; the site is plain HTML/CSS/JS with no build step and no
 server, so it runs on GitHub Pages as-is.
 
@@ -15,8 +16,11 @@ Everything the site shows comes from four files:
 data/institutions.csv   one row per institution
 data/resources.csv      one row per document
 data/insights.csv       the Insights page
-data/prompts.csv        the rotating line above the directory
+data/tags.csv           one row per institution and tag: Yes or Not found, with the quote
 ```
+
+`data/tags.csv` is a copy of `taxonomy/tags-2026-12.csv`. When the tagging is
+re-run, copy the new file over it.
 
 Edit them however you like (a text editor, Excel or Numbers, or an agent),
 keep the header row as it is, and commit. The change is live on the next page
@@ -128,10 +132,18 @@ Use a blockquote for the NotebookLM disclosure boxes. `Order` controls the
 sequence. Each insight gets its own anchor, so you can link to one directly:
 `insights.html#who-actually-writes-genai-guidance`.
 
-### `prompts` — the rotating line above the directory
+### `tags` — one row per institution and tag
 
-One per row. Simple HTML like `<strong>` is allowed here, since the existing
-prompts use it to bold institution names.
+`Value` is `Yes` or `Not found`. A `Yes` row needs `URL` and `Evidence (quote)`;
+that quote is what the site shows. `Tag` must be one of the 16 names listed in
+`assets/app.js` (`DIMS`), and `Checked` is the date the pages were read.
+
+## The pages
+
+`assets/app.js` draws every page. `index.html` holds Home, Browse all
+(`index.html#browse`) and one page per institution (`index.html#queens-university`,
+the same links the old directory used). Old search links such as
+`index.html?q=toronto` open Browse all with that search.
 
 ---
 

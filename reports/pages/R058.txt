@@ -1,7 +1,7 @@
 URL: https://www.uqat.ca/uqat/ia/
 Final URL: https://www.uqat.ca/uqat/ia/
 Title: Intelligence artificielle à l'UQAT - L'Université du Québec en Abitibi-Témiscamingue
-Fetched: 2026-12-03
+Fetched: 2026-12-04
 
 *:first-child]:mt-0 px-3 md:px-5 text-center text-white relative z-10"> L'IA à l'UQAT : Une approche humaine
 Accueil

@@ -3,109 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Insights — Canadian University AI Approaches</title>
-<meta name="description" content="Patterns across Canadian university generative-AI guidance: who writes it, what they call it, and what gets left out.">
+<title>Insights · Canadian University AI Approaches</title>
+<meta name="description" content="Short reads on patterns in Canadian university guidance on generative AI.">
 <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<a class="skip-link" href="#insights">Skip to the insights</a>
-
-<header class="masthead" data-chrome="header"></header>
-
-<main>
-  <div class="wrap narrow">
-
-    <div class="panel">
-      <h2>What the directory adds up to</h2>
-      <p class="lede">
-        Read one university's AI guidance and you learn about that university.
-        Read forty and you start to see the shape of a national conversation, including
-        the parts nobody is having. These are patterns worth arguing with, not findings
-        to cite.
-      </p>
-      <p class="lede" style="margin-top:12px">
-        I don't have time to verify every claim below, and I'd rather say so than imply
-        a rigour I haven't put in. The aim is to start conversations between the people
-        doing this work, not to publish a literature review.
-      </p>
-    </div>
-
-    <div id="insights"></div>
-
-    <div class="panel" style="margin-top:22px">
-      <h2>Noticed something I haven't?</h2>
-      <p class="lede">
-        If a pattern here is wrong, out of date, or missing your institution,
-        <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener noreferrer">send it over</a>.
-        Corrections are the most useful thing you can give this project.
-      </p>
-    </div>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top__in">
+    <a class="brand" href="index.html">Canadian University AI</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#browse" data-nav="browse">Browse all</a>
+      <a href="insights.html" data-nav="insights" aria-current="page">Insights</a>
+      <a href="about.html" data-nav="about">About</a>
+    </nav>
   </div>
-</main>
-
-<footer data-chrome="footer"></footer>
-
+</header>
+<main id="main" tabindex="-1"><div class="col"><p class="small" style="padding:60px 0">Loading…</p></div></main>
+<footer class="foot">
+  <div class="col">
+    Made by <a href="https://charliegedeon.com" target="_blank" rel="noopener">Charlie Gedeon</a>, who builds tools for learning together
+    · <a href="https://charliegedeon.com/newsletter/" target="_blank" rel="noopener">Newsletter</a>
+    · <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">Suggest a correction</a>
+    <div class="src" id="source-note"><span class="src__dot"></span><span>Loading…</span></div>
+  </div>
+</footer>
 <script src="assets/data-snapshot.js"></script>
 <script src="assets/site.js"></script>
-<script>
-renderChrome("insights");
-
-const openIds = new Set(
-  (location.hash.slice(1) ? [location.hash.slice(1)] : [])
-);
-
-function render(data) {
-  const rows = (data.insights || [])
-    .filter(r => yes(r.Publish) && r.Title)
-    .sort((a, b) => (Number(a.Order) || 999) - (Number(b.Order) || 999));
-
-  const root = document.getElementById("insights");
-
-  if (!rows.length) {
-    root.innerHTML = `
-      <div class="empty">
-        <h3>No insights published yet</h3>
-        <p>Add a row to <code>data/insights.csv</code> and it will show up here.</p>
-      </div>`;
-    return;
-  }
-
-  root.innerHTML = rows.map(r => {
-    const id = slug(r.Title);
-    return `
-      <details class="insight" id="${id}"${openIds.has(id) ? " open" : ""}>
-        <summary>
-          ${r.Emoji ? `<span class="insight__emoji" aria-hidden="true">${esc(r.Emoji)}</span>` : ""}
-          <span class="insight__title">${esc(r.Title)}</span>
-          <span class="insight__caret">${ICON.chevron}</span>
-        </summary>
-        <div class="insight__body prose">
-          ${markdown(r["Body (Markdown)"] || r.Summary || "")}
-        </div>
-      </details>`;
-  }).join("");
-
-  // Keep the address bar pointed at whichever insight is open, so any
-  // single insight can be linked to directly.
-  root.querySelectorAll("details").forEach(d => {
-    d.addEventListener("toggle", () => {
-      if (d.open) history.replaceState(null, "", "#" + d.id);
-    });
-  });
-
-  if (openIds.size) {
-    const el = document.getElementById([...openIds][0]);
-    if (el) el.scrollIntoView({ block: "start" });
-  }
-}
-
-loadData(render);
-</script>
+<script src="assets/app.js"></script>
+<script>App("insights");</script>
 </body>
 </html>
