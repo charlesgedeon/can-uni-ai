@@ -337,8 +337,12 @@ function university(i) {
     </div>
     ${tagged ? qs : `<section class="u-q"><p class="lede" style="font-size:19px">No published generative-AI guidance was found for ${esc(i.n)}. If that's wrong, <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">tell me</a>.</p></section>`}
     ${extras.length ? `<p class="small" style="padding:18px 0;border-top:1px solid var(--line)">Also mentions: ${extras.map(t => `<a href="${link({ dim: "more", tag: t.name })}">${esc(t.name)}</a>`).join(", ")}</p>` : ""}
-    ${i.d.length ? `<details style="margin-top:20px"><summary>All ${i.d.length} document${i.d.length === 1 ? "" : "s"}</summary><ul class="docs">${
-      i.d.map(d => `<li><a href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.t)}</a><span>${esc(d.k)} · ${esc(d.by)}</span></li>`).join("")}</ul></details>` : ""}
+    ${i.d.length ? `<section class="docsec"><h2>Documents <span class="small">${i.d.length}</span></h2><div class="doccards">${
+      i.d.map(d => `<a class="doccard" href="${esc(d.u)}" target="_blank" rel="noopener">
+        <span class="doccard__k">${esc(d.k)}</span>
+        <span class="doccard__t">${esc(d.t)}</span>
+        <span class="doccard__m">${esc(d.by.replace(" / Unattributed", ""))}${d.a ? ` · for ${esc(d.a.toLowerCase().split("; ").join(" and "))}` : ""}${d.l && d.l !== "English" ? ` · ${esc(d.l)}` : ""}</span>
+        <span class="doccard__go" aria-hidden="true">↗</span></a>`).join("")}</div></section>` : ""}
     <p class="small" style="margin-top:36px">Read and tagged by AI, spot-checked by Charlie. <a href="#/about">How this is made</a> · <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">Suggest a correction</a></p>
   </div>`;
 }
