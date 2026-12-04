@@ -234,7 +234,7 @@ function browse(p) {
     let list = INSTS;
     if (dim) list = list.filter(i => hasAny(i.n, tagNames(dim)));
     if (q) { const fq = fold(q); list = list.filter(i => fold(i.n).includes(fq) || fold(i.c).includes(fq) || fold(i.prov).includes(fq) || fold(i.p) === fq); }
-    const shown = p.all || q ? list : list.slice(0, 15);
+    const shown = list;
     const quoteHits = q.length >= 3 ? EV.filter(e => fold(e.q).includes(fold(q))) : [];
     body = `
       <p class="list-note">${dim ? `${list.length} institutions with evidence for this question. Pick a tag above to read their wording.` : q ? `${list.length} institution${list.length === 1 ? "" : "s"} match “${esc(q)}”.` : "All 98, A to Z. A filled dot means evidence was found for that question."}</p>
