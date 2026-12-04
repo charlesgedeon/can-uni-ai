@@ -122,7 +122,7 @@ function home() {
         <div id="hq-drop" class="drop" role="listbox" hidden></div>
       </div>
     </section>
-    <p class="small" style="margin-bottom:14px">Each number counts institutions, out of the ${total} that publish AI guidance. Click a row to read their wording.</p>
+    <p class="small" style="margin-bottom:14px">Each number counts institutions, <strong style="color:var(--ink)">out of the ${total}</strong> that publish AI guidance. Click a row to read their wording.</p>
     ${CORE.map(d => `<section class="q">
         <p class="label">${esc(d.label)}</p>
         <h2>${esc(d.q)}</h2>
