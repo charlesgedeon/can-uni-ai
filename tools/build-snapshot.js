@@ -15,7 +15,9 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
-const TABS = ["institutions", "resources", "insights", "prompts"];
+const TABS = ["institutions", "resources", "insights", "tags"];
+/* Columns the pages don't read, left out of the snapshot to keep it small. */
+const DROP = { tags: ["Group", "Page ID"] };
 
 function parseCsv(text) {
   text = text.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n");
@@ -48,7 +50,8 @@ for (const tab of TABS) {
     console.error(`Missing data/${tab}.csv — it should be in the repo.`);
     process.exit(1);
   }
-  snapshot[tab] = parseCsv(fs.readFileSync(file, "utf8"));
+  snapshot[tab] = parseCsv(fs.readFileSync(file, "utf8"))
+    .map(r => { (DROP[tab] || []).forEach(k => delete r[k]); return r; });
   console.log(`  ${tab.padEnd(13)} ${String(snapshot[tab].length).padStart(4)} rows`);
 }
 

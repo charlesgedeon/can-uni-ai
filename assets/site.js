@@ -5,7 +5,8 @@
    WHERE THE DATA LIVES
    --------------------
    Four CSV files in this repo's data/ folder are the only source:
-   institutions.csv, resources.csv, insights.csv, prompts.csv.
+   institutions.csv, resources.csv, insights.csv and tags.csv (the
+   16 yes/no tags per institution, copied from taxonomy/).
    Edit them (by hand, in a spreadsheet app, or with an agent) and
    commit. Nothing else needs connecting.
 
@@ -22,7 +23,7 @@ const DATA = {
   /* Paths are relative to the page, so this works on GitHub Pages and
      on a local server alike. */
   base: "data/",
-  tabs: ["institutions", "resources", "insights", "prompts"],
+  tabs: ["institutions", "resources", "insights", "tags"],
 };
 
 /* ------------------------------------------------------------------
@@ -30,7 +31,7 @@ const DATA = {
    ------------------------------------------------------------------ */
 const SITE = {
   title:    "Canadian University AI Approaches",
-  tagline:  "Every published generative-AI policy, guideline, and guide, in one place.",
+  tagline:  "An experiment in using AI to understand AI policies and guidelines in education.",
   author:   "Charlie Gedeon",
   authorUrl:"https://charliegedeon.com",
   contact:  "https://charliegedeon.com/contact/",
@@ -87,9 +88,8 @@ async function loadData(render) {
   render(snap, { source: "cached", date: snap.generated });
 
   try {
-    const [institutions, resources, insights, prompts] =
-      await Promise.all(DATA.tabs.map(fetchTab));
-    const live = { institutions, resources, insights, prompts };
+    const tabs = await Promise.all(DATA.tabs.map(fetchTab));
+    const live = Object.fromEntries(DATA.tabs.map((t, i) => [t, tabs[i]]));
     render(live, { source: "live" });
     setSourceNote("live");
     reportJoinProblems(live);
@@ -123,7 +123,7 @@ function setSourceNote(source, date, hint) {
     ? "Latest data"
     : `Cached copy${date ? " from " + fmtDate(date) : ""}`;
   el.innerHTML =
-    `<span class="dot dot--${source}"></span><span>${esc(label)}</span>`;
+    `<span class="src__dot src__dot--${source}"></span><span>${esc(label)}</span>`;
   if (hint) el.title = hint;
 }
 
@@ -158,14 +158,6 @@ function fmtDate(d) {
 }
 
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
-
-const ICON = {
-  chevron: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>',
-  search:  '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>',
-  x:       '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
-  ext:     '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><line x1="10" y1="14" x2="21" y2="3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>',
-  sliders: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>',
-};
 
 /* ==================================================================
    Minimal Markdown renderer
@@ -217,42 +209,4 @@ function markdown(src) {
     out.push(`<p>${inline(b).replace(/\n/g, "<br>")}</p>`);
   }
   return out.join("\n");
-}
-
-/* ==================================================================
-   Shared chrome
-   ================================================================== */
-function renderChrome(current) {
-  const links = [
-    ["index.html",    "Directory", "directory"],
-    ["insights.html", "Insights",  "insights"],
-    ["about.html",    "About",     "about"],
-    [SITE.newsletter, "Newsletter", null],
-  ];
-
-  const header = document.querySelector("[data-chrome=header]");
-  if (header) header.innerHTML = `
-    <div class="wrap masthead__inner">
-      <a class="masthead__title" href="index.html">
-        <h1>${esc(SITE.title)}</h1>
-        <p class="masthead__tag">${esc(SITE.tagline)}</p>
-      </a>
-      <div class="masthead__right">
-        <nav class="nav" aria-label="Main">
-          ${links.map(([href, label, id]) =>
-            `<a href="${href}"${id === current ? ' aria-current="page"' : ""}${
-              id ? "" : ' target="_blank" rel="noopener noreferrer"'}>${esc(label)}</a>`
-          ).join("")}
-        </nav>
-        <a class="btn-contact" href="${SITE.contact}" target="_blank" rel="noopener noreferrer">Contact</a>
-      </div>
-    </div>`;
-
-  const footer = document.querySelector("[data-chrome=footer]");
-  if (footer) footer.innerHTML = `
-    <div class="wrap foot">
-      <div>Built by <a href="${SITE.authorUrl}" target="_blank" rel="noopener noreferrer">${esc(SITE.author)}</a>.
-        Spot a gap or a wrong link? <a href="${SITE.contact}" target="_blank" rel="noopener noreferrer">Tell me</a>.</div>
-      <div class="foot__src" id="source-note"><span class="dot"></span><span>Loading…</span></div>
-    </div>`;
 }
