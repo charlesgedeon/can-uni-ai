@@ -1,0 +1,70 @@
+URL: https://umanitoba.ca/artificial-intelligence
+Final URL: https://umanitoba.ca/artificial-intelligence
+Title: Artificial Intelligence | University of Manitoba
+Fetched: 2026-12-03
+
+Back to top
+Breadcrumb
+Home
+Artificial Intelligence
+Artificial intelligence is rapidly transforming research, teaching and university operations. At UM, we primarily focus on generative AI, which creates new content like text, images, audio or code based on patterns in large datasets (per Government of Canada guidance ).
+AI offers benefits across higher education from improving accessibility to streamlining operations, but also carries risks such as bias, privacy concerns and misinformation. Our guiding principles help ensure AI is used responsibly, transparently and in ways that support our academic mission.
+AI at UM
+Our commitment
+The University of Manitoba is committed to the responsible, ethical and transparent use of artificial intelligence across teaching, learning, research and administration. We have created guiding principles outlining the values and expectations that shape how AI technologies are used within the university community.
+Together, these principles provide a foundation for using AI in ways that align with UM’s academic mission and institutional responsibilities. They are intended to support informed decision-making, promote academic integrity, protect privacy and equity, and encourage innovation that benefits students, faculty, staff and the broader public.
+Our guiding principles
+Intellectual integrity
+Human-centred approach
+Responsible behaviour
+AI Literacy and training
+Privacy and data security
+Intellectual property and copyright
+Environment and sustainability
+Accessibility and fairness
+Risk and mitigation
+Intellectual integrity
+Intellectual integrity is core to UM. Faculty, students and staff are expected to uphold the highest academic standards and trust. Such standards must also be maintained in the context of the use of AI. Ultimately, intellectual integrity fosters a culture of honesty, fairness and respect for knowledge.
+Human-centred approach
+Human relationships are essential in the context of higher education; therefore, a humancentred approach to the use of AI at UM is also critical. AI should augment human capabilities, not replace them. AI should provide opportunities to foster collaboration and innovation. Human characteristics of ethical considerations, trust and transparency are crucial for effective and responsible use of AI. Ultimately, it is humans that guide the use of AI towards meaningful and beneficial outcomes.
+Responsible behaviour
+Faculty, students and staff at UM are responsible for their behaviour related to AI. This behaviour should include prioritizing ethical use, integrity, and transparency in the development, refinement and use of AI. It is crucial to maintain human oversight of AI systems to optimize beneficial outcomes and prevent misuse.
+AI literacy and training
+The core mission of UM is education and, as such, UM has the responsibility to foster the development of AI literacy within its community. In this way, users and those impacted by AI, have the necessary skills to make informed choices about the responsible use of AI and the impact of AI in their academic journey, careers and lives.
+Privacy and data security
+UM must ensure that appropriate risk assessments and operational controls are implemented so that our UM data (including that of students, faculty and staff) is not compromised, that privacy is maintained for our user community, and that intellectual property is protected.
+Intellectual property and copyright
+UM supports and defends the principles and legislation related to the protection of intellectual property of its faculty, students and staff. Use of copyrighted materials with AI systems must be done in accordance with the Copyright Act or by permission of the rights holders. UM commits to monitoring the evolving standards related to protection of intellectual property as it relates to the use of AI and informing UM faculty, students and staff about changing requirements.
+Environment and sustainability
+UM seeks to be a leader in campus sustainability and demonstrates its leadership through integration of sustainability principles into its strategic plans and operations. The infrastructure that supports AI systems can be electricity and water intensive. UM will seek to preferentially select enterprise AI systems from providers that not only minimize energy requirements but also prioritize sustainability practices.
+Accessibility and fairness
+UM commits to ensuring that, where AI is required for teaching and learning, there are no barriers for student access to systems resulting from disability, socio-economic disadvantage, or other factors related to systematically disadvantaged and marginalized groups. In addition, UM will continue to assess any enterprise AI systems to ensure that such AI software does not unfairly discriminate against individual or groups. UM also commits to Indigenous data sovereignty and the prevention of biasing and misrepresentation of Indigenous knowledge and colonial extractivism in the use or development of AI.
+Risk and mitigation
+UM recognizes there are internal and external risks associated with the use of AI and seeks to eliminate or optimally reduce harms. These risks include but are not limited to exposure of personal or institution data to third parties, copyright infringement, and loss of reputation resulting from processes or decisions that rely on AI. UM will continue to review enterprise AI systems within the context of data governance and UM governing documents to minimize risk to faculty, students and staff.
+Resources
+Academic integrity and Artificial Intelligence
+Guidance for instructors
+UM copyright office - copyright and generative AI
+Student accessibility services
+UM Libraries guide on artificial intelligence
+AI frequently asked questions for graduate students (PDF)
+Artificial intelligence, sustainability and climate change
+AI Business Operations Guidelines for faculty and staff
+AI Guiding Principles (PDF)
+News and stories
+UM researchers using AI to improve cancer research and early detection of genetic diseases
+Copilot data security at UM
+SoTL scholar studies use of AI tools in teaching and learning math concepts
+New Canada Research Chair using AI to improve quality of life in older populations
+Training and education
+UM Learn
+Browse available AI courses designed to support your learning and development.
+Digital Education Council (DEC)
+Browse available AI resources from the Digital Education Council, a global community of practice for education innovation.
+You may also be interested in
+Micro-certificate in Artificial Intelligence: Machine Learning SolutionsMicro-certificate in Artificial Intelligence: Machine Learning Solutions
+Learn how Artificial Intelligence and Machine Learning can solve the most important challenges in your business or organization and fuel your career.
+Machine Learning Algorithms and Frameworks (EEAS 0122)
+Gain practical insight into machine learning algorithms and frameworks used to build and implement AI solutions in real-world environments.
+Leadership in AI: Innovation, Strategy, and Ethics
+Learn how to lead confidently in the age of AI with practical strategies for innovation, ethical decision-making, and real-world implementation.

@@ -1,0 +1,87 @@
+URL: https://libguides.macewan.ca/ai/basics
+Final URL: https://libguides.macewan.ca/ai/basics
+Title: AI Basics - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Fetched: 2026-12-03
+
+AI Basics - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Skip to Main Content
+MacEwan University Library
+Subject Guides
+Artificial Intelligence - Student Guide
+AI Basics
+Artificial Intelligence - Student Guide
+Profiles
+Home
+AI Basics
+Ethical and Legal Considerations
+Toggle Dropdown
+Academic Integrity
+Accessibility
+Bias
+Cognitive Impacts
+Copyright
+Environmental Impacts
+Indigenous Knowledge
+Labour
+Privacy
+Reliability and Accuracy
+Generative AI Tools
+Effective AI Use
+Disclosing AI Use and Citing AI Tools
+Toggle Dropdown
+Citing AI Tools in APA
+Citing AI Tools in Chicago
+Citing AI Tools in MLA
+Assessing Generative AI Outputs and Tools
+AI Literacy & Critical AI Literacy
+Toggle Dropdown
+Critical AI Literacy
+Anthropomorphism and AI Hype
+Critical AI Subcollection
+Turning Off Generative AI Features
+Small, Local, and Open-Weight Models
+AI Agents & Agentic AI
+Artificial Intelligence (AI) vs Generative AI (GenAI)
+Artificial intelligence (AI) refers to computer systems that perform tasks typically requiring human intelligence. AI is at work in applications we use everyday, including the speech recognition used by Google translate, Siri, and Alexa, the natural language processing used by search engines like Google, and the predictive text used for autocomplete and smart compose.
+Generative AI (GenAI) is “a type of artificial intelligence that involves creating machines or computer programs that can generate new content, such as images, text, or music. Unlike traditional AI systems that rely on predefined rules or pre-existing data to make decisions, generative AI models use algorithms and neural networks to learn patterns and relationships in data and generate new outputs based on that learning” ( Kwantlen Polytechnic University, n.d., p. 1 ).
+Terminology note
+As many of us have come to use the term AI to refer to generative AI tools, throughout this guide you will find the following terms used interchangeably: AI, Generative AI, GenAI
+Types of Generative AI
+Many different types of GenAI can create text, images, sound, video, and more. The following information describes common types of GenAI and includes examples of tools.
+Text generators
+Text-based GenAI tools create new text similar to the data they were trained on. The training process for these AI chatbots involves consuming large amounts of text from data from webpages, books, and other sources, then analyzing the text to find patterns and relationships in human language. Because of this training process, these tools are commonly referred to as Large Language Models (LLMs). They use probability to predict which words should appear in sequence. As Stephen Wolfram explains , “it’s just saying things that ‘sound right’ based on what things ‘sounded like’ in its training material.”
+AI chatbots can produce essays, blogs, scripts, news articles, reflective statements, and even poetry.
+Some chatbots rely on their training data to produce content, while others are grounded in a source of facts.
+Examples of GenAI that can create text content include: ChatGPT , Perplexity AI , and Microsoft Copilot .
+Image generators
+This type of AI learns through analyzing datasets of images with captions or text descriptions. If it knows what two different concepts are, like a cat and a skateboard, it can merge those concepts together when prompted to create an image of a cat on a skateboard.
+GenAI image tools can produce diverse images in a range of media, everything from photorealistic oil painting style to anime.
+Examples of GenAI that can create imagery include: ChatGPT Images 2.5 , Midjourney , and Stable Diffusion .
+Sound and music generators
+AI music generators analyze music tracks and metadata (artist name, album title, genre, year song was released, associated playlists) to identify patterns and features in particular music genres. They may also be trained on song lyrics. If a music generator has only been exposed to one type of music (e.g., classical), then the music it generates will sound similar to those works.
+Examples of GenAI that can create audio content include: Suno , AIVA , and Mureka .
+Video generators
+Creating a video typically requires the use of audio, visual, and text elements. Some GenAI video programs have harvested existing videos to learn how to create new ones, while others have sourced the three elements to create video from audio, visual, and text sources. There are even GenAI video programs that have been trained to use video editing software, so they can apply effects to a video that you have created, such as adding captions, transitions, and animations.
+Examples of GenAI that can create videos include: Runway Gen-1 and Invideo .
+Research discovery and explanation generators
+Some GenAI tools can automate parts of the research process and make long, complex texts easier to decipher. This type of AI often analyzes research papers that users upload to extract key information or summarize a paper.
+Examples of GenAI that can support research discovery and generate explanations include: Elicit and Scite .
+Note: Many of these tools operate according to a "freemium" model where it may cost more money to use or access premium features. However, in some cases you can create a basic account for free or explore the tool with a short-term trial.
+AI for All: Essentials for Students
+AI for All: Essentials for Students is a 3-hour course developed by the Alberta Machine Intelligence Institute (AMII) . The content requires no prior technical background and offers an accessible, discipline-agnostic introduction to AI concepts, ethics, and practical applications.
+Your instructor may have already included content from AI for All: Essentials for Students in your course on mêskanâs, or you can complete the module in a browser here!
+Further Learning
+50 AI Terms Every Beginner Should Know (Telus International, 2021) [popular article]
+AI Guide (AI Pedagogy Project, n.d.) [guide]
+Artificial Intelligence [Patrick Henry Winston's MIT OpenCourseWare 6.034: Artificial Intelligence course from 2010]
+Generative AI Exists Because of the Transformer (Visual Storytelling Team & Murgia, 2023) [popular article]
+IBM Technology YouTube videos [YouTube explainer videos on AI-related topics]
+A Jargon-Free Explanation of How AI Large Language Models Work (Lee & Trott, 2023) [popular article]
+Professor Casey Fiesler's YouTube Shorts (Fiesler, 2021-present) [short, digestible YouTube videos on AI-related topics]
+What Is ChatGPT Doing … and Why Does It Work? (Wolfram, 2023) [blog post]
+What Is Generative AI and How Does It Work? – The Turing Lectures With Mirella Lapata (The Royal Institution, 2023) [video]
+Credit
+Artificial Intelligence by Mount Royal University Library is licensed under a CC-BY-NC-SA 4.0 licence. Using Generative AI by University of Alberta Library is licensed under a CC-BY-NC 4.0 licence.
+Last Updated: Dec 2, 2026 4:57 PM | Print Page
+Licensed under CC BY-NC | Details and Exceptions
+Login to LibApps

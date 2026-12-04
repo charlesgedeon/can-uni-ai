@@ -1,0 +1,140 @@
+URL: https://www.bcit.ca/learning-teaching-centre/generative-ai/generative-ai-to-help-instructors-teach/
+Final URL: https://www.bcit.ca/learning-teaching-centre/generative-ai/generative-ai-to-help-instructors-teach/
+Title: Generative AI to Help Instructors Teach – BCIT
+Fetched: 2026-12-03
+
+Teaching & Learning Unit
+Generative AI
+Generative AI to Help Instructors Teach
+Generative AI to Help Instructors Teach
+Page Sidebar Navigation
+Teaching & Learning Unit Instructional Development Consultants
+Learning Technologies & Services
+Scholarly Activity Scholarly Activity Week
+Scholarly Activity Resources
+Scholarly Activity Committee
+Services Course Development & Revision
+Curriculum Maintenance
+Program Development
+Program Review
+Learning Technology Lab BCIT Learning and Teaching Simulation
+Unity-based Projects
+Kombucha Guide
+LTS Virtual Reality
+VSM Team Members
+PT6 FAQ
+Flash Redevelopment
+3D Modelling
+Video & Media Production
+Enhancing Teaching Skills
+Instructor Feedback
+The Learning Hub & Other Education Technology Support
+Instructional Assessment & Exams
+IDC School Liaisons
+Writing & Editing
+Resources
+Polytechnic Teaching Program
+Generative AI Getting Started What Are Generative AI Tools?
+What Are the Dos and Don’ts of Using GenAI Tools?
+GenAI and Academic Integrity
+GenAI and Ethics
+Generative AI to Help Instructors Teach Create Rubrics
+Write Case Studies
+Create Images
+Write Multiple Choice Questions
+Draft Examples of a Concept
+Draft Clear Instructions for Students
+Create Lesson Plans
+Draft a Syllabus
+Brainstorm Active Learning Strategies
+Brainstorm New Teaching Ideas
+Draft Informative Emails to Students
+Draft Letters of Recommendation
+No AI
+AI as a Study Tool
+AI for Idea Generation
+AI-Assisted Editing
+AI Output Evaluated
+Full AI
+Generative AI to Help Students Learn
+Upcoming Workshops Teaching with AI Event
+BCIT Courses on Using GenAI
+Non-BCIT Courses on Using GenAI
+Learning and Teaching Framework Learning and Teaching Innovation Grant
+Learning and Teaching Innovation Grant Committee
+e-Learning Strategy
+Workshops Instructional Skills Workshop (ISW)
+Teaching Squares
+Fostering Learning Online (FLO)
+Educational Technology Training
+Lesson Study
+Remotely Piloted Aircraft Systems (RPAS) About the RPAS Hub
+RPAS Hub in the News
+Internal Research & Instruction Antarctica Expedition
+Explore LiDAR 3D Models of Campus
+Monitoring Construction Progress
+Optimizing Aircraft Inspections with RPAS
+Report on RPAS Education in Canada
+Mapping Invasive Species with RPAS
+Ecological Assessments
+RPAS Guides: Image Acquisition & Processing
+Industry Collaboration Salmon Habitat Protection
+Search and Rescue: Real‑Time Image Detection
+Drones and Disaster Day First Response
+RPAS Modeling Construction and Engineering
+Courses & Training
+RPAS Hub Team
+RPAS Safety at BCIT
+Student Resources
+Contact the Teaching & Learning Unit
+Staff Directory
+How can Generative AI tools empower instructors, enhance their teaching, and save them time? Think of AI as a highly competent research assistant who can help you find, synthesize and format information; come up with examples and questions; and save time completing administrative tasks related to teaching. The teaching resources that GenAI tools create are only a starting point, however. You always need to revise and adapt the resources to your courses and, above all, always check for accuracy.
+Here are a few of the ways instructors have found Generative AI to be particularly useful in their work. Each section includes a sample prompt and output from Copilot or ChatGPT, as well as hints for writing prompts.
+Toggle expand all/collapse all
+Create Learning and Teaching Materials
+Create rubrics
+Write case studies
+Create images
+Write multiple choice questions
+Draft examples of a concept
+Draft clear instructions for students
+Close
+Design Courses and Lessons
+Create Lesson Plans
+Draft a syllabus
+Brainstorm active learning strategies
+Brainstorm new teaching ideas
+Close
+Perform Administrative Tasks
+Draft informative emails to students
+Draft letters of recommendation
+Close
+Design Assessment
+When designing course assessments, you will need to decide whether to allow and encourage the use of AI tools. A wide variety of assessment examples is offered here, ranging from those that do not allow AI use to those that fully integrate AI into assignments. The levels of engagement with AI are informed by and adapted from the AI Assessment Scale (Perkins, Furze, Roe, & MacVaugh 2024).
+AI can be a valuable resource in helping students brainstorm ideas, summarize and organize content, or proofread early drafts of their projects. With AI assistance, students can efficiently perform routine tasks such as populating tables or conducting background research, enabling them to concentrate on more advanced aspects of their projects. Allowing students to use AI to complete time-consuming tasks may provide them with more opportunities to show their creativity and nuanced understanding of the material and to demonstrate how they will apply their new knowledge in their personal or professional lives.
+Naturally, all educators are concerned with academic integrity and want to ensure that the ideas submitted by students are genuinely their own. Instructors can help students navigate the complexities of assessment in the AI age by setting well-defined expectations. Clearly state when and how AI can be used and instruct students on referencing its use appropriately. Sample BCIT syllabus statements are available here . Additional resources on how to cite AI tool usage can be found at the library .
+No AI
+AI as a study tool
+AI for Idea Generation
+AI-Assisted Editing
+AI Output Evaluated
+Full AI
+References and Additional Resources
+Perkins, M., Furze, L., Roe, J., & MacVaugh, J. (2024). The Artificial Intelligence Assessment Scale (AIAS): A Framework for Ethical Integration of Generative AI in Educational Assessment. Journal of University Teaching and Learning Practice , 21 (6). https://doi.org/10.53761/q3azde36
+AI Pedagogy Project. (2024). Rock, paper, scissors, code! metaLAB (at) Harvard. https://aipedagogy.org/assignment/rock-paper-scissors-code/
+Roe, J., Perkins, M., & Tregubova, Y. (2024). The EAP-AIAS: Adapting the AI Assessment Scale for English for Academic Purposes. arXiv preprint arXiv:2408.01075 .
+Close
+Additional Resources
+GenAI in Teaching and Learning Toolkit: The Least You Need To Know as Educators by Gwen Nguyen
+This three-part resource meets educators where they are in their use of GenAI in the classroom. It provides an introduction to GenAI and its tools, explores the ethical and creative use of GenAI in education, and concludes with recommendations on how to flourish with GenAI.
+Generative Artificial Intelligence: Practical Uses in Education by Troy Heaps
+This resource provides guidance on how to use GenAI tools in developing courses, lesson plans, and assessment. It also suggests methods for teaching students how to use AI effectively and ethically.
+Stop Writing All Your AI Prompts from Scratch by Ethan Mollick and Lilach Mollick
+This article shows you how AI can save time by helping you craft your prompts.
+Acknowledging the Use of Generative Artificial Intelligence (Monash University)
+This webpage provides examples of how to acknowledge and document the use of GenAI in an assignment.
+Simple AI Tips for Designing Courses by Dan Levy and Angela Pérez Albertos
+In this four-part series, Dan Levy and Angela Pérez Albertos share GenAI techniques educators can use to make their teaching more effective and their work easier.
+Bloom’s Taxonomy Revisited
+This table can be used as a reference for evaluating changes to course activities that emphasize distinctive human skills and/or integrate GenAI tools as a supplement to the learning process.
+Close

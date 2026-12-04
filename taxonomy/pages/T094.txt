@@ -1,0 +1,69 @@
+URL: https://guides.library.mun.ca/c.php?g=746056&p=5403147
+Final URL: https://guides.library.mun.ca/c.php?g=746056&p=5403147
+Title: Deciding to use generative AI tools - Generative AI - Subject Guides at Memorial University of Newfoundland Libraries
+Fetched: 2026-12-03
+
+Deciding to use generative AI tools - Generative AI - Subject Guides at Memorial University of Newfoundland Libraries
+Memorial University Libraries
+Skip to Main Content
+Search this Guide
+Search
+Generative AI: Deciding to use generative AI tools
+A guide exploring generative AI tools, how they work, and how to critically evaluate their use.
+Home
+Deciding to use generative AI tools
+Considerations for use
+Students: check with your instructor
+Decision tree for AI use with academic integrity
+The ROBOT test: Evaluating generative AI tools
+AI in systematic, scoping, and rapid reviews
+Evaluating AI-generated content
+Ethical and scholarly considerations
+Privacy considerations
+Prompting best practices
+Transparency and citing generative AI
+AI and Memorial Libraries
+Additional resources
+Considerations for use
+Generative AI tools are powerful, and they may be helpful for some tasks. However, they are not always the most effective or efficient tools for every task, and different tools have different strengths, weaknesses, and broader impacts.
+Because of generative AI tools’ capacity for hallucination and bias , a certain degree of expertise or background knowledge is required when using these tools. You must refer to original information sources to verify generated outputs. Use of generative AI tools can also lead to cognitive debt – the loss of critical thinking abilities.
+There are also noted ethical concerns underlying the development, growth, and use of many generative AI tools, which you may wish to consider prior to use. Certain kinds of scholarly work, like research involving human participants, require additional ethical considerations. AI tool use in this kind of work should be approved by Memorial’s research ethics boards and executed with care for Indigenous data sovereignty in conjunction with Memorial’s Research Involving Indigenous Groups policies .
+Use the strategies below and throughout this guide to help you carefully consider your task, your knowledge around a topic , and the generative AI tools you are thinking of using.
+Students: check with your instructor
+If you are working on a class assignment, check your syllabus and/or discuss the permitted uses of generative AI tools with your instructor. Different courses may have different rules and requirements for the use of such tools dependent upon learning outcomes.
+Remember, university is an opportunity to build your critical thinking skills and subject expertise; these cannot be outsourced to generative AI tools and are prerequisites for using generative AI tools well.
+Decision tree for AI use with academic integrity
+When deciding if it is appropriate to use a generative AI tool, the following decision tree may be helpful as a guide.
+(Faculty may wish to substitute mentions of a “course” with considerations of journal publishing policies.)
+This decision tree was derived from "Should I use AI for this?" created by Jessica Kiebler, Pace University. Modified from the original by Wendy Rodgers, Memorial University. This material is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License .
+The ROBOT test: Evaluating generative AI tools
+The LibrAIry has developed the ROBOT test, an acronym that you can use to help you evaluate multiple aspects of generative AI tools:
+R eliability of information
+How reliable is the information you can find about the generative AI tool?
+Is it written by a third party? What are the author’s credentials? Can you detect any bias?
+Is it written by the owning company? How much information are they making available? What information is unavailable (e.g. due to trade secrets)? Can you detect any bias?
+O bjective of the generative AI tool
+What is the goal or objective of the company who created the generative AI tool?
+What is the purpose of the generative AI tool? What is it meant to do?
+In what context is the generative AI tool designed to work? (e.g. academic research? Public use?)
+B ias of the generative AI tool
+What training data was used for the generative AI tool? What bias might exist in this training data?
+What biases have been documented in the generative AI tool’s outputs?
+By the source of information?
+By the party responsible for the generative AI?
+By its users?
+What biases do you notice in the tool’s outputs?
+O wnership of the generative AI tool
+Who is the owner or developer of the generative AI tool?
+Who is responsible for it? (e.g. a private company? The government? A think tank or research group?)
+Who has access to it?
+T ype of AI tool
+What type of AI tool is it? (See The LibrAIry’s AI Family Tree for specific types of AI and an explanation of the interplay between AI, data science, and machine learning)
+What kind of information system does it rely on?
+The ROBOT Test is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License . It has been adapted for clarity, inspired by the adaptations made in the University of British Columbia Library’s Generative AI and ChatGPT guide .
+<< Previous: Home
+Next: AI in systematic, scoping, and rapid reviews >>
+Last Updated: Nov 18, 2026 2:34 PM
+URL: https://guides.library.mun.ca/ai
+Print Page
+Login to LibApps

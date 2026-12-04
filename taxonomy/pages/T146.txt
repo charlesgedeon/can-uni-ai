@@ -1,0 +1,138 @@
+URL: https://www.sait.ca/continuing-education/courses-and-certificates/courses/foundations-in-applied-machine-learning-citizen-development
+Final URL: https://www.sait.ca/continuing-education/courses-and-certificates/courses/foundations-in-applied-machine-learning-citizen-development
+Title: Foundations in Applied Machine Learning - Citizen Development
+Fetched: 2026-12-03
+
+Home
+Certificates and Courses
+Foundations in Applied Machine Learning - Citizen Development
+Course ID:
+DATA 027
+Type:
+Micro-Credential
+More info on credential type
+Prerequisites:
+No
+Close
+Credentials
+Certificate of Achievement
+Recognizes the completion of a program that includes a formal evaluation of performance and a minimum of 144 (required and elective) course hours.
+Certificate of Completion
+Recognizes the completion of a program that includes a formal evaluation of performance and a minimum of 30 to a maximum of 143-course hours.
+Professional certificate
+Professional certificates are designed for international learners and may be eligible for study permits, part‑time work during studies, and Post‑Graduation Work Permit (PGWP) considerations.
+Micro-credential
+Micro-credentials focus on the mastery of specific skills. Upon successful completion of a SAIT micro-credential (SAITMicro), you’ll receive a SAIT-branded Credly digital badge.
+Bootcamps
+Bootcamps offer an immersive and practical learning experience to develop a diverse range of highly sought-after skills in a fast-tracked amount of time.
+On this page:
+Overview
+Upcoming dates
+Completion statement
+Micro-credential
+Costs
+Applicable certificates
+Group Training
+On this page:
+Overview
+Upcoming dates
+Completion statement
+Micro-credential
+Costs
+Applicable certificates
+Group Training
+Overview
+Embark on a transformative learning journey where you'll explore the core principles of Artificial Intelligence (AI) and machine learning.
+Machine learning is a branch of artificial intelligence that enables computers to learn and make decisions without explicit programming. It involves the development of algorithms that enable systems to analyze data, recognize patterns and improve performance over time.
+From the basics to more advanced techniques, you'll learn to identify opportunities for machine learning. You'll explore how to clearly define machine learning problems and use data science techniques to analyze and solve business problems. Our hands-on approach in this course focuses on tabular data, guiding you through the creation of supervised learning solutions. Gain expertise in the entire modelling process, from constructing classifications to evaluating models that solve business problems and elevate business strategies.
+The course experience is designed and delivered in partnership with Braintoy , the creator of Canada's first low-code/no-code applied machine learning platform. It is well suited for those who are technically curious but not necessarily technically experienced. If you have an interest in and aptitude for learning new technologies, this course has been designed with you in mind. No prior programming experience is required.
+The course will provide you with a citizen developer skillset in supervised learning. A citizen developer skillset empowers individuals, typically with non-technical backgrounds, to create and customize solutions without extensive coding. It promotes agility, innovation and self-sufficiency within the workplace, allowing you to contribute actively to the development and improvement of solutions that support business functions within your current and future roles.
+Learning outcomes
+Upon successful completion of this course, you'll be able to:
+evaluate data for a use case through data science techniques
+outline the steps of the modelling process and aspects of data science that can be used to solve a problem and create value for an organization
+prepare data for modelling through data wrangling and preprocessing
+build classification models used to solve problems for an organization.
+To request a course outline, contact ConEdAdvising@sait.ca .
+Upcoming dates
+Select an available section and add it to your cart. When you're ready, proceed to check out to sign into your student account and complete your registration.
+Don't have a student account? Let's set one up!
+Register early!
+We recommend registering at least three weeks before the course section start date to support course planning and help ensure a smooth start to your course.
+Course sections require minimum enrollment and may be rescheduled or cancelled two weeks before the start date.
+Registration closes seven days before the start date for on-campus, online scheduled and blended courses, and three days before the start date for online self-paced courses.
+After you've completed this course
+Upon successful completion of this course, you'll be able to self-print a proof of completion document from your Continuing Education student account .
+Micro-credential
+SAIT Micro-credentials develop practical skills aligned to current industry standards and include competency-based testing. Earning a SAIT Technical Skills Micro-credential demonstrates to employers that you have the required competencies — combining knowledge, skills and abilities — to get the job done. Learn more .
+Students who complete this course with a final grade of A- (80%) or higher will earn the Micro-credential and receive a shareable digital badge that validates their achievement.
+Costs
+Textbook and reading list
+Included in the purchase of this course, you'll receive course content accessible online in Brightspace (D2L).
+Technology
+To be successful in this course, you’ll need:
+Access to your own computer or laptop with  standard hardware/software requirements
+Functional webcam and microphone
+Internet access.
+Financial support
+Financial opportunities are available to help pay for your course fees. Learn more about how to reduce your education or training costs with available awards, bursaries, loans and grants, including the Canada Alberta Productivity Grant.
+Learn more
+Applicable certificates
+This course applies to the following certificate programs:
+Applied Machine Learning
+Show details
+Certification type
+Certificate of Completion
+In this program, you'll gain an understanding of how to use Machine Learning (ML) and Artificial Intelligence (AI) to solve problems and leverage opportunities
+View certificate
+Train your team
+Interested in group training opportunities for this course? Tell us about your organization's needs, and one of our training consultants will contact you within one business day.
+Contact Corporate Training
+Stories and news
+September 24, 2026
+|
+Con Ed
+TD investment strengthens skills development and career exploration at SAIT
+MEDIA RELEASE - The Southern Alberta Institute of Technology (SAIT) has received a second $375,000 commitment, over three years, from TD Bank Group (TD). This renewed investment aims to support My Career Pathways.
+Read this story
+June 24, 2026
+|
+Con Ed
+New SAIT and Mastercard partnership targets cybersecurity gaps facing Canada’s small businesses and non-profits
+MEDIA RELEASE - SAIT and Mastercard collaborate to expand access to cybersecurity learning and help organizations in Western Canada strengthen their digital resilience.
+Read this story
+Close
+Location
+The location (also known as delivery mode) is where your classes will take place.
+In-person
+Your course will be delivered at a specific time on campus in a classroom, lab, or designated site. You are expected to attend.
+Online scheduled
+Your course will be delivered online with live, scheduled classes at a specific time in which you are expected to attend. Your instructor may record the online sessions, but recordings are not a substitute for attending live. Some independent study is often also required.
+Online self-paced
+Your course will be delivered online with no scheduled class times. You determine when to review the online course materials. You may be required to complete coursework and assessments by specific due dates in the course outline.
+Blended
+Your course will be delivered both online and in person at SAIT’s main campus. View your schedule for more details on where each class will take place.
+See our campus map
+Close
+Tuition fees
+For a detailed breakdown of tuition costs per course, visit the domestic and international fee tables. Tuition, fees, books and supply costs are subject to change.
+Close
+Fees
+Fees are subject to change without notice.
+SAIT fees
+Cost (CAD)
+Campus athletic and recreation fee: supports the provision of recreation and fitness facilities ,movement classes, wellness programs, events, intramural activities, varsity sports programs, and a variety of initiatives offered throughout the academic year.
+$103
+Student technology fee: supports improvements to cybersecurity to protect student and institutional information, access to learning material outside the classroom, and technology to enhance your experience.
+$105.50
+UPass: provides you with unlimited access to Calgary Transit. Additional eligibility requirements apply to obtain a UPass.
+$165
+Saitsa fees
+Saitsa fee: supports the student-led, non-profit organization representing students. Fees support the operation of various student services, activities, and programming.
+$146
+Health and dental plan: provides access to thousands of dollars in coverage for prescription medication, dental treatments, paramedical services, and multiple other benefits. Find more details at saitsa.com/benefits .
+$165
+Oki, Âba wathtech, Danit'ada, Tawnshi, Hello.
+SAIT is located on the traditional territories of the Niitsitapi (Blackfoot) and the people of Treaty 7 which includes the Siksika, the Piikani, the Kainai, the Tsuut’ina and the Îyârhe Nakoda of Bearspaw, Chiniki and Goodstoney.
+We are situated in an area the Blackfoot tribes traditionally called Moh’kinsstis, where the Bow River meets the Elbow River. We now call it the city of Calgary, which is also home to the Métis Nation of Alberta.
+Visit Natoysopoyiis Resource Centre

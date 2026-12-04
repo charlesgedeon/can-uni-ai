@@ -1,0 +1,134 @@
+URL: https://www.yorku.ca/uit/faculty-and-staff-services/AI/
+Final URL: https://www.yorku.ca/uit/faculty-and-staff-services/AI/
+Title: Artificial Intelligence (AI) | UIT
+Fetched: 2026-12-03
+
+Home &raquo; Faculty & Staff Services &raquo; Artificial Intelligence (AI)
+Artificial Intelligence (AI)
+Enhance your productivity with our advanced AI tools. These services streamline tasks, improve efficiency, and support your everyday activities.
+York University data must not be entered into public AI platforms like ChatGPT, Gemini, Claude, or similar services. This includes prompts, documents, or any content containing confidential, proprietary, or sensitive University information.
+Only use AI tools (featured below) that have been sanctioned by York and approved for secure use.
+AI Initiative>>
+AI Usage Guidelines >>
+AI Policies >>
+AI Prompt Library >>
+Search Search
+Submit a Service Request
+Featured Services
+YU AURA
+Microsoft Copilot
+Copilot 365 (Premium)
+GitHub Copilot
+Zoom AI Companion
+Training
+Overview
+York University's Automated University Response Assistant (YU AURA) is a platform that empowers you to build custom AI solutions in minutes.
+Easy Customization —YU AURA is a no-code, user-friendly platform that allows users to create and deploy AI agents in less than 5 minutes without technical knowledge or third-party vendors.
+Comprehensive Support —YU AURA provides 24/7 support to York’s students, faculty, and staff.
+Educational Innovation —Supports instructors with course design and delivery, merging AI innovation with education.
+Advanced Technology —Combines pre-trained language models with advanced indexing technology to securely and efficiently access external information.
+Enhanced Security —Utilizes multiple in-house servers to ensure robust data protection and maintain personal information privacy.
+Current YU AURA Agents
+AL Course Assistant—helps students navigate course logistics and resources.
+Research GPT—accelerates literature review to support York researchers.
+OUR Assistant—reduces administrative workload for advising staff using Generative AI-powered Tier-1 email support.
+SAVY—Our award-winning bilingual GPT-powered AI student virtual assistant.
+Check out the latest news for SAVY>>
+Procurement Optimization—optimizes procurement processes and services with AI.
+Leonie—supports recruitment and assists prospective students.
+LMS Integration—integrates AI into our LMS to help instructors design courses.
+How do I access it?
+Click here for YU AURA FAQs>>
+Overview
+Experience the cutting-edge capabilities of Microsoft Copilot, an AI assistant powered by advanced language models. Copilot helps you get better answers, work more efficiently, and unlock your creativity.
+Data Protection —Your personal and company data is not shared outside of York.
+Content Generation— draft emails, documents, and other content directly within the Edge browser with AI-assisted writing tools.
+Enhanced Browsing— navigate the web more efficiently with predictive search results and autofill capabilities.
+Copilot is only available in your browser and does not include the Copilot Premium service, which extends to your Microsoft 365 apps.
+How do I Access it?
+Visit www.copilot.cloud.microsoft.com . Sign in with your Passport York ID to get access and Enterprise data protection . Check for a green shield to know you're using Copilot safely.
+Learn more about Copilot >>
+Click here for Copilot FAQs>>
+Note: Microsoft is currently experiencing delays in fulfilling Copilot licence requests. As a result, newly requested licences may take longer than usual to be assigned to your account
+Overview
+Unlike the base Microsoft Copilot license, Copilot 365 integrates seamlessly across the entire Microsoft 365 suite. Integrating within and between your daily productivity apps, Word, Excel, PowerPoint, Outlook, and Teams to amplify productivity, streamline collaboration, and boost creativity.
+Integrated within your Apps : Unlike the browser-only free version, Copilot 365 extends across all Microsoft 365 applications, bringing AI-assisted insights, content generation, and data analysis directly into your workspaces.
+Advanced Content Generation : Draft emails, generate presentations, and build detailed reports with intelligent suggestions tailored to your content needs.
+Data Protection & Compliance : Keep your data safeguarded within York’s ecosystem with M365's robust security measures.
+Seamless Workflow Integration : Copilot 365 enhances productivity through predictive task suggestions, workflow automation, and smart data summarization, delivering deeper insights.
+How do I access it?
+Submit Copilot premium license requests to uitadmin@yorku.ca
+The premium Microsoft 365 Copilot license costs $290.43 CAD per user per financial year (May 1 - April 30).
+The total cost is charged to your cost centre upfront, as there’s no monthly payment option. However, if you purchase mid-year, the fee is prorated monthly. For example, a license bought in November would cover six months (Nov - Apr) and cost half the annual price, $145.22 CAD.
+Overview
+GitHub Copilot is an AI-powered coding assistant that helps developers write code faster and more efficiently. It provides inline code completions, generates full code blocks, and offers context-aware suggestions based on your project code.
+Key capabilities include:
+Inline code completions: Real-time suggestions as you type
+Code generation: Create functions, boilerplate, and full code blocks from comments or descriptions
+Copilot Chat: Conversational assistant for coding questions, explanations, debugging, and test generation
+Autonomous agents: Let Copilot modify code, address issues, and create pull requests on your behalf
+Documentation and comments: Generate README files, docstrings, and inline documentation
+Access & Find Out More >>
+Overview
+Zoom AI Companion is an intelligent assistant built into the Zoom platform that helps improve meeting productivity and collaboration. It is now available for use across the university and has been approved for use with York University content . Zoom AI Companion can:
+Generate meeting summaries and action items
+Help compose in-meeting chat responses
+Provide real-time meeting insights
+Assist with post-meeting follow-up and documentation
+How do I access it?
+Zoom AI Companion features are available but must be manually enabled before they can be used. Click here for instructions on enabling Zoom AI>>
+For more information, visit Zoom’s AI Companion Website and Onboarding Guide>>
+Explore York’s curated learning package on Generative AI, designed to help staff and managers navigate AI tools in the workplace. The training includes session recordings, how-to guides, FAQs, and more. Get information on our primary AI tools: Microsoft Copilot, YU AURA, and AURA Chat.
+Generative Artificial Intelligence (GenAI) at York Learning Package>>
+Understanding Generative AI in the (York) Workplace for People Managers Recording>>
+Frequently Asked Questions
+YU A URA FAQs
+Does YU AURA share our data with Microsoft?
+No, YU AURA doesn’t share your information with Microsoft or any other third parties. While YU AURA uses Microsoft GPT to help generate responses, the data you provide stays with YU AURA.
+Copilot FAQs
+What are the differences between Copilot and Copilot 365?
+The biggest difference is that Copilot offers basic AI tools only within the browser, while Copilot Premium expands these features across all Microsoft 365 applications for deeper integration and enhanced functionality.
+Feature Copilot (Web) Copilot 365 (Integrated)
+Platform Access Browser-only Full Microsoft 365 Suite (Word, Excel, PowerPoint, Outlook, etc.)
+Conversational AI Yes Yes
+Web Search Yes Yes
+Image Understanding Yes Yes
+Image Generation Yes Yes
+Multilingual Support Yes Yes
+Empathetic Responses Yes Yes
+Microsoft Apps Integration No Yes
+Content Creation Basic drafting, summarizing, and editing Advanced drafting, summarizing, and editing across M365 apps
+Data Analysis & Visualization No Yes, with advanced tools in Excel and other applications
+Meeting Assistance No Yes, with summaries and catch-up on missed meetings
+Cross-Application Intelligence No Yes, with contextual responses across M365 apps
+Workflow Automation No Yes, using Copilot Studio
+Does Copilot work with my M365 applications?
+YorkU's Free Copilot license only covers using the Copilot through your browser, not within M365 applications. However, our premium license works with M365 apps.
+Does Copilot share information with OpenAI?
+No, Microsoft handles all chat data. With commercial data protection enabled, your data isn’t retained or used to train the models.
+What is Enterprise Data Protection?
+Enterprise Data protection is a security feature in Microsoft Copilot that ensures our organizational data stays safe. When enabled, it prevents chat data from being stored, shared, or used to train AI models. It’s designed to meet York's security and compliance needs and safeguard your personal data.
+How does Enterprise Data Protection work?
+Enterprise Data protection is automatically enabled when you sign in to Copilot using your York account. This ensures that all data processed during your interaction remains secure and is not used for any purpose beyond your specific session. Your data isn’t saved, and no one outside your organization can access it.
+Can IT admins monitor my activity or search history in Copilot?
+No, IT admins can’t monitor or audit your activity or see your search history in Copilot. Microsoft doesn’t retain chat history when enterprise data protection is enabled.
+Does Copilot share my data with Microsoft?
+No, Copilot doesn’t share your information outside of York.
+How does file upload work in Copilot?
+You can upload files like documents, spreadsheets, and images into Copilot for analysis, summarization, and other tasks. Copilot supports many file types, and your data isn’t stored or used to train the model.
+Can I use Copilot with any browser?
+Yes, Copilot works with Microsoft Edge and other major browsers like Chrome, Firefox, and Safari.
+Can Copilot handle complex data analysis?
+Yes, Copilot uses Python for data analysis, coding, visualization, and more tasks. It even lets you see the code it generates for these tasks.
+How Should I Handle University Data Using Copilot?
+Copilot is a sanctioned YorkU AI tool and can be used according to our M365 Data Guidelines .
+Can I use Copilot to analyze York data?
+Yes! As long as you are logged in and using Enterprise Data Protection, Copilot is a York-sanctioned tool and can be used for data analysis. See our M365 Data Guidelines for more information.
+Zoom AI Companion FAQs
+Is Zoom AI Safe to Use with University Data and Private Information?
+Yes. Zoom AI Companion has been reviewed and sanctioned for use at York University . It operates within Zoom’s secure environment, and meeting data is not used to train AI models . You can safely use Zoom AI Companion with York-related content, including administrative and academic discussions.
+Learn More
+Not finding what you are looking for or need technical assistance? We are here to support you!
+Contact Us
+Visit us
+Submit a Service Request

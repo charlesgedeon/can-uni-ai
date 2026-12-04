@@ -1,0 +1,140 @@
+URL: https://www.uregina.ca/generative-ai-hub/assets/docs/ai-coursework-flowchart.pdf
+Final URL: https://www.uregina.ca/generative-ai-hub/assets/docs/ai-coursework-flowchart.pdf
+Title: ai-coursework-flowchart.pdf
+Fetched: 2026-12-03
+
+Should You Use Generative AI in Coursework?
+ Check if the use of Generative AI is permitted by your instructor.
+ Make sure you fully understand your instructor’s AI policy. If AI use is allowed,
+ clarify which specific tools, activities, or course components you can use it for.
+ • Review the syllabus, assignment guidelines, and URCourses to find your
+ instructor’s AI policy.
+ • If the policy isn’t clear, or if you’re unsure, ask your instructor.
+ Note: Misuse of AI tools may be considered academic misconduct, which can lead to
+ serious consequences such as failing grades, suspension, or expulsion as outlined in
+ the Student Code of Conduct.
+ If the answer is...
+ Yes. Yes, with restrictions. No.
+ You are allowed to use AI in this course, You may use AI in this course, but only AI use is not allowed in this course for
+ as long as it adheres to the general under specific conditions set by your any purpose. This includes, but is not
+ guidelines set by your instructor. instructor. AI restrictions might include: limited to:
+ • Ensure you use AI ethically and • a specified form (e.g., text generators) • Text generation (e.g., ChatGPT,
+ maintain academic integrity to avoid • a specified tool (e.g., ChatGPT) Claude)
+ misconduct. • a specified use (ex. brainstorming) • Image generation (e.g., DALL-E,
+ • for specified assignments or tasks Flux AI)
+ • Sound or music generation (e.g.,
+ Suno)
+ • Video generation (e.g., Runway,
+ Luma AI)
+ Consider the limitations. • Research-oriented tools (e.g., Elicit)
+ • Writing aids (e.g., Grammarly)
+ AI tools have limitations that can impact the quality and integrity of your work. Keep these in
+ mind:
+ • Bias: AI-generated content may reflect biased or discriminatory information from its sources.
+ • Originality: AI outputs are based on pre-existing materials and are not a substitute for your
+ own creativity.
+ • Hallucinations: AI may produce false or misleading information that lacks consistency.
+ • Skill Development: Over-reliance on AI may weaken your independent understanding of
+ course material and key skills.
+ • Writing Quality: AI writing can be repetitive, vague, or lack critical depth. It’s crucial to
+ develop your personal writing style and voice.
+ Do you want to use AI?
+ Remember, you are fully responsible for any content created with AI that you submit. This
+ includes all ethical considerations and limitations.
+ If AI is not required for the assignment,
+ YES NO you are not required to use it.
+Follow your instructor’s Critically review AI Acknowledge AI use Reference any Keep records of AI use
+ guidelines for AI use output for accuracy, in the format your AI-generated material for transparency and
+ carefully. bias, and relevance. instructor requires. properly. accountability.
+ This resource is licensed under a Creative CommonsAttribution-NonCommercial 4.0 International (CC BY NC).
+ Accountability
+ When using AI, it’s important to take responsibility for the
+ Artificial Intelligence academic work you produce. This includes:
+ • Being transparent about the AI tools and sources you’ve
+ ETHICAL
+ utilised, documenting them clearly if required by your
+ instructor.
+ • Carefully reviewing AI-generated content for accuracy,
+ CONSIDERATIONS relevance, and potential bias to ensure it aligns with your
+ assignment goals.
+ • Maintaining integrity by using AI as a support tool, not as a
+ FOR STUDENTS replacement for your original ideas and skills.
+ Ethical Consideration: Demonstrating accountability in your work
+ upholds academic integrity and fosters trust with your instructors and
+ peers.
+ Bias Environment
+When using AI tools, be aware that the data they are trained on AI tools require significant energy to process data, contributing to
+may contain biases, which could lead to unfair outcomes. For environmental issues like greenhouse gas emissions. As a student,
+example: you can make ethical choices by:
+• Relying on biased AI outputs in your work may unintentionally • Being mindful of the environmental impact when using AI
+ reinforce stereotypes or discrimination, which could impact tools, especially those that require large amounts of data
+ academic integrity. processing.
+• Using AI with limited cultural perspectives may reduce the • Opting for more sustainable practices where possible, such as
+ diversity of ideas in your assignments, weakening your critical using AI efficiently and only when necessary for your academic
+ thinking and academic rigor. work.
+Ethical Consideration: Ensure that AI-generated content does not Ethical Consideration: Consider the broader environmental impact of
+reinforce stereotypes or limit diverse perspectives in your academic using AI for tasks that could be done manually or with fewer resources.
+work.
+ Labour Privacy
+AI relies on vast amounts of human-generated content, often AI tools can collect and store personal data, raising serious
+without compensating the original creators. As a student, it’s privacy concerns. As a student, you should:
+important to:
+ • Be cautious about sharing personal or sensitive information
+• Be aware that using AI-generated content in your work may with AI tools, as this data may be stored or used in unintended
+ raise ethical concerns, particularly if that content was created ways.
+ from unpaid or uncredited sources. • Understand that AI may retain portions of your data, which
+• Consider the implications of relying on AI tools for creative could lead to privacy breaches.
+ tasks, as it may undervalue the work of human creators.
+ Ethical Consideration: When using AI, avoid sharing personal or
+Ethical Consideration: Acknowledge when AI-generated content is used sensitive information, and be mindful of potential privacy risks involved
+and ensure that your own work honors the contributions of original in AI data collection and usage.
+creators, avoiding plagiarism or uncredited use.
+ This resource is licensed under a Creative CommonsAttribution-NonCommercial 4.0 International (CC BY NC).
+ Bias
+ The data informing AI tools may contain biased or
+ discriminatory information, which can be reflected in their
+ Artificial Intelligence
+ outputs. To reduce this risk:
+ • Before using an AI tool, check for a statement from the
+ provider that outlines how they address bias. Leading AI
+ HOW STUDENTS companies like Microsoft, Google, and OpenAI often provide
+ these statements. They should confirm that:
+ CAN ADDRESS THE • Diverse and representative source data was used.
+ • Strategies to minimize bias and discrimination are part of
+ the AI tool’s design.
+ LIMITATIONS OF AI • Review AI outputs carefully for biased or discriminatory
+ content. Look for information that focuses on only one
+ demographic or reinforces assumptions and stereotypes.
+ Originality Hallucinations
+AI-generated content is based on pre-existing human AI tools can sometimes generate incorrect, misleading, or
+material, so its outputs lack true originality and entirely fabricated information. To ensure accuracy:
+innovation. To maintain academic integrity and creativity:
+ • Always double-check AI-generated content with trusted
+• Use AI tools as a starting point for brainstorming, but ensure sources before incorporating it into your work.
+ the final work reflects your own critical thinking and original
+ ideas. • Be cautious, as AI tools may confidently present false
+ information. Rely on reputable sources and cross-check facts
+• AI can handle routine tasks, but always apply your own when using AI in research or content creation.
+ creativity, analysis, and judgment to the more meaningful and
+ complex parts of your assignments. • Using AI responsibly means treating it as a starting point, not
+ a final source—stay critical and confirm all claims before you
+• Your originality and critical thinking are irreplaceable—use AI rely on them.
+ for support, but ensure your work stands out with your own
+ analysis and creativity.
+ Critical Application Writing
+Over-reliance on AI can reduce your ability to fully AI-generated writing often lacks the depth and coherence
+understand and apply course material on your own. In the needed for academic work. It’s important to develop
+long term, this may weaken essential skills. To avoid this: strong foundational writing skills.
+• Use AI tools as a supplement to your learning, but ensure you • Avoid using AI for reading tasks, as engaging directly with texts
+ grasp the concepts and can complete tasks independently. helps you learn diverse writing styles, argument structures, and
+ language use.
+• Stay actively engaged in class discussions and activities to
+ reinforce your understanding—don’t rely solely on AI for • Use AI for brainstorming or generating initial prompts, but
+ learning. always check with your instructor before using AI tools,
+ especially in writing-focused courses where such use may not
+• Prioritize developing your own critical thinking and problem- be allowed.
+ solving skills to ensure long-term academic and personal
+ growth. • Write your first drafts independently, using AI tools only for
+ feedback or minor revisions—not for developing or structuring
+ your content, and only when permitted by your instructor.
+ This resource is licensed under a Creative CommonsAttribution-NonCommercial 4.0 International (CC BY NC).

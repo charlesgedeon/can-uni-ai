@@ -1,0 +1,89 @@
+URL: https://umanitoba.ca/centre-advancement-teaching-learning/um-academic-integrity-and-artificial-intelligence
+Final URL: https://umanitoba.ca/centre-advancement-teaching-learning/um-academic-integrity-and-artificial-intelligence
+Title: Automated content generation technologies | The Centre for the Advancement of Teaching and Learning | University of Manitoba
+Fetched: 2026-12-03
+
+Back to top
+The Centre for the Advancement of Teaching and Learning
+Breadcrumb
+Home
+The Centre for the Advancement of Teaching and Learning
+Academic integrity
+Artificial intelligence
+Automated content generation technologies
+Academic integrity
+Artificial intelligence
+Automated content generation technologies
+Contract cheating and graduate students
+Syllabus statements
+Promoting integrity
+Promoting academic integrity online
+Preventing plagiarism
+Preventing cheating
+Academic integrity and automated content generation technologies
+At the University of Manitoba, academic integrity is defined as a commitment to the fundamental values of honesty, trust, respect, fairness, responsibility, and courage when engaging in academic work. Recent technological advancements have challenged educators and administrators to re-think teaching and learning practices, promotion of academic integrity, and definitions of academic misconduct.
+This resource provides a brief overview of automated content generation applications or tools (more commonly known as artificial intelligence), and associated challenges and opportunities for teaching and learning with integrity.
+On this page:
+What is artificial intelligence?
+Challenges associated with automated content generation technology
+Teaching and learning opportunities
+Clarifying assessment expectations
+Student discipline bylaw: academic misconduct
+Acknowledgements
+What is artificial intelligence?
+Artificial intelligence technologies include software containing algorithms that assist the user in producing text, images, video, music, mathematical computations, or other content based on keywords, phrases, and questions provided to it. ChatGPT, GPT-3, and DALL-E are just three examples of content generation applications that are freely available to the public.
+Similar algorithms can be found in the applications that we use in our day-to-day work and personal lives (e.g. spelling and grammar check). The capabilities of these technologies are advancing rapidly necessitating flexibility in how we approach their use within educational, social, cultural, political, legal, and economic contexts.
+Challenges associated with automated content generation technology
+Automated content generation applications currently use data extracted from the internet by humans to “create” new content, but use of this data is not “live” as the applications do not search/scrape the internet regularly for new information. The quality of the output is dependent on the quality of the prompts that are entered into the applications as well as the information that the application accesses. The output can be prone to errors, omissions, and/or biases.
+Automated content generation applications and other technological innovations (e.g. calculator, textbook, course notes, search engines, ChatGPT) may enable students to offload their academic work. Cognitive offloading using certain tools may be (in)appropriate depending on the specific learning outcomes of an assessment, course, or program of study. When using such tools is inappropriate, it can be difficult for educators to assess the learning of their students accurately.
+Review of the Responsibilities of Academic Staff with Regard to Students (ROASS) will help you to identify the educator’s role in articulating assignment, course, and program expectations (including technology use) to students at the UM.
+Teaching and learning opportunities
+The guided use of technologies in higher education may increase engagement and support learning. Carefully designed learning activities and assessments that incorporate the use of automated content generation application can help students to think differently, more critically, and at a higher level as they synthesize and analyze ideas.
+Explore these links to learn more about incorporating artificial intelligence applications into teaching and learning:
+• Prochaska, E. (2023, Jan 23). Embrace the bot: Designing writing assignments in the face of AI. Magna Publications.
+• Contact North/Nord. (n.d.). AI in higher education resource hub. https://teachonline.ca/ai-resources
+Clarifying assessment expectations
+Given that use of technology in education is context dependent, communicating your expectations to students about what is or is not permitted in your context is paramount for promoting academic integrity. Consider the following points when developing your communication plan about your expectations.
+Will you permit students to use cognitive offloading tools during this learning activity or assessment?
+No
+Consider which tools may be used to gain an unfair advantage.
+Explain the parameters of the learning activity or assessment, clarifying what is and is not permitted.
+Discuss your knowledge of cognitive offloading tools that may compromise learning and academic integrity and explain why they are not permitted.
+Explain possible consequences of unpermitted technology use.
+Direct students to appropriate services and resources to complete assessments.
+Yes
+Consider which tools may be used to gain an unfair advantage in addition to those permitted for assessment completion.
+Explain how permitted tools are to be used and their strengths and limitations.
+Provide instruction on how to acknowledge tool use in assessments.
+Explain the learning outcome(s) of learning activities and assessments and how tool use for completion supports meeting the outcome(s).
+Consider privacy, copyright, and accessibility issues for students.
+Student discipline bylaw: academic misconduct procedure
+If you decide that the use of automated content generation tools are not appropriate for your teaching and learning context, and you suspect its use by a student, you may be wondering if you can report and address these violations of integrity at the University of Manitoba. The short answer is “Yes.”
+According to the Student Academic Misconduct Procedure, “’Academic Misconduct’ means any conduct that has, or might reasonably be seen to have, an adverse effect on the academic integrity of the University . . . ”
+This definition does not limit violations (including those related to the use of artificial intelligence technologies) to the six categories of academic misconducted listed in the document (i.e., plagiarism, cheating on quizzes, texts, and exams, inappropriate collaboration, personation, duplicate submission, academic fraud).
+Review of the Student Discipline Bylaw can help you understand how to approach the reporting and adjudication of academic misconduct related to unpermitted use of technologies to complete assessments.
+Suggested readings
+Dawson, P. (2020). Defending assessment security in a digital world. In Defending Assessment Security in a Digital World. Routledge. https://doi.org/10.4324/9780429324178
+Pavlik, J.V. (2023). Collaborating with ChatGPT: Considering the implications of generative artificial intelligence for journalism and media education. Journalism & Mass Communication Educator, 1-10. https://doi.org/10.1177/10776958221149577
+Van Dis et al. (2023, Feb 3). ChatGPT: Five priorities for research. Nature. https://www.nature.com/articles/d41586-023-00288-7
+Acknowledgements
+This resource has been adapted from Supporting Academic Integrity: Ethical Uses of Artificial Intelligence in Higher Education Information Sheet and Eaton & Anslemo (2023). Teaching and Learning with Artificial Intelligence Apps
+This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License .
+For more information: Brenda.Stoesz@umanitoba.ca at The Centre for the Advancement of Teaching and Learning, University of Manitoba.
+Contact us
+The Centre for the Advancement of Teaching and Learning
+65 Dafoe Road
+University of Manitoba (Fort Garry Campus)
+Winnipeg, MB
+R3T 2N2, Canada
+Brenda.Stoesz@umanitoba.ca
+204-474-8708
+Academic integrity
+Artificial intelligence
+Automated content generation technologies
+Contract cheating and graduate students
+Syllabus statements
+Promoting integrity
+Promoting academic integrity online
+Preventing plagiarism
+Preventing cheating

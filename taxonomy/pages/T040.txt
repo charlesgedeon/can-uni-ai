@@ -1,0 +1,43 @@
+URL: https://www.concordia.ca/fr/ti/ia/outils.html
+Final URL: https://www.concordia.ca/fr/ti/ia/outils.html
+Title: Outils d'intelligence artificielle générative à Concordia | Services de TI - Concordia University
+Fetched: 2026-12-03
+
+Outils d'intelligence artificielle générative à Concordia
+Concordia s’engage à promouvoir une utilisation responsable, éthique et sécuritaire de l’intelligence artificielle générative (IAG). Les Services de technologie de l’information et de l’enseignement (IITS) veillent à ce que tous les outils d’IAG déployés à l’Université respectent des normes rigoureuses en matière de sécurité, de confidentialité, d’accessibilité et de conformité légale.
+Aperçu
+Cette page présente les outils d’IAG actuellement approuvés à Concordia. Lorsqu’ils utilisent des outils d’IAG, les membres de la communauté concordienne sont tenus de respecter les politiques et lignes directrices de l’Université , y compris celles portant sur la sécurité de l’information , la protection des renseignements personnels et la probité intellectuelle .
+Outils d’IAG à Concordia
+Microsoft Copilot Chat (Basic) Autorisé
+Microsoft Copilot Chat est un assistant d’IA générative offert à tout le personnel, au corps professoral et aux étudiantes et étuidants de Concordia par l’intermédiaire de leur compte Microsoft 365 universitaire. Cette version de base de Microsoft Copilot qui est accessible sur le Web peut être utilisée pour la productivité et l’expérimentation.
+Copilot Chat est l’outil d’IA générative que nous recommandons pour le travail universitaire. Lorsque vous ouvrez une session avec votre compte Concordia, la protection des données de niveau entreprise de Microsoft protège vos requêtes et les réponses générées, et Microsoft ne les utilise pas pour entraîner ses modèles d’IA . Les outils d’IA grand public gratuits n’offrent pas ces protections. N’ouvrez pas de session avec un compte Microsoft personnel (par exemple, Hotmail, Outlook ou Live), car il n’est pas protégé de la même façon.
+Lorsque vous êtes connecté avec votre compte Concordia, vous pouvez utiliser des données classées jusqu’au niveau 4 (restreint). Faites preuve d’une extrême prudence avec les renseignements personnels sensibles, comme les numéros d’assurance sociale (NAS), les renseignements bancaires, les identifiants biométriques et les renseignements sur la santé. Utilisez-les uniquement aux fins pour lesquelles ils ont été recueillis et conformément à la Politique concernant la protection des renseignements personnels et l’accès à l’information (SG-9) . N’entrez jamais de données universitaires non publiques ni de renseignements personnels sur des étudiants, des membres du personnel ou d’autres personnes de la communauté lorsque vous êtes connecté avec un compte Microsoft personnel.
+Comme pour tout outil d’IA générative, vérifiez l’exactitude des réponses de Copilot avant de vous y fier.
+Pour en savoir plus sur Copilot Chat, consultez le Catalogue des services de TI :
+Pour les étudiantes et étudiants
+Pour le corps professoral et le personnel
+Ollama Autorisé
+Les modèles ouverts appuient la recherche ouverte. L’outil Ollama permet d’utiliser des modèles ouverts en toute sécurité à partir d’un ordinateur personnel. L’utilisation de grands modèles de langage (GML) à des fins de recherche et de développement est permise, y compris pour des démonstrations isolées, des expériences locales, ainsi que l’évaluation et l’étalonnage de modèles. L’intégration de grands modèles de langage à un assistant virtuel n’est pas permise.
+ChatGPT, Google Gemini, Claude, Perplexity et autres assistants virtuels utilisant l’IAG  Non fourni
+IITS ne fournissent pas de licences pour ces outils et agents d’IAG. L’utilisation individuelle à des fins de productivité et d’expérimentation est permise, pourvu qu’elle respecte également les politiques et les lignes directrices de l’université.
+Microsoft Copilot pour Microsoft 365 Non fourni
+IITS ne fournit pas encore de licences pour la version de Copilot intégrée à la suite logicielle Microsoft 365, mais explore actuellement une stratégie permettant un accès sécurisé et équitable.
+Cette licence comprend l’accès à Copilot pour Teams, Word, Outlook, PowerPoint, Excel et d’autres applications de Microsoft 365.
+DeepSeek Interdit
+Ne peut être utilisé sur les réseaux universitaires, les appareils informatiques ou en association avec les données universitaires.
+Exactitude et responsabilité
+Comme pour tout outil d’IA générative, révisez et vérifiez le contenu généré par l’IA avant de l’utiliser. Les réponses peuvent contenir des inexactitudes, des omissions ou des éléments nécessitant une vérification supplémentaire.
+Avant de vous fier à une réponse :
+Vérifiez les faits, les chiffres, les dates et les noms à l’aide de sources fiables.
+Assurez-vous que les sources, les citations ou les liens mentionnés existent réellement et correspondent à ce que la réponse affirme.
+Cherchez les éléments de contexte ou les points de vue manquants.
+Vous demeurez responsable de l’exactitude de tout ce que vous utilisez ou diffusez.
+En savoir plus
+Des conseils et des ressources sur l’IA destinés au personnel, au corps professoral et aux étudiantes et étudiants sont offerts sur le carrefour des ressources sur l’IA de la Bibliothèque.
+Questions et commentaires
+L’Université Concordia vise à favoriser un environnement où l’IA est utilisée de manière sécuritaire, responsable et éthique, dans le respect des exigences de conformité, des valeurs institutionnelles et des normes canadiennes.
+Pour toute question ou tout commentaire concernant l’utilisation de l’IA générative à Concordia, communiquez avec  :
+Caroline Santos
+Directrice de l’intégration stratégique de l’IA et de la gestion des données
+Membre du comité consultatif sur l’IA de Concordia
+caroline.santos@concordia.ca

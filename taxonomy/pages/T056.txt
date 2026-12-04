@@ -1,0 +1,194 @@
+URL: https://libguides.kpu.ca/genai/impacts
+Final URL: https://libguides.kpu.ca/genai/impacts
+Title: Environmental and Social Impacts of GenAI - Generative Artificial Intelligence - LibGuides at Kwantlen Polytechnic University
+Fetched: 2026-12-03
+
+Environmental and Social Impacts of GenAI - Generative Artificial Intelligence - LibGuides at Kwantlen Polytechnic University
+Skip to Main Content
+KPU Library
+Borrowing
+Library Home
+Borrowing from the Library
+Borrowing From
+Other Academic Institutions
+Borrowing and Fine Questions
+Course Reserves
+Equipment & Media Services
+Interlibrary Loans
+KPU Card
+Requesting KPU Material
+Returning Library Items
+Student Laptop Loans
+Research
+Resources
+Academic
+Integrity & Plagiarism
+Archives
+Articles and Databases
+Citation Style Guides
+Collections
+Copyright
+GenAI in Library Research
+Journal Titles
+KORA
+Research Help Guide
+Scholarly Publications
+Subject Guides
+Trades
+Video Tutorials
+Faculty
+Resources
+Data Services
+Library Instruction
+Library Resources to Support Teaching & Learning
+Library Tutorials &
+Activities
+Link.Scan.Open.
+Open Publishing Suite
+Placing Items on Reserve
+Research,
+Scholarship & Publishing at KPU
+Teaching Online
+Space +
+Technology
+Computers & Wifi
+Library
+Accessibility Services
+My Library Account &
+Passwords
+Off Site Access
+Our Facilities
+Printing,
+Photocopy, Scan
+Study Rooms & Bookings
+About
+About the Library
+FAQ
+Indigenization at KPU Library
+Library Accessibility Services
+Library Directory
+KPU Library News
+Welcome to KPU Library
+Contact
+Ask Us
+Contact Your Librarian
+Hours & Locations
+Library Directory
+Library Events
+Hours
+Search this Guide
+Search
+Generative Artificial Intelligence: Environmental and Social Impacts of GenAI
+This guide provides documentation about generative artificial intelligence.
+Home
+Library AI workshops
+What is Generative Artificial Intelligence?
+Generative AI in Library Databases
+EBSCO
+JSTOR
+OVID
+Oxford
+Statista Research AI
+Using Generative AI in your Academic Research
+Generative AI Tools for Research and Searching
+Working with Prompts
+Using AI In Your Search Strategy
+Evaluating GenAI Output
+Generative AI and Academic Integrity
+Appropriate Use of GenAI
+Inappropriate Use of GenAI
+Citing GenAI
+Environmental and Social Impacts of GenAI
+Privacy & Security
+Harm considerations of GenAI
+Environmental
+Social
+Mitigation
+B.C. and Canada
+H5P interactive created by Rebecca Sweetman, Queen's University. Creative Commons license CC: BY-NC-SA
+Videos
+TED talk by Sasha Luccioni, AI ethics researcher at Hugging Face, September 24, 2025.
+Tech reporter Karen Hao in conversation with Naomi Klein at the Chan Centre for the Performing Arts , UBC, March 12th, 2026.
+Kate Crawford, Mapping Empires talk at the Long Now Foundation , November 12, 2025.
+Consider some environmental impacts
+The environmental impact of genAI remains contested, largely because the major technology companies have not been transparent about about their energy and water consumption. Where some researchers have attempted to calculate energy requirements of training and deploying various LLMs, there is still uncertainty about what projected use will look like as widespread adoption occurs.
+However, several trends are clear: continued development of genAI is expected to increase demand for fossil fuels where renewable sources of energy are not sufficient; demand for further extraction of raw materials; requirement of large quantities of water to cool data centres; and further contribute to a global e-waste crisis.
+The following list of resources is not exhaustive, but is meant to offer a broad perspective.
+Environmental impacts of artificial intelligence (Report) This link opens in a new window
+Greenpeace Germany report on several aspects of the environmental impacts of artificial intelligence and makes several recommendations.
+How hungry is AI? Benchmarking energy, water, and carbon footprint of LLM inference (Article preprint) This link opens in a new window
+Describes a framework for benchmarking impacts of specific tools.
+The growing energy footprint of artificial intelligence (article, ScienceDirect paywall) This link opens in a new window
+Research assessing impacts of widescale adoption of genAI technology on energy demands.
+What's the impact of artificial intelligence on energy demands? (By the Numbers Substack) This link opens in a new window
+How much water does AI consume? The public deserves to know (OECD.ai) This link opens in a new window
+Examines water consumption requirements at various stages of development and use.
+Generative AI's environmental costs are soaring - and mostly secret (Nature) This link opens in a new window
+Calls for standards for assessing environmental costs and a reporting framework.
+Social impacts
+Ethical issues surrounding the creation and adoption of generative AI present challenges to users. Be aware of these potential social and political harms associated with this developing technology, and then decide how you will engage with it.
+Misinformation - it is likely that generative AI will contribute to growing misinformation because of its inability to fact-check itself and its tendency to create fabrications or "hallucinations"
+Gender, racial, other biases - because LLMs are trained on data that contain inherent biases, the output will perpetuate these same biases, further harming marginalized communities
+Ghost labour - as social media platforms did before them, AI companies have outsourced the labour of manually removing illegal and offensive content, usually to low-paid contractors in the Global South
+Copyright - it is widely known that most of the large AI companies have trained their LLMs on copyrighted works of artists, authors, journalists and other creatives, in ways that are less than transparent and possibly illegal
+Privacy - companies may require users to submit personal data and accept terms of use that put personal information at risk
+Here are a few articles about some potentially harmful social impacts of Gen AI, as well as some tips on how you can protect yourself.
+Milions of workers are training AI models for pennies (Wired)
+Ethical and social risks of harm from Language Models (DeepMind)
+How to protect your privacy when using ChatGPT (Tilberg University)
+Other resources:
+LLMs and Civic Discourse This link opens in a new window
+Searchable collection of empirical research on the impact of generative AI on political opinions and processes. Created by the Center on Media, Technology and Democracy at the University of Pennsylvania (UPenn MEDIATED),
+more...
+less...
+Added Aug 16/26
+A more sustainable AI?
+These links reflect a perspective that AI can become more sustainable through advances in technological development.
+AI and the climate crisis (podcast, Machines that Fail Us)
+Climate and sustainability implications of generative AI (MIT Exploration of GenerativeAI) This link opens in a new window
+Four reasons to be optimistic about AI's energy use (MIT Technology Review)
+Highlights from Sasha Luccioni's Turing Lecture: Making AI (truly) more sustainable- from environmental costs to social impacts (2026)
+AI and climate change
+Although many have noted that AI can play a part in various aspects of sustainability, it is important to make a distinction between LLMs and discrete or domain specific machine learning tools. There are many instances of AI being used for climate modelling, environmental monitoring, life cycle analysis, production of renewable materials and so on; however, some GenAI companies claiming that their technology can help solve the climate crisis are obscuring this distinction and have been accused of corporate greenwashing.
+The AI Climate Hoax: Beyond the Curtain of how Big Tech Greenwashes Impacts (Keitan Joshi, Beyond Fossil Fuels)
+What can you do as an individual to minimize the environmental impact of GenAI use?
+Consider asking yourself the following:
+Do I need an AI, or can I do this myself?
+Can I use a smaller or locally hosted LLM instead? or even just a search engine?
+Will I be able to re-use what I've created with an AI?
+Who benefits? Who might bear the costs?
+Adapted from Climate Conscious AI Use - Wrestling with Environmental Impacts , Emily Simpson/BC Campus.
+Tips and tracking tools to help you evaluate the environmental impact of your genAI use. Although individual use of any of these tools may take rather small amounts of energy compared to other daily tasks, it's important to recognize that when taken at scale, as technologies enter mainstream use and have become integrated across all of our platforms, the energy demands are significant.
+5 practical API tips to lower your environmental footprint This link opens in a new window
+From Tilberg University
+Does that use a lot of energy? This link opens in a new window
+Compare energy consumption of various activities. from Hannah Ritchie's By the Numbers
+EcoLogits This link opens in a new window
+Calculator from CodeCarbon
+How hungry is ai? (Dashboard) This link opens in a new window
+Search by company, model size, query length and number across several sustainability metrics.
+Policy initiatives
+The following organizations in BC and Canada have produced reports outlining critical frameworks to address the impacts of artificial intelligence across many domains, including environmental, labour, privacy and more.
+AI unpacked: An accessible guide to engaging critically with artificial intelligence
+From SFU's Dialogue on Technology and McGill's Centre for Media, Technology, and Democracy
+Intended as a toolkit for engaging critically with AI, including policy recommendations and alternative approaches to AI governance.
+A roadmap for building BC's AI public policy framework
+From BC Policy Alternatives. This roadmap explores the ways in which the technology impacts the common good, and makes recommendations in order to protect jobs, communities, and the environment.
+British Columbians' perspectives on Artificial Intelligence 2024-2026 This link opens in a new window
+From SFU's Dialogue on Technology. Follow-up survey examining shift in British Columbians' opinions on many aspects of artificial intelligence, with implications for policy and governance.
+Data Centred: The shifting landscape of Canada's digital infrastructure
+2026 Preprint from Schulich School of Business York University. The first mapping of Canada's data centred landscape.
+Think twice: A citizen's guide to artificial intelligence in Canada
+From the Canadian Centre for Policy Alternatives. This report looks at the "current and potential implications of AI technologies across a wide variety of domains in the Canadian context, including labour, the environment, education, health care, culture and democratic institutions." (p.8)
+Advocacy and news groups
+The following are links to reports on AI and the climate from BC and Canadian climate advocacy and news groups.
+BC's local governments call for higher taxes for AI data centres (The Tyee)
+BC's municipal election could bust the AI boom (Dogwood)
+Data versus democracy (Canada's National Observer) This link opens in a new window
+NVIDIA's AI climate hoax: new analysis on NVIDIA's rising emissions and greenwashing (Stand.Earth)
+<< Previous: Citing GenAI
+Next: Privacy & Security >>
+Last Updated: Dec 3, 2026 12:07 PM
+URL: https://libguides.kpu.ca/genai
+Print Page
+Login to LibApps

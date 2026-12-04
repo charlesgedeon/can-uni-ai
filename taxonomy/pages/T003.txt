@@ -1,0 +1,88 @@
+URL: https://libguides.bcit.ca/AI-Teaching
+Final URL: https://libguides.bcit.ca/AI-Teaching
+Title: Getting Started - Teaching with Generative AI - LibGuides at BCIT
+Fetched: 2026-12-03
+
+Getting Started - Teaching with Generative AI - LibGuides at BCIT
+Skip to Main Content
+Search this Guide
+Search
+Teaching with Generative AI: Getting Started
+Resources and guidance for instructors
+Getting Started
+Videos About AI and LLMs
+GenAI and Ethical/Harm Considerations
+AI Terminology
+Recommended Resources & Teaching Practices
+Privacy Guidance
+Citing GenAI
+Copyright and Liability
+Sustainability
+Further Reading
+Shared Documents from BCIT
+The following documents about GenAI have been published by BCIT.
+BCIT - An Introduction to Generative AI Tools
+A May 2023 introductory resource created in collaboration between the ETLDC, Learning and Teaching Centre, and Library Services.
+BCIT - GenAI Official Position Statement
+A January 2024 statement from BCIT providing faculty with guidance about Generative Artificial Intelligence (GenAI).
+BCIT IAPO - Acceptable Use of Technology: ChatGPT
+A February 2024 privacy and security assessment containing information for faculty and staff wanting to use ChatGPT for teaching and learning purposes or business purposes. Created by the Information Access and Privacy Office (IAPO) and Cyber Security Office (CSO).
+BCIT IAPO - Acceptable Use of Technology: BCIT Microsoft Copilot
+BCIT Learning and Teaching Centre: GenAI in Teaching and Learning
+Creative Commons License
+Teaching with Generative AI LibGuide by BCIT Library Services is licensed CC BY-NC , meaning it can be used for non-commercial purposes if attribution is provided. Learn more about Creative Commons licenses on the BCIT Open Education LibGuide .
+.
+Videos About AI and LLMs
+What is Generative AI?
+How Do LLMs Work?
+What Can (And Can't) LLMs Do?
+What is ChatGPT?
+Artificial intelligence (AI) is a catch-all term that encompasses a wide range of machine learning technologies using large data sets – collections of information – to make predictions or conclusions. AI technologies have been with us for some time - predictive text, social media algorithms, content recommendation, surveillance, and translation tools all use AI.
+Generative AI (GenAI) is a class of tools where AI generates an output (e.g. text, images, videos, sound) - this guide specifically focuses on GenAI.
+Increasingly, GenAI tools (such as OpenAI's ChatGPT) are incorporated into the main products of Big Tech companies like Microsoft, Google, and Facebook.
+This information comes from Thompson Rivers University (Learning Technology & Innovation)'s AI in Education site, and the University of Sheffield's Critical GenAI Literacy course .
+Andrew Perfors is a computational cognitive scientist who focuses on understanding how people think and learn, how this shapes our information systems, and how our minds are similar to (and different from) computers. This video is the first of a seven-part playlist which explains an aspect of AI and large language models (LLMs):
+References for this videos are available here
+Andrew Perfors is a computational cognitive scientist who focuses on understanding how people think and learn, how this shapes our information systems, and how our minds are similar to (and different from) computers. This video is the second of a seven-part playlist which explains an aspect of AI and large language models (LLMs):
+References for this videos are available here
+ChatGPT is a Large Language Model (LLM) trained on vast quantities of data, mostly from the public internet. It uses algorithms and neural networks to identify patterns and relationships in data, and seeks to generate synthetic content which could have plausibly been created by a human:
+For a technical explanation of how ChatGPT works, read computer scientist Stephen Wolfram's What is ChatGPT Doing... and Why Does it Work?
+GenAI and Ethical/Harm Considerations
+Ethical Considerations
+Harm Considerations
+Labour issues : like many technological tools we rely on, ChatGPT is made usable because of underpaid and traumatic labour in the Global South . Consider how using this tool might trouble our collective values relating to EDI and decolonial principles.
+Discrimination : because AI data sets come from our real world, with all its inherent racism , ableism, sexism, and so on, AI tools can also generate discriminatory outcomes . Consider how using this tool might trouble our understanding of equitable inclusion.
+Climate change : the race to develop increasingly sophisticated Generative AI is not carbon neutral . Consider how using this tool might trouble our sustainability values.
+Copyright : massive quantities of copyrighted information are used to train GenAI models. This material, mostly scraped from publicly available websites, is used without permission, compensation, or attribution.
+For more information, see Thompson Rivers University (Learning Technology & Innovation)'s AI in Education site.
+This H5P object was created by Rebecca Sweetman and is available via a Creative Commons BY-NC-SA license.
+AI Terminology
+Introduction
+Algorithm
+Deep Learning
+Generative Pre-Trained Transformer (GPT)
+Machine Learning
+Natural Language Processing
+Neural Networks
+Training Data
+Definitions provided by CIRCLS - Center for Integrative Research in Computing and Learning Sciences - Glossary of Artificial Intelligence Terms for Educators . Used under a Creative Commons Attribution 4.0 International License ( http://creativecommons.org/licenses/by/4.0/ ).
+Additionally, McGill University Libraries created a list of definitions on many of the terms that are mentioned alongside AI. Learn more AI-related terms at the Wikipedia Glossary of Artificial Intelligence .
+Algorithms are the “brains” of an AI system and what determines decisions in other words, algorithms are the rules for what actions the AI system takes. Machine learning algorithms can discover their own rules (see Machine learning for more) or be rule-based where human programmers give the rules.
+Deep learning models are a subset of neural networks. With multiple hidden layers, deep learning algorithms are potentially able to recognize more subtle and complex patterns. Like neural networks, deep learning algorithms involve interconnected nodes where weights are adjusted, but as mentioned earlier there are more layers and more calculations that can make adjustments to the output to determine each decision. The decisions by deep learning models are often very difficult to interpret as there are so many hidden layers doing different calculations that are not easily translatable into English rules (or another human-readable language).
+A tool built with a type of AI model called natural language processing (see definition below). In this case, the model: (1) can generate responses to questions (Generative); (2) was trained in advance on a large amount of the written material available on the web (Pre-trained); (3) and can process sentences differently than other types of models (Transformer).
+Machine learning is a field of study with a range of approaches to developing algorithms that can be used in AI systems. AI is a more general term. In ML, an algorithm will identify rules and patterns in the data without a human specifying those rules and patterns. These algorithms build a model for decision making as they go through data. (You will sometimes hear the term machine learning model.) Because they discover their own rules in the data they are given, ML systems can perpetuate biases. Algorithms used in machine learning require massive amounts of data to be trained to make decisions.
+Natural Language Processing is a field of Linguistics and Computer Science that also overlaps with AI. NLP uses an understanding of the structure, grammar, and meaning in words to help computers “understand and comprehend” language. NLP requires a large corpus of text (usually half a million words).
+Neural networks also called artificial neural networks (ANN) and are a subset of ML algorithms. They were inspired by the interconnections of neurons and synapses in a human brain. In a neural network, after data enter in the first layer, the data go through a hidden layer of nodes where calculations that adjust the strength of connections in the nodes are performed, and then go to an output layer.
+This is the data used to train the algorithm or machine learning model. It has been generated by humans in their work or other contexts in their past. While it sounds simple, training data is so important because the wrong data can perpetuate systemic biases. If you are training a system to help with hiring people, and you use data from existing companies, you will be training that system to hire the kind of people who are already there. Algorithms take on the biases that are already inside the data. People often think that machines are “fair and unbiased” but this can be a dangerous perspective. Machines are only as unbiased as the human who creates them and the data that trains them. (Note: we all have biases! Also, our data reflect the biases in the world .)
+Next: Recommended Resources & Teaching Practices >>
+Last Updated: Nov 10, 2026 9:51 AM
+URL: https://libguides.bcit.ca/AI-Teaching
+Print Page
+Login to LibApps
+Subjects: Computing + Academic Studies
+Education
+General
+Learning + Teaching
+Sciences
+Writing + Citing
+Tags: ai

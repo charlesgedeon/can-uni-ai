@@ -1,0 +1,31 @@
+URL: https://www.hec.ca/en/courses/tech-50706a-managing-data-and-artificial-intelligence
+Final URL: https://www.hec.ca/en/courses/tech-50706a-managing-data-and-artificial-intelligence
+Title: TECH 50706A - Managing Data and Artificial Intelligence | Course | HEC Montréal
+Fetched: 2026-12-03
+
+TECH 50706A
+Managing Data and Artificial Intelligence
+Subject
+Information technology
+Program
+MBA
+Instruction mode
+On-site learning
+Credits
+2
+Description
+Focus on understanding concepts related to artificial intelligence within a management context (e.g. artificial intelligence project management, importance of data governance), while incorporating elements about important issues as well as the implications of recent trends in this field for organizations.
+Artificial intelligence (AI) is widely recognized as a source of potential competitive advantage in organizations, e.g., through the provision of large amounts of data (big data), or the use of cloud computing. AI makes it possible to accomplish various goals, such as the automation of business processes and the optimization of decision-making. Despite this potential, many organizations struggle to successfully deliver on their AI initiatives. The objective of this course is to provide students with important notions to help them better understand and manage the development of AI in the organization.
+Themes covered
+1. Artificial intelligence in a management context (e.g. predictive AI generative AI).
+2. Data quality data integration and data governance.
+3. Managing AI projects.
+4. Monitoring and sustainability of AI projects following implementation.
+5. Main ethical and legal challenges regarding the design and use of AI in organizations.
+6. Emerging trends in AI.
+Important notes
+Course in French : TECH 50706
+Préalable(s) : MNGT 56126(A)(Co) ou être admis au programme 3792 - Visiteur - Entente mobilité.
+Share this course
+Share this course
+X LinkedIn Facebook Share with email Print this page

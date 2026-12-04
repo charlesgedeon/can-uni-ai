@@ -1,0 +1,79 @@
+URL: https://libguides.uvic.ca/AI_Tools/resources_on_ai
+Final URL: https://libguides.uvic.ca/AI_Tools/resources_on_ai
+Title: UVic Libraries GenAI Resources - Scholarly Use of GenAI Tools - LibGuides at University of Victoria Libraries
+Fetched: 2026-12-03
+
+UVic Libraries GenAI Resources - Scholarly Use of GenAI Tools - LibGuides at University of Victoria Libraries
+Skip to Main Content
+University
+of Victoria
+Libraries
+Ask us
+Enter Search Words
+Search
+Scholarly Use of GenAI Tools: UVic Libraries GenAI Resources
+This guide provides information on using generative artificial intelligence (GenAI) tools responsibly in scholarly contexts.
+Start Here
+GenAI at UVic
+Citing GenAI
+Evaluating GenAI
+Using GenAI Ethically
+UVic Libraries GenAI Resources
+GenAI Workshop Pathway
+Download GenAI Presentations
+Generative AI and Ethical Student Research Tutorial
+About The Tutorial Series
+GenAI Tools For Research
+Agentic AI
+Workshops
+GenAI Workshop Pathway
+This series of workshops is designed to meet the needs of students, faculty, and staff by offering foundational to advanced workshops on a growing range of topics related to the use of generative AI tools.
+Introductory
+Intermediate
+Advanced
+If you’d like to take a drop-in instructor-led workshop, please check out our list of upcoming workshops .
+The workshop materials include full lesson plans, and can be used by individuals for self-paced learning, or by instructors with their classes.
+Download GenAI Presentations
+We invite you to download, adopt, remix, or share our short introductory presentation templates on GenAI.
+Evaluating GenAI editable PPT slides
+Ethical Use of GenAI editable PPT slides
+Generative AI and Ethical Student Research Tutorial
+The Generative AI and Ethical Student Research tutorial is intended for students getting started with university-level research. It explains what generative AI is, how it works, and what to consider before using it for any research at UVic.
+The tutorial was designed for students to use at their own pace. Instructors may want to assign it as homework to support more nuanced in-class discussions.
+The tutorial is also available for import into Brightspace, which allows tracking of student completion. To request a copy for your Brightspace course, please contact libadminel@uvic.ca .
+About The Tutorial Series
+Navigating Legal Research with GenAI: An Open Tutorial Series is a collection of four concise, interactive modules designed to introduce legal researchers to the evolving role of Generative AI in legal research, and to guide them in using GenAI ethically, responsibly, and critically.
+Introduction to AI This link opens in a new window
+This module explains where GenAI sits in the larger AI landscape, provides a basic understanding of how GenAI works, and introduces legal specific GenAI tools.
+Using GenAI in legal and academic work This link opens in a new window
+This module covers opportunities and challenges that come with using GenAI tools in both academic and professional legal environments, including ethical considerations, academic integrity and professional legal guidelines.
+Crafting effective prompts for legal research using GenAI This link opens in a new window
+This module provides an introduction to prompt engineering and will help you learn to craft prompts for better results using a framework called the 5Ps.
+Critical evaluation of GenAI outputs This link opens in a new window
+This module will discuss critically evaluating AI-generated legal outputs and strategies for verifying AI-generated legal information against primary and secondary legal sources.
+Reuse:
+The modules are intended as an open educational resource that can be used and adapted by others. All four modules are licensed under a Creative Commons Attribution 4.0 International License.
+Please contact us at lawref@uvic.ca for access to the web or SCORM files which can be integrated into website or LMS environments, including Brightspace at UVic.
+Acknowledgements:
+These modules were created by Sarah Miller and Emily Nickerson, law librarians at the University of Victoria Libraries, with support from Keilah Abello, GenAI and Digital Literacy Intern.
+We are grateful to the many reviewers who have given their time to assist us in the creation of these modules: Gillian Calder, Erica Friesen, Artie Goshulak, Jessie Lampreau, Rich McCue, Karen Munro, Andrew Newcombe, Hannah Steeves, and Natalie Vandenberg.
+<< Previous: Using GenAI Ethically
+Next: GenAI Tools For Research >>
+Last Updated: Sep 25, 2026 4:31 PM
+URL: https://libguides.uvic.ca/AI_Tools
+Print Page
+Login to LibApps
+Report a problem
+Subjects: - Get Started @ UVic Libraries -
+Academic integrity and citation help
+Academic Support
+Digital Information Fluency
+Digital Scholarship
+Tags: academic integrity
+APA 7th
+artificial intelligence
+Chicago Manual Style
+chicago style
+citation
+mla
+This work by The University of Victoria Libraries is licensed under a Creative Commons Attribution 4.0 International License unless otherwise indicated when material has been used from other sources.

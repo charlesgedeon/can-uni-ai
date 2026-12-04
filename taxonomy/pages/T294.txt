@@ -1,0 +1,50 @@
+URL: https://bibliotheque.uqac.ca/syntheses-des-connaissances/intelligence-artificielle
+Final URL: https://bibliotheque.uqac.ca/syntheses-des-connaissances/intelligence-artificielle
+Title: Intelligence artificielle - Synthèses des connaissances - Bibliothèque at Services de la bibliothèque
+Fetched: 2026-12-03
+
+Intelligence artificielle - Synthèses des connaissances - Bibliothèque at Services de la bibliothèque
+Aller au contenu principal
+Chercher dans ce site
+Rechercher
+Intelligence artificielle
+En quelques mots
+Choisir un type de synthèse
+Méthodologies et normes
+Intelligence artificielle
+Recherche documentaire avancée
+Bases de données
+Recherches complémentaires
+Littérature grise
+Logiciels d'analyse
+Accès à Covidence
+Gestion des données de recherche
+Publier votre protocole
+Service-conseil
+L'utilisation responsable de l'intelligence artificielle dans les synthèses des connaissances
+L’utilisation ou la non-utilisation de l’intelligence artificielle dans les synthèses des connaissances est définie par les organismes qui développent les méthodologies.
+En novembre 2025, Cochrane, Campbell Collabortion, JBI et Collaboration for Environnmental Evidence ont publié une position commune sur l’emploi responsable de l’intelligence artificielle :
+Position Statement on Artificial Intelligence (AI) Use in Evidence Synthesis Across Cochrane, the Campbell Collaboration, JBI, and the Collaboration for Environmental Evidence 2025 Ce lien ouvre dans une nouvelle fenêtre
+Dans cette position, les quatre organismes préconisent l'emploi des recommandations RAISE pour encadrer l'utilisation de l'intelligence artificielle (IA) dans les synthèses des connaissances en plus des directives contenus dans la position ou de leur site Web. Les recommandations RAISE sont divisées en trois documents :
+RAISE 1 propose des recommandations adaptées à huit rôles distincts au sein de l’écosystème des synthèses des connaissances.
+RAISE 2 fournit des recommandations sur la conception et l’évaluation d’outils d’IA pour les synthèses des connaissances.
+RAISE 3 offre des recommandations sur la sélection et l’utilisation d’outils d’IA pour les synthèses des connaissances.
+Pour consulter les documents, veuillez cliquer sur le lien ci-dessous :
+Responsible use of AI in evidence SynthEsis (RAISE) Ce lien ouvre dans une nouvelle fenêtre
+Cependant, cette position ne s'applique pas aux revues rapides réalisées selon la méthodologie de Cochrane. En effet, le Cochrane Rapid Reviews Methods Group a publié sa propre position en novembre 2025 :
+Responsible Integration of Artificial Intelligence in Rapid Reviews: A Position Statement From the Cochrane Rapid Reviews Methods Group Ce lien ouvre dans une nouvelle fenêtre
+Pour aller plus loin
+Articles
+Hamel, C., Hersi, M., Kelly, S. E., Tricco, A. C., Straus, S., Wells, G., Pham, B., & Hutton, B. (2021). Guidance for using artificial intelligence for title and abstract screening while conducting knowledge syntheses. BMC Medical Research Methodology, 21 (1). https://doi.org/10.1186/s12874-021-01451-2
+Guides
+AI for Searching (University of Alberta Library) Ce lien ouvre dans une nouvelle fenêtre
+Les IA pour la synthèse des connaissances (Bibliothèque de l'Université de Sherbrooke) Ce lien ouvre dans une nouvelle fenêtre
+Webinaires
+(How) can AI-based automation tools assist with systematic searching? (Cochrane) Ce lien ouvre dans une nouvelle fenêtre
+(How well) can large language models and AI-based automation tools assist in Risk of Bias Assessment? (Cochrane) Ce lien ouvre dans une nouvelle fenêtre
+Could large language models and/or AI-based automation tools assist the screening process? (Cochrane) Ce lien ouvre dans une nouvelle fenêtre
+How effectively do large language models and AI-based automation tools assist in writing and summarizing evidence syntheses? (Cochrane) Ce lien ouvre dans une nouvelle fenêtre
+Opportunities and Challenges for Data Extraction with a Large Language Model (Cochrane) Ce lien ouvre dans une nouvelle fenêtre
+Recommendations and guidance on responsible AI in evidence synthesis (Cochrane) Ce lien ouvre dans une nouvelle fenêtre
+Dernière mise à jour: Nov 25, 2026 1:49 PM
+Se connecter (personnel de la bibliothèque)

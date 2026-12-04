@@ -1,0 +1,123 @@
+URL: https://libraryhelp.mtroyal.ca/faq/214288
+Final URL: https://libraryhelp.mtroyal.ca/faq/214288
+Title: Are there generative AI tools in any of the resources licensed by the Library? - Library help
+Fetched: 2026-12-03
+
+Are there generative AI tools in any of the resources licensed by the Library? - Library help
+Mount Royal University - Library
+Skip to Main Content
+« Frequently Asked Questions
+MRU Library
+Library help
+Frequently asked questions
+Toggle menu visibility
+Ask Another Question
+Search
+Browse:
+All
+Groups
+Copyright
+Default
+Tech Support
+Topics
+2 A/V Production
+1 Academic Integrity
+4 Account
+8 Bookings
+14 Borrowing
+3 Building
+8 Citation
+1 Citation Management
+19 Collections
+7 Copyright
+11 Data Repository
+12 Databases
+5 Digitization
+2 Donations
+7 Equipment
+9 Faculty
+3 Fines
+1 ILL
+8 Information Literacy
+2 Library Account
+40 LibrarySearch
+3 My Account
+10 Open Access
+11 Open data
+10 Open Scholarship
+2 Podcasting
+1 Printing
+6 Public Performance Rights
+12 Publishing
+22 Reading List Tool
+8 Remote Access
+34 Research
+3 Research & Scholarly Publishing
+16 Research 101
+9 Research Assistant
+11 Scholarship
+38 Searching
+11 Services
+5 Software
+43 Spaces
+50 Technology
+3 Wayfinding
+11 Writing
+Answered By: Cari
+Last Updated: Sep 22, 2026 Views: 332
+Collections
+Are there generative AI tools in any of the resources licensed by the Library?
+Yes - the following library-licensed resources contain optional generative AI tools.
+Name of Resource
+Name of Generative AI Tool on Platform
+Who Activated it?
+EBSCO Databases
+Natural Language Search (AI Assisted Search)
+Library Activated
+JSTOR
+AI Research Tool and Semantic Search
+Library Activated
+LibrarySearch
+Natural Language Search
+Library Activated
+Oxford English Dictionary
+AI Search Assistant
+Vendor Activated
+Oxford Handbooks Online
+AI Discovery Assistant
+Vendor Activated
+Oxford Journals
+AI Discovery Assistant
+Vendor Activated
+SciFinder-n
+CAS Newton (AI assisted searching and summaries of results)
+Vendor Activated
+Statista
+Research AI
+Library Activated
+Trip Pro Database
+AskTrip
+Vendor Activated
+Wiley Online Library
+AI Companion
+Vendor Activated
+Background on Generative AI Tools in Library Provided Resources
+Mount Royal University Library provides access to third party resources that support the teaching and research activities of the MRU community.
+While most search products used in libraries already use algorithmic and predictive tools to suggest results, some third-party vendors are now introducing generative artificial intelligence (AI) tools that promise to enhance search capabilities, identify key concepts, and generate summaries or syntheses.
+Some of these tools are controlled by our vendors and cannot be disabled. Such cases are labelled as vendor activated in the table above. Where we do have a choice, we evaluate each tool on a case-by-case basis to determine whether it should be enabled for users.
+Assessment criteria includes evaluating whether a tool accurately and effectively supports information discovery and aligns with the emerging research needs of our community and weighing potential harms including impacts on learning, privacy, copyright and intellectual property rights. This approach aligns with how we evaluate all the information tools we provide.
+We recognize that approaches to generative AI vary across campus. We will consider whether Gen AI powered tools are clearly labelled so that users can choose when and how to engage with them as part of our decision making process around activation. We will also advocate for more transparent labelling with vendors for those tools we do not control. We will continue to provide information about both the opportunities and challenges AI tools pose through our teaching and collections.
+If you have questions about MRU Library’s approach to generative AI tools in Library resources, please reach out to Cari Merkley, Associate Dean, Collections.
+Toggle action bar
+FAQ Actions
+Print
+Tweet
+Share on Facebook
+Was this helpful?
+Yes
+0
+No
+0
+Powered by Springshare ; All rights reserved.
+Report a tech support issue.
+Login to LibApps

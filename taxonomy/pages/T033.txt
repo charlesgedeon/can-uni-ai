@@ -1,0 +1,25 @@
+URL: https://library.carleton.ca/guides/help/generative-ai-chatgpt-and-citations
+Final URL: https://library.carleton.ca/guides/help/generative-ai-chatgpt-and-citations
+Title: Generative AI / ChatGPT and citations | MacOdrum Library
+Fetched: 2026-12-03
+
+Citing Generative AI / ChatGPT / LLM
+Using ChatGPT or other LLM/GenAI in your course assignments or thesis?
+If an assignment requires or permits use of ChatGPT or other AI tools, you must reference all content that you use. Failure to cite non-original, externally sourced work can result in a violation of Carleton’s academic integrity policy .
+Before you begin your research , first confirm with your professor or instructor what if any ‘generative AI’ tools are permitted for your work, noting that restrictions can be assignment specific.
+Citing LLMs: We are currently updating our citation guides with details on citing generative AI sources - available updates include:
+APA
+Chicago Manual of Style
+IEEE - see section Guidelines for AI generated content here or our detailed IEEE Citation Style guide
+MLA
+Be clear to indicate what version of the service you are citing.
+Can I use ChatGPT (or other LLM) as a "co-author" on a paper?
+Major scientific publishers including Science , Elsevier , and Nature have updated their publishing policies, stating that ChatGPT cannot be listed as an author on an academic paper.
+Sage has a very good overview with guidance for authors on ChatGPT and Generative AI .
+arXiv has updated it's Code of Conduct to include a "1-year ban from arXiv" for submissions including incontrovertible evidence of hallucinated references, meta-comments from the LLM, etc. More in this thread .
+See also: Recommendations for a Classification of AI Use in Academic Manuscript Preparation (draft by STM)
+How accurate are citations generated from ChatGPT and generative AI sources?
+AI systems are changing rapidly and quality of citation results will vary by platform. For example, a recent study found that 21% of medical journal articles cited by GPT4 were fake and that GPT3.5 generated over 95 percent " ghost citations " (Source: Accuracy of Chatbots in Citing Journal Articles ; see also: ChatGPT and the potential growing of ghost bibliographic references and Risks of abuse of large language models ).
+Should I be concerned about copyright ?
+Yes, copyright in AI and plagiarism are emerging as a serious issues for AI services to resolve, with many companies facing lawsuits, and with some jurisdictions seeking regulatory clarity (e.g. Canada ).
+Content last reviewed: September 25, 2025

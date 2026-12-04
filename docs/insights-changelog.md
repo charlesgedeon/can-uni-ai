@@ -15,6 +15,18 @@ shows how each topic has moved over time.
 
 ---
 
+## 2026-12-03 (evening): Five insights from the policy tags
+
+**Basis:** the 16 tags applied to 75 institutions in `taxonomy/tags-2026-12.csv`, read from the full text of pages in `reports/pages/` and `taxonomy/pages/`. Every quote was checked word for word by script against the fetched text. No existing insight changed, so no archive file was needed. Each new insight adds a "What's working elsewhere" section with international practice.
+
+- **I014 Who gets a say when AI guidance is written?: new.** 11 of 75 say students or the community were consulted, through working groups (Laval, OCAD, Saint Mary's), campus surveys (Trent, Cape Breton, Carleton, Concordia, Brock) and consultation that changed the rules (Mount Royal, McGill).
+- **I015 Who trains the instructors, and who trains the students?: new.** 21 offer instructor training, 22 offer student AI literacy, and 14 do both.
+- **I016 Living documents: new.** 19 commit to reviewing their guidance. UQTR updates every term, Laval each spring, and Trinity Western's policy names a 2029 review date.
+- **I017 Who shares their AI guidance openly?: new.** 13 openly license guidance, five of them in Québec.
+- **I018 Who covers all four?: new.** Brock, Carleton, Concordia, Mount Royal and Saint Mary's show evidence on students, assessment, instructor support and structure.
+
+The five are ordered after the existing insights.
+
 ## 2026-12-03 (later): Four contradictions added
 
 **Basis:** the full text of 188 fetched pages in `reports/pages/`, compared side by side on specific questions instead of tallied by theme. Every quote was checked word for word by script against the fetched text. No existing insight changed, so no archive file was needed.

@@ -1,0 +1,212 @@
+URL: https://www.yorku.ca/uit/cio/artificial-intelligence-initiative/
+Final URL: https://www.yorku.ca/uit/cio/artificial-intelligence-initiative/
+Title: Artificial Intelligence Initiative - Office of the Chief Information Officer
+Fetched: 2026-12-03
+
+Home &raquo; Artificial Intelligence Initiative
+Artificial Intelligence Initiative
+Artificial Intelligence Initiative
+Initiative Benefits
+Approved Tools
+Design Objectives
+Current Projects & IT Support Bots
+Looking Ahead
+Usage Guidelines
+Use Case Assessments
+Key Players
+Latest News
+York is transforming our digital landscape with cutting-edge AI initiatives. We're revolutionizing IT support, streamlining processes, and advancing ethical generative AI, all to enhance how students, faculty, and staff engage with technology. Our AI solutions are reshaping daily operations, boosting efficiency, and unlocking new possibilities to propel York to the forefront of the digital age.
+Initiative Benefits
+Operational Efficiency
+Automating complex workflows with AI will free up our staff to tackle more impactful work. Simplified processes and better decision-making will drive innovation across the institution.
+Tailored Experiences
+AI will enable students, faculty and staff to receive relevant, timely information in formats tailored to their needs. Whether it’s personalized student engagement or streamlined online services, AI will elevate the York experience for everyone.
+Security & Scalability
+We’re improving security measures and laying the groundwork for AI technologies that evolve with the latest trends. We focus on sustainable, scalable solutions to enhance York's capabilities and keep our community safe.
+Approved Tools
+YU Aura
+York University's Automated University Response Assistant (YU AURA) is a platform that empowers you to build custom AI solutions in minutes.
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+Microsoft Copilot
+Without Passport York Authentication
+Microsoft Copilot is an AI-powered assistant that automates tasks and generates content across Microsoft 365 apps using natural language.
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+Microsoft Copilot
+With Passport York Authentication
+Microsoft Copilot with EDP provides secure AI chat where prompts and data aren't used to train models and are protected by enterprise-grade security.
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+Microsoft Copilot Premium Enterprise Data Protection
+Microsoft Copilot Premium with EDP is a secure business AI that protects your prompts and work data with enterprise-grade security and privacy.
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+Zoom AI Companion
+Zoom AI Companion is an AI assistant that provides meeting summaries, drafts messages, and answers in-meeting questions
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+OpenAI ChatGPT
+OpenAI ChatGPT is a conversational AI that uses advanced reasoning to draft text, solve code, analyze data, and generate images from natural prompts.
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+Google Gemini
+Google Gemini is a multimodal AI that reasons across text, images, video, and code, integrating with Google apps to act as a personal digital assistant.
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+Claude
+Claude is an AI assistant by Anthropic known for its sophisticated reasoning, "Constitutional AI" safety framework, and human-like writing style.
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+Other AI bots and Meeting Assistants
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+GitHub Copilot (YorkU Enterprise License)
+York University provides GitHub Copilot Enterprise to faculty and staff as an AI-powered coding assistant. GitHub Copilot helps you write code faster with inline code completions, generated code blocks, and context-aware suggestions based on your project.
+Important: Personal GitHub Copilot licenses are not approved for use with York University's internal, confidential, or regulated data. Use York's enterprise-licensed version for any work involving institutional data.
+Public
+Internal
+Confidential Non-PCI/PHI*
+Regulated PCI/PHI*
+Public (Low Risk)
+&times;
+Data that is intended for public access and does not require protection. Sharing this information poses no risk to individuals or the institution.
+Close
+Internal (Medium Risk)
+&times;
+Information that is intended for internal university use only. While not highly sensitive, unauthorized disclosure could cause disruptions or reputational damage.
+Close
+Confidential Non-PCI/PHI* (High Risk)
+&times;
+Sensitive university data that should only be accessible to authorized personnel. Unauthorized access or exposure could lead to reputational harm, legal issues, or policy violations.
+Non-public grant proposals
+Examples:
+Faculty performance evaluations and tenure review documents
+Internal financial reports and budgeting documents
+Internal research data that has not been published
+Legal documents and contracts
+Close
+Regulated PCI/PHI* (High Risk)
+&times;
+Highly regulated data that falls under legal or compliance frameworks, such as Personal Health Information (PHI) and Payment Card Industry (PCI) data. This data requires strict security measures, including encryption, restricted access, and compliance with privacy laws such as FIPPA (Freedom of Information and Protection of Privacy Act) .
+Government-issued IDs
+Examples:
+Student Health & Counselling Records
+Student academic records (grades, transcripts, student IDs)
+Payroll & Banking Information
+Financial Transactions & Payment Data
+Research involving sensitive participant data
+Close
+Design Objectives
+Our AI objectives focus on driving innovation, enhancing usability, and promoting ethical practices across York University
+User-friendly Interface & Tools —deliver a customizable interface that empowers users to easily interact with generative AI and tailor outputs to their specific needs.
+Ethical and Responsible Use —establish robust policies and guidelines to ensure AI is used responsibly, with ongoing monitoring to assess performance and mitigate risks.
+System Integration —integrate AI with existing systems like eClass, HALO, email, and Microsoft Teams, creating a cohesive and efficient technological ecosystem.
+Use Cases & Best Practices —develop and share practical use cases and best practices to showcase how AI can enhance areas like course design, assessment, research, and data visualization.
+Current Projects & IT Support Bots
+Central UIT Bot
+Provides Tier 1 IT support services for the entire University, catering to the needs of staff, faculty members, and students. It addresses common IT issues, helping our community access what they need when they need it.
+Faculty of Science IT Bot
+Assists Faculty of Science members and students by offering tailored support for scientific software applications, laboratory equipment, and other specialized IT needs
+Glendon IT Bot
+Provides personalized Tier 1 IT support to the staff, faculty, and students at the Glendon campus.
+LAPS eServices
+Supports Faculty members at the Faculty of Liberal Arts & Professional Studies (LAPS) by addressing questions about eClass and other online services.
+UIT Admin Bot
+Provides HR resources to York staff and faculty. It helps navigate HR processes, including onboarding, benefits, payroll, and performance management, streamlining HR-related tasks.
+InfoSec Assistant
+Responds to queries about Information Security guidelines, standards, and recommended practices. It provides critical advice on public information and internal/proprietary security protocols at York to safeguard the university's digital assets.
+Revolutionizing IT Procurement
+AI assistants speed up the procurement process, simplifying equipment and software requests for faster, easier approvals.
+eClass Course Assistant
+Goes beyond mere suggestions and will generate pages, interactive activities, and assessments directly within eClass. Need relevant readings? The eClass Course Assistant will search academic databases for resources, compile a list and even provide direct links to the material. It’s all about making course creation faster and easier than ever.
+Looking Ahead
+We're focused on pushing the boundaries of what's possible in digital transformation. From introducing AI tools that simplify tasks to making data-driven insights more accessible, we aim to create a seamless AI experience for everyone at York. We’re enhancing security, refining processes, and delivering personalized support to empower the community and drive innovation.
+Here are some of the exciting projects on the horizon
+Course Companion
+Integrated into eClass, this assistant answers questions about assignments, schedules, and course content 24/7—no need to email your professor.
+Code Mentor
+Built directly into eClass, Code Mentor uses AI to help students refine their programming skills. It provides real-time feedback on syntax errors, style, formatting, structure and logic, and can even suggest improvements!
+Incident Management
+AI will soon automate ticket categorization and triaging in the HaloITSM platform. This upgrade will speed up response times, simplify troubleshooting, and provide valuable metrics to guide strategic decisions—ensuring IT issues are resolved faster and smarter than ever.
+Usage Guidelines
+All use of GenAI technologies at York should align with the principles of ethical use, transparency, accountability, sustainability, security, and privacy.
+Use
+We support staff using Gen AI technologies appropriately in their work. Responsible use introduces opportunities for increased productivity, insights and innovation.
+Disclosure
+Clearly identify GenAI-generated content in all outward-facing communications to ensure transparency and avoid misleading audiences.
+Assessment
+Discuss GenAI use with your supervisor if oversight is needed—refer to the use case assessment table. For cases requiring oversight, review and assess before use; see details below.
+Human Oversight
+Ensure GenAI outputs are reviewed by a human who can check for errors, bias, or discrimination. Responsibility for the outcomes ultimately rests with the user of the tool.
+Bias
+Acknowledge that GenAI tools often reflect societal biases in their training data. Regularly vet outputs to address bias and discrimination, as this is a complex task requiring expertise. Refer to York’s DEDI strategy and toolkit for guidance.
+Privacy & IP Protection
+Ensure that only materials we own or have intellectual property rights for are used and that personal, confidential, or regulated information is not shared with GenAI tools.
+Cybersecurity
+Ensure GenAI solutions, including inputs and outputs, are designed with robust cybersecurity controls, adhere to GenAI technical standards, and leverage assessment services from Information Security.
+Compliance
+Ensure all existing York policies and procedures apply to GenAI solutions used for administrative, academic, or research purposes.
+View our AI Policies for more information
+Use Case Assessments
+The table below provides examples to help determine when using generative AI is allowed. The University will maintain and refine these use cases and assessment methods as we move forward with AI technology.
+Category
+Generally Permissible Use Cases
+Use Case
+Uses that do not involve confidential or regulated information (including personal information) in accordance with the University’s Information Classification Guidelines, and where output will not be used in major business decisions.
+Example
+Conducting high-level background research into a non-sensitive topic. Automation tasks that do not involve sensitive or confidential information.
+Category
+Use Cases That Require Oversight
+Use Case
+Uses that involve outward-facing information or output. Uses that will be used in strategic decision-making. Generating code that will be used with University systems or data.
+Example
+Text generated for websites or email communication. Chatbot-type assistance to help navigate University processes. Generating and summarizing meeting transcripts, email messages, and associated action items. Translation of business rules from code within legacy systems
+Category
+Not Permissible
+Use Case
+Uses that provide expert or critical decision-making without human oversight. Uses that enable impersonation of a human or identifiable individuals. Any use of GenAI not in compliance with York University policies, procedures, standards, and guidelines.
+Example
+Interpreting vendor contracts without human review. Legal guidance related to business decisions or to create legal or policy documents without human review. Assessment and decisions about individuals based on employee or student data.
+Learning Resources
+Explore York’s curated learning on Generative AI, designed to help staff and managers navigate AI tools in the workplace. The training includes session recordings, how-to guides, FAQs, and more. Get information on our primary AI tools: Microsoft Copilot, YU AURA, and AURA Chat.
+Generative Artificial Intelligence (GenAI) at York Learning Package
+Understanding Generative AI in the (York) Workplace for People Managers
+Learn more about our AI tools and their FAQs
+Key Players
+Our AI initiative involves many incredible people and is steered by our AI Roundtable and our AI leadership team
+AI Initiative Executive Sponsor
+Patrick Thibaudeau
+Director, IT Innovation and Academic Technologies
+AI Initiative Co-Chair
+Brad Strom
+Chief Information Officer
+University Information Technology (UIT)
+AI Implementation Manager
+Rob Finlayson
+Manager, Education Design & IT Innovation
+Initiatives
+Learn about what we’re working on and how it benefits everyone at York
+Artificial Intelligence
+Cybersecurity
+Network Modernization
+IPA
+Operational Excellence

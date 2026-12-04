@@ -1,0 +1,95 @@
+URL: https://libguides.macewan.ca/ai/ai_literacy/critical_ai_literacy
+Final URL: https://libguides.macewan.ca/ai/ai_literacy/critical_ai_literacy
+Title: Critical AI Literacy - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Fetched: 2026-12-03
+
+Critical AI Literacy - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Skip to Main Content
+MacEwan University Library
+Subject Guides
+Artificial Intelligence - Student Guide
+Critical AI Literacy
+Artificial Intelligence - Student Guide
+Profiles
+Home
+AI Basics
+Ethical and Legal Considerations
+Toggle Dropdown
+Academic Integrity
+Accessibility
+Bias
+Cognitive Impacts
+Copyright
+Environmental Impacts
+Indigenous Knowledge
+Labour
+Privacy
+Reliability and Accuracy
+Generative AI Tools
+Effective AI Use
+Disclosing AI Use and Citing AI Tools
+Toggle Dropdown
+Citing AI Tools in APA
+Citing AI Tools in Chicago
+Citing AI Tools in MLA
+Assessing Generative AI Outputs and Tools
+AI Literacy & Critical AI Literacy
+Critical AI Literacy
+Anthropomorphism and AI Hype
+Critical AI Subcollection
+Turning Off Generative AI Features
+Small, Local, and Open-Weight Models
+AI Agents & Agentic AI
+Critical AI Literacy
+In 2026, calls for AI literacy are currently numerous and urgent and they are coming from a wide range of institutions and actors all with different motivations.
+For example, the Government of Canada identified AI literacy as a major priority in its National Artificial Intelligence Strategy: AI for All . There are also AI literacy modules on offer from major corporate players, such as Anthropic , OpenAI , and Alphabet/Google .
+Crucially, it is important to practice critical thinking and informed skepticism even around calls for "AI literacy” itself and to not allow oneself to get too swept up in the hype. This is where critical AI literacy comes in.
+Though there is no standard definition for critical AI literacy, most thinkers in the critical AI literacy space either want to reject or move beyond purely functional definitions of AI literacy that may be ultimately about better or more efficient use of AI tools. In rejecting or moving beyond those definitions, practitioners of critical AI literacy focus on the ethical and legal issues raised on this guide , draw attention to the risks of anthropomorphizing AI tools , and self-reflexively question when AI tool use is even appropriate or helpful in the first place.
+As summarized by Duarte et al. (2026) ,
+while mainstream AI literacy often treats artificial intelligence as a set of neutral technologies to be mastered, critical AI literacy situates AI as a sociotechnical assemblage shaped by political, economic, environmental, and cultural forces. It highlights the need to interrogate the assumptions embedded in the very term ‘artificial intelligence,’ to resist technodeterministic narratives, to situate AI within larger sociocultural discourses, and to prepare all stakeholders to recognize when refusal or resistance to AI is both valid and necessary.
+Another (perhaps easier to digest) definition of critical AI literacy comes from Illingworth (2026) , who provides a working definition of critical AI literacy as a person's ability to:
+Evaluate AI outputs for bias, error, and missing context.
+Recognise how AI shapes your thinking, your voice, and your behaviour over time.
+Assess when AI helps and when it harms, and how to tell the difference.
+Understand the costs behind AI systems: the labour, the ecological footprint, the social consequences.
+Make deliberate choices about when to use AI and when to refuse it.
+See below for a variety of resources related to critical AI literacy.
+Additionally, here is a subcollection of titles related to critical AI studies curated and maintained by MacEwan’s Critical AI Literacy Librarian, Joel Blechinger .
+Critical AI Literacy Resources
+AI Literacy: An Exercise in Power-Knowledge (Lund & Teel, 2026) [conference proceedings article]
+Building Critical AI Literacy: An Approach to Generative AI (Conrad & Kamperman, 2025) [journal article]
+Contra Literacy-Laundering: Mechanistic Critical AI Literacy (Ray & Guest, 2026) [pre-print article]
+Critical AI [journal]
+Critical AI Literacy: A Short Guide for Teachers (Kharbach, 2026) [guide]
+Critical AI Literacy for College Students (Withorn & Willenborg, 2026) [open textbook]
+Critical AI Literacy Library (We and AI, n.d.) [resource library]
+Critical AI Resource List (Library Freedom Project, 2026) [guide]
+Critical AI & Tech [Bluesky feed of critical AI scholars created by Eryk Salvaggio ]
+Deconstructing AI Hype: A Playbook for Resistance (Chowdhary et al., 2026) [conference proceedings article]
+Digital Plastic: A Metaphorical Framework for Critical AI Literacy in the Multiliteracies Era (Roe et al., 2025) [journal article]
+The Emergence of Critical AI Literacy (Duarte et al., 2026) [pre-print entry for The AI and Ethics Handbook )
+A Framework for the Learning and Teaching of Critical AI Literacy (The Open University, 2026) [framework]
+The ICAIL Framework: A Critical and Inclusive Approach to AI Literacy for Non-Technical Learners in Higher Education (Horowitz & Foulkes, 2025) [framework]
+The (Im)possibility of AI Literacy (Pangrazio, 2026) [journal article]
+#LibrariesResist's Social Media and Artificial Intelligence (AI) Resource List (#LibrariesResist, n.d.) [online resource]
+Metacognitive AI Literacy: Going Beyond the AI Skills Gap Agenda (Shapiro et al., 2026) [journal article]
+Teaching Critical AI Literacies: “Explainer” and Resources for the New Semester (Goodlad et al., 2024) [guide]
+What I Mean When I Say Critical AI Literacy (Bahli, 2023) [blog post]
+What Is Critical AI Literacy? (Illingworth, 2026) [blog post]
+When Is Critical AI Literacy Critical? Critical AI Literacy Discourse and Principles of Critical Pedagogy (Baer, 2026) [journal article]
+Foundational Sources in Critical AI Literacy
+This is a list of sources (arranged chronologically) that have been highly-cited or influential in critical AI literacy work. (MacEwan access links are provided when available if a source is not open access.)
+Eliza—A Computer Program for the Study of Natural Language Communication Between Man and Machine (Weizenbaum, 1966) [journal article]
+What Computers Can't Do: A Critique of Artificial Reason (Dreyfus, 1972) / What Computers Still Can't Do: A Critique of Artificial Reason (Dreyfus, 1992) [book]
+Computer Power and Human Reason: From Judgment to Calculation (Weizenbaum, 1976) [book]
+The Black Box Society: The Secret Algorithms That Control Money and Information (Pasquale, 2015) [book]
+Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data (Bender & Koller, 2020) [journal article]
+Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence (Crawford, 2021) [book]
+On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? 🦜(Bender et al., 2021) [journal article]
+The Data Fix with Dr. Mél Hogan (Hogan, 2023-present) [podcast]
+The TESCREAL Bundle: Eugenics and the Promise of Utopia Through Artificial General Intelligence (Gebru & Torrres, 2024) [journal article]
+Lower Artificial Intelligence Literacy Predicts Greater AI Receptivity (Tully et al., 2025) [journal article]
+Ghost in the Machine (Veatch, 2026) [documentary film]
+Last Updated: Dec 2, 2026 4:57 PM | Print Page
+Licensed under CC BY-NC | Details and Exceptions
+Login to LibApps

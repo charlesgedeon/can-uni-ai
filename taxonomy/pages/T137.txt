@@ -1,0 +1,208 @@
+URL: https://www.sfu.ca/main/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/work-with-ai.html
+Final URL: https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/work-with-ai.html
+Title: Work with AI - Simon Fraser University
+Fetched: 2026-12-03
+
+Simon Fraser University
+About
+Leadership, Governance & Strategy
+Pan-university Initiatives
+AI at SFU
+Work with AI
+Simon Fraser University
+Admission
+Undergraduate Requirements north_east
+Fees & Scholarships north_east
+Dates & Deadlines north_east
+Transfer to SFU north_east
+Apply north_east
+Graduate Requirements north_east
+Awards & Funding north_east
+Apply north_east
+Continuing Education Continuing Studies north_east
+Degree Completion & Online Courses north_east
+Teacher Education north_east
+For Parents & Guardians north_east
+For Indigenous Peoples
+For International Students
+Programs
+What Can I Study? Undergraduate Programs north_east
+Graduate Programs north_east
+Faculties & Departments
+Interest Areas north_east
+Why Study at SFU Teaching & Learning
+Co-op north_east
+Options in French
+Study Abroad
+Student Resources Learning Support
+Enrolment Services north_east
+Academic Advising north_east
+Community
+Events
+Library north_east
+Campus Resources Food north_east
+Parking north_east
+Bookstore & Spirit Shop north_east
+Residence & Housing north_east
+Athletics & Recreation Varsity Athletics north_east
+Recreation Programs north_east
+Camps & Youth Programs north_east
+Community Supports Safe Disclosure Safe Disclosure Reporting Form
+Family Services
+Campus Safety north_east
+Research
+Research Priorities AI Quantum
+Climate Innovation
+Research Reports
+Strategic Research Plan Implementation Plan Supporting Health and Wellness of Individuals, Populations and Communities
+Expanding the foundations of knowledge and understanding our origins
+Strengthening Democracy, Justice, Equity and Education
+Supporting Research Graduate Students
+Supporting Postdoctoral Fellows
+Valuing and Measuring Scholarly Impact
+Incorporating Indigenous Perspectives into Research Ethics
+Building World-Class Research Space and Infrastructure
+Involving Undergraduate Students in Research
+Supporting Early-Career Researchers (Faculty)
+Funding Research Chairs
+Reducing Administrative barriers to Research
+Transforming industry and economies through technology, management and policy
+Innovation
+Research Impact & Stories Performance & Excellence Publications
+Open Scholarship Open Scholarship Principles
+Team
+Scholarly Impact of the Week Submit a Scholarly Impact
+For Researchers Researcher Resources north_east
+Funding Opportunities north_east
+Knowledge Mobilization
+Postdoctoral Fellows
+For Students Get Involved in Research
+Undergrad Library Services north_east
+Find Researchers & Expertise north_east
+Partner With Us
+Institutes, Centres & Facilities Other Facilities
+Core Facility Program
+About Centres & Institutes
+Find Research Departments & Contacts
+Partnerships
+Work with SFU Research Collaboration
+Commercialization
+Strategic Partnerships
+Access Facilities
+Invest
+Training & Upskilling
+Collaborate with Students
+Innovation Areas Climate & CleanTech
+Health Innovation
+AI & Digital Innovation
+Quantum
+Agritech & Food Systems
+Society & Policy
+Contact Us
+Find an Expert
+Stories
+About
+Leadership, Governance & Strategy Governance
+Values
+What's Next: The SFU Strategy Priorities Uphold Truth and Reconciliation
+Engage in Global Challenges
+Make a Difference for B.C.
+Transform the SFU Experience
+Implementation
+Plans Academic Plan
+Pan-university Initiatives AI at SFU Our Approach to AI
+Teach with AI
+Learn with AI
+Research with AI
+Work with AI
+Connect
+Policies & Procedures Policy Gazette
+Board Policy Development and Revision
+Community Consultation on University Policies
+Policy Consultation Phases
+Policy Consultation Feedback
+Leadership
+Campus Tours In-person Tours north_east
+Virtual Tours north_east
+Careers north_east
+Rankings
+Truth & Reconciliation Our Truth Why This Is Important
+Where We Want to Go
+Our Actions Student Pathways
+Welcoming Spaces First Peoples' Gathering House
+Enhancing Belonging Indigenous Welcoming Procedure
+Indigenizing Curriculum
+Indigenous Naming
+Ways to Learn Reports
+Terminology & Language Land Acknowledgements for SFU
+Host Nations Pronunciation Guide
+Indigenous Protocol
+Language Use Guidelines
+History of Host Nations Languages
+Knowledge Building Courses and Programs
+Stories & Events Stories
+Events Calender
+National Day for Truth and Reconciliation
+National Indigenous Peoples Month
+Connections & Contacts Units & Departments
+Indigenous Scholars
+SFU News north_east
+Give to SFU north_east
+Dashboard
+Students
+Faculty + Staff
+Alumni
+Employers
+Careers
+Media Social Media Channels
+Campuses
+Burnaby Campus
+Surrey Campus
+Vancouver Campus
+Maps + Directions
+Contact Us
+Emergency
+Work with AI
+Resources for staff
+As a faculty or staff member at SFU, you are expected to use AI tools in a transparent and responsible manner, ensuring your actions align with university policies and guidelines. The following section provides information on best practices, examples, tools and guidance to help you effectively integrate and responsibly use AI in your work.
+What is generative AI?
+There are many types of Artificial Intelligence, but the one that appears frequently in current software applications is “generative AI”, also known as “GenAI”. GenAI tools are a specific type of AI that can generate new content. An application that uses GenAI can produce or summarize an email, a memo, a project plan, or pretty much any type of document. Most software applications that claim to increase your productivity by generating text or image-based content for you fall into this category. Common GenAI applications of this type are Microsoft Copilot and ChatGPT.
+What you need to know
+How AI collects and uses information
+These types of applications are called “intelligent” because they learn from the information users give them. They are able to output content because they were “trained” on massive sets of textual and graphical content. These applications may also use the content you give to them in order to continue “learning” to generate better results.
+Therefore, users need to ensure that they never input personal or confidential information into AI tools that have not undergone a SFU Privacy Impact Assessment. If Personal or Confidential information is used to further train AI applications, that data may inadvertently end up being disclosed to other users of those applications both inside and outside of SFU.
+This presents serious risks including privacy law violations, reputational damage to the university and irreversible loss of control over the information disclosed.
+Your responsibilities
+Faculty and staff are responsible for the data they input into AI-enabled software tools. Pause before you upload any SFU data to an AI tool. Consult with your supervisor if you are uncertain if the particular program you are intending on using has completed an SFU Privacy Impact Assessment (PIA). For more information on PIAs visit the Privacy Impact Assessments page at the SFU Archives and Records Management (ARMD) website .
+Before disclosing or entering personal or confidential information into software tool that says it uses AI, you should always check with your supervisor, to ensure an SFU PIA has been completed for the software tool. If a PIA has not been completed, or you are uncertain if a PIA has been completed for the particular tool you intend on using, check with your supervisor and explain to them how you are planning to use the AI software tool to ensure that your use complies with university policies and guidelines. You should always review the data that you are inputting into the AI tool to ensure that you are not disclosing any Confidential or Personal information (these terms are defined at the end of this document).
+You are responsible for the results AI-enabled tools you use. After using AI software tools, you should always review the results from these tools to ensure that they are accurate, reliable and fair.
+Best practices for personal or work use of GenAI
+Take responsibility: In all cases, remember that GenAI is just a tool, and that you are responsible for the data you input into it and for using the results it provides to you.
+Review for Personal or Confidential data and suitability: You should always review information and documents you are giving GenAI to ensure that you are not leaking any Personal or Confidential data and review the results from GenAI to ensure that they meet your needs.
+Review for accuracy: If you're using generative AI to help create content, make sure to double-check the results for accuracy, follow any relevant SFU policies or guidelines, and give credit to sources utilized when needed.
+Disclose use: When you use what GenAI has created, you should include a statement that says you used a GenAI application to assist in the preparation of the document or information, for example " GenAI was used to help create this document. "
+Learning: AI at SFU
+Staying up to date on AI helps us work smarter, adapt to change, and stay competitive. As AI continues to evolve, learning about it ensures we use it responsibly and effectively in our roles. The following resources are now available at SFU:
+Approved AI tools at SFU
+Introduction to Copilot Chat
+Introduction to prompts in Copilot Chat
+Responsible AI (RAI) while using Copilot
+Privacy and Security Guidance for using Microsoft 365 Copilot
+Overview of Copliot at SFU : This Canvas course is available for SFU faculty and staff.
+SFU is developing additional Canvas courses that cover more general topics including the limitations of AI, responsible use of AI and prompt literacy. When they are available, they will be linked from here.
+Prefer to see these guidelines in a document? Download Guidelines for using AI in your daily work (PDF)
+Please note: The guidelines apply to activities performed by SFU faculty and staff other than during teaching, learning, or research activities. For guidance on using AI tools in teaching and learning, see latest updates here: AI in learning and teaching . Guidance for SFU researchers can be found here: AI in research .
+If your inquiry cannot be answered through the resources on our AI webpages, please email the relevant subject expert office below with your questions:
+Privacy queries can be sent to privacy@sfu.ca
+Information Security queries can be sent to information-security@sfu.ca
+Risk queries can be sent to risk_srs@sfu.ca
+Copyright queries can be sent to copy@sfu.ca
+Procurement queries can be sent to procurement@sfu.ca
+Further resources
+Data Security Standard
+Guidelines that help the University Community know which Information Systems are appropriate for the handling and storage of different types of data.
+SFU’s Privacy Management Program
+Copyright at SFU
+Definitions
+Personal Information : recorded data about an identifiable individual other than business contact information. Examples include name, image, marital or family status, unique identifying numbers, demographic information (gender, race, ethnicity, religion), educational history, employment history and job performance, personal contact information, financial history, medical history, disability status, an individual's recorded personal views or opinions, and anyone else's recorded views and opinions about an individual.
+Confidential information : includes trade secrets and proprietary data.

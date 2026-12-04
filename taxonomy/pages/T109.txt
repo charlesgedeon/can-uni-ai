@@ -1,0 +1,48 @@
+URL: https://library.nscad.ca/AI/countermeasures
+Final URL: https://library.nscad.ca/AI/countermeasures
+Title: Countermeasures - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)
+Fetched: 2026-12-03
+
+Countermeasures - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)
+Skip to Main Content
+Go!
+Advanced Search
+Course Reserves
+My Library Account
+Search this Guide
+Search
+Generative Artificial Intellegence (AI) Launchpad: Countermeasures
+Home
+Getting Started
+Countermeasures
+News and Developments
+AI-free Google search
+&udm=14 This link opens in a new window
+AI-free Google search
+How I made Google's "Web" view my default search This link opens in a new window
+Nightshade: Data Poisoning
+Nightshade App This link opens in a new window
+From the website: "Nightshade [is] a tool that turns any image into a data sample that is unsuitable for model training. More precisely, Nightshade transforms images into "poison" samples, so that models training on them without consent will see their models learn unpredictable behaviors that deviate from expected norms, e.g. a prompt that asks for an image of a cow flying in space might instead get an image of a handbag floating in space."
+Glaze: Protection from AI
+Glaze App This link opens in a new window
+defense against style mimicry
+Views on AI Counter Measures
+The AI lab waging a guerrilla war over exploitative AI This link opens in a new window
+Heikkiläarchive, M. (2023, November 13) MIT Technology Review.
+Anti-DreamBooth: Protecting users from personalized text-to-image synthesis This link opens in a new window
+Van Le, T., Phung, H., Nguyen, T. H., Dao, Q., Tran, N., & Tran, A. (2023). (arXiv:2303.15433). arXiv. https:/doi.org/10.48550/arXiv.2303.15433
+How to detect and mitigate AI data poisoning This link opens in a new window
+Ashley Altus, Updated Jaly 23, 2024
+IBM Watsonx: Data poisoning risk for AI This link opens in a new window
+Updated: Sept. 26, 2024
+Poisoning Attacks Against Machine Learning: Can Machine Learning Be Trustworthy? This link opens in a new window
+A. Oprea, A. Singhal and A. Vassilev, (2022). Computer, 55(11), pp. 94-99, doi: 10.1109/MC.2022.3190787.
+This new data poisoning tool lets artists fight back against generative AI This link opens in a new window
+Heikkiläarchive, M. (2023, October 23) MIT Technology Review.
+<< Previous: Getting Started
+Next: News and Developments >>
+Last Updated: Jul 8, 2025 6:08 AM
+URL: https://library.nscad.ca/AI
+Print Page
+Login to LibApps
+Report a problem

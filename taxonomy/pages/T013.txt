@@ -1,0 +1,446 @@
+URL: https://brocku.ca/pedagogical-innovation/resources/assessment-design/
+Final URL: https://brocku.ca/pedagogical-innovation/resources/assessment-design/
+Title: Designing Assessments to Mitigate the Use of AI Writing Tools – Centre for Pedagogical Innovation
+Fetched: 2026-12-03
+
+Designing Assessments to Mitigate the Use of AI Writing Tools – Centre for Pedagogical Innovation
+Skip to content
+Skip to this site's menu
+Skip to search
+Welcome to Brock University
+Information for
+Future students
+Current students
+International
+Co-op
+Professional and Continuing Studies
+Community partners
+Alumni and donors
+Academics
+Faculties & Departments
+Graduate Studies and Postdocs
+Teaching & Learning
+Libraries
+Calendars
+Academic Integrity
+Research
+Research @ Brock
+Institutes and Centres
+Research services
+Brock innovation
+Transdisciplinarity at Brock
+Funding opportunities
+About
+About Brock
+Visitor information
+Contact us
+Careers @ Brock
+A–Z directory
+Emergency
+Quick links
+Student Email / 365
+my.brocku.ca
+Brightspace
+Office of the Registrar
+Campus Store
+Brock Sports
+Important Dates
+Students’ Union (BUSU)
+Graduate Students’ Union (GSA)
+The Brock News
+Events around campus
+Faculty and Staff directory
+Campus Safety
+Faculty and Staff Login
+Faculty and Staff Email
+ITS Help Desk - Password Resets
+Brock U Home
+Close
+Want to go to Brock but not sure where to start? We can help.
+How to apply
+Undergraduate students
+Graduate students
+Teacher education
+Continuing education and ESL
+Our programs
+Undergraduate programs
+Graduate programs
+Spring / Summer courses
+Online Learning
+Our campus
+Take a virtual tour
+Book a campus tour
+Living at Brock
+Smart Start
+More information
+Admissions @ Brock
+Important dates
+Financial aid
+Request information
+Close
+Apply @ Brock
+Menu
+Centre for Pedagogical Innovation
+Menu
+Apply
+Search
+In this section
+Main
+What We Offer
+Curriculum Support
+Instructional Development
+Documenting Teaching Effectiveness
+Educational Technology Support
+Teaching Tools
+Asynchronous Video
+Brightspace (Learning Management System)
+Course Outline Template
+Guidance on Generative Artificial Intelligence
+Multimedia Transcripts & Captioning
+Student Course Experience Survey
+Turnitin & iThenticate
+Other Supported Tools
+Awards and Grants
+Distinguished Teaching Award
+Chancellor’s Chair for Teaching Excellence
+Brock-Wide Teaching Awards
+Faculty Fellows in Accessibility
+Faculty-Specific Teaching Awards
+Teaching Assistant Awards
+External Awards
+Teaching & Learning Innovation Grants
+Brock 3M Fellows
+2024-25 Awards Showcase
+Research
+Scholarship of Teaching and Learning (SoTL)
+Chancellor’s Chairs
+Brock SoTL Articles
+Teaching and Learning Societies and Conferences
+Teaching Culture Survey
+Resources
+Academic Plan
+CPI Library
+Experiential Education
+Faculty Spotlight
+Faculty Spotlight: Neta Gordon
+Pride 2026 by Dr. Pauli Gardner
+Teaching and Learning Newsletter
+Teaching Resources
+Academic Integrity
+Accessibility
+Accessibility Considerations for Brightspace: Overview Resource
+Alt-Text Use In Teaching and Learning Spaces
+Assessing Higher-Order Thinking with Multiple-Choice Questions (MCQs)
+Assessment Wrappers and Metacognition
+Asynchronous Discussion Design and Guidance
+Bias in Generative AI and its Implications in Education
+Breaks during Lectures
+Cognitive Load Theory
+Creating Accessible Classroom Resources
+Co-Creating Community Agreements in the Classroom: A Guide for TAs
+Co-Creating Community Agreements in the Classroom: A Faculty Guide
+Designing Assessments to Mitigate the Use of AI Writing Tools
+Developing More Meaningful Multiple-Choice Questions (MCQ)
+Essential Course Requirements
+Benefits and Approaches to Syllabus Sharing and Review with Students
+Flexible Teaching and Learning at Brock University
+Inclusive Considerations for Multimodal Assessments
+Inclusive Pedagogy Considerations to Support First-Generation Students
+Interactive Oral Assessments: Accessible Pedagogy Design Considerations
+Large Class Assessments and Activities
+Learning Styles as Educational Myth
+Making Engagement Accessible
+Making Equity Equitable
+Microaggressions in the Classroom: A Resource for Teaching Teams
+Open Educational Resources
+Pedagogical Strategies to Support Retention
+Pop Quiz Alternatives to Support Inclusive Pedagogy
+Recognizing Visual Bias in Teaching and Assessment Strategies
+Reflecting on Ableist Language in Educational Settings
+Rubrics for Multimodal Assessments
+Strategies to Reduce the Cognitive Load
+Supporting Accessibility in Large Classes
+Supporting Note-Taking Accommodations
+Supporting 2SLGBTQIA+ Learners Through Inclusive Pedagogy
+Teaching with Trauma-Informed Practices
+Trauma-Informed Practices
+What is a rubric?
+What is a Quiz, a Test, and an Exam?
+Working with Teaching Assistants
+Events & Important Dates
+Communities of Practice
+Faculty Workshop Series
+Important Dates
+SoTL Showcase
+SoTL Book Reading Club
+Spring Perspectives in Teaching and Learning
+Spring Perspectives in Teaching and Learning: Past Editions
+2025 Spring Perspectives in Teaching and Learning
+TA Reception
+TA Workshop Series
+Teaching Day
+Tribute to Teaching
+Contact Us
+Request Support
+Staff directory
+Brock University Centre for Pedagogical Innovation Resources
+Teaching Resources
+Designing Assessments to Mitigate the Use of AI Writing Tools
+Designing Assessments to Mitigate the Use of AI Writing Tools
+As with all assessment design, revisions based on the availability of AI tools, it’s important to align the assessment with your learning objectives: what is the assessment activity measuring, and does this fit with the learning outcomes for the course?
+Below are a few strategies based on faculty experiences and current research, to address the use of AI in assessments and assignments including approaches for mitigating AI use. These strategies aim to promote fair, authentic, and inclusive assessment practices, in which students’ knowledge and skills can be accurately assessed.
+Some instructors may wish to design assessments that can help mitigate use of generative AI, to promote fairness and help ensure assessments reflect students’ own knowledge and skills. Some assessment strategies that are designed to promote academic integrity more broadly may also be effective for helping to reduce students’ ability to use generative AI on assignments.
+Incorporate More Disciplinary, Situational, and Individual-based Questions
+A strategy that could be explored to address the issue of students using AI is by creating more personalized, contextualized, or authentic assessments . For example, students could be asked to discuss their own individual experiences or views on course topics, or to provide a specifically disciplinary or course-informed response to real or fictional case studies. You could also design assessments that connect to specific points discussed in class, on discussion boards, and the like, or to other courses students may have taken before.
+Incorporate in-Class Assignments
+Another approach to mitigating the use of generative AI in assignment and assessment design is to incorporate in-class or otherwise synchronous assignments, either written or oral, or change your current grade weighting to emphasize these ( Weissman 2023 ). For example, in-class essays could work in larger classes, and in a small class one might meet with students to discuss course readings and/or drafts of essays in progress by students. Social annotation (via tools such as Hypothes.is) can also offer opportunities to have students engage with course content and one another in the online classroom.
+Examples
+Roberto Nickel used Hypothes.is in CLAS 1P95 Myths of the Greek and Roman Gods to replace 25 seminars in his large 500 person first year class. Read the case study for more information.
+Martin Danahay used Hypothes.is in his third year Victorian Anthology course to teach textual analysis. Read the case study for more information.
+Bring Parts of Assignments into the Classroom
+While completing all assignments in class may not be feasible, integrating specific parts of assignments into classroom activity can help you monitor student work more closely and reduce the use of generative AI tools. For instance, you can have students reflect on the development of an assignment or work collaboratively in groups to solve specific problems related to their assignments.
+By incorporating these elements into classroom activities, you can ensure that students are developing their critical thinking and writing skills while promoting academic integrity. This approach may also allow you to offer a submit, revise, resubmit cycle during which feedback is provided for students as they are developing their work, fostering a more engaging and collaborative learning environment.
+Iterative Assessment
+Building on the submit, revise, resubmit cycle with opportunities for feedback and connection, assessments could scaffold towards higher level learning objectives. Assignments could build upon each other providing guidance towards a final culminating project. This provides the instructor (or TA) the opportunity to monitor progress and facilitate making learning visible.
+Example
+Read about Maureen Connolly’s culminating assignment design for her fourth-year course on Adaptive Physical Activity Programming
+Experiential
+Brock University was the first in Canada to have its twenty experiential education definitions confirmed in Senate.
+Because of the dynamic and complex nature of experiential education each student’s learning experience is unique, emerging as their experience unfolds. For these reasons, assessments related to experiential learning are often iterative and reflective in nature asking students to draw upon connections between their experience and course content. You can explore more information on the role of reflection , s uch assessments based on experience, reflection, and connection can act as a mitigant to the use of generative AI.
+Learn more about the pedagogy and course design of Experiential Education.
+Examples
+Pauli Gardner used Video Reflections to document experiential components of HLSC 3P96 – Developing Healthy Communities
+Open Pedagogy
+The term “ disposable assignment ” is often used to describe an assignment that a student completes and is seen by only the instructor/TA during the grading process. Often students hate completing them and faculty hate grading them.
+Creating assignments that provide value to students and the broader community beyond the confines of the classroom are often foundational in open pedagogy . Instead of throwing away an assignment after it has been graded, what if the assignment actually showcased student learning and brought value to the world?
+Some examples include the incorporation of Wikipedia editing or collaborative textbook creation .
+Open Pedagogy Examples
+Brock University Head, Research Lifecycle, Denise Smith’s article: It’s Time to Recognize Wikipedia as a Health Information Resource
+Keri Cronin Art in Revolution: Nineteenth Century Visual Culture and the Public Domain Core Collection
+Browse the Open Pedagogy Notebook for a rich resource of other examples .
+Multi-Modal Assessments
+Currently, most AI tools that generate text work through textual inputs, though some are developing the capacity to generate texts from images. For example, GPT-4 from OpenAI has the capacity to generate text based on images, though this functionality has not yet been released publicly. One strategy to mitigate their use, at least for now, could be to ask students to respond to non-textual resources, such as images, diagrams, or videos.
+On the other hand, you could also design assessments that allow students to express their learning using methods other than writing. For example, depending on the course learning goals students could be asked to create a mind map, a timeline, an infographic, a video, etc. (Note that the landscape is changing quickly, though, and some of these artifacts may be able to be produced by AI tools very soon, if not already.) Students could also be asked to do presentations in class with Q&A, whether individually or in groups. Though they might use an AI text generator to develop part of what they present, they will still need to understand the material enough to effectively present it and answer questions from other students.
+Using different assignment modes can help to support inclusive learning environments. Offering students a choice among modes can be helpful for supporting diverse learners, and adheres to Universal Design for Learning guidelines by providing multiple means for students to express their learning. This can also address the issue that such assessments, and platforms used for them, may not be equally accessible to all students.
+Examples
+Julie Stevens used Podcast debates in her large 4th year SPMA course.
+Maureen Connolly uses Board Games in many of her KINE courses.
+Jocelyn Murtell used Mind Maps in a large first year RECL course.
+Tips for Better Exam Construction
+Many instructors may be considering reverting to seated written midterm and final exams.
+Consider scaffolding higher order critical thinking questions. Consider having students reference learning that happened in class, drawing upon applications of theory and reflections that connect to personal experience. Even multiple choice questions can be constructed to assess more in depth knowledge beyond rote memorization.
+Contact CPI if you would like support in designing your exam.
+Teaching is Relational
+The avalanche of Generated AI tools has a few instructors considering re-introducing “old school” methods like surprise oral exams or handwritten exams with limited time frames. If you find yourself down this path, please remember the importance of accessibility and trauma-informed practices.
+Humanizing learning is more important than ever. Talk to your students. Listen to what they have to say. Share why your course is relevant and explain the rationale for your assessment design. Take the opportunity to seek early to mid-term formative feedback so you can adjust your course as it progresses.
+Reach out to CPI to discuss your course design at any time.
+References
+About the Public Domain Core Collection Project . Pressbooks. https://pressbooks.library.torontomu.ca/pdccguide/front-matter/introduction/
+Accessibility. (n.d.). Brock University. Retrieved August 22, 2023, from https://brocku.ca/pedagogical-innovation/resources/accessibility/
+Applying Blooms Taxonomy to alternative online assessment. Pressbooks. https://ecampusontario.pressbooks.pub/beyondtheexam/chapter/applying-blooms-taxonomy-to-alternative-online-assessment/
+Art in Revolution: Nineteenth-Century Visual Culture Case Study . Pressbooks. https://pressbooks.library.torontomu.ca/pdccguide/chapter/art-in-revolution-nineteenth-century-visual-culture-case-study/
+Authentic assessment . (n.d.). Center for Innovative Teaching and Learning. https://citl.indiana.edu/teaching-resources/assessing-student-learning/authentic-assessment/index.html
+CAST. (2018). Universal Design for Learning Guidelines . CAST. https://udlguidelines.cast.org/
+Co-designed by students, recent graduates, educational developers, librarians, and instructors. (2022, March 11). What is Humanizing Learning? Pressbooks. https://ecampusontario.pressbooks.pub/humanizinglearningframework/chapter/lets-start-with-some-definitions/
+Demonstrating knowledge: Designing assessments that cultivate integrity. Academic Integrity at UBC. (2022, September 9). https://academicintegrity.ubc.ca/teaching-and-learning/demonstrating-knowledge/
+DiBattista, D. (2011). 21. Making the Most of Multiple-Choice Questions: Getting Beyond Remembering. Collected Essays on Learning and Teaching , 1 , 119. https://doi.org/10.22329/celt.v1i0.3190
+Experiential Education in Your Course . (n.d.). Brock University. Retrieved August 22, 2023, from https://brocku.ca/pedagogical-innovation/resources/experiential-education/course-design/
+Formative Feedback. (n.d.). Brock University. Retrieved August 22, 2023, from https://brocku.ca/pedagogical-innovation/what-we-offer/instructional-development/formative-feedback/
+GPT-4 . (n.d.). Openai.com. https://openai.com/gpt-4
+Greek and Roman Myths case study . Pressbooks. https://pressbooks.library.torontomu.ca/pdccguide/chapter/greek-and-roman-myths-case-study/
+McMaster University (2021). Board game assignment. Pressbooks. https://ecampusontario.pressbooks.pub/beyondtheexam/chapter/69/
+Hypothesis. (n.d.). A layered and sustained reading of a single text using social annotation . https://web.hypothes.is/resources/
+Instructor perspective: After week 8, consolidate! Pressbooks. https://ecampusontario.pressbooks.pub/beyondtheexam/chapter/instructor-perspective-after-week-8-consolidate/
+Mays, E. (2017). A Guide to Making Open Textbooks with Students . Pressbooks. https://ecampusontario.pressbooks.pub/makingopentextbookswithstudents/
+McMaster (2022). Mind maps. Beyond the Exam. eCampusOntario. https://ecampusontario.pressbooks.pub/beyondtheexam/chapter/mindmap/
+Murder, Madness, and Mayhem | Open Pedagogy Notebook . (2018). Openpedagogy.org. Retrieved August 22, 2023, from https://openpedagogy.org/assignment/murder-madness-and-mayhem/
+Open Pedagogy . (2018, March 16). Open Pedagogy Notebook. https://openpedagogy.org/open-pedagogy/
+Pedagogy of Experiential Education. (n.d.). Brock University. https://brocku.ca/pedagogical-innovation/resources/experiential-education/pedagogy-of-experiential-education/
+Role of Reflection . (n.d.). Brock University. Retrieved August 22, 2023, from https://brocku.ca/pedagogical-innovation/resources/experiential-education/role-of-reflection/#1540497060463-263bfbe4-70ad
+Role of Reflection . (n.d.). Brock University. Retrieved August 22, 2023, from https://brocku.ca/pedagogical-innovation/resources/experiential-education/role-of-reflection/#1540497060463-263bfbe4-70ad
+Smith, D. A. (2023). It’s Time to Recognize Wikipedia as a Health Information Resource. Journal of Consumer Health on the Internet , 27 (2), 210–220. https://doi.org/10.1080/15398285.2023.2211498
+Stevens, J. (n.d.). Podcast Debate. Ecampusontario.pressbooks.pub . Retrieved August 22, 2023, from https://ecampusontario.pressbooks.pub/onlinedesign/chapter/podcast-debate/
+Suggestions for assignment and assessment design – UBC Centre for Teaching, Learning and Technology . (2023, August 7). UBC Centre for Teaching, Learning and Technology. https://ctlt.ubc.ca/resources/assessment-design-in-an-era-of-generative-ai/suggestions-for-assignment-and-assessment-design/
+Teaching textual analysis using Hypothes.is . Pressbooks. https://pressbooks.library.torontomu.ca/pdccguide/chapter/teaching-textual-analysis-using-hypothes-is/
+Trauma-Informed Practices. (n.d.). Brock University. Retrieved August 22, 2023, from https://brocku.ca/pedagogical-innovation/resources/trauma-informed-practices/
+Weissman, J. (2023). ChatGPT is a plague upon education (opinion). Inside Higher Ed | Higher Education News, Events and Jobs . https://www.insidehighered.com/views/2023/02/09/chatgpt-plague-upon-education-opinion
+White, D. (2019, December 12). Assignment | Open Pedagogy Notebook . https://openpedagogy.org/category/assignment/
+Portions modified from CCBYNC University of British Columbia
+Except where otherwise noted, this website is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License .
+In this section
+Academic Plan
+CPI Library
+Experiential Education
+Faculty Spotlight
+Faculty Spotlight: Neta Gordon
+Pride 2026 by Dr. Pauli Gardner
+Teaching and Learning Newsletter
+Teaching Resources
+Academic Integrity
+Accessibility
+Accessibility Considerations for Brightspace: Overview Resource
+Alt-Text Use In Teaching and Learning Spaces
+Assessing Higher-Order Thinking with Multiple-Choice Questions (MCQs)
+Assessment Wrappers and Metacognition
+Asynchronous Discussion Design and Guidance
+Bias in Generative AI and its Implications in Education
+Breaks during Lectures
+Cognitive Load Theory
+Creating Accessible Classroom Resources
+Co-Creating Community Agreements in the Classroom: A Guide for TAs
+Co-Creating Community Agreements in the Classroom: A Faculty Guide
+Designing Assessments to Mitigate the Use of AI Writing Tools
+Developing More Meaningful Multiple-Choice Questions (MCQ)
+Essential Course Requirements
+Benefits and Approaches to Syllabus Sharing and Review with Students
+Flexible Teaching and Learning at Brock University
+Inclusive Considerations for Multimodal Assessments
+Inclusive Pedagogy Considerations to Support First-Generation Students
+Interactive Oral Assessments: Accessible Pedagogy Design Considerations
+Large Class Assessments and Activities
+Learning Styles as Educational Myth
+Making Engagement Accessible
+Making Equity Equitable
+Microaggressions in the Classroom: A Resource for Teaching Teams
+Open Educational Resources
+Pedagogical Strategies to Support Retention
+Pop Quiz Alternatives to Support Inclusive Pedagogy
+Recognizing Visual Bias in Teaching and Assessment Strategies
+Reflecting on Ableist Language in Educational Settings
+Rubrics for Multimodal Assessments
+Strategies to Reduce the Cognitive Load
+Supporting Accessibility in Large Classes
+Supporting Note-Taking Accommodations
+Supporting 2SLGBTQIA+ Learners Through Inclusive Pedagogy
+Teaching with Trauma-Informed Practices
+Trauma-Informed Practices
+What is a rubric?
+What is a Quiz, a Test, and an Exam?
+Working with Teaching Assistants
+CPI Events
+From Dec
+4
+CPI at MIW: Drop-In Consultations
+10:00 AM – 4:00 PM
+From Jan
+18
+Integrating Anti-Racist Approaches in Pedagogical Design
+10:00 AM – 12:00 PM
+From Jan
+23
+TA Workshop: The Self as an Educator
+10:00 AM – 10:50 AM
+From Jan
+23
+TA Workshop: Your Work as an Educator
+11:00 AM – 11:50 AM
+From Jan
+23
+TA Workshop: Growing as an Educator
+12:00 PM – 12:50 PM
+More Events
+Latest news
+September 2026 Teaching and Learning Newsletter
+September 9, 2026
+June 2026 Teaching and Learning Newsletter
+June 29, 2026
+May 2026 Teaching and Learning Newsletter
+May 20, 2026
+April 2026 Teaching and Learning Newsletter
+April 20, 2026
+March 2026 Teaching and Learning Newsletter
+March 20, 2026
+Recent Posts
+September 2026 Teaching and Learning Newsletter
+June 2026 Teaching and Learning Newsletter
+May 2026 Teaching and Learning Newsletter
+April 2026 Teaching and Learning Newsletter
+March 2026 Teaching and Learning Newsletter
+Archives
+September 2026
+June 2026
+May 2026
+April 2026
+March 2026
+February 2026
+January 2026
+December 2025
+November 2025
+October 2025
+September 2025
+August 2025
+July 2025
+May 2025
+April 2025
+March 2025
+February 2025
+January 2025
+December 2024
+November 2024
+October 2024
+September 2024
+August 2024
+June 2024
+May 2024
+March 2024
+February 2024
+January 2024
+December 2023
+November 2023
+October 2023
+September 2023
+August 2023
+June 2023
+May 2023
+March 2023
+February 2023
+December 2022
+November 2022
+October 2022
+September 2022
+August 2022
+March 2021
+February 2021
+January 2021
+October 2020
+September 2020
+June 2020
+April 2020
+September 2018
+June 2018
+February 2018
+December 2017
+Helpful links
+Emergency contacts
+Mental Health and Wellness
+Campus map
+Financial information
+Connect
+Visitor information
+Contact Brock University
+Media relations
+Website feedback
+Give to
+Brock.
+Every gift makes a difference.
+Ways to give
+Copyright &copy; 2026
+Brock University
+Non-discrimination Policy
+University policies
+Privacy Accessibility
+Niagara Region
+1812 Sir Isaac Brock Way
+St. Catharines, ON
+L2S 3A1 Canada
++1 905-688-5550
+Facebook
+X, formerly Twitter
+Instagram
+LinkedIn
+Youtube
+Youtube
+A-Z directory
+We acknowledge the land on which Brock University was built is the traditional territory of the Haudenosaunee (ho-din-anish-shonee) and Anishinaabe (A-nish-shin-aaabee) people, many of whom continue to live and work here today. This territory is covered by the Upper Canada Treaties and is within the land protected by the Dish with One Spoon Wampum agreement. Today, this gathering place is home to many First Nations, Métis and Inuit, and acknowledging reminds us that our great standard of living is directly related to the resources and friendship of Indigenous people.
+Top
+We use cookies to improve your overall web experience. By using our website you consent to our use of cookies in accordance with our Privacy Policy I agree

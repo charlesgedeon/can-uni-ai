@@ -1,0 +1,90 @@
+URL: https://laurentian.ca/generative-ai-language-education/call-for-papers
+Final URL: https://laurentian.ca/generative-ai-language-education/call-for-papers
+Title: Call for Papers | Laurentian University
+Fetched: 2026-12-03
+
+Home
+Generative AI in Language Education
+Call for Papers
+Call for Papers
+Generative AI in Language Education
+Hybrid Format, June 16–17, 2027
+Return to homepage
+Skip to
+Conference Rationale
+Key Themes and Dates
+Submit a Proposal
+Conference Languages
+References
+Conference Rationale
+How do generative algorithmic environments affect processes of linguistic socialization, discursive agency, and identity formation in contemporary linguistic and cultural educational contexts?
+This conference focuses on contexts of language education, including the teaching of first, second, or additional languages, academic literacy, and the didactics of language and discourse, in majority, minority, and marginalized contexts. It aims to examine how generative artificial environments are transforming language teaching and learning practices and processes, as well as the dynamics of agency, identity, and linguistic socialization among learners and instructors.
+The rapid proliferation of generative artificial intelligence systems in schools and universities is transforming language learning, discourse practices, modes of assessment, and the conditions under which knowledge is produced. While early debates focused primarily on normative and policy concerns (e.g., academic integrity, regulation, permitted uses), recent research has increasingly turned to the cognitive, identity-related, and sociopolitical implications of these technologies.
+In applied linguistics and educational sciences, language learning has long been understood not merely as the acquisition of linguistic structures, but as embedded in processes of socialization, interaction, and identity formation (Maccoby, 2014; Maturana, 1975; Bandura, 2001; Loewen & Sato, 2017; Vygotsky et al., 1967; Gee, 2012; Norton, 2014; Norton & Toohey, 2011). These processes are shaped by situational and material conditions and are central to language and cultural education (Atkinson, 2011; van Lier, 2010; Long, 2016; Ellis et al., 2019). In second language contexts, they are reflected in proficiency frameworks ranging from basic communicative acts to complex argumentative discourse (Piccardo et al., 2019; Jezak, 2017).
+With the emergence of large language models (LLMs), these dimensions are being reconfigured within digital and algorithmic environments. Generative AI affects cognition, emotion, linguistic formulation, argumentative structuring, and the authorization of knowledge (Defays, 2018; El Bahlouli, 2024; Chapelle, 2024 ; Kurt & Kurt, 2024; Huettig & Christiansen, 2024). While some studies highlight positive effects on vocabulary development, grammatical acquisition, and learner engagement (Xu et al., 2025; Chen et al., 2025; Dai & Wu, 2025; Levy, 2024), and even on phenomena of anthropomorphization (Chen & Yi, 2024), others point to risks related to cognitive delegation and transformations in forms of engagement (Barcaui, 2025; Zhai et al., 2024), as well as potential cognitive decline associated with prolonged use (Kosmyna et al., 2025).
+At the sociolinguistic level, human—AI interactions constitute spaces where identity, agency, and power are negotiated (Darvin, 2025; Lim & Darvin, 2026). Unequal access to digital resources shapes learners’ agency and their capacity for critical engagement, while prompts and system outputs may index specific ideologies and influence ways of thinking and acting. These processes are further shaped by learners’ psychological dispositions, family environments, and broader sociocultural contexts.
+From a sociopolitical perspective, AI can be understood as a “registry of power” (Crawford, 2021), embedded in platform capitalism and contributing to the reproduction of social and symbolic inequalities (Kelly-Holmes, 2024; Wang, 2025; Buolamwini & Gebru, 2018). These dynamics tend to privilege standardized and monolingual forms of communication and reinforce Anglicist and epistemic biases at semantic, syntactic, and pragmatic levels (Rastier, 2025; Schneider, 2022; Beacco et al., 2021; Dejica et al., 2016; Raus, 2022).
+These issues are particularly salient in multilingual and Indigenous contexts. In Canada, where many Indigenous languages are critically endangered, language revitalization is inseparable from questions of epistemology, community sovereignty, and cultural continuity. Indigenous languages, as carriers of relational ontologies and epistemologies, challenge dominant AI paradigms based on standardization and data extraction, and call for community-led, ethically grounded approaches aligned with principles of Indigenous data sovereignty.
+Taken together, this body of research shows that generative AI is not merely a pedagogical tool, but a complex socio-technical and cultural environment that reshapes the cognitive, linguistic, identity-related, and political conditions of language learning and knowledge production. It also highlights the need to rethink Critical Digital Literacy (CDL) in light of the probabilistic logics, infrastructures, and regimes of algorithmic authority associated with generative systems. At the same time, empirical research on AI-mediated socialization and identity formation in educational contexts remains limited.
+Against this background, the conference seeks to foster an interdisciplinary dialogue among researchers, educators, graduate students, and community partners to critically examine the implications of generative AI for language education. By bringing together theoretical, empirical, and practice-based perspectives, it aims to advance a deeper understanding of how generative AI is reshaping language learning, teaching, identity, agency, and linguistic and cultural socialization across diverse educational contexts.
+Key Themes and Dates
+Key Themes
+Linguistic socialization in generative environments
+Discursive agency and power relations
+Identity construction in AI-mediated contexts
+Teaching and learning practices in language education
+Academic literacy and discourse didactics
+Language education in minority and marginalized contexts
+Key dates:
+Abstract submission deadline: October 30, 2026
+Notification of acceptance: December 30, 2026
+Conference dates: June 16–17, 2027
+Submit a Proposal
+Disciplines
+View Disciplines
+Abstracts
+View Abstracts
+Submission Guidelines
+View Submission Guidelines
+Conference Languages
+Presentations may be delivered in English, French, or Indigenous languages; where relevant, presenters are encouraged to provide translations or supporting materials to facilitate accessibility.
+References
+View References
+Atkinson, D. (2011). Alternative approaches to second language acquisition (1st ed.). Routledge.
+Bandura, A. (2001). Social cognitive theory: An agentic perspective. Annual review of psychology , 52(1), 1–26.
+Barcaui, A. (2025). ChatGPT as a cognitive crutch: Evidence from a randomized controlled trial on knowledge retention. Social Sciences & Humanities Open, 12 , Article 102,287. https://doi.org/10.1016/j.ssaho.2025.102287
+Beacco, J.-C., Herreras, J., & Tremblay, C. (2021). Traduction automatique et usages sociaux des langues : Quelles conséquences pour la diversité linguistique ? Observatoire européen du plurilinguisme , 242. https://doi.org/10.3917/oep.beacc.2021.01
+Buolamwini, J., Gebru, T. Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification. Proceedings of Machine Learning Research 81:1—15, 2018 Conference on Fairness, Accountability, and Transparency
+Chapelle, C. A. (2024). Open generative AI changes a lot, but not everything. The Modern Language Journal, 108 (2), 534–540. https://doi.org/10.1111/modl.12927
+Chen, Q. Q., & Yi, Y. (2024). Mindsets and mirrors: How growth mindsets shape anthropomorphism in AI-enabled technologies. Psychology & Marketing, 41 (12), 3072–3090. https://doi.org/10.1002/mar.22108
+Chen, A., Zhang, Y., Jia, J., Liang, M., Cha, Y., & Lim, C. P. (2025). A systematic review and meta-analysis of AI-enabled assessment in language learning: Design, implementation, and effectiveness. Journal of Computer Assisted Learning, 41 (1). https://doi.org/10.1111/jcal.13064
+Crawford, K. (2021). Atlas of AI: Power, politics, and the planetary costs of artificial intelligence . Yale University Press.
+Dai, L., & Wu, F. (2025). An AI-powered conversational system for college students learning English as a second language. Education and Information Technologies, 30 (16), 23393–23417. https://doi.org/10.1007/s10639-025-13640-3
+Darvin, R. (2025). Identity and investment in the age of generative AI. Annual Review of Applied Linguistics, 45 , 10–27. https://doi.org/10.1017/S0267190525100135
+Defays, J.-M. (2018). Chapitre I. Analyser les enjeux, les principes et le cadre de la didactique des langues et des cultures. In Enseigner le français — Langue étrangère et seconde (pp. 11–26). Mardaga.
+Dejica, D., Hansen, G., Sandrini, P., & Para, I. (Eds.). (2016). Language in the digital era: Challenges and perspectives . De Gruyter Open. https://doi.org/10.1515/9783110472059
+El Bahlouli, Y. (2024). L’impact pédagogique des agents conversationnels en éducation : revue de littérature scientifique. Le Français aujourd’hui, 226 (3), 27– 38. https://doi.org/10.3917/lfa.226.0027
+Ellis, R., Skehan, P., Li, S., Shintani, N., & Lambert, C. (2019). Task-based language teaching: Theory and practice . Cambridge University Press.
+Gee, J. P. (2012). Social linguistics and literacies: Ideology in discourses (4th ed.). Routledge.
+Huettig, F., & Christiansen, M. H. (2024). Can large language models counter the recent decline in literacy levels? An important role for cognitive science. Cognitive Science , 48(8), e13487. https://doi.org/10.1111/cogs.13487
+Jezak, M. (2017). Language is the key: the Canadian language benchmarks model (M. Jezak, Ed.; 1st ed.). University of Ottawa Press/Les Presses de l’Université d’Ottawa.
+Kelly-Holmes, H. (2024). Artificial intelligence and the future of our sociolinguistic work. Journal of Sociolinguistics, 28 (5), 3—10. https://doi.org/10.1111/josl.12678
+Kosmyna, N., Hauptmann, E., Yuan, Y. T., Situ, J., Liao, X.-H., Beresnitzky, A. V., Braunstein, I., & Maes, P. (2025). Your brain on ChatGPT: Accumulation of cognitive debt when using an AI assistant for essay writing tasks. arXiv . https://doi.org/10.48550/arXiv.2506.08872
+Kurt, G., & Kurt, Y. (2024). Enhancing L2 writing skills: ChatGPT as an automated feedback tool. Journal of Information Technology Education, 23 , 24. https://doi.org/10.28945/5370
+Levy, M. (2024). Computer-assisted language learning: Context and conceptualization . Clarendon. https://doi.org/10.1093/oso/9780198236320.001.0001
+Lim, K. Y., & Darvin, R. (2026). Critical digital literacies, generative AI, and the negotiation of agency in human-AI interactions. System, 136 , Article 103,904. https://doi.org/10.1016/j.system.2025.103904
+Loewen, S., & Sato, M. (Eds.). (2017). The Routledge handbook of instructed second language acquisition . Routledge.
+Long, M. H. (2016). Second language acquisition and task-based language teaching . Wiley Blackwell.
+Maccoby, E. E. (2014). Historical overview of socialization: Research and theory. In P. D. Hastings & J. E. Grusec (Eds.), Handbook of Socialization . Guilford Publications.
+Maturana, H. R. (1975). The organisation of the living: A theory of the living organisation. International Journal of Man—Machine Studies, 7 (3), 313–332.
+Norton, B. (2014). Identity and language learning: Extending the conversation (2nd ed.). Multilingual Matters. https://doi.org/10.21832/9781783090563
+Norton, B., & Toohey, K. (2011). Identity, language learning, and social change. Language Teaching, 44 (4), 412–446. https://doi.org/10.1017/S0261444811000309
+Piccardo, E., North, B., & Goodier, T. (2019). Broadening the scope of language education: Mediation, plurilingualism, and collaborative learning: The CEFR Companion Volume. Je-LKS, 15 (1). https://doi.org/10.20368/1971-8829/1612
+Rastier, F. (2025). L’I.A. m’a tué. Comprendre un monde post-humain . Paris : Éditions Intervalles.
+Raus, R. (2022). La traduction des discours européens sur l’intelligence artificielle entre effets de sens et « capitalisme de surveillance ». Mots. Les langages du politique , 128 (1), 65–84. https://doi.org/10.4000/mots.29325
+Schneider, B. (2022). Multilingualism and AI: The Regimentation of Language in the Age of Digital Capitalism. Signs and Society (Chicago, Ill.) , 10 (3), 362–387. https://doi.org/10.1086/721757
+van Lier, L. (2010). The ecology of language learning: Practice to theory, theory to practice. Procedia—Social and Behavioral Sciences, 3 , 2–6. https://doi.org/10.1016/j.sbspro.2010.07.005
+Wang, Y. (2025). Reducing anxiety, promoting enjoyment and enhancing overall English proficiency: The impact of AI-assisted language learning in Chinese EFL contexts. British Educational Research Journal . https://doi.org/10.1002/berj.4187
+Xu, G., Yu, A., & Liu, L. (2025). A meta-analysis examining AI-assisted L2 learning. International Review of Applied Linguistics in Language Teaching . https://doi.org/10.1515/iral-2024-0213
+Vygotsky, L. S., Hanfmann, E., & Vakar, G. (1967). Thought and language . M.I.T. Press, Massachusetts Institute of Technology.
+Zhai, C., Wibowo, S., & Li, L. D. (2024). The effects of over-reliance on AI dialogue systems on students’ cognitive abilities: A systematic review. Smart Learning Environments, 11 (1), Article 28. https://doi.org/10.1186/s40561-024-00316-7
