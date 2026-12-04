@@ -131,3 +131,13 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
   .marks{gap:10px;font-size:12px}
 }
 .help p.small{color:var(--muted);font-size:14px}
+
+/* home rows */
+.trows{display:flex;flex-direction:column;margin-top:4px}
+.trow{display:grid;grid-template-columns:minmax(0,1fr) minmax(80px,180px) 2.5em;gap:16px;align-items:center;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.trow:first-child{border-top:0}
+.trow:hover .trow__txt{color:var(--maroon);text-decoration:underline}
+.trow__bar{height:6px;border-radius:3px;background:#E8E2DE;overflow:hidden}
+.trow__bar span{display:block;height:100%;background:var(--maroon)}
+.trow__n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+@media (max-width:600px){.trow{grid-template-columns:minmax(0,1fr) 2.5em}.trow__bar{grid-column:1/-1;grid-row:2}}

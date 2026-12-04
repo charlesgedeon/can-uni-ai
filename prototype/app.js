@@ -75,6 +75,7 @@ function route() {
   let section = parts[0] || "home";
   const main = $("#main");
   if (section === "home") main.innerHTML = home();
+  else if (section === "home-v1") { main.innerHTML = homeV1(); section = "home"; }
   else if (section === "browse") main.innerHTML = browse(params);
   else if (section === "u" && BY_SLUG[parts[1]]) main.innerHTML = university(BY_SLUG[parts[1]]);
   else if (section === "insights" && parts[1]) main.innerHTML = insight(parts[1]);
@@ -90,7 +91,54 @@ window.addEventListener("hashchange", route);
 
 /* ---------- home ---------- */
 function count(tag) { return instsWith([tag]).size; }
+const PLAIN = {
+  "Student-facing guidance": "Write guidance for students",
+  "Students or community consulted": "Say students or the community helped shape it",
+  "AI literacy support for students": "Offer students AI literacy support",
+  "Assessment or outcomes rethought": "Help instructors redesign assessment",
+  "Disclosure of AI use": "Ask students to disclose AI use",
+  "Detectors discouraged": "Advise against AI detectors",
+  "Training or consultations": "Offer instructors training or consultations",
+  "Syllabus language": "Require or offer syllabus wording",
+  "Program or discipline adaptation": "Let programs set their own rules",
+  "Backed by formal policy": "Back it with a senate or board policy",
+  "Named committee": "Name a committee or working group",
+  "Default rule": "Say what applies when the syllabus is silent",
+  "Review cycle": "Commit to reviewing it on a schedule",
+};
 function home() {
+  const total = PUBLISHED.length;
+  const latest = INSIGHTS[0];
+  return `
+  <div class="col">
+    <section class="hero">
+      <p class="kicker">December 2026 · 98 institutions, ${total} publish AI guidance · <a href="#/about">an experiment in AI reading AI policy</a></p>
+      <h1>How Canadian universities are handling generative AI in teaching</h1>
+      <p class="lede">Four questions, answered from what each institution publishes. No scores, no rankings.</p>
+      <div class="search" style="margin-top:34px">
+        <label for="hq" style="position:absolute;left:-9999px">Search universities and topics</label>
+        <input id="hq" type="search" autocomplete="off" placeholder="Find a university or a topic, e.g. syllabus"
+          role="combobox" aria-expanded="false" aria-controls="hq-drop">
+        <div id="hq-drop" class="drop" role="listbox" hidden></div>
+      </div>
+    </section>
+    <p class="small" style="margin-bottom:14px">Each number counts institutions, out of the ${total} that publish AI guidance. Click a row to read their wording.</p>
+    ${CORE.map(d => `<section class="q">
+        <p class="label">${esc(d.label)}</p>
+        <h2>${esc(d.q)}</h2>
+        <div class="trows">${d.tags.map(t => ({ t, n: count(t.name) })).sort((a, b) => b.n - a.n).map(({ t, n }) => `
+          <a class="trow" href="${link({ dim: d.id, tag: t.name })}">
+            <span class="trow__txt">${esc(PLAIN[t.name] || t.name)}</span>
+            <span class="trow__bar" aria-hidden="true"><span style="width:${(n / total * 100).toFixed(1)}%"></span></span>
+            <span class="trow__n">${n}</span>
+          </a>`).join("")}
+        </div>
+      </section>`).join("")}
+    <p style="margin-top:36px;color:var(--ink-2)">Latest insight: <a href="#/insights/${latest.id}">${esc(latest.title)}</a></p>
+    <p class="small" style="margin-top:12px"><a href="#/home-v1">Compare with the previous homepage</a></p>
+  </div>`;
+}
+function homeV1() {
   const lines = {
     students: `${count("Student-facing guidance")} write guidance for students, but only ${count("Students or community consulted")} say students or the wider community helped shape it.`,
     assessment: `${count("Disclosure of AI use")} ask students to disclose AI use. Fewer, ${count("Assessment or outcomes rethought")}, help instructors redesign assessment itself, and ${count("Detectors discouraged")} advise against AI detectors.`,
