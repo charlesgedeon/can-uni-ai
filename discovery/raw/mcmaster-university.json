@@ -16,7 +16,7 @@
  "sitemaps": 61,
  "sitemapUrls": 7795,
  "crawled": 120,
- "rawMatches": 156,
+ "rawMatches": 158,
  "allMatchedUrls": [
   "https://libguides.mcmaster.ca/ai-tools-for-research",
   "https://libguides.mcmaster.ca/gen-ai",
@@ -107,6 +107,7 @@
   "https://provost.mcmaster.ca/office-of-the-provost-2/generative-artificial-intelligence-2/",
   "https://dailynews.mcmaster.ca/worthmentioning/microsoft-copilot-now-available-to-students/",
   "https://provost.mcmaster.ca/generative-artificial-intelligence-2/task-force-on-generative-ai-in-teaching-and-learning/",
+  "https://provost.mcmaster.ca/generative-artificial-intelligence-2/generative-ai-for-educators/%7BLink%7D",
   "https://provost.mcmaster.ca/generative-artificial-intelligence-2/generative-ai-for-students/%7BLink%7D",
   "https://provost.mcmaster.ca/generative-artificial-intelligence-2/what-is-generative-ai-2/",
   "https://provost.mcmaster.ca/generative-artificial-intelligence-2/module-overview-2/",
@@ -215,7 +216,7 @@
    "finalUrl": "https://libguides.mcmaster.ca/cite-gen-ai",
    "kind": "html",
    "title": "Introduction - How Do I Cite Generative AI? - McMaster LibGuides at McMaster University",
-   "textLength": 6549,
+   "textLength": 6548,
    "aiMentions": 86,
    "text": "Introduction - How Do I Cite Generative AI? - McMaster LibGuides at McMaster University\nSkip to Main Content\nSearch this Guide\nSearch\nHow Do I Cite Generative AI?: Introduction\nA guide for citing AI-generated content in APA, Chicago, IEEE, MLA and Vancouver styles.\nIntroduction\nGuide Overview\nUsing Generative AI at McMaster\nCiting vs. Acknowledging Generative AI\nWhy Cite Generative AI Content?\nSaving / Sharing Generative AI\nCitation Styles\nAPA\nChicago\nIEEE\nMLA\nVancouver\nFeedback\nSee also: Acknowledging Generative AI Use\nThis link opens in a new window\nGuide Overview\nWelcome to the guide for citing AI-generated content in a variety of citation styles.\nIn this guide, you'll find the following sections:\nIntroduction covers guidelines for the use of generative AI at McMaster , includes tips on when to cite or acknowledge generative AI , some reasons for citing generative AI , and strategies for saving and sharing generative AI output.\nCitation Styles provides the latest recommendations for citing generative AI from APA, Chicago, IEEE, MLA, and Vancouver styles, along with illustrative examples.\nFeedback can help us improve this guide. Please share your comments and suggestions.\nUsing Generative AI at McMaster\nIn the context of your coursework or research, it is important to verify the appropriateness of AI use with your instructors or research supervisors prior to integrating these tools into your work.\nUsing generative AI when its use has not been explicitly permitted by your instructor or research supervisor may constitute a violation of McMaster’s academic integrity or research integrity policies. We encourage you to familiarize yourself with the guidelines on the use of generative AI at McMaster University .\nUnless otherwise stated in your course outline / syllabus or in writing by your research supervisor, you should assume that the use of generative AI is prohibited. If the use of generative AI has been approved by your instructor or research supervisor, then this guide can help you with citing AI-generated content.\nCiting vs. Acknowledging Generative AI\nGenerative AI used in any context within a course or in research should be cited or acknowledged. Below are some tips to help you decide which type of attribution is most appropriate. If you are unsure whether to cite or acknowledge generative AI, check with your instructor or research supervisor.\nCiting\nAcknowledging\nCite whenever you paraphrase, quote or directly reproduce any output of a generative AI tool in your own work. For example: text, images, video, data, etc.\nAcknowledge whenever you use a generative AI tool to support your work (i.e., as tutor, editor, coach, assistant). For example: revising text, proofreading, brainstorming or developing ideas, translating text, etc.​ ​\nInclude the citation in both a Note ​(in-text, footnote or endnote) and Bibliography or Reference List. ​\nInclude the acknowledgement in your text, in an appendix, or another suitable location [check with your instructor or research supervisor].\nTo cite generative AI in your work using APA, Chicago, IEEE, MLA, or Vancouver style, consult the following guide:\nHow Do I Cite Generative AI?\nTo acknowledge the use of generative AI in your work, consult the templates, logbook and/or guidelines & policies in the following guide:\nHow Do I Acknowledge Generative AI?\nWhy Cite Generative AI Content?\nBy full and correctly citing AI generated content, you are:\nUpholding the principle of academic integrity by giving d"
   },
@@ -631,9 +632,9 @@
    "finalUrl": "https://mi.mcmaster.ca/",
    "kind": "html",
    "title": "MacPherson Institute – MacPherson Institute, McMaster University",
-   "textLength": 1158,
+   "textLength": 1151,
    "aiMentions": 5,
-   "text": "Home\nWhat We Offer\nProfessional Development Learn More\nLearn More\nCurriculum Development Learn More\nLearn More\nTeaching and Learning Scholarship Learn More\nLearn More\nEducational Technology Learn More\nLearn More\nSubscribe to our newsletter\nThe MacPherson Memo is our weekly teaching and learning newsletter that includes timely information about events and conferences, professional development opportunities and other teaching and learning updates and information.\nSubscribe\nFrom Our Blog\nSpotlight on SOTL: Bridging the Gap in Trauma-Informed Pedagogy\nSpotlight on SOTL\nNovember 24, 2026\nThe Case Study That Talks Back: GenAI Agents Running a Live Case\nTeaching in the Age of AI\nNovember 11, 2026\nMacEduStack: A Generative AI Assessment Development Tool\nTeaching in the Age of AI\nNovember 4, 2026\nAll Posts\nInformation Box Group\nEvents\nInnovations in Education Conference 2026\nConference\nDec 1, 2026 to Dec 3, 2026\n10:00AM to 2:00PM\nMonthly Writing Days at MacPherson\nProfessional Development\nDec 11, 2026\n9:30AM to 4:00PM\nSessional and Part-Time Faculty Orientation to Teaching and Learning\nProfessional Development\nJan 7, 2027\n1:30PM to 3:30PM\nAll Events"
+   "text": "Home\nWhat We Offer\nProfessional Development Learn More\nLearn More\nCurriculum Development Learn More\nLearn More\nTeaching and Learning Scholarship Learn More\nLearn More\nEducational Technology Learn More\nLearn More\nSubscribe to our newsletter\nThe MacPherson Memo is our weekly teaching and learning newsletter that includes timely information about events and conferences, professional development opportunities and other teaching and learning updates and information.\nSubscribe\nFrom Our Blog\nSpotlight on SOTL: Bridging the Gap in Trauma-Informed Pedagogy\nSpotlight on SOTL\nNovember 24, 2026\nThe Case Study That Talks Back: GenAI Agents Running a Live Case\nTeaching in the Age of AI\nNovember 11, 2026\nMacEduStack: A Generative AI Assessment Development Tool\nTeaching in the Age of AI\nNovember 4, 2026\nAll Posts\nInformation Box Group\nEvents\nMonthly Writing Days at MacPherson\nProfessional Development\nDec 11, 2026\n9:30AM to 4:00PM\nSessional and Part-Time Faculty Orientation to Teaching and Learning\nProfessional Development\nJan 7, 2027\n1:30PM to 3:30PM\nMonthly Writing Days at MacPherson\nProfessional Development\nJan 15, 2027\n9:30AM to 4:00PM\nAll Events"
   },
   {
    "url": "https://uts.mcmaster.ca/microsoft-copilot/",

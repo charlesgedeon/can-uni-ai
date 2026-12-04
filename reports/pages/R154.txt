@@ -1,0 +1,128 @@
+URL: https://genai.ubc.ca/guidelines-for-all-uses-of-genai-in-teaching-learning/
+Final URL: https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/
+Title: Guidelines for all uses of GenAI in Teaching & Learning - Generative AI
+Fetched: 2026-12-03
+
+Guidelines for all uses of GenAI in Teaching & Learning - Generative AI
+Search
+Artificial Intelligence
+Home
+UBC Guidance
+Principles
+Teaching & Learning Guidelines
+Guidelines for all uses of GenAI in Teaching & Learning
+Teaching with GenAI
+Learning with GenAI
+Academic Integrity Guidelines
+AI Committee
+Goals
+Terms of reference
+Subcommittees
+Privacy & Risk
+Training Hub
+Training Hub for Students
+Training Hub for Faculty
+Training Hub for Staff
+News
+Home / UBC Guidance / Teaching & Learning Guidelines / Guidelines for all uses of GenAI in Teaching & Learning
+UBC Guidance
+Principles
+Teaching & Learning Guidelines
+Guidelines for all uses of GenAI in Teaching & Learning
+Learning with GenAI
+Teaching with GenAI
+Academic Integrity Guidelines
+Faculty of Medicine Artificial Intelligence (AI) Strategy
+Guidelines for all uses of GenAI in Teaching & Learning
+It is important to distinguish between two kinds of student use of GenAI: (1) use for personal learning, where students may explore these tools to enhance their study practices, skills, and academic success; and (2) use in assessed academic work, where instructors and programs set the rules and conditions for acceptable use. The guidelines that follow should be read with this distinction in mind.
+1a. Developing literacy about GenAI
+It is helpful for students, faculty, and staff to develop foundational literacy about GenAI tools and platforms, to support responsible, ethical, and effective use. This includes information about functionality, possible opportunities and benefits for teaching and learning, as well as potential challenges such as how they can be used to commit academic misconduct, how they can violate privacy, intellectual property and Indigenous data sovereignty rights, and risks of reproducing and perpetuating bias and inequities. Such learning takes time and effort, and will need to be gradually built up over time and updated as technology changes.
+UBC has resources available for learning about and experimenting with GenAI. These are updated with new information and events as they become available, and further resources will continue to be developed.
+The UBC GenAI website has information about the UBC GenAI Steering Committee and subcommittees, broad institutional guidelines, and links to other resources within and beyond UBC.
+The UBC AI in Teaching and Learning website provides resources, FAQs, faculty stories, and professional development opportunities.
+The New Frontiers: Teaching with AI blog from the CTL at UBCO provides information and resources on teaching and learning with GenAI.
+The UBC Academic Integrity website has information and a FAQ about GenAI and academic integrity and course guideline information for the syllabus.
+The Guide on Generative AI and ChatGPT from the UBC Library includes information on citing and evaluating outputs from GenAI tools.
+1b. Academic integrity
+Permitted use
+Instructors, supervisors, and programs should clearly communicate to students the permitted and/or prohibited use of GenAI in their academic work, and the rationale for these decisions. Use of GenAI that does not follow the rules set for assessed work in a given course may be considered academic misconduct. Please see the UBC academic integrity website FAQ on generative AI for details.
+Students may use GenAI tools for personal study and skill development, provided this use complies with university policies and does not involve submitting others’ work or intellectual property without permission.
+Course Guidelines and Syllabus Statements
+It is important for instructors to set clear expectations around the use of GenAI tools in their course and in their syllabus, as with any other tool or mode of working (group work, etc.), and reinforce this messaging throughout the term.
+Students may be navigating differing levels of GenAI permissions in multiple courses so communicating expectations in a clear and straightforward manner is essential.
+Syllabus statements and course guidelines should make clear the distinction between acceptable use of GenAI for personal learning and study (which students are free to do) and the specific rules governing use in assessed coursework. Providing concrete examples of both permissible and prohibited uses helps students navigate these expectations.
+Consider that different approaches may be needed for different assessments. For example, while in a course it may make sense to restrict AI usage for exams, it may be that student use of AI to generate an outline for an essay, or to proofread an essay, could fit with the course learning goals. Your AI course guidelines may need to be granular to specific assessments, or even to separate stages of some assessments.
+Consider also that there are various kinds of GenAI, including functionality built into existing applications such as grammar checkers, word processing tools, and others. It is helpful to be as specific as possible in what kinds of GenAI functionality is or is not permissible.
+The UBC Academic Integrity website has information on developing and communicating course guidelines for use of GenAI on assessed work.
+Citation and attribution
+If GenAI tools are allowed for student use in assessed work, educators should make it clear to students when and how they should acknowledge its use, such as through citation, and students should follow those guidelines.
+Educators should consider the range of GenAI tools available, including that some are embedded in other tools, decide whether and what kinds of uses of GenAI should be cited, and make that clear to students.
+If students are not sure whether and how to acknowledge use of GenAI for their academic work, they should reach out to their instructors or supervisors to clarify expectations.
+The UBC Library’s LibGuide on Generative AI provides information on how to cite the use of GenAI tools in multiple citation styles.
+Detection
+The use of applications to detect AI-generated content is strongly discouraged at this time, due to concerns about effectiveness, accuracy, bias, privacy, and intellectual property.
+Instructors should not submit student academic work or personal information to AI detectors that have not undergone a UBC Privacy Impact Assessment (PIA) and been approved for this use.
+As of Fall 2025, no AI detection tools have undergone a UBC PIA. The AI in Teaching and Learning website has a web page on current status of PIAs for generative AI tools at UBC and we continue to monitor available tools.
+The announcement about UBC’s decision not to enable the AI detection feature in TurnItIn provides further information about concerns with AI detectors.
+Not using AI detectors does not mean giving up on academic integrity. There are things instructors can do proactively and responsively to encourage ethical and transparent use of AI tools in their classes and promote academic integrity.
+Instead of AI detectors, some of the approaches to evaluating possible academic misconduct that educators have used before the broad availability of GenAI may also be effective when considering inappropriate use of GenAI. These include comparing work produced out of class to work produced in class, or having an exploratory conversation with students about their work.
+Academic Integrity processes
+If instructors or supervisors suspect that GenAI has been used inappropriately by students for their academic work, they should follow existing academic misconduct processes.
+The academic integrity website includes an overview of the academic misconduct process for instructors. Be sure to also follow procedures and guidelines in your specific department, program, or Faculty.
+Students who have questions or concerns about GenAI and academic misconduct, and who would like support and/or advocacy, can reach out to the following:
+The Office of the Ombudsperson for Students (both campuses)
+The SUO Advocacy Office (UBCO)
+The AMS Advocacy Office (UBCV)
+The Graduate Student Society Peer Support Services (UBCV)
+Designing assessments to support academic integrity
+Educators can test the resiliency of their own assignments and assessments against the capabilities of GenAI tools if they choose, by submitting their assignment instructions to a GenAI platform to understand its capabilities and limitations.
+If educators decide to carry out such tests, they should only submit material that is their own, or for which they have received express permission to submit for this purpose.
+Before doing so, they should consider that this content could be used to train GenAI tools and could emerge publicly, depending on the tool used and the specific application settings
+The AI in Teaching and Learning website and the New frontiers: Teaching with AI blog provide information on resources, events, and other supports related to designing assignments and assessments that either use GenAI or that mitigate against its use for academic integrity purposes.
+E.g., the CTLT has a resource on AI and Assessments which is updated over time as technology changes.
+Some educators may choose to have more in-class assessments to mitigate the use of GenAI. The CTLT at UBCV maintains a resource (jointly created with the UBCV Centre for Accessibility) on accommodations considerations for in – class assessments , which may be helpful for those considering this option.
+1c. Indigenous data sovereignty, protocols, and risks of harm
+There are diverse views of GenAI amongst Indigenous peoples and communities; the information and guidelines in this section should not be taken as representative of the views of all Indigenous people regarding GenAI.
+Indigenous Strategic Plan: Use of GenAI tools should uphold UBC’s commitments, goals, and actions in the current UBC Indigenous Strategic Plan ; ensuring our work supports these is the responsibility of all at UBC.
+Indigenous data sovereignty & community protocols:
+Indigenous peoples have the right to steward their data according to their own community protocols. GenAI poses a risk to Indigenous data sovereignty by reproducing Indigenous knowledges, information, and data without the express permissions and protocols of Indigenous communities.
+There are several principles and practice guidelines related to Indigenous data sovereignty, including the First Nations OCAP principles (Ownership, Control, Access, and Possession), the National Inuit Strategy on Research the Principles of Ethical Métis Research, and the Indigenous rights in data from the Global Indigenous Data Alliance. Please note that these resources have been created by Indigenous organizations but should not be taken as representative of the governing protocols of specific Indigenous communities.
+GenAI tools that are trained on and that produce information that is owned by Indigenous peoples and communities violate Indigenous data sovereignty. In their very design and development, GenAI tools do not uphold the UN Declaration on the Rights of Indigenous Peoples (including Articles 3 and 4, on the rights to self-determination and self-government), which has been adopted into Canadian federal law (2021) and BC provincial law (2019). In addition, UBC has committed to upholding UNDRIP through the Indigenous Strategic Plan (2020).
+Using GenAI to generate learning materials may violate Indigenous data sovereignty, such as by inputting Indigenous works into a GenAI tool without consultation or consideration of how the data will be stored, used, and shared. Using content generated by GenAI that includes or is based on Indigenous data may also violate Indigenous data sovereignty.
+Harmful outputs: GenAI tools can produce false, stereotyped, discriminatory and otherwise harmful information about Indigenous peoples and communities.
+Critical and responsible use: Below are considerations to help address the risks involved with GenAI tools and Indigenous knowledges, information, and other data. Given the concerns noted above these risks cannot be alleviated entirely.
+Learn about and follow principles related to Indigenous data sovereignty in any use of GenAI, such as those noted above. This includes:
+Do not input into GenAI tools any data, knowledge, or creative works by Indigenous peoples or communities without their express permission.
+Be aware that outputs from GenAI may share Indigenous knowledges outside the control or protocols of Indigenous communities. Instead of using and sharing information about Indigenous peoples and communities from GenAI tools, seek information from Indigenous sources.
+Take responsibility for your use and/or sharing of materials about Indigenous peoples generated by GenAI, and for the possible harms that may result.
+Do not rely on outputs from GenAI in efforts to include Indigenous content, knowledges, methodologies and approaches in teaching and learning.
+Do not use GenAI tools to learn about Indigenous histories and knowledges.
+There are many opportunities at UBC to learn, through resources, workshops, and events. Prioritize developing relationships with others as you learn and implement strategies for decolonizing teaching and learning, including participating in workshops and events led by Indigenous-focused units at UBC as well as public events led by Indigenous communities.
+1d. Ethical considerations
+UBC plans and commitments: Use of GenAI tools should uphold UBC’s commitments, strategies, and actions related to equity, anti-racism, accessibility, sustainability, and wellbeing as laid out in multiple plans and frameworks, including the StEAR framework , the Climate Action Plan 2030 , the Climate Emergency Task Force Report , the Wellbeing Strategic Framework , and the UBC Accessibility Plan (in progress).
+Ethical benefits of GenAI: In some cases, GenAI can support inclusion, accessibility, and other ethical considerations. For example, GenAI tools can support learners with disabilities by being used to produce information in visual or audio formats in addition to text, to create captions for videos and alternative text for images, to help with focus and organization of writing or other tasks, and more.
+Biased and harmful outputs, reproducing systemic inequities: GenAI tools are trained on large amounts of data that reflect social and cultural biases and dominant norms and values. These biases, and even discriminatory content that gets past guardrails built into many GenAI tools, can appear in outputs. Use of GenAI tools therefore can reproduce and further entrench systemic inequities.
+Keep these considerations in mind when deciding whether or how to use GenAI tools in teaching and learning activities, and talk with students about these risks.
+Harm from false information : GenAI tools can produce confident-sounding but false information that in some cases can lead to harm to individuals or communities.
+Do not assume that what is produced by GenAI tools is true; double check the information by consulting other sources.
+UBC Librarians can support students with information literacy, including teaching how to critically evaluate false or misleading outputs from GenAI and working with instructors to provide course-specific training for students in information literacy and other topics. See the UBC Library’s resource on evaluating information from generative AI and the UBC Library Instruction webpages, UBCV and UBCO , for more information.
+Human oversight and responsibility: Those who use GenAI tools in teaching and learning should review outputs for possible harms to the best of their ability before sharing with others and take responsibility for redressing or mitigating harms that may result from the use of GenAI-generated content, including potential violations of UBC’s commitment to a respectful e nvironment.
+Inequitable access: It is important to recognize that UBC community members will have varying levels of access to GenAI tools, whether due to bandwidth, geographic location, costs for more powerful models, digital inaccessibility of some tools and platforms, or for other reasons.
+Keep this in mind when deciding whether and how to use GenAI in teaching and learning activities (also discussed further below under “Teaching with GenAI”).
+Note that all faculty, staff and students have access to a Microsoft Copilot chatbot through UBC’s Microsoft license. Refer to the Microsoft Copilot page on the AI in Teaching and Learning website for more information.
+Sustainability: Training and using GenAI, depending on the models used, can lead to consumption of large amounts of energy and water. To support UBC’s commitments to sustainability and addressing the climate emergency, consider only using GenAI when doing so will have a significant benefit to teaching and learning activities, limiting use where it will be less impactful.
+Review AI and Sustainability—Our Responsibility for evolving information and recommendations, and join the conversation on this topic.
+1e. Privacy, security, confidentiality
+Many of the guidelines below are based on the Generative AI tools guidelines from the UBC Privacy Matters website. Note that privacy and confidentiality guidelines are based on legal and/or UBC policy requirements.
+Privacy and confidentiality guidelines are based on legal and/or UBC policy requirements. Review the PIA Guidelines for Artificial Intelligence Solutions on the Privacy Matters PIA guidance web page for more information.
+Privacy Impact Assessments (PIA): In line with the British Columbia Freedom of Information and Protection of Privacy Act (FIPPA), instructors or teaching assistants cannot require that students use GenAI or any other technology tool that requires them to share personal information (such as name, student number, personal email address or phone number) unless that tool has undergone a UBC PIA review and been approved for use with personal information.
+The Privacy impact assessments for GenAI instructional use web page provides an up-to-date list of which GenAI tools have undergone a PIA review and explains whether and how those tools can be required for student use in courses.
+Privacy & confidentiality: In line with FIPPA and UBC Information Security Standards , do not share any personal, private, or confidential information when interacting with GenAI tools that have not undergone a PIA review and have not been approved for use with such information, as this data may be available to vendors, could be used for training models, and could end up in later outputs.
+This includes information such as names and personal email addresses of students, faculty, and staff; student numbers; and grades attached to identifiable students. It also includes anything that you would not, or do not have permission to make public, such as exam questions or other confidential data or materials.
+Most GenAI tools can only be used in teaching and learning at UBC with low risk information. As of Fall 2025, no GenAI tools have been approved for use at UBC with personal or other sensitive information.
+The status of PIA review and how some GenAI tools may or may not be required for student use in courses is listed on the Privacy impact assessments for GenAI instructional use web page.
+Terms of Service: It is recommended to review the Terms of Service and Privacy Policies of any GenAI tools you plan to use for teaching and/or learning, so you can decide whether you are comfortable with what data is collected and how it is used. Instructors should also discuss these with students if asking them to use GenAI tools.
+Use of data for training: Some GenAI tools offer the possibility of opting out of use of one’s input data for training models, which is recommended for privacy purposes. In some tools you can opt out of saving chat history, which will usually mean inputs will not be used for training.
+The guidance for use of Microsoft Copilot at UBC , for example, notes that starting a new chat will clear the chat history.
+1f. Copyright and intellectual property
+GenAI tools are often developed using large datasets, which might include copyr

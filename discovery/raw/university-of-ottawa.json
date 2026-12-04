@@ -9,13 +9,15 @@
   "sites.telfer.uottawa.ca"
  ],
  "sitemaps": 11,
- "sitemapUrls": 11895,
+ "sitemapUrls": 12179,
  "crawled": 122,
- "rawMatches": 16,
+ "rawMatches": 18,
  "allMatchedUrls": [
+  "https://uottawa.libguides.com/ia_generative",
   "https://www.uottawa.ca/about-us/artificial-intelligence/ai-tools-resources",
   "https://saea-tlss.uottawa.ca/en/course-design/artificial-intelligence-ai",
   "https://www.uottawa.ca/library/copyright/additional-resources/generative-ai",
+  "https://www.uottawa.ca/bibliotheque/droit-auteur/ressources-supplementaires/ia-generative",
   "https://www.uottawa.ca/current-students/sites/g/files/bhrskd286/files/2023-07/AI%20bubbles.pdf",
   "https://uottawa.libguides.com/generative_ai",
   "https://www.uottawa.ca/en/blog/governance-ai-generated-pornography-deepfakes-synthetic-animation",
@@ -29,6 +31,19 @@
   "https://saea-tlss.uottawa.ca/en/teaching-technologies/academic-integrity-ouriginal-respondus"
  ],
  "candidates": [
+  {
+   "url": "https://uottawa.libguides.com/ia_generative",
+   "tier": "strong",
+   "source": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://uottawa.libguides.com/ia_generative",
+   "kind": "html",
+   "title": "Accueil - Intelligence artificielle (IA) générative - Guides de recherche · Research guides at University of Ottawa",
+   "textLength": 2093,
+   "aiMentions": 47,
+   "text": "Accueil - Intelligence artificielle (IA) générative - Guides de recherche · Research guides at University of Ottawa\nBibliothèque\nBibliothèque / Guides de recherche / Intelligence artificielle (IA) générative\nIntelligence artificielle (IA) générative\nAccueil\nCoûts de l'IA générative\nOutils d'IA générative courants\nUtiliser l'IA générative\nCiter l'IA générative\nIA à uOttawa\nBibliothécaire spécialisé en compétence numérique | Digital Literacy Librarian\nMish Boutet\nil/lui | he/him\nContactez-moi par courriel\nCoordonnées: Carrefour des apprentissages | Learning Crossroads (CRX C210E)\n613-562-5800 x3615\nSite Web/blog\nRéseaux SOCIAUX: LinkedIn Page YouTube Page\nSujets: Data, media and multidisciplinary , Données, médias et multidisciplinaire\nChanger\nEnglish\nGuide sur l'intelligence artificielle (IA) générative\nLes outils d’IA générative tels que Microsoft Copilot ou ChatGPT ont changé notre façon de faire à l’université et ailleurs, parfois de manière problématique. Ce guide fournit des informations ciblées sur l’IA générative fournies par le bibliothécaire spécialisé en compétence numérique.\nContenus de ce guide\nCoûts de l'IA générative\nReconnaître les coûts réels et potentiels de l’IA.\nOutils d'IA générative courants\nDescriptions d'outils de génération de texte et d'images sélectionnés.\nUtiliser l'IA générative\nSuggestions lors de l'utilisation de l'IA générative, y compris des informations sur ses buts, la confidentialité et la sécurité, l'intégrité académique et la rédactique. Comprend des liens vers des modules de sensibilisation à l'IA externes.\nCiter l'IA générative\nLignes directrices sur la façon de citer et de reconnaître l'usage de l’IA générative selon les styles APA, MLA et Chicago.\nIA à l'Université d'Ottawa\nAutres perspectives et informations sur l’IA pour la communauté de l’Université d’Ottawa.\nDernière mise à jour du guide : octobre 2025\nProchain: Coûts de l'IA générative >>\nDernière mise à jour: Aug 27, 2026 2:09 PM\nURL: https://uottawa.libguides.com/ia_generative\nImprimer la page\nSe connecter à LibApps\nSujets: Données, médias et multidisciplinaire"
+  },
   {
    "url": "https://www.uottawa.ca/about-us/artificial-intelligence/ai-tools-resources",
    "tier": "strong",
@@ -69,6 +84,19 @@
    "text": "home Library\nCopyright\nAdditional resources\nGenerative artificial intelligence\nThe use of generative artificial intelligence (AI) tools raises important copyright considerations, which should always be taken into account.\nWhat is copyright?\nOverview\nExceptions to copyright\nFair dealing guidelines\nFair dealing decision tree\nFair dealing eModule\nAlternatives to copyright\nCreative commons and open access\nQuick reference guide to copyright\nOther forms of intellectual property\nInstructors\nUsing Virtual Campus\nUsing publicly accessible websites digital media\nUsing copyright-protected materials in the physical classroom\nCreating print course packs\nStudents, staff and creators\nStudents\nCopyright and your thesis\nStaff\nCreators\nAdditional resources\nFrequently asked questions\nAsking for permission\nGenerative artificial intelligence\nUsing electronic resources\nLicense lookup tutorial\nUsing copyright-protected material for an event\nPerceptual difficulties and other concerns\nLibrary materials and archives – Unlocatable copyright owner\nRequest for takedown of library materials and archives\nContact us\nOverview\nThe use of generative artificial intelligence (AI) tools has become commonplace in universities throughout Canada and beyond, both for research and education purposes. However, the use of these tools also raises important copyright considerations, which should always be taken into account.\nFor information relating to specific generative AI tools, as well as how to use and cite them, see the Library’s Generative AI guide .\nCan I input an article, book chapter, or other content into an AI tool?\nGenerative AI tools can have many different inputs, from the materials initially used to train the specific models to the prompts or other materials submitted to them by their users. In many cases, this content will be protected by copyright .\nBefore submitting content as input to a generative AI tool, consider whether this would be allowed under Canadian copyright law, as well as any applicable content licences. See below for information relating to various types of content:\nLibrary-licensed content\nThe Library has negotiated content licences for the University community for a large volume of online articles, e-books, and other types of content, available via the Library catalogue . In most cases, these licences do not allow the online articles, e-books, or other content to be uploaded to a generative AI tool.\nContent for which you hold the copyright\nAs long as you hold the copyright to it, you are free to upload your own original content to a generative AI tool. As a creator of original material within the scope of your teaching or research activities at the University of Ottawa (APUO and APTPUO members), or as a student, you are usually entitled to the copyright to your work.\nNote: It is possible that you do not own the copyright to your own published material! Many scholarly journals and publishers ask you to sign your copyright interests over to them when they agree to publish your article, chapter, or book. Always check the terms of your agreement with the publisher.\nCreative Commons-licensed content\nOpen access is a growing movement in the scholarly publishing world. This refers to a publishing model in which authors and publishers make their works openly available to others without a fee. The most common type of licences for open access works are Creative Commons licences .\nAs long as the terms of the applicable Creative Commons licences are respected"
   },
   {
+   "url": "https://www.uottawa.ca/bibliotheque/droit-auteur/ressources-supplementaires/ia-generative",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "L'intelligence artificielle générative",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/bibliotheque/droit-auteur/ressources-supplementaires/ia-generative",
+   "kind": "html",
+   "title": "L'intelligence artificielle générative | Bibliothèque",
+   "textLength": 6984,
+   "aiMentions": 38,
+   "text": "home Bibliothèque\nDroit d’auteur\nRessources supplémentaires\nL'intelligence artificielle générative\nL'utilisation d'outils d'intelligence artificielle (IA) générative soulève d'importantes considérations en matière de droit d'auteur, qui doivent toujours être prises en compte.\nQu’est-ce que le droit d’auteur?\nEn bref\nLes exceptions au droit d’auteur\nLignes directrices sur l’utilisation équitable\nL’arbre décisionnel de l’utilisation équitable\nModule électronique sur l’utilisation équitable\nLes substituts au droit d’auteur\nCreative Commons et libre accès\nLe guide de référence rapide sur le droit d’auteur\nAutres formes de propriété intellectuelle\nPour le personnel enseignant\nL’utilisation de Campus Virtuel\nComment utiliser les sites Web publics et les médias sociaux\nL’utilisation d’œuvres protégées par le droit d’auteur en salle de classe\nLa création de notes de cours imprimées\nPopulation étudiante, membres du personnel et créateurs\nPour la population étudiante\nLe droit d’auteur et votre thèse\nPour les membres du personnel\nPour les créateurs\nRessources supplémentaires\nFoire aux questions\nDemander une permission\nL'intelligence artificielle générative\nL’utilisation des ressources électroniques\nLe tutoriel sur la recherche de licence\nUtilisation de matériel protégé par le droit d’auteur pour un événement\nLes déficiences perceptuelles et autres préoccupations\nRessources et archives de la Bibliothèque – Titulaire du droit d’auteur introuv…\nRequest for takedown of library materials and archives\nContactez-nous\nSurvol\nL'utilisation d'outils d'intelligence artificielle (IA) générative est une pratique devenue courante dans les universités du Canada et du monde entier, tant à des fins de recherche que d'éducation. Cependant, l'utilisation de ces outils soulève également d'importantes considérations en matière de droit d'auteur, qui doivent toujours être prises en compte.\nPour obtenir de l'information sur des outils d'IA générative spécifiques, ainsi que sur la manière de les utiliser et de les citer, consultez le guide de la Bibliothèque sur l'IA générative .\nPuis-je téléverser un article, un chapitre de livre ou un autre type de contenu dans un outil d'IA?\nLes outils d'IA générative peuvent être alimentées de sources de données différentes comprenant les matériaux initiaux utilisés pour former les modèles spécifiques, et les questions et les autres matériaux qui leur sont soumis par leurs utilisateurs. Dans de nombreux cas, ce contenu est protégé par le droit d'auteur .\nAvant de soumettre du contenu à un outil d'IA générative, il faut déterminer si cela est autorisé par la loi canadienne sur le droit d'auteur, ainsi que par toute licence de contenu qui serait applicable. Vous trouverez ci-dessous des renseignements concernant divers types de contenu :\nContenu sous licence de la Bibliothèque\nLa Bibliothèque de l’Université d’Ottawa a négocié des licences de contenu pour la communauté universitaire pour un grand nombre d’articles et de livres en ligne, ainsi que d'autres types de contenu, disponibles via le catalogue de la Bibliothèque . Dans la majorité des cas, ces licences ne permettent pas de téléverser les articles et livres électroniques, ou les autres types de contenu, dans un outil d'IA générative.\nContenu pour lequel vous détenez les droits d'auteur\nTant que vous détenez les droits d'auteur, vous êtes libre de téléverser votre propre contenu original dans un outil d'IA générative. En tant que créateur de matériel original dans le cadre de vos"
+  },
+  {
    "url": "https://www.uottawa.ca/current-students/sites/g/files/bhrskd286/files/2023-07/AI%20bubbles.pdf",
    "tier": "strong",
    "source": "crawl",
@@ -84,8 +112,8 @@
   {
    "url": "https://uottawa.libguides.com/generative_ai",
    "tier": "weak",
-   "source": "crawl",
-   "anchor": "Generative AI",
+   "source": "sitemap",
+   "anchor": "",
    "status": 200,
    "finalUrl": "https://uottawa.libguides.com/generative_ai",
    "kind": "html",
