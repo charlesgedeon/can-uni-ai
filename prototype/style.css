@@ -177,3 +177,21 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .doccard:hover .doccard__t{color:var(--maroon)}
 .doccard__m{font-size:14px;color:var(--muted)}
 .doccard__go{position:absolute;right:20px;top:18px;color:var(--maroon);font-size:18px}
+
+/* university checklist */
+.checks{display:flex;flex-direction:column;margin-top:4px}
+.check{border-top:1px solid var(--line)}
+.check:first-child{border-top:0}
+.check summary,.check.no{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;list-style:none;color:var(--ink);cursor:default}
+.check summary{cursor:pointer}
+.check summary::-webkit-details-marker{display:none}
+.check__mark{width:12px;height:12px;border-radius:50%;border:1.5px solid var(--faint)}
+.check.yes .check__mark{background:var(--maroon);border-color:var(--maroon)}
+.check.no .check__txt{color:var(--muted)}
+.check__st{font-size:14px;color:var(--muted)}
+.check.yes .check__st{color:var(--maroon)}
+.check.yes .check__st::after{content:" ▾"}
+.check.yes[open] .check__st::after{content:" ▴"}
+.check summary:hover .check__txt{color:var(--maroon)}
+.check__body{padding:2px 0 18px 30px;display:flex;flex-direction:column;gap:8px}
+.check__body .quote{font-size:18px}

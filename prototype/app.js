@@ -315,18 +315,13 @@ function university(i) {
   const issuers = {};
   i.d.forEach(d => { issuers[d.by] = (issuers[d.by] || 0) + 1; });
   const lead = Object.entries(issuers).sort((a, b) => b[1] - a[1])[0];
-  const qs = CORE.map(d => {
-    const found = d.tags.filter(t => evFor(i.n, t.name).length).sort((a, b) => count(a.name) - count(b.name));
-    const missing = d.tags.filter(t => !found.includes(t));
-    if (!found.length) return `<section class="u-q"><h2>${esc(d.q)}</h2><p class="nf">Not found in what ${esc(i.n)} publishes.</p></section>`;
-    const first = evFor(i.n, found[0].name).sort((a, b) => a.q.length - b.q.length)[0];
-    const also = found.slice(1).map(t => `<a href="${link({ dim: d.id, tag: t.name })}">${esc(t.name)}</a>`).join(", ");
-    return `<section class="u-q"><h2>${esc(d.q)}</h2>
-      <p class="small"><a href="${link({ dim: d.id, tag: found[0].name })}">${esc(found[0].name)}</a></p>
-      <p class="quote">“${esc(first.q)}”</p>
-      <p class="small"><a href="${esc(first.u)}" target="_blank" rel="noopener">Source ↗</a>${also ? ` · Also found: ${also}` : ""}${missing.length ? ` · Not found: ${missing.map(t => esc(t.name)).join(", ")}` : ""}</p>
-    </section>`;
-  }).join("");
+  const qs = CORE.map(d => `<section class="u-q"><h2>${esc(d.q)}</h2><div class="checks">${d.tags.map(t => {
+      const e = evFor(i.n, t.name).sort((a, b) => a.q.length - b.q.length)[0];
+      const label = esc(PLAIN[t.name] || t.name);
+      if (!e) return `<div class="check no"><span class="check__mark" aria-hidden="true"></span><span class="check__txt">${label}</span><span class="check__st">Not found</span></div>`;
+      return `<details class="check yes"><summary><span class="check__mark" aria-hidden="true"></span><span class="check__txt">${label}</span><span class="check__st">Read quote</span></summary>
+        <div class="check__body"><p class="quote">“${esc(e.q)}”</p><p class="small"><a href="${esc(e.u)}" target="_blank" rel="noopener">Source page ↗</a> · <a href="${link({ dim: d.id, tag: t.name })}">Others who do this</a></p></div></details>`;
+    }).join("")}</div></section>`).join("");
   const extras = DIMS[4].tags.filter(t => evFor(i.n, t.name).length);
   return `<div class="col">
     <div class="u-h">
