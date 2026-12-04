@@ -10,7 +10,7 @@
  "sitemaps": 7,
  "sitemapUrls": 12683,
  "crawled": 123,
- "rawMatches": 128,
+ "rawMatches": 126,
  "allMatchedUrls": [
   "https://lib.unb.ca/ai-literacy",
   "https://lib.unb.ca/guides/artificial-intelligence-ai-prompt-writing",
@@ -137,9 +137,7 @@
   "https://lms.unb.ca/d2l/tools/selfregistration/course/courseInfo.asp?ou=6606&vOu=282123",
   "https://lib.unb.ca/guides/citation-and-plagiarism",
   "https://lib.unb.ca/research/video/introduction-academic-integrity-unb",
-  "https://lib.unb.ca/research/video/plagiarism-and-how-use-sources-integrity",
-  "https://lib.unb.ca/sites/default/files/media/documents/introduction_academic_integrity_transcript_0.pdf",
-  "https://lib.unb.ca/sites/default/files/media/documents/plagiarism_use_sources_with_integrity_transcript.pdf"
+  "https://lib.unb.ca/research/video/plagiarism-and-how-use-sources-integrity"
  ],
  "candidates": [
   {

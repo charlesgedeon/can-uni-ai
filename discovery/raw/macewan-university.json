@@ -5,12 +5,11 @@
  "hosts": [
   "www.macewan.ca",
   "libguides.macewan.ca",
-  "library.macewan.ca",
-  "sites.macewan.ca"
+  "library.macewan.ca"
  ],
- "sitemaps": 11,
- "sitemapUrls": 84,
- "crawled": 120,
+ "sitemaps": 7,
+ "sitemapUrls": 76,
+ "crawled": 123,
  "rawMatches": 31,
  "allMatchedUrls": [
   "https://libguides.macewan.ca/ai",
