@@ -1,6 +1,7 @@
 /* ==================================================================
    app.js — pages for canuniai.ca: Home, Browse all, University
-   (index.html), Insights (insights.html) and About (about.html).
+   (index.html), Resources (resources.html), Insights (insights.html)
+   and About (about.html).
 
    Data comes from data/*.csv through loadData() in site.js:
    institutions.csv, resources.csv, insights.csv and tags.csv (one row
@@ -12,7 +13,7 @@
 
 let PAGE = "index";
 let INSTS = [], EV = [], INSIGHTS = [];
-let BY_NAME = {}, BY_SLUG = {}, TAGGED = new Set(), PUBLISHED = [], CHECKED = "";
+let BY_NAME = {}, BY_SLUG = {}, TAGGED = new Set(), PUBLISHED = [], CHECKED = "", DOCS = [];
 
 const PROV = { "Alberta": "AB", "British Columbia": "BC", "Manitoba": "MB", "New Brunswick": "NB",
   "Newfoundland and Labrador": "NL", "Nova Scotia": "NS", "Ontario": "ON", "Prince Edward Island": "PE",
@@ -21,8 +22,8 @@ const PROV = { "Alberta": "AB", "British Columbia": "BC", "Manitoba": "MB", "New
 function setData(data) {
   const docs = {};
   (data.resources || []).filter(r => yes(r.Publish) && r.Institution).forEach(r => {
-    (docs[fold(r.Institution)] ||= []).push({ t: r["Resource Title"], u: r.URL, k: r["Document Type"],
-      by: r["Issued By"], a: r.Audience, l: r.Language });
+    (docs[fold(r.Institution)] ||= []).push({ id: r["Resource ID"] || "", t: docTitle(r["Resource Title"], r["Document Type"]),
+      u: r.URL, k: r["Document Type"], by: r["Issued By"], a: r.Audience, l: r.Language, f: r.Format });
   });
   INSTS = (data.institutions || []).filter(r => yes(r.Publish) && r.Institution).map(r => ({
     s: slug(r.Institution), n: r.Institution, p: PROV[r.Province] || r.Province || "", prov: r.Province || "",
@@ -34,11 +35,21 @@ function setData(data) {
     .map(r => ({ i: BY_NAME[fold(r.Institution)].n, t: r.Tag, q: clip(r["Evidence (quote)"] || ""), u: r.URL }));
   TAGGED = new Set((data.tags || []).map(r => BY_NAME[fold(r.Institution)]?.n).filter(Boolean));
   PUBLISHED = INSTS.filter(i => i.d.length || TAGGED.has(i.n));
+  const marks = {};
+  (data.tags || []).filter(r => /^yes$/i.test(r.Value || "") && MARKS[r.Tag] && r["Page ID"])
+    .forEach(r => (marks[r["Page ID"]] ||= new Set()).add(r.Tag));
+  DOCS = INSTS.flatMap(i => i.d.map(d => ({ ...d, i: i.n, inst: i, m: [...(marks[d.id] || [])] })));
   CHECKED = (data.tags || []).map(r => r.Checked || "").sort().pop() || "";
   INSIGHTS = (data.insights || []).filter(r => yes(r.Publish) && r.Title)
     .map(r => ({ id: slug(r.Title), key: r["Insight ID"] || "", o: Number(r.Order) || 999, title: r.Title,
       sum: r.Summary || "", body: r["Body (Markdown)"] || "" }))
     .sort((a, b) => a.o - b.o);
+}
+/* A missing title, or one that is just a file name, gets a readable stand-in. */
+function docTitle(t, kind) {
+  t = (t || "").trim();
+  if (/^\S+\.(pdf|docx?|pptx?)$/i.test(t)) t = t.replace(/\.[a-z]+$/i, "").replace(/[-_+]+/g, " ").trim();
+  return t || `Untitled ${(kind || "document").toLowerCase()}`;
 }
 const monthYear = d => { const t = new Date(d + "T12:00:00"); return isNaN(t) ? "" : t.toLocaleDateString("en-CA", { month: "long", year: "numeric" }); };
 const dayMonthYear = d => { const t = new Date(d + "T12:00:00"); return isNaN(t) ? "" : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
@@ -113,6 +124,10 @@ function route() {
   } else if (PAGE === "insights") {
     const h = location.hash.slice(1);
     main.innerHTML = h && INSIGHTS.some(x => x.id === h) ? insight(h) : insightsList();
+  } else if (PAGE === "resources") {
+    section = "resources";
+    params = Object.fromEntries(new URLSearchParams(location.hash.replace(/^#\??/, "")));
+    main.innerHTML = resources(params);
   } else main.innerHTML = about();
   const nav = section === "university" ? "browse" : section;
   document.querySelectorAll("[data-nav]").forEach(a => a.dataset.nav === nav ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
@@ -305,6 +320,114 @@ function university(i) {
   </div>`;
 }
 
+/* ---------- resources ---------- */
+/* Every published document in resources.csv, in one list that can be
+   narrowed by what it is, who it's for, province and language. */
+const NEEDS = [
+  { id: "reuse", label: "Ready to reuse", note: "Syllabus wording, toolkits and assessment scales you can adapt.", types: ["Syllabus Language", "Toolkit"] },
+  { id: "guidance", label: "Guidance", note: "Advice and guidelines for teaching and learning with AI.", types: ["Guidance", "Guidelines"] },
+  { id: "policy", label: "Policies and principles", note: "Formal policies, principles and institutional statements.", types: ["Policy", "Principles", "Statement"] },
+  { id: "hubs", label: "Teaching centre hubs", note: "Collections of resources, usually from a teaching and learning centre.", types: ["Resource Hub"] },
+  { id: "library", label: "Library guides", note: "Library guides on using, citing and evaluating AI.", types: ["Library Guide"] },
+];
+const NEED_OF = k => NEEDS.find(n => n.types.includes(k)) || NEEDS[1];
+const FOR = [
+  { id: "instructors", label: "Instructors and course designers", re: /instructors|staff|everyone/i },
+  { id: "students", label: "Students", re: /students|everyone/i },
+  { id: "researchers", label: "Researchers", re: /researchers|everyone/i },
+];
+/* Tags (from tags.csv, matched by Page ID) worth flagging on a document card. */
+const MARKS = {
+  "Syllabus language": "Sample syllabus wording",
+  "Assessment or outcomes rethought": "Assessment redesign",
+  "Openly licensed": "Openly licensed",
+};
+const RES = p => "resources.html" + (Object.keys(p).length ? "#?" + new URLSearchParams(p) : "");
+
+function resFilter(p) {
+  const need = NEEDS.find(n => n.id === p.need), who = FOR.find(f => f.id === p.for);
+  const q = fold((p.q || "").trim());
+  return DOCS.filter(d => (!need || need.types.includes(d.k))
+    && (!who || who.re.test(d.a || ""))
+    && (!p.prov || d.inst.p === p.prov)
+    && (!p.lang || d.l === p.lang || (d.l === "Bilingual" && p.lang !== "Bilingual"))
+    && (!p.reuse || d.m.length)
+    && (!q || [d.t, d.i, d.inst.c, d.inst.prov, d.k, d.by, (d.m || []).map(m => MARKS[m]).join(" ")].some(v => fold(v).includes(q))));
+}
+function docCard(d, showInst) {
+  const meta = [esc((d.by || "").replace(" / Unattributed", "")),
+    d.a ? `for ${esc(d.a.toLowerCase().split("; ").join(" and "))}` : "",
+    d.l && d.l !== "English" ? esc(d.l) : "", d.f === "PDF" ? "PDF" : ""].filter(Boolean).join(" · ");
+  return `<div class="doccard doccard--res">
+    <span class="doccard__k">${esc(d.k)}${showInst ? ` · <a href="index.html#${d.inst.s}">${esc(d.i)}</a>` : ""}</span>
+    <a class="doccard__t" href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.t)}<span class="doccard__go" aria-hidden="true">↗</span></a>
+    <span class="doccard__m">${meta}</span>
+    ${d.m.length ? `<span class="doccard__marks">${d.m.map(m => `<span>${esc(MARKS[m])}</span>`).join("")}</span>` : ""}
+  </div>`;
+}
+function resList(p) {
+  const list = resFilter(p);
+  const byInst = p.group === "institution";
+  const cmp = (a, b) => fold(a.i).localeCompare(fold(b.i)) || fold(a.t).localeCompare(fold(b.t));
+  const groups = byInst
+    ? [...new Set(list.sort(cmp).map(d => d.i))].map(n => ({ h: n, href: "index.html#" + BY_NAME[fold(n)].s, sub: BY_NAME[fold(n)].p, docs: list.filter(d => d.i === n) }))
+    : NEEDS.map(n => ({ h: n.label, sub: n.note, docs: list.filter(d => NEED_OF(d.k) === n).sort(cmp) })).filter(g => g.docs.length);
+  const insts = new Set(list.map(d => d.i)).size;
+  const note = list.length
+    ? `${list.length} document${list.length === 1 ? "" : "s"} from ${insts} institution${insts === 1 ? "" : "s"}.`
+    : `Nothing matches. <button class="textbtn" data-clear>Clear the filters</button>`;
+  return `<p class="list-note" aria-live="polite">${note}</p>
+    ${groups.map(g => `<section class="resgroup"><h2>${g.href ? `<a href="${g.href}">${esc(g.h)}</a>` : esc(g.h)}<span class="small">${g.docs.length}</span></h2>
+      ${g.sub ? `<p class="small resgroup__sub">${esc(g.sub)}</p>` : ""}
+      <div class="doccards">${g.docs.map(d => docCard(d, !byInst)).join("")}</div></section>`).join("")}`;
+}
+function resources(p) {
+  const provs = [...new Set(DOCS.map(d => d.inst.p).filter(Boolean))].sort();
+  const langs = [...new Set(DOCS.map(d => d.l).filter(l => l && l !== "Bilingual"))].sort();
+  const sel = (key, label, opts) => `<label class="sel"><span>${label}</span><select data-k="${key}">
+      <option value="">${key === "for" ? "Anyone" : "All"}</option>
+      ${opts.map(([v, t]) => `<option value="${esc(v)}"${p[key] === v ? " selected" : ""}>${esc(t)}</option>`).join("")}</select></label>`;
+  return `<div class="col col--wide">
+    <div class="page-h">
+      <h1>Resources</h1>
+      <p class="lede" style="font-size:19px">Every document the scans found, in one place: ${DOCS.length} pages, PDFs and guides from ${new Set(DOCS.map(d => d.i)).size} institutions. Written for course designers, instructors, instructional designers and the people who support them. If someone has already written it, start from theirs.</p>
+    </div>
+    <div class="search"><label for="rq" style="position:absolute;left:-9999px">Search documents</label>
+      <input id="rq" type="search" autocomplete="off" value="${esc(p.q || "")}" placeholder="A title, a university, or a word like “syllabus”"></div>
+    <div class="pills" role="group" aria-label="What you need">
+      <button class="pill" data-need="" aria-pressed="${!p.need}">Everything</button>
+      ${NEEDS.map(n => `<button class="pill" data-need="${n.id}" aria-pressed="${p.need === n.id}">${esc(n.label)}</button>`).join("")}
+    </div>
+    <div class="selrow">
+      ${sel("for", "For", FOR.map(f => [f.id, f.label]))}
+      ${sel("prov", "Province", provs.map(v => [v, Object.keys(PROV).find(k => PROV[k] === v) || v]))}
+      ${sel("lang", "Language", langs.map(v => [v, v]))}
+      ${sel("group", "Group by", [["institution", "Institution"]]).replace(">All<", ">Type<")}
+      <label class="chk"><input type="checkbox" data-k="reuse"${p.reuse ? " checked" : ""}> Has syllabus wording, assessment ideas or an open licence</label>
+    </div>
+    <div id="reslist">${resList(p)}</div>
+    <p class="small" style="margin-top:36px">Found and sorted by AI, spot-checked by Charlie. Links are checked monthly. <a href="about.html">How this is made</a> · <a href="${SITE.contact}" target="_blank" rel="noopener">Suggest a missing document</a></p>
+  </div>`;
+}
+function wireResources(p) {
+  const state = { ...p };
+  const update = () => {
+    const clean = Object.fromEntries(Object.entries(state).filter(([, v]) => v));
+    history.replaceState(null, "", RES(clean));
+    $("#reslist").innerHTML = resList(clean);
+    const c = $("[data-clear]"); if (c) c.onclick = () => { history.replaceState(null, "", "resources.html"); route(); };
+  };
+  document.querySelectorAll("[data-need]").forEach(b => b.onclick = () => {
+    state.need = b.dataset.need;
+    document.querySelectorAll("[data-need]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    update();
+  });
+  document.querySelectorAll("select[data-k]").forEach(s => s.onchange = () => { state[s.dataset.k] = s.value; update(); });
+  const chk = $("input[data-k=reuse]"); chk.onchange = () => { state.reuse = chk.checked ? "1" : ""; update(); };
+  let t; $("#rq").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); update(); }, 150); });
+  const c = $("[data-clear]"); if (c) c.onclick = () => { history.replaceState(null, "", "resources.html"); route(); };
+}
+
 /* ---------- insights ---------- */
 function insightsList() {
   return `<div class="col"><div class="page-h"><h1>Insights</h1><p class="lede" style="font-size:19px">Read one university's AI guidance and you learn about that university. Read forty and you start to see the shape of a national conversation, including the parts nobody is having. These are patterns worth arguing with, not findings to cite.</p>
@@ -341,6 +464,7 @@ function about() {
 /* ---------- events ---------- */
 function wire(section, p) {
   if (section === "home") wireSearch($("#hq"), $("#hq-drop"));
+  if (section === "resources") return wireResources(p);
   if (section !== "browse") return;
   const go = next => { route.keepScroll = true; const clean = Object.fromEntries(Object.entries(next).filter(([, v]) => v)); location.hash = link(clean).replace(/^[^#]*#/, ""); };
   document.querySelectorAll("[data-dim]").forEach(b => b.onclick = () => go({ dim: p.dim === b.dataset.dim ? "" : b.dataset.dim, help: p.help }));
