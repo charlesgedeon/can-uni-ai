@@ -145,6 +145,14 @@ that quote is what the site shows. `Tag` must be one of the 16 names listed in
 the same links the old directory used). Old search links such as
 `index.html?q=toronto` open Browse all with that search.
 
+`resources.html` lists every published document in `data/resources.csv` in one
+place, grouped by what it is (the `Document Type` column) and filterable by
+audience, province and language. Filters live in the link, so
+`resources.html#?need=reuse&for=instructors` can be shared. Small badges come
+from `data/tags.csv`, matched by `Page ID`. A blank title shows as "Untitled",
+and a title that is just a file name is tidied up for display, so fixing the
+`Resource Title` in the CSV is the real fix.
+
 ---
 
 ## Deploying
@@ -153,6 +161,7 @@ Copy these into the repo root and push:
 
 ```
 index.html
+resources.html
 insights.html
 about.html
 assets/
