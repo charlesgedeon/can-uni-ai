@@ -32,7 +32,8 @@ function setData(data) {
   BY_NAME = Object.fromEntries(INSTS.map(i => [fold(i.n), i]));
   BY_SLUG = Object.fromEntries(INSTS.map(i => [i.s, i]));
   EV = (data.tags || []).filter(r => /^yes$/i.test(r.Value || "") && BY_NAME[fold(r.Institution)])
-    .map(r => ({ i: BY_NAME[fold(r.Institution)].n, t: r.Tag, q: clip(r["Evidence (quote)"] || ""), u: r.URL }));
+    .map(r => ({ i: BY_NAME[fold(r.Institution)].n, t: r.Tag, q: clip(r["Evidence (quote)"] || ""), u: r.URL,
+      sm: /sample/i.test(r.Source || ""), from: r["Sample from"] || "" }));
   TAGGED = new Set((data.tags || []).map(r => BY_NAME[fold(r.Institution)]?.n).filter(Boolean));
   PUBLISHED = INSTS.filter(i => i.d.length || TAGGED.has(i.n));
   const marks = {};
@@ -53,6 +54,11 @@ function docTitle(t, kind) {
 }
 const monthYear = d => { const t = new Date(d + "T12:00:00"); return isNaN(t) ? "" : t.toLocaleDateString("en-CA", { month: "long", year: "numeric" }); };
 const dayMonthYear = d => { const t = new Date(d + "T12:00:00"); return isNaN(t) ? "" : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
+/* Sample wording (a course outline statement offered for instructors to adapt)
+   is not a university rule, but it shows what the issuer treats as acceptable.
+   tags.csv marks it in Source, and Sample from says who published it. */
+const quoteHTML = e => (e.sm ? `<p class="sample"><span class="sample__tag">Sample statement</span> ${e.from ? `from ${esc(e.from)}. ` : ""}Wording offered for instructors to adapt, not a university rule.</p>` : "")
+  + `<p class="quote">“${esc(e.q)}”</p>`;
 const clip = q => { q = q.trim(); return q.length > 320 ? q.slice(0, 320).replace(/\s+\S*$/, "") + "…" : q; };
 
 const DIMS = [
@@ -247,7 +253,7 @@ function browse(p) {
     body = `<div style="margin-top:28px">
       <h2 style="font-size:30px">${esc(tag.name)}</h2>
       <p class="small" style="font-size:15px;margin-top:6px">Yes when a page ${esc(tag.def)}. Found at ${one.length} of the ${PUBLISHED.length} institutions with published guidance.</p>
-      ${shown.map(e => `<div class="ev"><a class="ev__who" href="${U(BY_NAME[fold(e.i)])}">${esc(e.i)}</a><p class="quote">“${esc(e.q)}”</p><a class="small" href="${esc(e.u)}" target="_blank" rel="noopener">Source page ↗</a></div>`).join("")}
+      ${shown.map(e => `<div class="ev"><a class="ev__who" href="${U(BY_NAME[fold(e.i)])}">${esc(e.i)}</a>${quoteHTML(e)}<a class="small" href="${esc(e.u)}" target="_blank" rel="noopener">Source page ↗</a></div>`).join("")}
       ${one.length > shown.length ? `<div class="ev"><button class="textbtn" data-all>Show all ${one.length}</button></div>` : ""}
       <p class="small" style="border-top:1px solid var(--line);padding-top:16px">Not found at the other ${PUBLISHED.length - one.length}. That means it wasn't found on the pages read, not that it doesn't happen.</p>
     </div>`;
@@ -263,7 +269,7 @@ function browse(p) {
         TAGGED.has(i.n) ? CORE.map(d => `<span class="${hasAny(i.n, tagNames(d)) ? "y" : "n"}">${esc(d.label)}</span>`).join("") : `<span class="none">No published guidance found</span>`}</span></div>`).join("")}
       ${list.length > shown.length ? `<div class="row"><button class="textbtn" data-all>Show all ${list.length}</button></div>` : ""}
       ${quoteHits.length ? `<h2 style="font-size:26px;margin-top:40px">Quotes mentioning “${esc(q)}”</h2>
-        ${quoteHits.slice(0, 6).map(e => `<div class="ev"><span class="small">${esc(e.t)}</span><a class="ev__who" href="${U(BY_NAME[fold(e.i)])}">${esc(e.i)}</a><p class="quote">“${esc(e.q)}”</p></div>`).join("")}
+        ${quoteHits.slice(0, 6).map(e => `<div class="ev"><span class="small">${esc(e.t)}</span><a class="ev__who" href="${U(BY_NAME[fold(e.i)])}">${esc(e.i)}</a>${quoteHTML(e)}</div>`).join("")}
         ${quoteHits.length > 6 ? `<p class="small">and ${quoteHits.length - 6} more</p>` : ""}` : ""}`;
   }
   return `<div class="col col--wide">
@@ -298,7 +304,7 @@ function university(i) {
       const label = esc(PLAIN[t.name] || t.name);
       if (!e) return `<div class="check no"><span class="check__mark" aria-hidden="true"></span><span class="check__txt">${label}</span><span class="check__st">Not found</span></div>`;
       return `<details class="check yes"><summary><span class="check__mark" aria-hidden="true"></span><span class="check__txt">${label}</span><span class="check__st">Read quote</span></summary>
-        <div class="check__body"><p class="quote">“${esc(e.q)}”</p><p class="small"><a href="${esc(e.u)}" target="_blank" rel="noopener">Source page ↗</a> · <a href="${link({ dim: d.id, tag: t.name })}">Others who do this</a></p></div></details>`;
+        <div class="check__body">${quoteHTML(e)}<p class="small"><a href="${esc(e.u)}" target="_blank" rel="noopener">Source page ↗</a> · <a href="${link({ dim: d.id, tag: t.name })}">Others who do this</a></p></div></details>`;
     }).join("")}</div></section>`).join("");
   const extras = DIMS[4].tags.filter(t => evFor(i.n, t.name).length);
   return `<div class="col">
@@ -324,7 +330,7 @@ function university(i) {
 /* Every published document in resources.csv, in one list that can be
    narrowed by what it is, who it's for, province and language. */
 const NEEDS = [
-  { id: "reuse", label: "Ready to reuse", note: "Syllabus wording, toolkits and assessment scales you can adapt.", types: ["Syllabus Language", "Toolkit"] },
+  { id: "reuse", label: "Ready to reuse", note: "Sample syllabus statements, toolkits and assessment scales you can adapt.", types: ["Sample Statements", "Toolkit"] },
   { id: "guidance", label: "Guidance", note: "Advice and guidelines for teaching and learning with AI.", types: ["Guidance", "Guidelines"] },
   { id: "policy", label: "Policies and principles", note: "Formal policies, principles and institutional statements.", types: ["Policy", "Principles", "Statement"] },
   { id: "hubs", label: "Teaching centre hubs", note: "Collections of resources, usually from a teaching and learning centre.", types: ["Resource Hub"] },

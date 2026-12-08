@@ -51,3 +51,23 @@ D['license']=dict(accept={k:0 for k in ['Brock University','Concordia University
 D['detectors']['reject'].append('Algoma University')
 D['policy']['accept']['Algoma University']=('T340','Guidelines for the Responsible Use of Generative AI by Students. Approved by Algoma University Senate May 2, 2025.')
 D['consulted']['accept']['Carleton University']=('R078','Following a comprehensive consultation process, Carleton has launched an AI framework for the university … incorporating the feedback that was collected from the Carleton community.')
+
+# --- Sample statements (December 2026) ---
+# Wording offered for instructors to adapt is not a university rule. Where a
+# tag's only evidence was sample wording and the institution says the same thing
+# in its own voice elsewhere, use that instead.
+D['disclosure']['accept'].update({'University of Regina':1,'McGill University':1,
+ 'Mount Royal University':('R106','All meaningful uses of AI in assignments, research methods and administrative work should be disclosed in plain language.')})
+D['assessment']['accept']['University of Alberta']=3
+# The rest stay Yes but are marked as sample wording, with who published it.
+# (tag, institution) -> "from ..." shown next to the quote on the site.
+SAMPLE={
+ ('environment','University of Lethbridge'):"an instructor's course outline, shared by the Teaching Centre",
+ ('disclosure','MacEwan University'):'the Centre for Teaching & Learning',
+ ('syllabus','MacEwan University'):'the Centre for Teaching & Learning',
+ ('disclosure','Queen’s University'):'the Faculty of Engineering and Applied Science, shared by the Provost',
+ ('disclosure','University of Northern British Columbia'):'the Office of the Provost, adapted from UBC',
+ ('assessment','Toronto Metropolitan University'):'the Centre for Excellence in Learning & Teaching',
+ ('syllabus','Toronto Metropolitan University'):'the Centre for Excellence in Learning & Teaching',
+ ('syllabus','University of Saskatchewan'):'the academic integrity website',
+}
