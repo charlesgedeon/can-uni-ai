@@ -158,8 +158,9 @@ function missingQuotes(tags, pageId, text) {
     // Conditional request: if the server says "not modified", reuse the saved text.
     const savedText = readSaved(file);
     const headers = {};
-    if (savedText != null && before.etag) headers["If-None-Match"] = before.etag;
-    if (savedText != null && before.lastModified) headers["If-Modified-Since"] = before.lastModified;
+    // (Skipped when we haven't yet recorded the source's terms, which need the full page.)
+    if (savedText != null && terms[id] && before.etag) headers["If-None-Match"] = before.etag;
+    if (savedText != null && terms[id] && before.lastModified) headers["If-Modified-Since"] = before.lastModified;
     let p = await L.fetchPage(row.URL, { headers, retries: 2 });
     if (p.attempts > 1) retried++;
     if (p.status === 304) p = { ...p, ok: true, text: savedText, title: before.title || "", finalUrl: before.finalUrl || row.URL };
