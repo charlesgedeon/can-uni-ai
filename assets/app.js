@@ -57,7 +57,7 @@ const dayMonthYear = d => { const t = new Date(d + "T12:00:00"); return isNaN(t)
 /* Sample wording (a course outline statement offered for instructors to adapt)
    is not a university rule, but it shows what the issuer treats as acceptable.
    tags.csv marks it in Source, and Sample from says who published it. */
-const quoteHTML = e => (e.sm ? `<p class="sample"><span class="sample__tag">Sample statement</span> ${e.from ? `from ${esc(e.from)}. ` : ""}Wording offered for instructors to adapt, not a university rule.</p>` : "")
+const quoteHTML = e => (e.sm ? `<p class="sample"><span class="sample__tag">From a sample only</span> No official statement found. This comes from sample course outline wording${e.from ? ` from ${esc(e.from)}` : ""}, offered for instructors to adapt.</p>` : "")
   + `<p class="quote">“${esc(e.q)}”</p>`;
 const clip = q => { q = q.trim(); return q.length > 320 ? q.slice(0, 320).replace(/\s+\S*$/, "") + "…" : q; };
 
@@ -303,7 +303,7 @@ function university(i) {
       const e = evFor(i.n, t.name).sort((a, b) => a.q.length - b.q.length)[0];
       const label = esc(PLAIN[t.name] || t.name);
       if (!e) return `<div class="check no"><span class="check__mark" aria-hidden="true"></span><span class="check__txt">${label}</span><span class="check__st">Not found</span></div>`;
-      return `<details class="check yes"><summary><span class="check__mark" aria-hidden="true"></span><span class="check__txt">${label}</span><span class="check__st">Read quote</span></summary>
+      return `<details class="check yes"><summary><span class="check__mark" aria-hidden="true"></span><span class="check__txt">${label}</span><span class="check__st">${e.sm ? "From a sample · " : ""}Read quote</span></summary>
         <div class="check__body">${quoteHTML(e)}<p class="small"><a href="${esc(e.u)}" target="_blank" rel="noopener">Source page ↗</a> · <a href="${link({ dim: d.id, tag: t.name })}">Others who do this</a></p></div></details>`;
     }).join("")}</div></section>`).join("");
   const extras = DIMS[4].tags.filter(t => evFor(i.n, t.name).length);

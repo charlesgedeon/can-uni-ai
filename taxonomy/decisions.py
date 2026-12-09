@@ -59,15 +59,14 @@ D['consulted']['accept']['Carleton University']=('R078','Following a comprehensi
 D['disclosure']['accept'].update({'University of Regina':1,'McGill University':1,
  'Mount Royal University':('R106','All meaningful uses of AI in assignments, research methods and administrative work should be disclosed in plain language.')})
 D['assessment']['accept']['University of Alberta']=3
-# The rest stay Yes but are marked as sample wording, with who published it.
+# The rest stay Yes but are marked: no official statement was found, and the
+# Yes rests on sample wording. Not used for the Syllabus language tag, where
+# offering sample wording is the thing being tagged.
 # (tag, institution) -> "from ..." shown next to the quote on the site.
 SAMPLE={
  ('environment','University of Lethbridge'):"an instructor's course outline, shared by the Teaching Centre",
  ('disclosure','MacEwan University'):'the Centre for Teaching & Learning',
- ('syllabus','MacEwan University'):'the Centre for Teaching & Learning',
  ('disclosure','Queen’s University'):'the Faculty of Engineering and Applied Science, shared by the Provost',
  ('disclosure','University of Northern British Columbia'):'the Office of the Provost, adapted from UBC',
  ('assessment','Toronto Metropolitan University'):'the Centre for Excellence in Learning & Teaching',
- ('syllabus','Toronto Metropolitan University'):'the Centre for Excellence in Learning & Teaching',
- ('syllabus','University of Saskatchewan'):'the academic integrity website',
 }

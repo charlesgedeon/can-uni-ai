@@ -138,11 +138,11 @@ sequence. Each insight gets its own anchor, so you can link to one directly:
 that quote is what the site shows. `Tag` must be one of the 16 names listed in
 `assets/app.js` (`DIMS`), and `Checked` is the date the pages were read.
 
-`Source` is `Sample statement` when the quote is sample wording offered for
+`Source` is `Sample statement` when no official statement was found and the Yes rests on sample wording offered for
 instructors to adapt (a course outline statement, for example) rather than the
 institution speaking in its own voice. `Sample from` says who published it, such
 as `the Centre for Teaching & Learning` or `an instructor's course outline,
-shared by the Teaching Centre`. The site shows a "Sample statement" label above
+shared by the Teaching Centre`. The site shows a "From a sample only" label above
 these quotes. Leave both blank for everything else. When the tagging is re-run,
 these come from `SAMPLE` in `taxonomy/decisions.py`.
 
