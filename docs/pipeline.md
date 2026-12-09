@@ -99,6 +99,7 @@ To get only these emails from GitHub:
 | `reports/runs.csv` | One row per run: duration, counts, code version. The first place to look when something seems off. | Appended |
 | `reports/link-state.json` | Per URL: hash, ETag, failures in a row. The scanner's memory. | Replaced |
 | `reports/pages/R001.txt` | The page text as last read successfully. | Replaced (history in git) |
+| `data/source-terms.csv` | Per source: the licence it states, its copyright line, its terms page, and whether robots.txt allows reading it. | Updated per page |
 | `history/changes.csv` | Every detected change, ever. | Appended |
 | `history/diffs/<date>/R001.diff` | Lines removed (`-`) and added (`+`). | New file per change |
 | `history/reviews.csv` | The model's verdict and summary for each change. | Appended |
@@ -138,6 +139,19 @@ history tables for researchers.
   and hash, so a one-week outage doesn't show up as a change the week after.
 - **Counts failures in a row**, so a blip doesn't raise an alarm but a page
   that's been unreachable for two weeks does.
+
+## Being a good citizen of the sites we read
+
+- robots.txt is respected: a disallowed page is never fetched, and is listed
+  as `BLOCKED_BY_ROBOTS` so a person can read it in a browser instead.
+- The scanner names itself (`canuniai-scan`) with a link to the About page,
+  so a site owner can see who is reading and why.
+- Each page is read about once a week, one request at a time per site, 1.5
+  seconds apart, and conditional requests let unchanged pages answer with a
+  few bytes.
+- What each source says about reuse is recorded in `data/source-terms.csv`,
+  and `LICENSE.md` makes clear that quoted institutional text is not covered
+  by this project's CC BY 4.0 licence.
 
 ## Security
 

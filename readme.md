@@ -6,6 +6,20 @@ tagged against 16 yes/no questions, with a quote and a link for every Yes. The c
 files in `data/`; the site is plain HTML/CSS/JS with no build step and no
 server, so it runs on GitHub Pages as-is.
 
+## Reusing the data
+
+The data is open under **CC BY 4.0**: use it for anything, with credit.
+See [`LICENSE.md`](LICENSE.md), and use GitHub's *Cite this repository*
+button (from `CITATION.cff`) for a citation. `datapackage.json` describes
+every table and column.
+
+The institutions' own words (the quotes, and the saved page text) are not
+ours to license and stay under each institution's terms.
+[`data/source-terms.csv`](data/source-terms.csv) lists, for every source,
+the licence it states (if any), its copyright line, a link to its terms page,
+and whether its robots.txt allows automated reading. The scanner respects
+robots.txt, identifies itself, and reads each page about once a week.
+
 ---
 
 ## Editing the data

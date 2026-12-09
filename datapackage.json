@@ -1,7 +1,7 @@
 {
   "name": "canuniai",
   "title": "Canadian University AI Approaches (canuniai.ca)",
-  "description": "What Canadian post-secondary institutions publish about generative AI in teaching and learning: institutions, documents, 16 yes/no tags with quotes, and a weekly log of how the pages change. See readme.md and docs/pipeline.md.",
+  "description": "What Canadian post-secondary institutions publish about generative AI in teaching and learning: institutions, documents, 16 yes/no tags with quotes, and a weekly log of how the pages change. See readme.md and docs/pipeline.md. Quoted and copied institutional text is not covered by the licence; it stays under each institution's own terms (see LICENSE.md and data/source-terms.csv).",
   "homepage": "https://canuniai.ca",
   "profile": "tabular-data-package",
   "resources": [
@@ -462,7 +462,7 @@
           {
             "name": "Evidence (quote)",
             "type": "string",
-            "description": "The quote the site shows. Required when Value is Yes."
+            "description": "The quote the site shows. Required when Value is Yes. Quoted from the institution's page; the institution's own text, not covered by this package's licence."
           },
           {
             "name": "Checked",
@@ -560,6 +560,95 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8"
+    },
+    {
+      "name": "source-terms",
+      "path": "data/source-terms.csv",
+      "title": "Source terms",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "For every resource, what the source itself says about reuse, as found on the page by the weekly check. Written by tools/check-links.js; not legal advice. A blank Licence means none was found on the page, not that the page has no terms.",
+      "schema": {
+        "primaryKey": [
+          "Resource ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "Resource ID"
+            ],
+            "reference": {
+              "resource": "resources",
+              "fields": [
+                "Resource ID"
+              ]
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "Resource ID",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "URL",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Licence",
+            "type": "string",
+            "description": "A Creative Commons licence the page states, e.g. 'CC BY-NC 4.0'. Blank if none found."
+          },
+          {
+            "name": "Licence URL",
+            "type": "string",
+            "description": "The licence link on the page, if any."
+          },
+          {
+            "name": "Copyright Notice",
+            "type": "string",
+            "description": "The page's copyright line as written, e.g. '© 2026 University of X'."
+          },
+          {
+            "name": "Terms Page",
+            "type": "string",
+            "description": "Link to the site's terms of use or legal page, if the page links to one."
+          },
+          {
+            "name": "Robots.txt",
+            "type": "string",
+            "description": "Whether the site's robots.txt lets crawlers read this URL. Disallowed pages are not fetched.",
+            "constraints": {
+              "enum": [
+                "Allowed",
+                "Disallowed",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Terms Checked",
+            "type": "string",
+            "description": "YYYY-MM-DD of the last read that updated this row.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          }
+        ]
+      }
     },
     {
       "name": "changes",
@@ -915,7 +1004,7 @@
           {
             "name": "Evidence (quote)",
             "type": "string",
-            "description": "",
+            "description": "Quoted from the institution's page; the institution's own text, not covered by this package's licence.",
             "constraints": {
               "required": true
             }
@@ -1159,6 +1248,20 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Charlie Gedeon",
+      "role": "author",
+      "path": "https://charliegedeon.com"
     }
   ]
 }

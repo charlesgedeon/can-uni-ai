@@ -19,6 +19,8 @@
      reports/pages/R001.txt     the page text as last read
      history/changes.csv        one row per detected change (append-only)
      history/diffs/<date>/R001.diff   the lines removed and added
+     data/source-terms.csv      per resource: the source's own licence, copyright
+                                line, terms page, and whether robots.txt allows reading
 
    Results:
      OK                 loads, has real content, unchanged since last run
@@ -48,6 +50,9 @@ const STATE = path.join(OUT, "link-state.json");
 const HIST = path.join(L.ROOT, "history");
 const CHANGES = path.join(HIST, "changes.csv");
 const RUNS = path.join(OUT, "runs.csv");
+const TERMS = path.join(L.ROOT, "data", "source-terms.csv");
+const TERMS_COLS = ["Resource ID", "Institution", "URL", "Licence", "Licence URL", "Copyright Notice", "Terms Page",
+  "Robots.txt", "Terms Checked"];
 const NOT_FOUND = /page not found|404 error|page introuvable|page non trouv|cannot be found|n'existe pas|no longer available/i;
 const MAX_TEXT = 20000;
 
@@ -79,6 +84,29 @@ function pageSaysUpdated(text) {
   return m ? m[1] : "";
 }
 
+/* What the page itself says about reuse: a Creative Commons licence, a
+   copyright line, and a link to the site's terms. Read from the whole page
+   (footer included), so it's the source's own statement, not ours. */
+const CC_NAMES = { by: "CC BY", "by-sa": "CC BY-SA", "by-nc": "CC BY-NC", "by-nd": "CC BY-ND", "by-nc-sa": "CC BY-NC-SA",
+  "by-nc-nd": "CC BY-NC-ND", zero: "CC0", mark: "Public Domain Mark" };
+const TERMS_LINK = /^(terms( of use| and conditions| of service)?|website terms|legal( notices?| information)?|copyright( notice| information)?|disclaimer|conditions d.utilisation|avis (l[ée]gal|juridique)|mentions l[ée]gales|droits d.auteur)$/i;
+function sourceTerms(p) {
+  const html = p.html || "";
+  const raw = (html ? L.decode(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, "\n")) : p.text)
+    .replace(/[ \t ]+/g, " ");
+  let licence = "", licenceUrl = "";
+  const m = html.match(/https?:\/\/creativecommons\.org\/(?:licenses|publicdomain)\/([a-z-]+)\/(\d\.\d)?/i);
+  if (m) { licence = (CC_NAMES[m[1].toLowerCase()] || "CC " + m[1].toUpperCase()) + (m[2] ? " " + m[2] : ""); licenceUrl = m[0]; }
+  else {
+    const t = raw.match(/\bCC[ -]BY(?:[ -](?:NC|SA|ND)){0,2}(?:[ -]\d\.\d)?\b|Creative Commons (?:Attribution|Paternit[ée])[A-Za-zé -]{0,60}?\d\.\d/i);
+    if (t) licence = t[0].replace(/\s+/g, " ").trim();
+  }
+  const c = raw.match(/(?:©|\bCopyright\b\s*©?)\s*(?:\d{4}\s*[-–]\s*)?\d{4}[^\n|]{0,80}/i);
+  const terms = html ? L.links(html, p.finalUrl).find(l => TERMS_LINK.test(l.text)) : null;
+  return { Licence: licence, "Licence URL": licenceUrl, "Copyright Notice": c ? c[0].replace(/\s+/g, " ").trim() : "",
+           "Terms Page": terms ? terms.url : "" };
+}
+
 /* Quotes in data/tags.csv that rest on this page and are no longer on it. */
 function missingQuotes(tags, pageId, text) {
   const page = L.fold(text).replace(/\s+/g, " ");
@@ -106,6 +134,7 @@ function missingQuotes(tags, pageId, text) {
   const prev = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, "utf8")) : {};
   const state = { ...prev };
   const changes = [], quoteChecks = [];
+  const terms = Object.fromEntries((fs.existsSync(TERMS) ? L.parseCsv(fs.readFileSync(TERMS, "utf8")) : []).map(t => [t["Resource ID"], t]));
   const usedIds = new Set(fs.existsSync(CHANGES) ? L.parseCsv(fs.readFileSync(CHANGES, "utf8")).map(c => c["Change ID"]) : []);
   const changeId = id => { let c = `${today}-${id}`, n = 1; while (usedIds.has(c)) c = `${today}-${id}-${++n}`; usedIds.add(c); return c; };
   let retried = 0;
@@ -120,6 +149,8 @@ function missingQuotes(tags, pageId, text) {
     if (!(await L.robotsAllows(row.URL))) {
       console.log(`  BLOCKED_BY_ROBOTS ${row.Institution}  ${row.URL}`);
       state[row.URL] = { ...before, result: "BLOCKED_BY_ROBOTS" };
+      terms[id] = { ...(terms[id] || {}), "Resource ID": id, Institution: row.Institution, URL: row.URL,
+                    "Robots.txt": "Disallowed", "Terms Checked": today };
       return { ...base, Result: "BLOCKED_BY_ROBOTS", Status: "", "Final URL": "", Title: before.title || "",
                "Text Length": "", "Page Says Updated": "", Note: "robots.txt disallows this path; nothing fetched", "Fails In A Row": "" };
     }
@@ -181,6 +212,10 @@ function missingQuotes(tags, pageId, text) {
     else if (!p.ok) note = "HTTP " + p.status;
     if (p.attempts > 1) note = (note ? note + ", " : "") + `${p.attempts} tries`;
 
+    // A fresh read (not a 304) refreshes what the source says about reuse.
+    if (usable && p.status !== 304) terms[id] = { "Resource ID": id, Institution: row.Institution, URL: row.URL,
+      ...sourceTerms(p), "Robots.txt": "Allowed", "Terms Checked": today };
+
     // Only a good read moves the baseline. Failures just count up.
     const fails = usable ? 0 : (before.fails || 0) + 1;
     if (usable) {
@@ -236,5 +271,8 @@ function missingQuotes(tags, pageId, text) {
   fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + "\n");
   appendCsv(CHANGES, loggable, CHANGE_COLS);
   if (!partial) appendCsv(RUNS, [run], RUN_COLS);
+  const known = new Set(L.readCsv("data/resources.csv").map(r => r["Resource ID"]));
+  fs.writeFileSync(TERMS, L.toCsv(Object.values(terms).filter(t => known.has(t["Resource ID"]))
+    .sort((a, b) => a["Resource ID"].localeCompare(b["Resource ID"])), TERMS_COLS));
   console.log("\n" + order.map(k => `${k} ${count[k]}`).join(" · ") + ` · ${loggable.length} changes logged`);
 })();
