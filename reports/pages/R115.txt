@@ -1,7 +1,7 @@
 URL: https://www.queensu.ca/ctl/resources/ai-teaching-and-learning
 Final URL: https://www.queensu.ca/ctl/resources/ai-teaching-and-learning
 Title: Artificial Intelligence (AI) in Teaching and Learning | Centre for Teaching and Learning
-Fetched: 2026-12-04
+Fetched: 2026-12-09
 
 The following resource provides some considerations and guidance around curriculum design in response to the ever-growing popularity of AI tools and Large Language Model (LLM) software. Please note that this resource is also ever-growing as we continue to learn more about LLMs and their uses and impacts on teaching and learning. Input and feedback are welcome! Before you choose whether you want to use or limit the use of Generative AI in your course, please review the information provided below about harms and biases. If Queen’s University instructors would like to share examples of how they have included activities or assessments using or mitigating the use of generative AI, please email us at ctl@queensu.ca .
 An overview of policies and guidance on Generative AI within the context of classroom environments is provided by the Vice-Provost (Teaching and Learning): Guidance and Updates regarding the Continued Approach to Artificial Intelligence Tools in Education (July 2024) .

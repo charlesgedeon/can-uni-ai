@@ -1,7 +1,7 @@
 URL: https://guides.library.mun.ca/ai
 Final URL: https://guides.library.mun.ca/ai
 Title: Home - Generative AI - Subject Guides at Memorial University of Newfoundland Libraries
-Fetched: 2026-12-04
+Fetched: 2026-12-09
 
 Home - Generative AI - Subject Guides at Memorial University of Newfoundland Libraries
 Memorial University Libraries
@@ -40,7 +40,7 @@ Generative AI is a specific kind of AI that uses machine learning algorithms to 
 Large Language Models, or LLMs, are one kind of generative AI. These use algorithms to analyze and predict language patterns, generating a likely textual output in response to a prompt. They work like predictive text features that you may be familiar with when texting or emailing, but on a larger scale.
 The definitions on this page are adapted from the University of Alberta Library’s Using Generative AI guide . This material licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License .
 Next: Deciding to use generative AI tools >>
-Last Updated: Nov 18, 2026 2:34 PM
+Last Updated: Dec 9, 2026 2:24 PM
 URL: https://guides.library.mun.ca/ai
 Print Page
 Login to LibApps
