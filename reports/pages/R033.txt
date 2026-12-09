@@ -83,6 +83,25 @@ Submit your article idea through the Teaching in the Age of AI Submission Form ,
 Request a meeting with Sam Stewart , Educational Developer ( stewas32@mcmaster.ca ) to discuss your idea.
 Please note that some examples may not be considered for publication in the catalogue if they overlap closely with existing content. Our aim for this project is to create a catalogue of broad examples across all faculties. We welcome you to continue to submit additional examples and please contact us if you would like to discuss an example directly.
 Information Box Group
+From Chatbot to CFO: Using AI Simulations to Teach Financial Decision-Making Learn more
+Dr. Yingnan Zhao
+Finance and Business Economics
+Degroote School of Business
+This example explores integrating a course-specific AI application into two undergraduate courses to address the challenges that widespread use of generative AI poses to traditional teaching and learning.
+Learn more
+Information Box Group
+Rethinking Professional Education: From Learning Practical Skills to Working with AI Learn more
+Dr. Ruhai Wu
+Marketing
+Degroote School of Business
+This example explores the thought that decisions about AI use in the classroom should be guided by specific learning objectives.
+Learn more
+From Knowledge Delivery to Learning Design: Teaching with AI Agora Learn more
+Dr. Ruhai Wu
+Marketing
+Degroote School of Business
+This example explores integrating a course-specific AI application into two undergraduate courses to address the challenges that widespread use of generative AI poses to traditional teaching and learning.
+Learn more
 The Case Study That Talks Back: GenAI Agents Running a Live Case Learn more
 Dr. Shane Saunderson
 Information Systems

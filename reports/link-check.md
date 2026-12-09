@@ -11,16 +11,16 @@
 - **MINOR_EDIT**: 2
 - **OK**: 170
 
-**Needs a look: 18** (dead, stub, moved or changed pages, and pages that failed two runs in a row).
+**Needs a look: 21** (dead, stub, moved or changed pages, and pages that failed two runs in a row).
 
 ## DEAD
 
-- R045 Western University: https://ai.uwo.ca/Guidance/index.html (HTTP 404)
+- R045 Western University: https://ai.uwo.ca/Guidance/index.html (HTTP 404) **failed 2 runs in a row**
 
 ## SOFT_404
 
-- R018 University of Winnipeg: https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html
-- R063 Acadia University: https://laws.acadiau.ca/program-info/artificial-intelligence.html
+- R018 University of Winnipeg: https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html **failed 2 runs in a row**
+- R063 Acadia University: https://laws.acadiau.ca/program-info/artificial-intelligence.html **failed 2 runs in a row**
 
 ## REDIRECTED
 
@@ -37,17 +37,17 @@
 
 ## CHANGED
 
-- R052 McGill University: https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning (105 lines removed, 54 added (130.3% of text)) · [diff](../history/diffs/2026-12-09/R052.diff)
-- R065 Algoma University: https://library.algomau.ca/ai-resources/ (0 lines removed, 2 added (9.5% of text)) · [diff](../history/diffs/2026-12-09/R065.diff)
-- R093 Kwantlen Polytechnic University: https://libguides.kpu.ca/genai/academic-integrity (73 lines removed, 0 added (32.4% of text)) · [diff](../history/diffs/2026-12-09/R093.diff)
-- R111 OCAD University: http://www.ocadu.ca/about-ocad-u/artificial-intelligence-ocad-u (3 lines removed, 3 added (9.6% of text)) · [diff](../history/diffs/2026-12-09/R111.diff)
-- R171 University of Ottawa: https://uottawa.libguides.com/generative_ai (4 lines removed, 3 added (7% of text)) · [diff](../history/diffs/2026-12-09/R171.diff)
+- R002 Mount Royal University: https://www.mtroyal.ca/AboutMountRoyal/TeachingLearning/AcademicDevelopmentCentre/ClassroomAndCurriculum/artificial-intelligence.htm (0 lines removed, 6 added (8.7% of text)) · [diff](../history/diffs/2026-12-09/R002.diff)
+- R033 McMaster University: https://mi.mcmaster.ca/generative-artificial-intelligence-in-teaching-and-learning/ (0 lines removed, 19 added (6.7% of text)) · [diff](../history/diffs/2026-12-09/R033.diff)
+- R105 Memorial University of Newfoundland: https://guides.library.mun.ca/ai (1 lines removed, 1 added (7.6% of text)) · [diff](../history/diffs/2026-12-09/R105.diff)
+- R107 Mount Royal University: https://www.mtroyal.ca/AI/framework-responsible-ai.htm (1 lines removed, 1 added (2.1% of text)) · [diff](../history/diffs/2026-12-09/R107.diff)
+- R170 University of Ottawa: https://saea-tlss.uottawa.ca/en/course-design/artificial-intelligence-ai (7 lines removed, 4 added (7.4% of text)) · [diff](../history/diffs/2026-12-09/R170.diff)
 
 ## INCONCLUSIVE
 
-- R007 Emily Carr University of Art + Design: https://www.ecuad.ca/about/leadership-and-governance/policies/ai-guidelines (HTTP 403)
-- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403)
-- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403)
+- R007 Emily Carr University of Art + Design: https://www.ecuad.ca/about/leadership-and-governance/policies/ai-guidelines (HTTP 403) **failed 2 runs in a row**
+- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403) **failed 2 runs in a row**
+- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403) **failed 2 runs in a row**
 
 ## BLOCKED_BY_ROBOTS
 
@@ -58,8 +58,8 @@
 
 ## MINOR_EDIT
 
-- R122 Simon Fraser University: https://www.sfu.ca/students/enrolment-services/academic-integrity/using-generative-ai.html (0 lines removed, 1 added (0.3% of text)) · [diff](../history/diffs/2026-12-09/R122.diff)
-- R158 University of Calgary: https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources (1 lines removed, 0 added (0.1% of text)) · [diff](../history/diffs/2026-12-09/R158.diff)
+- R052 McGill University: https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning (1 lines removed, 1 added (1% of text)) · [diff](../history/diffs/2026-12-09/R052-2.diff)
+- R106 Mount Royal University: https://www.mtroyal.ca/AI/guidelines-ai-use-classroom.htm (1 lines removed, 1 added (0.4% of text)) · [diff](../history/diffs/2026-12-09/R106.diff)
 
 ## Quotes to re-check
 
@@ -71,4 +71,3 @@ These pages changed and a quote in `data/tags.csv` is no longer on them word for
 - R052 McGill University, *Detectors discouraged*: “Avoid AI detection tools AI detection tools are tools designed to identify content that is partially or wholly generated by AI. These tools (specifically regard”
 - R052 McGill University, *Syllabus language*: “McGill strongly recommends that all instructors include in their course outlines a statement about gen AI use .”
 - R052 McGill University, *Named committee*: “I? (McKinsey) Back to top How can generative AI be used in teaching and learning? In May 2023, the Senate Subcommittee on Teaching and Learning (STL) created a ”
-- R093 Kwantlen Polytechnic University, *Disclosure of AI use*: “Be sure to acknowledge your use of GenAI tools and cite any information you have used.”

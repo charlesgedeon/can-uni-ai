@@ -26,7 +26,7 @@ Additional resources
 Ask us
 About this guide
 Generative Artificial Intelligence is having a major impact on academia. This guide is intended to inspire conversation about generative AI tools, support informed decision making regarding their use, and encourage critical thinking and transparency when they are used. Generative AI tools can be powerful, but they come with myriad technical and ethical challenges, requiring critical human oversight, expertise, and active participation.
-This guide is a living document, regularly reviewed and updated by Memorial Libraries staff. Last update: October 2026.
+This guide is a living document, regularly reviewed and updated by Memorial Libraries staff. Last update: December 2026.
 Please share your feedback on this guide . The Libraries’ AI Strategic Project Team reviews feedback to inform future updates and improvements to this guide.
 Looking for something to print? Download our printable version of this guide.
 Printable generative AI foundations guide (Sept. 2025)
@@ -40,7 +40,7 @@ Generative AI is a specific kind of AI that uses machine learning algorithms to 
 Large Language Models, or LLMs, are one kind of generative AI. These use algorithms to analyze and predict language patterns, generating a likely textual output in response to a prompt. They work like predictive text features that you may be familiar with when texting or emailing, but on a larger scale.
 The definitions on this page are adapted from the University of Alberta Library’s Using Generative AI guide . This material licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License .
 Next: Deciding to use generative AI tools >>
-Last Updated: Dec 9, 2026 2:24 PM
+Last Updated: Dec 9, 2026 2:25 PM
 URL: https://guides.library.mun.ca/ai
 Print Page
 Login to LibApps
