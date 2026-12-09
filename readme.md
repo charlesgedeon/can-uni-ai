@@ -102,7 +102,7 @@ and a faculty-level policy are three rows, not a fight over one link.
 | `Institution` | Must match `institutions.csv` exactly. |
 | `Resource Title` | The document's real title. Blank falls back to the type. |
 | `URL` | |
-| `Document Type` | Policy · Principles · Guidelines · Guidance · Statement · Library Guide · Toolkit · Syllabus Language · Resource Hub |
+| `Document Type` | Policy · Principles · Guidelines · Guidance · Statement · Library Guide · Toolkit · Sample Statements · Resource Hub |
 | `Issued By` | Teaching & Learning Centre · Library · Provost / Academic Leadership · Academic Integrity Office · Faculty or School · IT Services · University-wide / Unattributed |
 | `Issuing Unit (verbatim)` | The unit's own name, e.g. "MacPherson Institute". |
 | `Audience` | Semicolon-separated: `Instructors; Students` |
@@ -137,6 +137,14 @@ sequence. Each insight gets its own anchor, so you can link to one directly:
 `Value` is `Yes` or `Not found`. A `Yes` row needs `URL` and `Evidence (quote)`;
 that quote is what the site shows. `Tag` must be one of the 16 names listed in
 `assets/app.js` (`DIMS`), and `Checked` is the date the pages were read.
+
+`Source` is `Sample statement` when no official statement was found and the Yes rests on sample wording offered for
+instructors to adapt (a course outline statement, for example) rather than the
+institution speaking in its own voice. `Sample from` says who published it, such
+as `the Centre for Teaching & Learning` or `an instructor's course outline,
+shared by the Teaching Centre`. The site shows a "From a sample only" label above
+these quotes. Leave both blank for everything else. When the tagging is re-run,
+these come from `SAMPLE` in `taxonomy/decisions.py`.
 
 ## The pages
 

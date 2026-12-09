@@ -229,3 +229,6 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .doccard__marks{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .doccard__marks span{font-size:12px;padding:2px 9px;border-radius:99px;background:var(--maroon-tint);color:var(--maroon-deep)}
 @media (max-width:600px){.selrow{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}.sel{flex-direction:column;align-items:stretch;gap:2px;font-size:13px}.sel select{max-width:none;width:100%}.chk{grid-column:1/-1}.nav{gap:14px;font-size:14px}}
+/* Sample statements: wording for instructors to adapt, flagged above the quote */
+.sample{margin:6px 0 -2px;font-size:14px;line-height:1.45;color:var(--muted)}
+.sample__tag{display:inline-block;margin-right:4px;padding:1px 8px;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);color:var(--ink-2);font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;vertical-align:1px}

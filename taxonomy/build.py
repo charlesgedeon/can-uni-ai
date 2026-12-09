@@ -1,5 +1,5 @@
 import sys,json,csv,re
-sys.path.insert(0,'/tmp/tag')
+sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from extract import *
 exec(open('taxonomy/decisions.py').read())
 c=json.load(open('taxonomy/cands.json'))
@@ -39,12 +39,14 @@ for grp,name,tag in NAMES:
                     sc,pid,u,s=c[tag][i][v]; ev=(pid,u,trim(s,tag))
             elif d.get('all') and i not in d.get('reject',[]) and c[tag].get(i):
                 sc,pid,u,s=c[tag][i][0]; ev=(pid,u,trim(s,tag))
-        rows.append({'Institution':i,'Group':grp,'Tag':name,'Value':'Yes' if ev else 'Not found','Page ID':ev[0] if ev else '','URL':ev[1] if ev else '','Evidence (quote)':ev[2] if ev else '','Checked':'2026-12-03'})
-w=csv.DictWriter(open('taxonomy/tags-2026-12.csv','w',newline=''),fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+        rows.append({'Institution':i,'Group':grp,'Tag':name,'Value':'Yes' if ev else 'Not found','Page ID':ev[0] if ev else '','URL':ev[1] if ev else '','Evidence (quote)':ev[2] if ev else '','Checked':'2026-12-03',
+                 'Source':'Sample statement' if ev and (tag,i) in SAMPLE else '','Sample from':SAMPLE.get((tag,i),'') if ev else ''})
+w=csv.DictWriter(open('taxonomy/tags-2026-12.csv','w',newline=''),fieldnames=list(rows[0]),lineterminator='\n');w.writeheader();w.writerows(rows)
 
 from collections import Counter
 cnt=Counter(r['Tag'] for r in rows if r['Value']=='Yes')
 for g,n,t in NAMES: print(f'{n:35} {cnt[n]:3}')
 per=Counter(r['Institution'] for r in rows if r['Value']=='Yes')
 print(sorted(per.items(),key=lambda x:x[1])[:15])
+print('samples',[(r['Institution'],r['Tag']) for r in rows if r['Source']])
 print('missing urls',[r['Page ID'] for r in rows if r['Value']=='Yes' and not r['URL']])
