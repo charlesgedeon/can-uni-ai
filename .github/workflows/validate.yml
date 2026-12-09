@@ -1,0 +1,27 @@
+name: Validate data
+
+# Checks every CSV against datapackage.json (columns, allowed values, keys)
+# on every pull request and every push that touches the data. Read-only.
+
+on:
+  pull_request:
+    paths: ["data/**", "history/**", "datapackage.json", "tools/validate-data.js"]
+  push:
+    paths: ["data/**", "history/**", "datapackage.json", "tools/validate-data.js"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/validate-data.js
