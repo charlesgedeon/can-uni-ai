@@ -15,8 +15,8 @@
 
 ## SOFT_404
 
-- R018 University of Winnipeg: https://library.uwinnipeg.ca/use-the-library/help-with-research/chatgpt-and-genai.html
-- R063 Acadia University: https://laws.acadiau.ca/program-info/artificial-intelligence.html **failed 4 runs in a row**
+- R018 University of Winnipeg: https://library.uwinnipeg.ca/use-the-library/help-with-research/chatgpt-and-genai.html **failed 2 runs in a row**
+- R063 Acadia University: https://laws.acadiau.ca/program-info/artificial-intelligence.html **failed 5 runs in a row**
 
 ## REDIRECTED
 
@@ -24,9 +24,9 @@
 
 ## INCONCLUSIVE
 
-- R007 Emily Carr University of Art + Design: https://www.ecuad.ca/about/leadership-and-governance/policies/ai-guidelines (HTTP 403) **failed 4 runs in a row**
-- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403) **failed 4 runs in a row**
-- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403) **failed 4 runs in a row**
+- R007 Emily Carr University of Art + Design: https://www.ecuad.ca/about/leadership-and-governance/policies/ai-guidelines (HTTP 403) **failed 5 runs in a row**
+- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403) **failed 5 runs in a row**
+- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403) **failed 5 runs in a row**
 
 ## BLOCKED_BY_ROBOTS
 
