@@ -67,12 +67,35 @@ Settings ▸ Secrets and variables ▸ Actions ▸ Variables.
 GitHub turns off scheduled workflows after 60 days with no commits. The
 weekly check commits its report every week, which keeps it switched on.
 
+## Getting the weekly update by email
+
+Every run rewrites the description of the open **Weekly check** issue with
+the full report. In weeks when something is **new**, the workflow also
+posts a short comment on that issue that @mentions you, and GitHub emails
+it. The comment leads with a one-line summary, then what changed (the AI
+summary, or line counts if there was no review), pages that newly broke or
+moved, and tags to consider, with links to the diffs and the full report.
+Quiet weeks, and problems you already heard about, send nothing.
+`tools/weekly-email.js` decides; run it locally to see this week's email.
+
+Who gets mentioned: the repository variable `NOTIFY` (GitHub logins,
+space-separated), or the repository owner if it's blank.
+
+To get only these emails from GitHub:
+
+1. github.com ▸ Settings ▸ Notifications ▸ **Participating, @mentions and
+   custom**: tick **Email**.
+2. On the repository page, **Watch** ▸ **Participating and @mentions**, so new
+   issues, pull requests and pushes don't email you.
+3. Settings ▸ Notifications ▸ **GitHub Actions**: **Email**, *only notify for
+   failed workflows*, so you hear if a run breaks.
+
 ## What each run produces
 
 | File | What it is | Replaced or appended |
 |---|---|---|
 | `reports/link-check.md` | The weekly report, grouped by result, with links to diffs. Also the body of the *Weekly check* issue. | Replaced |
-| `reports/link-check.csv` | One row per resource: result, HTTP status, final URL, the page's own "Last updated" date. | Replaced |
+| `reports/link-check.csv` | One row per resource: result, last week's result, HTTP status, final URL, the page's own "Last updated" date. | Replaced |
 | `reports/runs.csv` | One row per run: duration, counts, code version. The first place to look when something seems off. | Appended |
 | `reports/link-state.json` | Per URL: hash, ETag, failures in a row. The scanner's memory. | Replaced |
 | `reports/pages/R001.txt` | The page text as last read successfully. | Replaced (history in git) |

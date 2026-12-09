@@ -6,8 +6,9 @@ name: Weekly check
 #            changed (no LLM, no secrets, read-only token)
 #   review   sends only the changed pages to Claude for a summary and tag
 #            proposals (has the API key, read-only token, skipped without a key)
-#   publish  commits the results and updates the "Weekly check" issue
-#            (write token, never sees the API key or runs page-derived code)
+#   publish  commits the results, updates the "Weekly check" issue, and posts
+#            a comment that @mentions you (so GitHub emails it) only in weeks
+#            with something new (write token, never sees the API key)
 #
 # Nothing here edits data/*.csv or the live site.
 
@@ -137,6 +138,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          NOTIFY: ${{ vars.NOTIFY }}   # GitHub logins to email; blank = the repository owner
+          OWNER: ${{ github.repository_owner }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           sha=$(git rev-parse HEAD)
@@ -148,11 +151,14 @@ jobs:
           gh label create weekly-check --color BFD4F2 --description "Weekly page check" -R "$REPO" 2>/dev/null || true
           n=$(gh issue list -R "$REPO" --label weekly-check --state open --json number --jq '.[0].number')
           if [ -z "$n" ]; then
-            gh issue create -R "$REPO" --title "Weekly check" --label weekly-check --body-file /tmp/body.md
+            url=$(gh issue create -R "$REPO" --title "Weekly check" --label weekly-check --body-file /tmp/body.md)
           else
             gh issue edit "$n" -R "$REPO" --body-file /tmp/body.md
-            # A comment notifies watchers, so only add one when something needs a look.
-            if ! grep -q '^\*\*Needs a look: 0\*\*' reports/link-check.md || grep -q '^## Changes that matter' /tmp/body.md; then
-              gh issue comment "$n" -R "$REPO" --body "$(date -u +%F): $(grep -o 'Needs a look: [0-9]*' reports/link-check.md). Details in the issue description."
-            fi
+            url="https://github.com/$REPO/issues/$n"
+          fi
+          # The email: a comment that @mentions NOTIFY, only when something is new
+          # this week (see tools/weekly-email.js). Quiet weeks send nothing.
+          NOTIFY="${NOTIFY:-$OWNER}" SHA="$sha" ISSUE_URL="$url" node tools/weekly-email.js /tmp/email.md
+          if [ -s /tmp/email.md ]; then
+            gh issue comment "$url" --body-file /tmp/email.md
           fi

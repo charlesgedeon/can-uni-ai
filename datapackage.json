@@ -1022,6 +1022,11 @@
             }
           },
           {
+            "name": "Previous Result",
+            "type": "string",
+            "description": "The result of the previous full check, blank if none. Used to tell new problems from known ones."
+          },
+          {
             "name": "Status",
             "type": "string",
             "description": "HTTP status or network error code."

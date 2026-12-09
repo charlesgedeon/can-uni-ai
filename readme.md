@@ -63,8 +63,9 @@ what goes on the site.
 
 **Run it:** Actions ▸ *Weekly check* (or *Scan university AI pages* for
 discovery) ▸ *Run workflow*. Results are committed back to the branch it ran
-on, and the weekly report is posted to the open *Weekly check* issue, with a
-comment when something needs a look. For the review step, add an
+on, and the weekly report is posted to the open *Weekly check* issue. In weeks
+with something new, a short comment @mentions you there, so GitHub emails it
+(settings in `docs/pipeline.md`). For the review step, add an
 `ANTHROPIC_API_KEY` repository secret.
 
 **Then:** the candidates are sorted by hand into a review file (for example

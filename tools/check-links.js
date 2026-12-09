@@ -53,7 +53,7 @@ const MAX_TEXT = 20000;
 
 const CHANGE_COLS = ["Change ID", "Detected", "Resource ID", "Institution", "URL", "Final URL", "Kind",
   "Lines Removed", "Lines Added", "Percent Changed", "Old Length", "New Length", "Old Hash", "New Hash", "Diff File"];
-const RESULT_COLS = ["Resource ID", "Institution", "URL", "Checked", "Result", "Status", "Final URL", "Title",
+const RESULT_COLS = ["Resource ID", "Institution", "URL", "Checked", "Result", "Previous Result", "Status", "Final URL", "Title",
   "Text Length", "Page Says Updated", "Note", "Fails In A Row"];
 const RUN_COLS = ["Run Date", "Started (UTC)", "Seconds", "Commit", "Checked", "OK", "CHANGED", "MINOR_EDIT", "REDIRECTED",
   "SOFT_404", "DEAD", "INCONCLUSIVE", "BLOCKED_BY_ROBOTS", "Changes Logged", "Requests Retried"];
@@ -114,10 +114,12 @@ function missingQuotes(tags, pageId, text) {
     const id = row["Resource ID"] || L.slug(row.URL);
     const file = path.join(PAGES, id + ".txt");
     const before = prev[row.URL] || {};
-    const base = { "Resource ID": row["Resource ID"], Institution: row.Institution, URL: row.URL, Checked: today };
+    const base = { "Resource ID": row["Resource ID"], Institution: row.Institution, URL: row.URL, Checked: today,
+                   "Previous Result": before.result || "" };
 
     if (!(await L.robotsAllows(row.URL))) {
       console.log(`  BLOCKED_BY_ROBOTS ${row.Institution}  ${row.URL}`);
+      state[row.URL] = { ...before, result: "BLOCKED_BY_ROBOTS" };
       return { ...base, Result: "BLOCKED_BY_ROBOTS", Status: "", "Final URL": "", Title: before.title || "",
                "Text Length": "", "Page Says Updated": "", Note: "robots.txt disallows this path; nothing fetched", "Fails In A Row": "" };
     }
@@ -183,11 +185,11 @@ function missingQuotes(tags, pageId, text) {
     const fails = usable ? 0 : (before.fails || 0) + 1;
     if (usable) {
       state[row.URL] = { hash: h, len: text.length, title: p.title, finalUrl: p.finalUrl, checked: today,
-                         etag: p.etag || before.etag || "", lastModified: p.lastModified || before.lastModified || "", fails: 0 };
+                         etag: p.etag || before.etag || "", lastModified: p.lastModified || before.lastModified || "", fails: 0, result };
       if (!dry && p.status !== 304) fs.writeFileSync(file,
         `URL: ${row.URL}\nFinal URL: ${p.finalUrl}\nTitle: ${p.title}\nFetched: ${today}\n\n${text}\n`);
     } else {
-      state[row.URL] = { ...before, fails, lastFailure: today, lastResult: result };
+      state[row.URL] = { ...before, fails, lastFailure: today, result };
     }
     console.log(`  ${result.padEnd(12)} ${row.Institution}  ${row.URL}${note ? "  (" + note + ")" : ""}`);
     return { ...base, Result: result, Status: p.status || p.error, "Final URL": p.finalUrl, Title: p.title,
