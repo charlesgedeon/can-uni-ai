@@ -579,8 +579,8 @@ function about() {
     </section>
     <section class="sec"><h2>Help keep it accurate</h2><p>A missing document, a dead link, a tag you'd read differently: all of it helps. <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">Send it to Charlie</a> and it will be folded in.</p></section>
     <section class="sec" style="border-bottom:1px solid var(--line)"><h2>Who's behind it</h2>
-      <p>Charlie Gedeon is a university instructor and instructional and UX designer who builds tools that help people learn together. Charlie made this after being asked "what is everyone else doing?" again and again without a good answer to give.</p>
-      <p style="font-size:15px"><a href="https://charliegedeon.com" target="_blank" rel="noopener">Charlie's work</a> · <a href="https://www.youtube.com/watch?v=m8WomdCLBqE" target="_blank" rel="noopener">TEDx talk</a> · <a href="https://www.linkedin.com/in/charlesgedeon/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://charliegedeon.com/newsletter/" target="_blank" rel="noopener">Newsletter</a></p>
+      <p>I'm Charlie Gedeon, a university instructor and instructional and UX designer. I build tools that help people learn together. I made this because I kept being asked "what is everyone else doing?" and kept not having a good answer.</p>
+      <p style="font-size:15px"><a href="https://charliegedeon.com" target="_blank" rel="noopener">My work</a> · <a href="https://www.youtube.com/watch?v=m8WomdCLBqE" target="_blank" rel="noopener">TEDx talk</a> · <a href="https://www.linkedin.com/in/charlesgedeon/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://charliegedeon.com/newsletter/" target="_blank" rel="noopener">Newsletter</a></p>
     </section></div>`;
 }
 
