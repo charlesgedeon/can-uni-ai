@@ -233,6 +233,13 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .sample{margin:6px 0 -2px;font-size:14px;line-height:1.45;color:var(--muted)}
 .sample__tag{display:inline-block;margin-right:4px;padding:1px 8px;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);color:var(--ink-2);font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;vertical-align:1px}
 
+/* About: who does what */
+.who { width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-size: 16px; }
+.who th, .who td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--line); }
+.who thead th { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; border-top: 0; }
+.who tbody th { width: 9em; font-weight: 600; white-space: nowrap; }
+@media (max-width: 560px) { .who tbody th { white-space: normal; width: 6.5em; } }
+
 /* updates (updates.html) and the homepage pill */
 .pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;padding:5px 14px 5px 8px;color:var(--ink-2);text-decoration:none;margin-bottom:4px;max-width:100%}
 .pill b{font-weight:600;color:var(--maroon);background:var(--maroon-tint);border-radius:999px;padding:0 9px;font-size:12px}
