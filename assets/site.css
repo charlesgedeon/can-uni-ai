@@ -239,3 +239,30 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .who thead th { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; border-top: 0; }
 .who tbody th { width: 9em; font-weight: 600; white-space: nowrap; }
 @media (max-width: 560px) { .who tbody th { white-space: normal; width: 6.5em; } }
+
+/* updates (updates.html) and the homepage pill */
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;padding:5px 14px 5px 8px;color:var(--ink-2);text-decoration:none;margin-bottom:4px;max-width:100%}
+.pill b{font-weight:600;color:var(--maroon);background:var(--maroon-tint);border-radius:999px;padding:0 9px;font-size:12px}
+.pill:hover{border-color:var(--maroon);color:var(--ink)}
+.ent{padding:30px 0 22px;border-top:1px solid var(--line);scroll-margin-top:20px}
+.ent h2{font-size:26px;margin:4px 0 4px}
+.ent__d{font-size:13px;font-weight:600;color:var(--maroon)}
+.ent--past .ent__d{color:var(--muted)}
+.ent .prose{margin-top:10px}
+.chg{display:flex;flex-direction:column;gap:4px;padding:16px 0;border-top:1px solid var(--line);margin-top:14px}
+.chg + .chg{margin-top:0}
+.chg__i{font-weight:600}
+.chg__i a{color:var(--ink);text-decoration:none}
+.chg__i a:hover{color:var(--maroon);text-decoration:underline}
+.chg__i span:not(.chg__k){font-weight:400;color:var(--muted);font-size:14px}
+.chg__k{display:inline-block;font-size:12px;font-weight:600;color:var(--maroon);background:var(--maroon-tint);border-radius:999px;padding:1px 10px;margin-right:8px;vertical-align:2px}
+.chg__s{font-family:var(--serif);font-size:18px;line-height:1.45;color:var(--ink-2)}
+.chg__m{font-size:14px;color:var(--muted)}
+.chg__d summary{font-size:14px;color:var(--maroon);cursor:pointer;width:max-content}
+.ai{white-space:nowrap;font-family:var(--sans);font-size:12px;color:var(--muted);border:1px solid var(--line-strong);border-radius:4px;padding:0 5px;margin-left:2px;cursor:help}
+.diff{margin:8px 0 4px;border-left:3px solid var(--line-strong);padding:4px 0 4px 14px;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.diff .add{color:#1f5f35}.diff .add::before{content:"+ ";font-weight:700}
+.diff .rem{color:#8a3b3b;text-decoration:line-through;text-decoration-color:rgba(138,59,59,.4)}.diff .rem::before{content:"− ";font-weight:700;display:inline-block;text-decoration:none}
+.quiet{color:var(--muted);font-size:15px;padding:8px 0 0}
+.quiet summary{cursor:pointer}
+.ent .prose{font-size:16px;line-height:1.6;color:var(--ink-2)}
