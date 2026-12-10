@@ -2,7 +2,7 @@
  "institution": "Bishop’s University",
  "province": "Quebec",
  "base": "https://www.ubishops.ca/",
- "requests": 61,
+ "requests": 83,
  "directoryPages": [
   "https://www.ubishops.ca/",
   "https://www.ubishops.ca/faculty-staff/",
@@ -124,6 +124,14 @@
    "prefix": "ubishops.ca/fr/etudes/facultes-et-ecoles/faculty-of-social-sciences/"
   },
   {
+   "level": "Faculty or School",
+   "faculty": "Management",
+   "department": "",
+   "name": "Management",
+   "url": "https://www.ubishops.ca/program/management/",
+   "prefix": "ubishops.ca/program/management/"
+  },
+  {
    "level": "Department or Program",
    "faculty": "École de gestion Williams",
    "department": "Moodle",
@@ -202,9 +210,57 @@
    "name": "Série de conférences Donald",
    "url": "https://www.ubishops.ca/donald-lecture-series/",
    "prefix": "ubishops.ca/donald-lecture-series/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Student Experience Expand",
+   "name": "Student Experience Expand",
+   "url": "https://www.ubishops.ca/student-experience/",
+   "prefix": "ubishops.ca/student-experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Residence",
+   "name": "Residence",
+   "url": "https://www.ubishops.ca/living-on-campus/",
+   "prefix": "ubishops.ca/living-on-campus/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Discover Bishop's Expand",
+   "name": "Discover Bishop's Expand",
+   "url": "https://www.ubishops.ca/discover-bishops/",
+   "prefix": "ubishops.ca/discover-bishops/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Let’s Connect",
+   "name": "Let’s Connect",
+   "url": "https://www.ubishops.ca/contact-us/",
+   "prefix": "ubishops.ca/contact-us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "About Bishop’s",
+   "name": "About Bishop’s",
+   "url": "https://www.ubishops.ca/about-bu/",
+   "prefix": "ubishops.ca/about-bu/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Disclaimer",
+   "name": "Disclaimer",
+   "url": "https://www.ubishops.ca/disclaimer/",
+   "prefix": "ubishops.ca/disclaimer/"
   }
  ],
- "scannedUnits": 12,
+ "scannedUnits": 19,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

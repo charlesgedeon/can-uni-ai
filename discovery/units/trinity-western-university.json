@@ -2,9 +2,10 @@
  "institution": "Trinity Western University",
  "province": "British Columbia",
  "base": "https://www.twu.ca/",
- "requests": 38,
+ "requests": 48,
  "directoryPages": [
   "https://www.twu.ca/",
+  "https://www.twu.ca/news/tag?tid=136",
   "https://www.twu.ca/academics/laurentian-leadership-centre/academics",
   "https://www.twu.ca/academics/faculty-directory",
   "https://www.twu.ca/academics/accreditation/school-education-accreditation",
@@ -15,8 +16,7 @@
   "https://www.twu.ca/academics/school-graduate-studies",
   "https://www.twu.ca/academics/school-education",
   "https://www.twu.ca/academics/school-business",
-  "https://www.twu.ca/academics/school-arts-media-culture",
-  "https://www.twu.ca/academics/faculty-natural-applied-sciences"
+  "https://www.twu.ca/academics/school-arts-media-culture"
  ],
  "units": [
   {
@@ -100,6 +100,14 @@
    "prefix": "twu.ca/academics/accreditation/school-education-accreditation/"
   },
   {
+   "level": "Faculty or School",
+   "faculty": "Mentorship Program",
+   "department": "",
+   "name": "Mentorship Program",
+   "url": "https://www.twu.ca/business-bba/mentorship-program",
+   "prefix": "twu.ca/business-bba/mentorship-program/"
+  },
+  {
    "level": "Department or Program",
    "faculty": "School of Business",
    "department": "Athletics",
@@ -134,30 +142,6 @@
   {
    "level": "Department or Program",
    "faculty": "School of Business",
-   "department": "Academics",
-   "name": "Academics",
-   "url": "https://www.twu.ca/academics",
-   "prefix": "twu.ca/academics/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "School of Business",
-   "department": "Business (MBA)",
-   "name": "Business (MBA)",
-   "url": "https://www.twu.ca/academics/school-business/business-mba",
-   "prefix": "twu.ca/academics/school-business/business-mba/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "School of Business",
-   "department": "AI for Business",
-   "name": "AI for Business",
-   "url": "https://www.twu.ca/academics/school-business/ai-business",
-   "prefix": "twu.ca/academics/school-business/ai-business/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "School of Business",
    "department": "Campus",
    "name": "Campus",
    "url": "https://www.twu.ca/visit",
@@ -172,7 +156,7 @@
    "prefix": "twu.ca/life-twu/"
   }
  ],
- "scannedUnits": 10,
+ "scannedUnits": 8,
  "aiUrlsInUnits": 1,
  "candidates": []
 }

@@ -2,7 +2,7 @@
  "institution": "University of Victoria",
  "province": "British Columbia",
  "base": "https://www.uvic.ca/",
- "requests": 29,
+ "requests": 47,
  "directoryPages": [
   "https://www.uvic.ca/",
   "https://www.uvic.ca/faculty-staff/index.php",
@@ -26,9 +26,25 @@
    "name": "Faculty of Law",
    "url": "https://www.uvic.ca/law/index.php",
    "prefix": "uvic.ca/law/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business",
+   "department": "",
+   "name": "Business",
+   "url": "https://www.uvic.ca/gustavson/index.php",
+   "prefix": "uvic.ca/gustavson/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Find your program",
+   "name": "Find your program",
+   "url": "https://www.uvic.ca/gustavson/programs/program-overview/index.php",
+   "prefix": "uvic.ca/gustavson/programs/program-overview/"
   }
  ],
- "scannedUnits": 0,
+ "scannedUnits": 2,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

@@ -2,7 +2,7 @@
  "institution": "Mount Saint Vincent University",
  "province": "Nova Scotia",
  "base": "https://www.msvu.ca/",
- "requests": 37,
+ "requests": 75,
  "directoryPages": [
   "https://www.msvu.ca/",
   "https://www.msvu.ca/academics/faculty-of-education/graduate-programs-in-education/school-psychology/",
@@ -28,9 +28,105 @@
    "name": "Department of Communication Studies",
    "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/department-of-communication-studies/",
    "prefix": "msvu.ca/academics/professional-studies-at-the-mount/department-of-communication-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Administration Degree",
+   "department": "",
+   "name": "Business Administration Degree",
+   "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/bachelor-of-business-administration/",
+   "prefix": "msvu.ca/academics/professional-studies-at-the-mount/bachelor-of-business-administration/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "Experiential Learning",
+   "name": "Experiential Learning",
+   "url": "https://www.msvu.ca/experiential-learning",
+   "prefix": "msvu.ca/experiential-learning/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "Campus Life",
+   "name": "Campus Life",
+   "url": "https://www.msvu.ca/campus-life",
+   "prefix": "msvu.ca/campus-life/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "About MSVU",
+   "name": "About MSVU",
+   "url": "https://www.msvu.ca/about-msvu",
+   "prefix": "msvu.ca/about-msvu/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "Honours Program",
+   "name": "Honours Program",
+   "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/history/honours-program/",
+   "prefix": "msvu.ca/academics/bachelor-of-arts-ba/history/honours-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "Honours Program",
+   "name": "Honours Program",
+   "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/sociology-anthropology/honours-program/",
+   "prefix": "msvu.ca/academics/bachelor-of-arts-ba/sociology-anthropology/honours-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "Breakfast and Beyond Program",
+   "name": "Breakfast and Beyond Program",
+   "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/bsc-applied-human-nutrition/student-research-and-volunteer-opportunities/breakfast-and-beyond-program/",
+   "prefix": "msvu.ca/academics/professional-studies-at-the-mount/bsc-applied-human-nutrition/student-research-and-volunteer-opportunities/breakfast-and-beyond-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "Joint Program",
+   "name": "Joint Program",
+   "url": "https://www.msvu.ca/academics/graduate-studies-at-the-mount/women-and-gender-studies/joint-program/",
+   "prefix": "msvu.ca/academics/graduate-studies-at-the-mount/women-and-gender-studies/joint-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "Applied Human Nutrition Program",
+   "name": "Applied Human Nutrition Program",
+   "url": "https://www.msvu.ca/academics/graduate-studies-at-the-mount/applied-human-nutrition/",
+   "prefix": "msvu.ca/academics/graduate-studies-at-the-mount/applied-human-nutrition/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "HEART Program",
+   "name": "HEART Program",
+   "url": "https://www.msvu.ca/academics/microcredentials/heart-program/",
+   "prefix": "msvu.ca/academics/microcredentials/heart-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "Learning Passport Program",
+   "name": "Learning Passport Program",
+   "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/bachelor-of-business-administration/learning-passport/",
+   "prefix": "msvu.ca/academics/professional-studies-at-the-mount/bachelor-of-business-administration/learning-passport/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration Degree",
+   "department": "Disclaimer",
+   "name": "Disclaimer",
+   "url": "https://www.msvu.ca/privacy-policy-disclaimer/",
+   "prefix": "msvu.ca/privacy-policy-disclaimer/"
   }
  ],
- "scannedUnits": 0,
- "aiUrlsInUnits": 0,
+ "scannedUnits": 12,
+ "aiUrlsInUnits": 1,
  "candidates": []
 }

@@ -2,7 +2,7 @@
  "institution": "St. Francis Xavier University",
  "province": "Nova Scotia",
  "base": "https://www.stfx.ca/",
- "requests": 20,
+ "requests": 32,
  "directoryPages": [
   "https://www.stfx.ca/"
  ],

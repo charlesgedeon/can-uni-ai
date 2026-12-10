@@ -2,7 +2,7 @@
  "institution": "Université de Sherbrooke",
  "province": "Quebec",
  "base": "https://www.usherbrooke.ca/",
- "requests": 120,
+ "requests": 123,
  "directoryPages": [
   "https://www.usherbrooke.ca/",
   "https://www.usherbrooke.ca/decouvrir/nous-contacter/facultes-et-departements?utm_source=redirection&utm_medium=facultes"
@@ -323,14 +323,6 @@
   {
    "level": "Department or Program",
    "faculty": "École de gestion",
-   "department": "Découvrir l' UdeS",
-   "name": "Découvrir l' UdeS",
-   "url": "https://www.usherbrooke.ca/decouvrir",
-   "prefix": "usherbrooke.ca/decouvrir/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "École de gestion",
    "department": "Personnel de L' UdeS",
    "name": "Personnel de L' UdeS",
    "url": "https://www.usherbrooke.ca/personnel",
@@ -575,79 +567,9 @@
    "name": "Site Web",
    "url": "https://www.usherbrooke.ca/longueuil/",
    "prefix": "usherbrooke.ca/longueuil/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "École de gestion",
-   "department": "Données financières",
-   "name": "Données financières",
-   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/finances",
-   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/finances/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "École de gestion",
-   "department": "Recherche",
-   "name": "Recherche",
-   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/recherche",
-   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/recherche/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "École de gestion",
-   "department": "Effectif étudiant",
-   "name": "Effectif étudiant",
-   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/etudiants",
-   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/etudiants/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "École de gestion",
-   "department": "Programmes de formation",
-   "name": "Programmes de formation",
-   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/formations",
-   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/formations/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "École de gestion",
-   "department": "Régime coopératif",
-   "name": "Régime coopératif",
-   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/coop",
-   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/coop/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "École de gestion",
-   "department": "Personnel",
-   "name": "Personnel",
-   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/personnel",
-   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/personnel/"
   }
  ],
- "scannedUnits": 51,
- "aiUrlsInUnits": 9,
- "candidates": [
-  {
-   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/priorites-institutionnelles/intelligence-artificielle",
-   "unit": {
-    "level": "Department or Program",
-    "faculty": "École de gestion",
-    "department": "Découvrir l' UdeS",
-    "name": "Découvrir l' UdeS",
-    "url": "https://www.usherbrooke.ca/decouvrir",
-    "prefix": "usherbrooke.ca/decouvrir/"
-   },
-   "how": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://www.usherbrooke.ca/decouvrir/a-propos/priorites-institutionnelles/intelligence-artificielle",
-   "kind": "html",
-   "title": "L'intelligence artificielle à l'UdeS - Découvrir l'UdeS - Université de Sherbrooke",
-   "textLength": 1471,
-   "aiMentions": 4,
-   "policyWords": 6,
-   "text": "L'intelligence artificielle à l'UdeS - Découvrir l'UdeS - Université de Sherbrooke\nAller au contenu\nL'intelligence artificielle à l'UdeS\nÀ l’Université de Sherbrooke, l’intelligence artificielle est un levier de transformation responsable, humaine et durable au service de sa mission et de la société.\nVoir le site de l'intelligence artificielle à l'UdeS\nCe site Web utilise des fichiers témoins (cookies) essentiels à son bon fonctionnement.\nVous pouvez paramétrer l'utilisation de témoins facultatifs nous permettant d'optimiser votre expérience à travers le site.\nVoir la Politique de confidentialité\nGérer les paramètres\nAutoriser les témoins\nParamètres des témoins\nPour obtenir plus d’information sur la nature et l’utilisation des témoins, voir la Politique de confidentialité .\nTémoins essentiels\nCes témoins sont nécessaires au bon fonctionnement du site Web. Ils permettent de maintenir\nl’accès à certaines sections sécurisées et de conserver des critères de recherche, par exemple.\nCes témoins ne peuvent être désactivés.\nToujours autorisés\nTémoins analytiques\nCes témoins nous aident à comprendre votre utilisation de notre site Web et nous permettent d'améliorer l’expérience qu'il propose.\nAutoriser\nTémoins publicitaires\nCes témoins sont utilisés pour vous proposer des publicités pertinentes en fonction de votre navigation sur notre site. Ces publicités peuvent être émises par l'Université de Sherbrooke ou d'autres entités.\nAutoriser\nAnnuler\nEnregistrer"
-  }
- ]
+ "scannedUnits": 44,
+ "aiUrlsInUnits": 8,
+ "candidates": []
 }

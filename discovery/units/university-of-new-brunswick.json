@@ -2,7 +2,7 @@
  "institution": "University of New Brunswick",
  "province": "New Brunswick",
  "base": "https://www.unb.ca/",
- "requests": 67,
+ "requests": 83,
  "directoryPages": [
   "https://www.unb.ca/",
   "https://www.unb.ca/academics/departments.html",
@@ -138,6 +138,14 @@
    "prefix": "unb.ca/saintjohn/sase/"
   },
   {
+   "level": "Faculty or School",
+   "faculty": "Business and Industry",
+   "department": "",
+   "name": "Business and Industry",
+   "url": "https://www.unb.ca/business-and-industry/",
+   "prefix": "unb.ca/business-and-industry/"
+  },
+  {
    "level": "Department or Program",
    "faculty": "Faculty of Business",
    "department": "UNB Phone Directory",
@@ -152,22 +160,6 @@
    "name": "Parents",
    "url": "https://www.unb.ca/parents/",
    "prefix": "unb.ca/parents/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "Faculty of Business",
-   "department": "Industry & Partnerships",
-   "name": "Industry & Partnerships",
-   "url": "https://unb.ca/business-and-industry/",
-   "prefix": "unb.ca/business-and-industry/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "Faculty of Business",
-   "department": "Academics",
-   "name": "Academics",
-   "url": "https://www.unb.ca/academics",
-   "prefix": "unb.ca/academics/"
   },
   {
    "level": "Department or Program",
@@ -328,9 +320,49 @@
    "name": "Intl. Business & Entrepreneurship Centre",
    "url": "https://www.unb.ca/fredericton/management/ibec/index.html",
    "prefix": "unb.ca/fredericton/management/ibec/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Talent",
+   "name": "Talent",
+   "url": "https://www.unb.ca/business-and-industry/talent/",
+   "prefix": "unb.ca/business-and-industry/talent/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Professional Development",
+   "name": "Professional Development",
+   "url": "https://www.unb.ca/business-and-industry/training/",
+   "prefix": "unb.ca/business-and-industry/training/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Facilities",
+   "name": "Facilities",
+   "url": "https://www.unb.ca/business-and-industry/facilities/",
+   "prefix": "unb.ca/business-and-industry/facilities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Brand and Sponsorship",
+   "name": "Brand and Sponsorship",
+   "url": "https://www.unb.ca/business-and-industry/brand/",
+   "prefix": "unb.ca/business-and-industry/brand/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Strategic partnerships",
+   "name": "Strategic partnerships",
+   "url": "https://www.unb.ca/business-and-industry/partnerships.html",
+   "prefix": "unb.ca/business-and-industry/partnerships/"
   }
  ],
- "scannedUnits": 27,
+ "scannedUnits": 31,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

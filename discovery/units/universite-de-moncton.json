@@ -2,7 +2,7 @@
  "institution": "Université de Moncton",
  "province": "New Brunswick",
  "base": "https://www.umoncton.ca/",
- "requests": 20,
+ "requests": 32,
  "directoryPages": [
   "https://www.umoncton.ca/",
   "https://www.umoncton.ca/facultes"

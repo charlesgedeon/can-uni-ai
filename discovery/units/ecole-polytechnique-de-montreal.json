@@ -2,7 +2,7 @@
  "institution": "École Polytechnique de Montréal",
  "province": "Quebec",
  "base": "https://www.polymtl.ca/",
- "requests": 21,
+ "requests": 33,
  "directoryPages": [
   "https://www.polymtl.ca/",
   "https://www.polymtl.ca/renseignements-generaux/repertoires-et-services/departements",

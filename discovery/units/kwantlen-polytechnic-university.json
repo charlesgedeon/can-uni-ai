@@ -2,7 +2,7 @@
  "institution": "Kwantlen Polytechnic University",
  "province": "British Columbia",
  "base": "https://www.kpu.ca/",
- "requests": 28,
+ "requests": 67,
  "directoryPages": [
   "https://www.kpu.ca/",
   "https://www.kpu.ca/faculty-staff",
@@ -80,9 +80,201 @@
    "name": "Faculty of Health Student Association (FOHSA)",
    "url": "https://www.kpu.ca/health/fohsa/about",
    "prefix": "kpu.ca/health/fohsa/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Melville School of Business",
+   "department": "",
+   "name": "Melville School of Business",
+   "url": "https://www.kpu.ca/melville",
+   "prefix": "kpu.ca/melville/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Why KPU",
+   "name": "Why KPU",
+   "url": "https://www.kpu.ca/why-choose-kpu",
+   "prefix": "kpu.ca/why-choose-kpu/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Annual Report",
+   "name": "Annual Report",
+   "url": "https://www.kpu.ca/melville/annual-report",
+   "prefix": "kpu.ca/melville/annual-report/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Strategic Plan",
+   "name": "Strategic Plan",
+   "url": "https://www.kpu.ca/melville/strategic-plan",
+   "prefix": "kpu.ca/melville/strategic-plan/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Awards and Bursaries",
+   "name": "Awards and Bursaries",
+   "url": "https://www.kpu.ca/melville/bachelors-degree-bursary",
+   "prefix": "kpu.ca/melville/bachelors-degree-bursary/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Business Strategy Internships",
+   "name": "Business Strategy Internships",
+   "url": "https://www.kpu.ca/melville/internships",
+   "prefix": "kpu.ca/melville/internships/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Programs & Courses",
+   "name": "Programs & Courses",
+   "url": "https://www.kpu.ca/melville/programs-and-courses",
+   "prefix": "kpu.ca/melville/programs-and-courses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Degree Advising",
+   "name": "Degree Advising",
+   "url": "https://www.kpu.ca/melville/advising",
+   "prefix": "kpu.ca/melville/advising/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Work Integrated Learning (WIL)",
+   "name": "Work Integrated Learning (WIL)",
+   "url": "https://www.kpu.ca/melville/integrated-learning",
+   "prefix": "kpu.ca/melville/integrated-learning/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Student Engagement",
+   "name": "Student Engagement",
+   "url": "https://www.kpu.ca/melville/student-engagement",
+   "prefix": "kpu.ca/melville/student-engagement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Industry Engagement",
+   "name": "Industry Engagement",
+   "url": "https://www.kpu.ca/melville/industry-engagement",
+   "prefix": "kpu.ca/melville/industry-engagement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Tuition Estimator",
+   "name": "Tuition Estimator",
+   "url": "https://www.kpu.ca/tuitionestimator",
+   "prefix": "kpu.ca/tuitionestimator/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "How To Register",
+   "name": "How To Register",
+   "url": "https://www.kpu.ca/registration",
+   "prefix": "kpu.ca/registration/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Teaching & Learning",
+   "name": "Teaching & Learning",
+   "url": "https://www.kpu.ca/teaching-and-learning",
+   "prefix": "kpu.ca/teaching-and-learning/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Services",
+   "name": "Services",
+   "url": "https://www.kpu.ca/current-students-1",
+   "prefix": "kpu.ca/current-students-1/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Employers",
+   "name": "Employers",
+   "url": "https://www.kpu.ca/beyondtheclassroom",
+   "prefix": "kpu.ca/beyondtheclassroom/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "KPU Civic Plaza",
+   "name": "KPU Civic Plaza",
+   "url": "https://www.kpu.ca/civicplaza",
+   "prefix": "kpu.ca/civicplaza/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "KPU Langley",
+   "name": "KPU Langley",
+   "url": "https://www.kpu.ca/langley",
+   "prefix": "kpu.ca/langley/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "KPU Richmond",
+   "name": "KPU Richmond",
+   "url": "https://www.kpu.ca/richmond",
+   "prefix": "kpu.ca/richmond/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "KPU Surrey",
+   "name": "KPU Surrey",
+   "url": "https://www.kpu.ca/surrey",
+   "prefix": "kpu.ca/surrey/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "KPU Tech",
+   "name": "KPU Tech",
+   "url": "https://www.kpu.ca/tech",
+   "prefix": "kpu.ca/tech/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Website Feedback",
+   "name": "Website Feedback",
+   "url": "https://www.kpu.ca/website-feedback",
+   "prefix": "kpu.ca/website-feedback/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Campus Risk and Security",
+   "name": "Campus Risk and Security",
+   "url": "https://www.kpu.ca/campus-risk-security",
+   "prefix": "kpu.ca/campus-risk-security/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Melville School of Business",
+   "department": "Social Media",
+   "name": "Social Media",
+   "url": "https://www.kpu.ca/social-media-directory",
+   "prefix": "kpu.ca/social-media-directory/"
   }
  ],
- "scannedUnits": 0,
+ "scannedUnits": 24,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

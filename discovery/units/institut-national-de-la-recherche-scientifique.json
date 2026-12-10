@@ -2,7 +2,7 @@
  "institution": "Institut national de la recherche scientifique",
  "province": "Quebec",
  "base": "https://inrs.ca/",
- "requests": 34,
+ "requests": 46,
  "directoryPages": [
   "https://inrs.ca/"
  ],

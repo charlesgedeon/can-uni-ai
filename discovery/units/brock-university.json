@@ -2,7 +2,7 @@
  "institution": "Brock University",
  "province": "Ontario",
  "base": "https://brocku.ca/",
- "requests": 22,
+ "requests": 82,
  "directoryPages": [
   "https://brocku.ca/",
   "https://brocku.ca/directory/",
@@ -56,9 +56,257 @@
    "name": "Faculty of Social Sciences",
    "url": "https://brocku.ca/social-science",
    "prefix": "brocku.ca/social-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Goodman School of Business",
+   "department": "",
+   "name": "Goodman School of Business",
+   "url": "https://brocku.ca/goodman/",
+   "prefix": "brocku.ca/goodman/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Co-op",
+   "name": "Co-op",
+   "url": "https://brocku.ca/co-op",
+   "prefix": "brocku.ca/co-op/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Community partners",
+   "name": "Community partners",
+   "url": "https://brocku.ca/community-engagement",
+   "prefix": "brocku.ca/community-engagement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Teaching & Learning",
+   "name": "Teaching & Learning",
+   "url": "https://brocku.ca/teaching-learning",
+   "prefix": "brocku.ca/teaching-learning/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Calendars",
+   "name": "Calendars",
+   "url": "https://brocku.ca/calendar",
+   "prefix": "brocku.ca/calendar/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Academic Integrity",
+   "name": "Academic Integrity",
+   "url": "https://brocku.ca/academic-integrity",
+   "prefix": "brocku.ca/academic-integrity/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Research @ Brock",
+   "name": "Research @ Brock",
+   "url": "https://brocku.ca/research-at-brock",
+   "prefix": "brocku.ca/research-at-brock/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Transdisciplinarity at Brock",
+   "name": "Transdisciplinarity at Brock",
+   "url": "https://brocku.ca/transdisciplinarity",
+   "prefix": "brocku.ca/transdisciplinarity/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Funding opportunities",
+   "name": "Funding opportunities",
+   "url": "https://brocku.ca/funding-sources",
+   "prefix": "brocku.ca/funding-sources/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Brightspace",
+   "name": "Brightspace",
+   "url": "https://brightspace.brocku.ca/",
+   "prefix": "brightspace.brocku.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Campus Store",
+   "name": "Campus Store",
+   "url": "https://campusstore.brocku.ca/",
+   "prefix": "campusstore.brocku.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Brock Sports",
+   "name": "Brock Sports",
+   "url": "https://brocku.ca/brock-sports",
+   "prefix": "brocku.ca/brock-sports/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Important Dates",
+   "name": "Important Dates",
+   "url": "https://brocku.ca/important-dates",
+   "prefix": "brocku.ca/important-dates/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Campus Safety",
+   "name": "Campus Safety",
+   "url": "https://brocku.ca/campus-security",
+   "prefix": "brocku.ca/campus-security/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "ITS Help Desk - Password Resets",
+   "name": "ITS Help Desk - Password Resets",
+   "url": "https://brocku.ca/helpdesk",
+   "prefix": "brocku.ca/helpdesk/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Spring / Summer courses",
+   "name": "Spring / Summer courses",
+   "url": "https://brocku.ca/springsummer",
+   "prefix": "brocku.ca/springsummer/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Online Learning",
+   "name": "Online Learning",
+   "url": "https://brocku.ca/online-courses",
+   "prefix": "brocku.ca/online-courses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Financial aid",
+   "name": "Financial aid",
+   "url": "https://brocku.ca/safa",
+   "prefix": "brocku.ca/safa/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Student Resources",
+   "name": "Student Resources",
+   "url": "https://brocku.ca/goodman/student-resources/",
+   "prefix": "brocku.ca/goodman/student-resources/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Experiential education",
+   "name": "Experiential education",
+   "url": "https://brocku.ca/goodman/experiential-education/",
+   "prefix": "brocku.ca/goodman/experiential-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "International",
+   "name": "International",
+   "url": "https://brocku.ca/goodman/international-opportunities/",
+   "prefix": "brocku.ca/goodman/international-opportunities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Faculty and Research",
+   "name": "Faculty and Research",
+   "url": "https://brocku.ca/goodman/faculty-research/",
+   "prefix": "brocku.ca/goodman/faculty-research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Accounting Centre",
+   "name": "Accounting Centre",
+   "url": "https://brocku.ca/goodman/cpa-centre/",
+   "prefix": "brocku.ca/goodman/cpa-centre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Community",
+   "name": "Community",
+   "url": "https://brocku.ca/goodman/community-services/",
+   "prefix": "brocku.ca/goodman/community-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Distinguished Leader",
+   "name": "Distinguished Leader",
+   "url": "https://brocku.ca/goodman/distinguished-leader/",
+   "prefix": "brocku.ca/goodman/distinguished-leader/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Emerging Leader",
+   "name": "Emerging Leader",
+   "url": "https://brocku.ca/goodman/emerging-leader/",
+   "prefix": "brocku.ca/goodman/emerging-leader/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Goodman Group",
+   "name": "Goodman Group",
+   "url": "https://brocku.ca/goodman-group/",
+   "prefix": "brocku.ca/goodman-group/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Distinguished Graduates",
+   "name": "Distinguished Graduates",
+   "url": "https://brocku.ca/goodman/distinguished-graduates/",
+   "prefix": "brocku.ca/goodman/distinguished-graduates/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "CareerZone",
+   "name": "CareerZone",
+   "url": "https://careerzone.brocku.ca/",
+   "prefix": "careerzone.brocku.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Mental Health and Wellness",
+   "name": "Mental Health and Wellness",
+   "url": "https://brocku.ca/mental-health",
+   "prefix": "brocku.ca/mental-health/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Goodman School of Business",
+   "department": "Media relations",
+   "name": "Media relations",
+   "url": "https://brocku.ca/media-room",
+   "prefix": "brocku.ca/media-room/"
   }
  ],
- "scannedUnits": 0,
+ "scannedUnits": 31,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

@@ -2,7 +2,7 @@
  "institution": "Laurentian University",
  "province": "Ontario",
  "base": "https://laurentian.ca/",
- "requests": 35,
+ "requests": 43,
  "directoryPages": [
   "https://laurentian.ca/",
   "https://laurentian.ca/about/faculty-staff",
@@ -166,14 +166,6 @@
   {
    "level": "Department or Program",
    "faculty": "Faculty of Management",
-   "department": "Browse our academic offerings",
-   "name": "Browse our academic offerings",
-   "url": "https://laurentian.ca/academics",
-   "prefix": "laurentian.ca/academics/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "Faculty of Management",
    "department": "Harquail School of Earth Sciences",
    "name": "Harquail School of Earth Sciences",
    "url": "https://hes.laurentian.ca/",
@@ -186,17 +178,9 @@
    "name": "School of Business Administration",
    "url": "https://laurentian.ca/academics/faculties/schools/business-administration",
    "prefix": "laurentian.ca/academics/faculties/schools/business-administration/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "Faculty of Management",
-   "department": "FoM International",
-   "name": "FoM International",
-   "url": "https://laurentian.ca/academics/faculties/management/international",
-   "prefix": "laurentian.ca/academics/faculties/management/international/"
   }
  ],
- "scannedUnits": 6,
+ "scannedUnits": 4,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

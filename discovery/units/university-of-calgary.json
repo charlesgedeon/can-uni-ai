@@ -2,7 +2,7 @@
  "institution": "University of Calgary",
  "province": "Alberta",
  "base": "https://www.ucalgary.ca/",
- "requests": 16,
+ "requests": 154,
  "directoryPages": [
   "https://www.ucalgary.ca/",
   "https://ucalgary.ca/about-ucalgary/our-organization/faculties",
@@ -114,9 +114,682 @@
    "name": "Faculty of Social Work - Professional Development Program",
    "url": "https://socialwork.ucalgary.ca/pd",
    "prefix": "socialwork.ucalgary.ca/pd/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Haskayne School of Business",
+   "department": "",
+   "name": "Haskayne School of Business",
+   "url": "https://haskayne.ucalgary.ca/",
+   "prefix": "haskayne.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Schulich School of Engineering",
+   "department": "",
+   "name": "Schulich School of Engineering",
+   "url": "https://schulich.ucalgary.ca/",
+   "prefix": "schulich.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Library",
+   "department": "",
+   "name": "Business Library",
+   "url": "https://library.ucalgary.ca/branches/business-library?group_id=14755",
+   "prefix": "library.ucalgary.ca/branches/business-library/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "University of Calgary",
+   "department": "",
+   "name": "University of Calgary",
+   "url": "https://events.ucalgary.ca/schulich-graduate-programs/",
+   "prefix": "events.ucalgary.ca/schulich-graduate-programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "HIRE Schulich",
+   "department": "",
+   "name": "HIRE Schulich",
+   "url": "https://schulich.ucalgary.ca/current-students/engineering-career-centre/hire-schulich",
+   "prefix": "schulich.ucalgary.ca/current-students/engineering-career-centre/hire-schulich/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "More Haskayne Events",
+   "department": "",
+   "name": "More Haskayne Events",
+   "url": "https://events.ucalgary.ca/haskayne/",
+   "prefix": "events.ucalgary.ca/haskayne/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "IRISS",
+   "name": "IRISS",
+   "url": "https://www.ucalgary.ca/iriss/",
+   "prefix": "ucalgary.ca/iriss/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "ARCHIBUS",
+   "name": "ARCHIBUS",
+   "url": "https://myfacilities.ucalgary.ca/",
+   "prefix": "myfacilities.ucalgary.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "UCalgary Directory",
+   "name": "UCalgary Directory",
+   "url": "https://profiles.ucalgary.ca/",
+   "prefix": "profiles.ucalgary.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Active Living",
+   "name": "Active Living",
+   "url": "https://www.ucalgary.ca/activeliving/",
+   "prefix": "ucalgary.ca/activeliving/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "UCalgary Maps",
+   "name": "UCalgary Maps",
+   "url": "https://www.ucalgary.ca/map/",
+   "prefix": "ucalgary.ca/map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Cumming School of Medicine",
+   "name": "Cumming School of Medicine",
+   "url": "https://cumming.ucalgary.ca/",
+   "prefix": "cumming.ucalgary.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Werklund School of Education",
+   "name": "Werklund School of Education",
+   "url": "https://werklund.ucalgary.ca/",
+   "prefix": "werklund.ucalgary.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Experiential Learning",
+   "name": "Experiential Learning",
+   "url": "https://haskayne.ucalgary.ca/experiential-learning",
+   "prefix": "haskayne.ucalgary.ca/experiential-learning/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Programs for Researchers",
+   "name": "Programs for Researchers",
+   "url": "https://haskayne.ucalgary.ca/CCRAM",
+   "prefix": "haskayne.ucalgary.ca/ccram/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Academic Turnaround Program",
+   "name": "Academic Turnaround Program",
+   "url": "https://haskayne.ucalgary.ca/current-students/undergraduate/academic-information/academic-turnaround",
+   "prefix": "haskayne.ucalgary.ca/current-students/undergraduate/academic-information/academic-turnaround/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "BComm Honours Program",
+   "name": "BComm Honours Program",
+   "url": "https://haskayne.ucalgary.ca/current-students/undergraduate/academic-information/bcomm-honours",
+   "prefix": "haskayne.ucalgary.ca/current-students/undergraduate/academic-information/bcomm-honours/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Haskayne Indigenous Pathway Program",
+   "name": "Haskayne Indigenous Pathway Program",
+   "url": "https://haskayne.ucalgary.ca/current-students/undergraduate/academic-information/haskayne-indigenous-pathway-program",
+   "prefix": "haskayne.ucalgary.ca/current-students/undergraduate/academic-information/haskayne-indigenous-pathway-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Case Competitions",
+   "name": "Case Competitions",
+   "url": "https://haskayne.ucalgary.ca/case-competitions",
+   "prefix": "haskayne.ucalgary.ca/case-competitions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Elevate",
+   "name": "Elevate",
+   "url": "https://elevate.ucalgary.ca/",
+   "prefix": "elevate.ucalgary.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "CHART",
+   "name": "CHART",
+   "url": "https://haskayne.ucalgary.ca/chart",
+   "prefix": "haskayne.ucalgary.ca/chart/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Centres",
+   "name": "Centres",
+   "url": "https://haskayne.ucalgary.ca/centres",
+   "prefix": "haskayne.ucalgary.ca/centres/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Canadian Centre for Advanced Leadership in Business (CCAL)",
+   "name": "Canadian Centre for Advanced Leadership in Business (CCAL)",
+   "url": "https://haskayne.ucalgary.ca/ccal",
+   "prefix": "haskayne.ucalgary.ca/ccal/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Centre for Corporate Sustainability (CCS)",
+   "name": "Centre for Corporate Sustainability (CCS)",
+   "url": "https://haskayne.ucalgary.ca/ccs",
+   "prefix": "haskayne.ucalgary.ca/ccs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Centre for Entrepreneurship and Innovation",
+   "name": "Centre for Entrepreneurship and Innovation",
+   "url": "https://haskayne.ucalgary.ca/centre-for-entrepreneurship-and-innovation",
+   "prefix": "haskayne.ucalgary.ca/centre-for-entrepreneurship-and-innovation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Centre for Excellence in Professional Accounting (CEPA)",
+   "name": "Centre for Excellence in Professional Accounting (CEPA)",
+   "url": "https://haskayne.ucalgary.ca/cepa",
+   "prefix": "haskayne.ucalgary.ca/cepa/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Creative Destruction Lab - Rockies",
+   "name": "Creative Destruction Lab - Rockies",
+   "url": "https://haskayne.ucalgary.ca/cdl-rockies",
+   "prefix": "haskayne.ucalgary.ca/cdl-rockies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Next Up: The W. David Duckett Speaker Series",
+   "name": "Next Up: The W. David Duckett Speaker Series",
+   "url": "https://haskayne.ucalgary.ca/duckett-speaker-series",
+   "prefix": "haskayne.ucalgary.ca/duckett-speaker-series/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Mathison Hall",
+   "name": "Mathison Hall",
+   "url": "https://haskayne.ucalgary.ca/mathison-hall",
+   "prefix": "haskayne.ucalgary.ca/mathison-hall/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "programs",
+   "name": "programs",
+   "url": "https://haskayne.ucalgary.ca/future-students",
+   "prefix": "haskayne.ucalgary.ca/future-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Find student resources",
+   "name": "Find student resources",
+   "url": "https://haskayne.ucalgary.ca/current-students",
+   "prefix": "haskayne.ucalgary.ca/current-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Haskayne School of Business",
+   "department": "Website Terms & Conditions",
+   "name": "Website Terms & Conditions",
+   "url": "https://www.ucalgary.ca/website-terms-conditions",
+   "prefix": "ucalgary.ca/website-terms-conditions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Indigenous Pathways Program",
+   "name": "Indigenous Pathways Program",
+   "url": "https://schulich.ucalgary.ca/future-students/undergraduate/admissions/indigenous-pathways-program",
+   "prefix": "schulich.ucalgary.ca/future-students/undergraduate/admissions/indigenous-pathways-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Academic and career advising",
+   "name": "Academic and career advising",
+   "url": "https://schulich.ucalgary.ca/advising",
+   "prefix": "schulich.ucalgary.ca/advising/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "My GradSkills",
+   "name": "My GradSkills",
+   "url": "https://www.ucalgary.ca/mygradskills/",
+   "prefix": "ucalgary.ca/mygradskills/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Managing my program",
+   "name": "Managing my program",
+   "url": "https://grad.ucalgary.ca/current/managing-my-program",
+   "prefix": "grad.ucalgary.ca/current/managing-my-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Departments & Centres",
+   "name": "Departments & Centres",
+   "url": "https://schulich.ucalgary.ca/departments",
+   "prefix": "schulich.ucalgary.ca/departments/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Biomedical Engineering",
+   "name": "Biomedical Engineering",
+   "url": "https://schulich.ucalgary.ca/biomedical",
+   "prefix": "schulich.ucalgary.ca/biomedical/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Chemical & Petroleum Engineering",
+   "name": "Chemical & Petroleum Engineering",
+   "url": "https://schulich.ucalgary.ca/cpe",
+   "prefix": "schulich.ucalgary.ca/cpe/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Civil Engineering",
+   "name": "Civil Engineering",
+   "url": "https://schulich.ucalgary.ca/civil",
+   "prefix": "schulich.ucalgary.ca/civil/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Electrical & Software Engineering",
+   "name": "Electrical & Software Engineering",
+   "url": "https://schulich.ucalgary.ca/electrical-software",
+   "prefix": "schulich.ucalgary.ca/electrical-software/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Geomatics Engineering",
+   "name": "Geomatics Engineering",
+   "url": "https://schulich.ucalgary.ca/geomatics",
+   "prefix": "schulich.ucalgary.ca/geomatics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Mechanical & Manufacturing Engineering",
+   "name": "Mechanical & Manufacturing Engineering",
+   "url": "https://schulich.ucalgary.ca/mechanical-manufacturing",
+   "prefix": "schulich.ucalgary.ca/mechanical-manufacturing/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Centre for Project Management Excellence (CPME)",
+   "name": "Centre for Project Management Excellence (CPME)",
+   "url": "https://schulich.ucalgary.ca/cpme",
+   "prefix": "schulich.ucalgary.ca/cpme/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Pipeline Engineering Centre (PEC)",
+   "name": "Pipeline Engineering Centre (PEC)",
+   "url": "https://schulich.ucalgary.ca/pec",
+   "prefix": "schulich.ucalgary.ca/pec/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Community",
+   "name": "Community",
+   "url": "https://schulich.ucalgary.ca/community",
+   "prefix": "schulich.ucalgary.ca/community/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "HIRE Schulich",
+   "name": "HIRE Schulich",
+   "url": "https://schulich.ucalgary.ca/hire-Schulich",
+   "prefix": "schulich.ucalgary.ca/hire-schulich/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Schulich School of Engineering",
+   "department": "Contacts",
+   "name": "Contacts",
+   "url": "https://schulich.ucalgary.ca/contacts",
+   "prefix": "schulich.ucalgary.ca/contacts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Kinesiology opens a new window",
+   "department": "",
+   "name": "Faculty of Kinesiology opens a new window",
+   "url": "https://www.ucalgary.ca/knes/",
+   "prefix": "ucalgary.ca/knes/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Work opens a new window",
+   "department": "",
+   "name": "Faculty of Social Work opens a new window",
+   "url": "https://fsw.ucalgary.ca/",
+   "prefix": "fsw.ucalgary.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "University of Calgary",
+   "department": "View on Google Maps",
+   "name": "View on Google Maps",
+   "url": "https://events.ucalgary.ca/schulich-graduate-programs/%7B%7B%20newTabURL%20%7D%7D",
+   "prefix": "events.ucalgary.ca/schulich-graduate-programs/%7b%7b%20newtaburl%20%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "University of Calgary",
+   "department": "Google Calendar",
+   "name": "Google Calendar",
+   "url": "https://events.ucalgary.ca/schulich-graduate-programs/%7B%7B%20add_to_google%20%7D%7D",
+   "prefix": "events.ucalgary.ca/schulich-graduate-programs/%7b%7b%20add_to_google%20%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "University of Calgary",
+   "department": "Yahoo Calendar",
+   "name": "Yahoo Calendar",
+   "url": "https://events.ucalgary.ca/schulich-graduate-programs/%7B%7B%20add_to_yahoo%7D%7D",
+   "prefix": "events.ucalgary.ca/schulich-graduate-programs/%7b%7b%20add_to_yahoo%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "University of Calgary",
+   "department": "Outlook Calendar",
+   "name": "Outlook Calendar",
+   "url": "https://events.ucalgary.ca/schulich-graduate-programs/%7B%7B%20ical_download_href%20%7D%7D",
+   "prefix": "events.ucalgary.ca/schulich-graduate-programs/%7b%7b%20ical_download_href%20%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "University of Calgary",
+   "department": "Privacy Management Program",
+   "name": "Privacy Management Program",
+   "url": "https://www.ucalgary.ca/legal-services/access-information-privacy/privacy-management-program",
+   "prefix": "ucalgary.ca/legal-services/access-information-privacy/privacy-management-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "University of Calgary",
+   "department": "Facebook",
+   "name": "Facebook",
+   "url": "https://events.ucalgary.ca/schulich-graduate-programs/%7B%7B%20facebook%20%7D%7D",
+   "prefix": "events.ucalgary.ca/schulich-graduate-programs/%7b%7b%20facebook%20%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "University of Calgary",
+   "department": "Twitter",
+   "name": "Twitter",
+   "url": "https://events.ucalgary.ca/schulich-graduate-programs/%7B%7B%20twitter%20%7D%7D",
+   "prefix": "events.ucalgary.ca/schulich-graduate-programs/%7b%7b%20twitter%20%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "More Haskayne Events",
+   "department": "View on Google Maps",
+   "name": "View on Google Maps",
+   "url": "https://events.ucalgary.ca/haskayne/%7B%7B%20newTabURL%20%7D%7D",
+   "prefix": "events.ucalgary.ca/haskayne/%7b%7b%20newtaburl%20%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "More Haskayne Events",
+   "department": "Google Calendar",
+   "name": "Google Calendar",
+   "url": "https://events.ucalgary.ca/haskayne/%7B%7B%20add_to_google%20%7D%7D",
+   "prefix": "events.ucalgary.ca/haskayne/%7b%7b%20add_to_google%20%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "More Haskayne Events",
+   "department": "Yahoo Calendar",
+   "name": "Yahoo Calendar",
+   "url": "https://events.ucalgary.ca/haskayne/%7B%7B%20add_to_yahoo%7D%7D",
+   "prefix": "events.ucalgary.ca/haskayne/%7b%7b%20add_to_yahoo%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "More Haskayne Events",
+   "department": "Outlook Calendar",
+   "name": "Outlook Calendar",
+   "url": "https://events.ucalgary.ca/haskayne/%7B%7B%20ical_download_href%20%7D%7D",
+   "prefix": "events.ucalgary.ca/haskayne/%7b%7b%20ical_download_href%20%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "More Haskayne Events",
+   "department": "Facebook",
+   "name": "Facebook",
+   "url": "https://events.ucalgary.ca/haskayne/%7B%7B%20facebook%20%7D%7D",
+   "prefix": "events.ucalgary.ca/haskayne/%7b%7b%20facebook%20%7d%7d/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "More Haskayne Events",
+   "department": "Twitter",
+   "name": "Twitter",
+   "url": "https://events.ucalgary.ca/haskayne/%7B%7B%20twitter%20%7D%7D",
+   "prefix": "events.ucalgary.ca/haskayne/%7b%7b%20twitter%20%7d%7d/"
   }
  ],
- "scannedUnits": 0,
- "aiUrlsInUnits": 0,
- "candidates": []
+ "scannedUnits": 61,
+ "aiUrlsInUnits": 17,
+ "candidates": [
+  {
+   "url": "https://werklund.ucalgary.ca/graduate-programs/building-teacher-assessment-and-data-literacy-ai-era",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Haskayne School of Business",
+    "department": "Werklund School of Education",
+    "name": "Werklund School of Education",
+    "url": "https://werklund.ucalgary.ca/",
+    "prefix": "werklund.ucalgary.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://werklund.ucalgary.ca/graduate-programs/building-teacher-assessment-and-data-literacy-ai-era",
+   "kind": "html",
+   "title": "Building Teacher Assessment and Data Literacy in the AI Era | Graduate Programs in Education | Werklund School of Education | University of Calgary",
+   "textLength": 5582,
+   "aiMentions": 24,
+   "policyWords": 3,
+   "text": "Building Teacher Assessment and Data Literacy in the AI Era\nApplications are open November 1 to February 1\nProgram/Degree\nMaster of Education - MEd Interdisciplinary (4 course program)\nDelivery\nOnline\nDuration\nOne year (4 consecutive terms)\nContacts\nGraduate Program Administrator :\nGraduate Programs in Education | Email\nAcademic Co-coordinators :\nDr. Kim Koh | Email\nDr. Nadia Delanoy | Email\nProgram Overview\nThe program aims to help prepare K-12 teachers and school leaders to navigate the constantly changing complexities of classroom assessment practices and policies in an AI-infused era.\nUpon completion of the program, graduates:\nWill be prepared to lead assessment and grading innovation and policymaking to support teaching and learning in the current AI era\nWill possess cutting-edge knowledge and skills required to select, design, adapt, implement, and evaluate GenAI-enhanced assessment tasks and rubrics\nWill be competent in designing AI-assisted grading, feedback, and reporting tools, and in adopting relevant practices to enhance student learning\nWill be capable of analyzing, interpreting, and using AI-driven data to support instructional practice and student learning in AI-rich classroom environments\nProgram Details\nWhy take this Program?\nAI-driven assessment innovations are evolving from simply detecting plagiarism and safeguarding academic integrity to completely reimagining how students’ understanding is captured and how real-time feedback is shared to enhance their learning experiences. The four courses in this program focus on a nexus between theory and practice. After completing the courses, you will be equipped with the assessment and data literacy needed to navigate rapidly evolving AI assessment innovations and complex learning environments. Benefits will include increased confidence while engaging in discourse and leading initiatives on AI-driven assessment and grading innovations, as well as greater empowerment to design high-quality assessment tasks and rubrics enhanced by GenAI.\nWho is this Program for?\nThis program is for educators, instructional designers, and educational technologists who want to explore the different ways in which generative AI lives in various educational contexts. Given that this program addresses the growing need for professionals who can navigate the intersection of artificial intelligence and education, those interested in human-centered design principles, ethical considerations, and pedagogical practices would find this program a good fit.\nRegistration & Fees\nA registration package will be sent to new students after they have been admitted. Registration for the summer term will be available in late winter. Fall and Winter registration opens in the spring. Your Graduate Program Administrator will send more information about registration to you.\nFee details are available through the University Calendar . An explanation of fees is available on the Faculty of Graduate Studies' website .\nScholarships & Financial Aid\nThe University of Calgary offers multiple ways to meet the cost of your education. Please refer to the Awards, Scholarships and Bursaries page to learn more about options available to students. For additional information, please contact Student Financial Support .\nApplication Requirements\nPlease refer to Admission Requirements for Master's Programs .\nProgram Schedule & Course Descriptions\nProgram begins each Summer term (refer to the Academic Schedule for specific dates)\nOutlines are normally available 1-2 weeks prior to the start of term in D2L\n3 units per course\nTerm 1 - Summer\nAssessment and Data Literacy in AI-Rich Learning Environments\nEDER 679.70\nIn this course, students will reflect on and discuss the fundamental concepts and principles of assessment and data literacy in AI-rich learning environments. Topics include design of authentic and formative assessments that blend teachers’ judgements with GenAI tools; analysis, interpretation, and use of student data to inform teaching and learning.\nTerm 2 - Fall\nDeveloping Teachers’ Capacity in GenAI-Enhanced Assessment\nEDER 679.71\nStudents will learn the design principles for GenAI-enhanced assessment tasks and rubrics by participating in the design, selection, and adaptation of assessment tasks and rubrics to measure students’ competencies in a chosen subject. Their design will be guided by a SMART-AIQ framework and the core principles of equity and inclusion.\nTerm 3 - Winter\nAI-Assisted Grading, Feedback, and Reporting\nEDER 679.72\nData-literate teachers need to continuously, effectively, and ethically access, interpret, act on, and communicate multiple types of data from different levels: classroom, provincial, national, and international. The course will focus on the use of GenAI to evaluate student work, provide personalized feedback, and ensure accuracy and fairness in reporting.\nTerm 4 - Spring\nIntegrating GenAI, Data Literacy, and Innovative Assessment\nEDER 679.73\nBy integrating GenAI, data literacy, and innovative assessment design in familiar subject areas, it empowers teachers who may not have a background in computer science to uncover the affordances of the intersection of technology, data, and assessment. Instead of passive users of AI tools, teachers will become active creators of engaging, personalized learning experiences for students.\nCurious about the University of Calgary?\nLocated in the nation's most enterprising city, we are a living, growing and youthful institution that embraces change and opportunity with a can-do attitude.\nLearn more about student life"
+  },
+  {
+   "url": "https://cumming.ucalgary.ca/office/ofd/explore-faculty-development/artificial-intelligence-and-data-education/ai-and-data-education",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Haskayne School of Business",
+    "department": "Cumming School of Medicine",
+    "name": "Cumming School of Medicine",
+    "url": "https://cumming.ucalgary.ca/",
+    "prefix": "cumming.ucalgary.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://cumming.ucalgary.ca/office/ofd/explore-faculty-development/artificial-intelligence-and-data-education/ai-and-data-education",
+   "kind": "html",
+   "title": "AI and Data Education | OFFICE OF FACULTY DEVELOPMENT | Cumming School of Medicine | University of Calgary",
+   "textLength": 27577,
+   "aiMentions": 160,
+   "policyWords": 10,
+   "text": "Artificial Intelligence and Data Education\nNeed custom learning?\nListen to Season 2 of AI Rounds now!\nWant to learn how to boost your impact with AI? Join us to discover creative, ethical ways to transform your work — whether you are a researcher, educator, or clinician. Start with our AI Rounds podcast and stay tuned for more workshops and events to come!\nDr. Jessalyn Holodinsky, PhD\nDirector, AI and Data Education\nAI Rounds\nListen to the podcast.\nScroll down!\nAI in Medicine Symposia\nLearn more about the symposia.\nLearn more\nAI Learning Resources\nOnline learning on AI topics.\nExplore!\nAI Rounds — Season 2!\nWe’re excited to announce Season 2 of AI Rounds, a podcast dedicated to the transformative role of artificial intelligence in healthcare and education!\nEach episode will feature conversations with educators, clinicians, researchers, and innovators. Topics will range from generative AI in medical education, to ethical considerations, to practical strategies for faculty development.\nWhether you're just beginning to explore AI or are already piloting new tools in your teaching, this podcast offers insights, real-world examples, and expert perspectives to support your journey.\nListen on Apple Podcasts\nListen on Spotify\nAI Rounds: Season 2\nAI Rounds is an educational podcast designed for university faculty in medicine and health sciences navigating the evolving landscape of artificial intelligence in healthcare and education. Each episode breaks down complex AI concepts into digestible insights, exploring practical applications in your work and discussing how these technologies are reshaping medical research and education.\nJoin us as we examine AI through a beginner's lens, creating a space where faculty can grow their understanding of these powerful tools that are transforming healthcare delivery, research, and education.\nFind all the episodes here.\nListen to the trailer!\nEpisode 16: Season 2 Wrap — What We Covered and What Comes Next\nThis is the last episode of Season 2. I look back at the threads that ran through the season: how AI tools work, the move toward agents, and the harder questions about integrity, environmental costs, and watermarking. I also want to thank everyone who listened, and leave you with a challenge to try before Season 3.\nListen to episode 16 on Apple Podcasts\nListen to episode 16 on Spotify\nDon't use Apple Podcasts or have a Spotify account?\nListen to episode 16 on the web\nEpisode 15: What AI Costs the Planet\nGoogle's 2026 report shows its electricity demand up 37% in a single year. Microsoft's shows emissions up 25%. This episode looks at what running AI actually costs the planet: the energy, the water, the hardware, and who ends up carrying the physical burden. It covers the scale of the problem, the mechanism that keeps consumption rising even as efficiency improves, and which of the proposed fixes hold up and which don't.\nListen to episode 15 on Apple Podcasts\nListen to episode 15 on Spotify\nDon't use Apple Podcasts or have a Spotify account?\nListen to episode 15 on the web\nEpisode 14: AI Watermarking — What the Mark Can and Cannot Tell You\nSince August, much of what the major AI systems produce carries an invisible watermark. In this episode I explain what that mark is, how it gets built into text and images, and why new European rules pushed companies to adopt it this summer. I separate watermarks from the AI detectors many educators already use, look at how both can be removed or faked, and consider what a mark can tell us when it turns up on a student essay, a manuscript figure, or a medical image - and perhaps more importantly, what it cannot tell us.\nListen to episode 14 on Apple Podcasts\nListen to episode 14 on Spotify\nDon't use Apple Podcasts or have a Spotify account?\nListen to episode 14 on the web\nEpisode 13: The Patient the Model Invents — What Simulated Encounters Can Get Wrong\nIf a learner rehearses a difficult conversation with an AI, what exactly are they practising against? A listener asked, and the answer runs through two layers of embedded value: the persona an educator or student writes, and the model generating everything underneath it. This episode covers what the survey evidence shows about that second layer, why the stakes rise sharply as an encounter becomes more values-laden, and the case for teaching learners to correct for the bias rather than avoid the tools.\nListen to episode 13 on Apple Podcasts\nListen to episode 13 on Spotify\nDon't use Apple Podcasts or have a Spotify account?\nListen to episode 13 on the web\nEpisode 12: AI Solutionism — Are We Solving the Wrong Problems?\nWhat problem did we say we were solving, and what would we have done about it if AI had never existed? That is the question we'll tackle this episode. Not whether AI tools work — they do, but that is what makes the cases interesting. Solutionism is the error of letting the available solution decide which problem we have, and once you know that it is easy to see AI solutionism all around us. So, why does it keep happening? Well, that has less to do with credulity and more with the fact that procurement is easier than reform.\nListen to episode 12 on Apple Podcasts\nListen to episode 12 on Spotify\nDon't use Apple Podcasts or have a Spotify account?\nListen to episode 12 on the web\nEpisode 11: What Happens When People Use AI for Health Information\nNote: This episode was recorded on July 28, 2026 and discusses ongoing litigation which may have changed by release. On July 22, 2026, a Florida pastor filed suit against OpenAI, alleging ChatGPT talked him out of seeking care for what turned out to be a pulmonary embolism. On July 23, OpenAI made its health product generally available to every adult in the United States. Those two dates are a fair picture of where we are.\n46% of Canadian adults have asked an AI chatbot for medical advice in the past year. 42% of the people who used one for a physical health question never went on to speak to a clinician at all. And nearly h"
+  },
+  {
+   "url": "https://cumming.ucalgary.ca/office/ofd/explore-faculty-development/artificial-intelligence-and-data-education/ai-learning-resources",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Haskayne School of Business",
+    "department": "Cumming School of Medicine",
+    "name": "Cumming School of Medicine",
+    "url": "https://cumming.ucalgary.ca/",
+    "prefix": "cumming.ucalgary.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://cumming.ucalgary.ca/office/ofd/explore-faculty-development/artificial-intelligence-and-data-education/ai-learning-resources",
+   "kind": "html",
+   "title": "AI Learning Resources | OFFICE OF FACULTY DEVELOPMENT | Cumming School of Medicine | University of Calgary",
+   "textLength": 5030,
+   "aiMentions": 35,
+   "policyWords": 3,
+   "text": "AI Learning Resources\nSelf-Directed AI Courses\nFoundations of AI in Healthcare\nThis Foundations of AI in Healthcare course is part of a broader program on AI Education and Ethics , designed to build progressive AI literacy. The course begins with the AI Essentials module, which introduces foundational concepts. Later modules will focus on critical appraisal of AI tools, ethical and responsible use, AI equity and bias, common problems, and verification strategies. Together, these modules support informed, ethical, and responsible engagement with AI across clinical practice, research, and education. In the near future, more advanced courses on AI applications in teaching, research, and education will be available.\nNote: This course is free for anyone to take. When you launch the module below, you will be prompted to enter your name and email address.* Your progress is not tracked, so if you only complete a portion of a module and come back later, you will need to make note of where you left off and use the navigation within the module to return to that point.\nModule 1: AI Essentials\nThis module is designed to provide foundational concepts. By the end of this module, faculty will be able to:\nDefine artificial intelligence and distinguish it from traditional software\nDescribe the relationship between AI, machine learning, and deep learning\nUnderstand how these AI models function conceptually\nIdentify key differences between generative AI and other AI types\nRecognize examples of AI applications relevant to their professional context (clinical, research, education)\nStart Module 1: AI Essentials\n* UCalgary Notice of Collection\nThe University of Calgary (UCalgary) respects your privacy and is committed to ensuring the privacy of all students, staff, and community members. Your personal information is being collected under the authority of section 4(c) of the Protection of Privacy Act (POPA). It will be collected, used and disclosed for the purposes outlined in UCalgary’s Notice of Collection, Use and Disclosure of Personal Information and managed in accordance with UCalgary’s Privacy Management Program . Your personal information may be input into automated systems to generate content or make decisions, recommendations, or predictions. If you have questions regarding this notice or UCalgary’s collection, use, or disclosure of your personal information, please contact accessandprivacy@ucalgary.ca .\nStay tuned for more self-paced learning modules to come down the road.\nTips for Reducing Your Administrative Workload\nReducing Administrative Burdens in Medicine with AI\nA series of videos on how to use AI to help you reduce your administrative workload.\nBy Dr. Christopher Hahn\nAdministrative work is a well-recognized contributor to burnout. It directly competes with the time we could spend on our research, with our students, with our patients, with ourselves, and with our families. This series demonstrates practical, step-by-step ways to use current AI tools to simplify common administrative workflows for academics and physicians while emphasizing confidentiality and appropriate use. Each episode teaches a different specific workflow and also serves to spark ideas for other ways to safely leverage AI tools for non-clinical tasks.\nVideo 1: Reference letters that sound like you\nMany reference letters get written days or hours before the deadline, long after your specific memories of the trainee have faded. This video builds a reusable process in Microsoft Copilot (with a short optional Claude demonstration at the end) so you can start a draft the moment someone asks, while your memory is fresh. It works from your own previous letters to capture how you write, then interviews you about the trainee rather than asking you to write it out. The result is a decent draft, but more importantly an accurate record of the trainee's skills and experiences that you can save right away and edit when you have more time. It also discusses some of obvious objections of using AI for reference letters including confidentiality, accountability, creativity and potential bias.\nAccompanying Files\nThe files below are referenced in the video.\nCopilot Reference Letter Interview Instructions Prompt\nReference Letter Style Guide Prompt\nWatch video 1\nVideo 2: Five things Copilot can do in your email\nCopilot is already built into Outlook for many physicians and researchers but most of us scroll right past it. That's a missed opportunity as even in its basic version Copilot can take real time out of the email work that eats into clinic days and research time. In this video, Dr. Chris Hahn walks through five practical ways to use Copilot in your institutional email: searching your mailbox, summarizing long threads, finding out what tasks/deadlines are waiting on you, drafting/refining emails and finally, teaching copilot how to write those emails so they sound more like you.\nRelevant Links\nUCalgary Copilot information\nAHS Copilot information (requires AHS authentication)\nWatch video 2"
+  },
+  {
+   "url": "https://schulich.ucalgary.ca/research/research-themes/solutions-health/ai-health",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Schulich School of Engineering",
+    "department": "",
+    "name": "Schulich School of Engineering",
+    "url": "https://schulich.ucalgary.ca/",
+    "prefix": "schulich.ucalgary.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://schulich.ucalgary.ca/research/research-themes/solutions-health/ai-health",
+   "kind": "html",
+   "title": "AI in Health | Schulich School of Engineering | University of Calgary",
+   "textLength": 259810,
+   "aiMentions": 38,
+   "policyWords": 72,
+   "text": "AI in Health\nHuman/computer/robot Interaction\nMachine learning for biomedical applications\nExplore more research in this theme\nResearchers in this area\nKeywords\nJob title\n- Any -\n'Dino' volleyball head coach (women & men)\n--\n100% Secondment\n2025 Chair of the Social Sciences and Humanities Research Council Adjudication Committee (SSHRC IG) Grant\n2026 Financial Accounting and Reporting Section Midyear Meeting (FARS) Track chair\n2026 University of Calgary Research Excellence Chair\n36657\n892\nA/DoD\nAAAS Science & Technology Policy Fellow\nAB Biomonitoring Project Mgr\nABLawg Editor\nAca Programs Specialist\nAcad Advs Stdnt Success Ctr\nAcad Development Specialist\nAcademic\nAcademic Administrative Assistant\nAcademic Advisor Exploratory\nAcademic Advisor, Exploratory Students (First Generation)\nAcademic and Clinical Department Head\nAcademic and Ops Coordinator, CNAR\nAcademic Assistant\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship (45122) 2024 - Present\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship 2024 - Present\nAcademic Co-Lead, Health & Life\nAcademic Coach\nAcademic Coach | Masinihakēwikamik\nAcademic Coordinator - Collaborative Creativity for Social Innovation & Strategic Design Graduate Program\nAcademic Coordinator Blackfoot Language/Culture Programs\nAcademic Coordinator MEd Research Step 3\nAcademic Coordinator, International Doctoral Research Seminar\nAcademic Coordinator, MEd in School Counselling Program\nAcademic Coordinator, MEd Program in School & Applied Child Psychology\nAcademic Department Head\nAcademic Dev Specialist\nAcademic Dev. Specialist Int\nAcademic Devel Specialist\nAcademic Development Specialist\nAcademic Development Specialist & Coordinator, Neurodiversity Immersive Campus Experience (NICE)\nAcademic Development Specialist & NICE Coordinator\nAcademic Development Specialist (Equitable Success Initiatives)\nAcademic Development Specialist (Equity-Deserving Students)\nAcademic Development Specialist, Neurodiversity & Access to Learning\nAcademic Diplomacy Summer Student\nAcademic Director\nAcademic Director (School and Applied Child Psychology), Integrated Services in Education\nAcademic Director (Work-Integrated Learning)\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Equity, Diversity, and Inclusion\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments (46362) 2024-2026\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments 2024-2026\nAcademic Director of Research\nAcademic Director, Academic Leadership Academy\nAcademic Director, Centre for Health Policy\nAcademic Director, Entrepreneurial Thinking\nAcademic Director, Hunter Hub for Entrepreneurial Thinking\nAcademic Director, Mental Health & Well-being\nAcademic Director, Prairie Regional Research Date Centre\nAcademic Director, Private Equity Governance Program\nAcademic Director, Professional Learning and Outreach\nAcademic Director, UCalgary Pluralism Initiative\nAcademic Director, Undergraduate Research Experiences\nAcademic Director, Work-Integrated Learning\nAcademic Head\nAcademic Lead\nAcademic Lead (37533) Healthcare Innovation and Design Graduate Certificate\nAcademic Lead Evolve to Innovate (e2i)\nAcademic Lead, Teaching & Learning Grants\nAcademic Lead, Teaching and Learning Grants Program\nAcademic Lead, Teaching and Learning Research\nAcademic Lead, Undergraduate Research\nAcademic Lead, University of Calgary Teaching & Learning Grants\nAcademic Ops Coordinator, SAR\nAcademic Preparation Instructor\nAcademic Program Assistant\nAcademic Program Co-Coordinator - Contextualizing Curriculum, Pedagogy, and Learning\nAcademic Program Specialist\nAcademic Programs Coordinator\nAcademic Programs Specialist\nAcademic Project Manager\nAcademic Relations Coordinator\nAcademic Scheduling Analyst\nAcademic Services Coordinator\nAcademic Strategist\nAcademic Strategist, Exploratory Students (First Generation)\nAcademic Success Tutor\nAcademic Support Administrator\nAcademic Technologist\nAcc. Payable Team Lead\nAccess Advisor\nAccommodations therapist\nAccounting Clerk\nAccounting Intern\nAccounting Student\nAccounts Administrator\nAccounts and Office Assistant\nAccounts Payable Specialist\nAccounts Receivable Specialist\nAccreditation & Physician Serv\nAccreditation Chair\nAcct Intern\nAcedmic Scheduler\nACHRI Programs Research Assistant\nActing Associate Dean\nActing Associate Dean (Graduate and Postdoctoral Scholars)\nActing Associate Dean (Research)\nActing Associate Dean (Teaching Learning and Student Engagement)\nActing Associate Dean, Undergraduate Programs\nActing AVP\nActing Co-Department Head\nActing Dean\nActing Department Head\nActing Deputy Head Research\nActing Director\nActing Director, Community Engagement\nActing Executive Director\nActing Head\nActing Senior Director\nActing Senior Director, Taylor Institute for Teaching and Learning\nActing Technical Services Manager\nActivity Program Facilitator\nACWA Instrumentation Laboratory Technician\nACWA Program Coordinator\nACWA Research Lab Manager\nAdjuct Professor\nAdjunct\nAdjunct Academic Professor\nAdjunct Assistant Professor\nAdjunct Assistant Professor (Retired)\nAdjunct Assistant Professor (Teaching)\nAdjunct Assistant Professor - Qatar\nAdjunct Assistant Professor(32603)\nAdjunct Assistant Professor, Linguistics\nAdjunct Assistant Professor"
+  },
+  {
+   "url": "https://schulich.ucalgary.ca/biomedical/research/research-areas/regenerative-medicine/stem-cell",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Schulich School of Engineering",
+    "department": "Biomedical Engineering",
+    "name": "Biomedical Engineering",
+    "url": "https://schulich.ucalgary.ca/biomedical",
+    "prefix": "schulich.ucalgary.ca/biomedical/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://schulich.ucalgary.ca/biomedical/research/research-areas/regenerative-medicine/stem-cell",
+   "kind": "html",
+   "title": "Stem Cell and Materials Based Strategies for Skin Regeneration | Department of Biomedical Engineering | Department of Biomedical Engineering | Schulich School of Engineering | University of Calgary",
+   "textLength": 259675,
+   "aiMentions": 21,
+   "policyWords": 72,
+   "text": "Stem Cell and Materials Based Strategies for Skin Regeneration\nCreating new skin tissue to help skin grafts heal faster and better with less scarring and improved patient well being\nJeff Biernaskie and his team are creating new skin tissue to help skin grafts heal faster and better\nPeople who suffer from a severe skin injury, such as a burn, typically receive a split thickness skin graft (STSG) in surgery. Although STSG closes the wound, it creates scar tissue, disfigurement and chronic disability. And, because the skin graft is fragile it often requires chronic medical care. All this occurs, mainly, because there is no functional dermal tissue beneath the skin graft.\nBME researchers with expertise in stem cell biology, bioprocess development and cell expansion, biomaterial engineering, tissue mechanics and clinical care are working on innovative stem cell-based therapies to regenerate skin. They’re taking stem cells from a patient’s healthy skin, creating more of them and then combining the cells with biomaterial delivery systems and placing them within and beneath a STSG to regenerate deep layers of the skin.\nThis project is transforming wound care. Regenerating new skin tissue may also restore sensory function and reduce the severity of scars—giving people improved mobility, faster recovery and less pain so they can leave the hospital faster and have better emotional and psychological well-being.\nExplore regenerative medicine\nDr. Holly Sparks (left), veterinarian and PhD candidate in the Faculty of Veterinary Medicine, Dr. Jeff Biernaskie (middle), and Dr. Vincent Gabriel, clinician in rehabilitation medicine and project collaborator.\nIn the News\nFeb 7, 2013 “Researchers look at stem cells for burn victim skin repair”, CBC\nDec 11, 2014 “U of C research may hold key to restoring hair growth in humans”, Calgary Herald\nDr. Jeff Biernaskie (left) and Dr. Jo Stratton (right), postdoctoral fellow in the Biernaskie Lab\nTeam\nKeywords\nJob title\n- Any -\n'Dino' volleyball head coach (women & men)\n--\n100% Secondment\n2025 Chair of the Social Sciences and Humanities Research Council Adjudication Committee (SSHRC IG) Grant\n2026 Financial Accounting and Reporting Section Midyear Meeting (FARS) Track chair\n2026 University of Calgary Research Excellence Chair\n36657\n892\nA/DoD\nAAAS Science & Technology Policy Fellow\nAB Biomonitoring Project Mgr\nABLawg Editor\nAca Programs Specialist\nAcad Advs Stdnt Success Ctr\nAcad Development Specialist\nAcademic\nAcademic Administrative Assistant\nAcademic Advisor Exploratory\nAcademic Advisor, Exploratory Students (First Generation)\nAcademic and Clinical Department Head\nAcademic and Ops Coordinator, CNAR\nAcademic Assistant\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship (45122) 2024 - Present\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship 2024 - Present\nAcademic Co-Lead, Health & Life\nAcademic Coach\nAcademic Coach | Masinihakēwikamik\nAcademic Coordinator - Collaborative Creativity for Social Innovation & Strategic Design Graduate Program\nAcademic Coordinator Blackfoot Language/Culture Programs\nAcademic Coordinator MEd Research Step 3\nAcademic Coordinator, International Doctoral Research Seminar\nAcademic Coordinator, MEd in School Counselling Program\nAcademic Coordinator, MEd Program in School & Applied Child Psychology\nAcademic Department Head\nAcademic Dev Specialist\nAcademic Dev. Specialist Int\nAcademic Devel Specialist\nAcademic Development Specialist\nAcademic Development Specialist & Coordinator, Neurodiversity Immersive Campus Experience (NICE)\nAcademic Development Specialist & NICE Coordinator\nAcademic Development Specialist (Equitable Success Initiatives)\nAcademic Development Specialist (Equity-Deserving Students)\nAcademic Development Specialist, Neurodiversity & Access to Learning\nAcademic Diplomacy Summer Student\nAcademic Director\nAcademic Director (School and Applied Child Psychology), Integrated Services in Education\nAcademic Director (Work-Integrated Learning)\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Equity, Diversity, and Inclusion\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments (46362) 2024-2026\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments 2024-2026\nAcademic Director of Research\nAcademic Director, Academic Leadership Academy\nAcademic Director, Centre for Health Policy\nAcademic Director, Entrepreneurial Thinking\nAcademic Director, Hunter Hub for Entrepreneurial Thinking\nAcademic Director, Mental Health & Well-being\nAcademic Director, Prairie Regional Research Date Centre\nAcademic Director, Private Equity Governance Program\nAcademic Director, Professional Learning and Outreach\nAcademic Director, UCalgary Pluralism Initiative\nAcademic Director, Undergraduate Research Experiences\nAcademic Director, Work-Integrated Learning\nAcademic Head\nAcademic Lead\nAcademic Lead (37533) Healthcare Innovation and Design Graduate Certificate\nAcademic Lead Evolve to Innovate (e2i)\nAcademic Lead, Teaching & Learning Grants\nAcademic Lead, Teaching and Learning Grants Program\nAcademic Lead, Teaching and Learning Research\nAcademic Lead, Undergraduate Research\nAcademic Lead, University of Calgary Teaching & Learning Grants\nAcademic Ops Coordinator, SAR\nAcad"
+  },
+  {
+   "url": "https://schulich.ucalgary.ca/biomedical/research/research-areas/regenerative-medicine/endogenous",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Schulich School of Engineering",
+    "department": "Biomedical Engineering",
+    "name": "Biomedical Engineering",
+    "url": "https://schulich.ucalgary.ca/biomedical",
+    "prefix": "schulich.ucalgary.ca/biomedical/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://schulich.ucalgary.ca/biomedical/research/research-areas/regenerative-medicine/endogenous",
+   "kind": "html",
+   "title": "Endogenous Repair of Cartilage | Department of Biomedical Engineering | Department of Biomedical Engineering | Schulich School of Engineering | University of Calgary",
+   "textLength": 258695,
+   "aiMentions": 20,
+   "policyWords": 72,
+   "text": "Endogenous Repair of Cartilage\nActivating stem cells in the joint to repair cartilage and manage osteoarthritis\nModel of an osteoarthritic knee joint\nOsteoarthritis (OA), the degeneration of cartilage in a joint, is a painful and debilitating disease with no cure or treatment to stop or reverse its progression. People with OA are often left with no choice but to replace the whole joint as the cartilage cannot be repaired. BME researchers are studying how to induce the body’s own resident stem cells to repair the cartilage and avoid joint replacement surgery.\nCartilage itself doesn’t have stem cells and therefore lacks the ability to self-repair, but there are stem cells in the connective tissue (synovial membrane) around many joints. These endogenous stem cells have shown to have increased potential to repair cartilage compared to stem cells from bone marrow or fat. This research is focused on activating these stem cells in the joint and determining whether they can help repair the cartilage and reverse the effects of OA.\nExplore regenerative medicine\nDr. Paul Salo, Anand Masson (PhD student), Dr. Roman Krawetz and Dr. Brent Edwards (left to right)\nHistological fluorescence image of a knee joint\nTeam\nKeywords\nJob title\n- Any -\n'Dino' volleyball head coach (women & men)\n--\n100% Secondment\n2025 Chair of the Social Sciences and Humanities Research Council Adjudication Committee (SSHRC IG) Grant\n2026 Financial Accounting and Reporting Section Midyear Meeting (FARS) Track chair\n2026 University of Calgary Research Excellence Chair\n36657\n892\nA/DoD\nAAAS Science & Technology Policy Fellow\nAB Biomonitoring Project Mgr\nABLawg Editor\nAca Programs Specialist\nAcad Advs Stdnt Success Ctr\nAcad Development Specialist\nAcademic\nAcademic Administrative Assistant\nAcademic Advisor Exploratory\nAcademic Advisor, Exploratory Students (First Generation)\nAcademic and Clinical Department Head\nAcademic and Ops Coordinator, CNAR\nAcademic Assistant\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship (45122) 2024 - Present\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship 2024 - Present\nAcademic Co-Lead, Health & Life\nAcademic Coach\nAcademic Coach | Masinihakēwikamik\nAcademic Coordinator - Collaborative Creativity for Social Innovation & Strategic Design Graduate Program\nAcademic Coordinator Blackfoot Language/Culture Programs\nAcademic Coordinator MEd Research Step 3\nAcademic Coordinator, International Doctoral Research Seminar\nAcademic Coordinator, MEd in School Counselling Program\nAcademic Coordinator, MEd Program in School & Applied Child Psychology\nAcademic Department Head\nAcademic Dev Specialist\nAcademic Dev. Specialist Int\nAcademic Devel Specialist\nAcademic Development Specialist\nAcademic Development Specialist & Coordinator, Neurodiversity Immersive Campus Experience (NICE)\nAcademic Development Specialist & NICE Coordinator\nAcademic Development Specialist (Equitable Success Initiatives)\nAcademic Development Specialist (Equity-Deserving Students)\nAcademic Development Specialist, Neurodiversity & Access to Learning\nAcademic Diplomacy Summer Student\nAcademic Director\nAcademic Director (School and Applied Child Psychology), Integrated Services in Education\nAcademic Director (Work-Integrated Learning)\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Equity, Diversity, and Inclusion\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments (46362) 2024-2026\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments 2024-2026\nAcademic Director of Research\nAcademic Director, Academic Leadership Academy\nAcademic Director, Centre for Health Policy\nAcademic Director, Entrepreneurial Thinking\nAcademic Director, Hunter Hub for Entrepreneurial Thinking\nAcademic Director, Mental Health & Well-being\nAcademic Director, Prairie Regional Research Date Centre\nAcademic Director, Private Equity Governance Program\nAcademic Director, Professional Learning and Outreach\nAcademic Director, UCalgary Pluralism Initiative\nAcademic Director, Undergraduate Research Experiences\nAcademic Director, Work-Integrated Learning\nAcademic Head\nAcademic Lead\nAcademic Lead (37533) Healthcare Innovation and Design Graduate Certificate\nAcademic Lead Evolve to Innovate (e2i)\nAcademic Lead, Teaching & Learning Grants\nAcademic Lead, Teaching and Learning Grants Program\nAcademic Lead, Teaching and Learning Research\nAcademic Lead, Undergraduate Research\nAcademic Lead, University of Calgary Teaching & Learning Grants\nAcademic Ops Coordinator, SAR\nAcademic Preparation Instructor\nAcademic Program Assistant\nAcademic Program Co-Coordinator - Contextualizing Curriculum, Pedagogy, and Learning\nAcademic Program Specialist\nAcademic Programs Coordinator\nAcademic Programs Specialist\nAcademic Project Manager\nAcademic Relations Coordinator\nAcademic Scheduling Analyst\nAcademic Services Coordinator\nAcademic Strategist\nAcademic Strategist, Exploratory Students (First Generation)\nAcademic Success Tutor\nAcademic Support Administrator\nAcademic Technologist\nAcc. Payable Team Lead\nAccess Advisor\nAccommodations therapist\nAccounting Clerk\nAccounting Intern\nAccounting Student\nAccounts Administrator\nAccounts and Office Assistant\nAccounts Payable Specialist\nAccounts Receivable Specialist\nAccredi"
+  },
+  {
+   "url": "https://schulich.ucalgary.ca/biomedical/research/research-areas/regenerative-medicine/tissue-engineering",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Schulich School of Engineering",
+    "department": "Biomedical Engineering",
+    "name": "Biomedical Engineering",
+    "url": "https://schulich.ucalgary.ca/biomedical",
+    "prefix": "schulich.ucalgary.ca/biomedical/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://schulich.ucalgary.ca/biomedical/research/research-areas/regenerative-medicine/tissue-engineering",
+   "kind": "html",
+   "title": "Tissue Engineering Solutions to Cerebrovascular Disorders | Department of Biomedical Engineering | Department of Biomedical Engineering | Schulich School of Engineering | University of Calgary",
+   "textLength": 259464,
+   "aiMentions": 20,
+   "policyWords": 72,
+   "text": "Tissue Engineering Solutions to Cerebrovascular Disorders\nDeveloping stem cell-based technologies to repair, regenerate or replace damaged or diseased blood vessels in the brain.\nAngiographic catheter for stent delivery\nWith cerebrovascular disease, defects in blood vessels in the brain prevent blood from circulating which can kill brain cells, causing devastating brain damage and death. Those who survive these disorders often have physical, cognitive and mental disabilities and a severely compromised quality of life. Brain aneurysms are caused by a weak spot on the wall of a blood vessel that bulges out like a bubble. Aneurysms are treated with endovascular coils to induce clotting and seal the defect. While this method limits damage, it doesn’t help regenerate the blood vessel.\nBME researchers are working on a new treatment for aneurysms that combines stem cells with endovascular coiling to improve the procedure and help repair cerebrovascular damage. This work has the potential to have a hugely positive impact on patient outcomes, reducing burdens associated with cerebrovascular disease. Advancements made through this work could also be translated to the cardiovascular system, thereby having far-reaching clinical significance on patients who suffer from cardiovascular diseases.\nExplore regenerative medicine\nDr. Alim Mitha (Project Co-Lead), Cheryl Hall (Lab Surgical Technician), Mehdi Jamshidi (PhD student, BME) and Brooke Belanger (PhD student, Neuroscience) (left to right)\nBrooke Belanger (left) and Dr. Alim Mitha (right) reviewing a radiographic image showing a saccular carotid aneurysm\nTeam\nKeywords\nJob title\n- Any -\n'Dino' volleyball head coach (women & men)\n--\n100% Secondment\n2025 Chair of the Social Sciences and Humanities Research Council Adjudication Committee (SSHRC IG) Grant\n2026 Financial Accounting and Reporting Section Midyear Meeting (FARS) Track chair\n2026 University of Calgary Research Excellence Chair\n36657\n892\nA/DoD\nAAAS Science & Technology Policy Fellow\nAB Biomonitoring Project Mgr\nABLawg Editor\nAca Programs Specialist\nAcad Advs Stdnt Success Ctr\nAcad Development Specialist\nAcademic\nAcademic Administrative Assistant\nAcademic Advisor Exploratory\nAcademic Advisor, Exploratory Students (First Generation)\nAcademic and Clinical Department Head\nAcademic and Ops Coordinator, CNAR\nAcademic Assistant\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship (45122) 2024 - Present\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship 2024 - Present\nAcademic Co-Lead, Health & Life\nAcademic Coach\nAcademic Coach | Masinihakēwikamik\nAcademic Coordinator - Collaborative Creativity for Social Innovation & Strategic Design Graduate Program\nAcademic Coordinator Blackfoot Language/Culture Programs\nAcademic Coordinator MEd Research Step 3\nAcademic Coordinator, International Doctoral Research Seminar\nAcademic Coordinator, MEd in School Counselling Program\nAcademic Coordinator, MEd Program in School & Applied Child Psychology\nAcademic Department Head\nAcademic Dev Specialist\nAcademic Dev. Specialist Int\nAcademic Devel Specialist\nAcademic Development Specialist\nAcademic Development Specialist & Coordinator, Neurodiversity Immersive Campus Experience (NICE)\nAcademic Development Specialist & NICE Coordinator\nAcademic Development Specialist (Equitable Success Initiatives)\nAcademic Development Specialist (Equity-Deserving Students)\nAcademic Development Specialist, Neurodiversity & Access to Learning\nAcademic Diplomacy Summer Student\nAcademic Director\nAcademic Director (School and Applied Child Psychology), Integrated Services in Education\nAcademic Director (Work-Integrated Learning)\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Equity, Diversity, and Inclusion\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments (46362) 2024-2026\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments 2024-2026\nAcademic Director of Research\nAcademic Director, Academic Leadership Academy\nAcademic Director, Centre for Health Policy\nAcademic Director, Entrepreneurial Thinking\nAcademic Director, Hunter Hub for Entrepreneurial Thinking\nAcademic Director, Mental Health & Well-being\nAcademic Director, Prairie Regional Research Date Centre\nAcademic Director, Private Equity Governance Program\nAcademic Director, Professional Learning and Outreach\nAcademic Director, UCalgary Pluralism Initiative\nAcademic Director, Undergraduate Research Experiences\nAcademic Director, Work-Integrated Learning\nAcademic Head\nAcademic Lead\nAcademic Lead (37533) Healthcare Innovation and Design Graduate Certificate\nAcademic Lead Evolve to Innovate (e2i)\nAcademic Lead, Teaching & Learning Grants\nAcademic Lead, Teaching and Learning Grants Program\nAcademic Lead, Teaching and Learning Research\nAcademic Lead, Undergraduate Research\nAcademic Lead, University of Calgary Teaching & Learning Grants\nAcademic Ops Coordinator, SAR\nAcademic Preparation Instructor\nAcademic Program Assistant\nAcademic Program Co-Coordinator - Contextualizing Curriculum, Pedagogy, and Learning\nAcademic Program Specialist\nAcademic Programs Coordinator\nAcademic Programs Specialist\nAcademic Project Manager\nAcademic Relations Coordinator\nAcademic Scheduling Analyst\nAcademic Services "
+  },
+  {
+   "url": "https://schulich.ucalgary.ca/research/research-themes/hyperconnected-world-and-our-digital-future/ai-analytics-and-software",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Schulich School of Engineering",
+    "department": "",
+    "name": "Schulich School of Engineering",
+    "url": "https://schulich.ucalgary.ca/",
+    "prefix": "schulich.ucalgary.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://schulich.ucalgary.ca/research/research-themes/hyperconnected-world-and-our-digital-future/ai-analytics-and-software",
+   "kind": "html",
+   "title": "AI, Analytics, and Software | Schulich School of Engineering | University of Calgary",
+   "textLength": 262199,
+   "aiMentions": 44,
+   "policyWords": 72,
+   "text": "AI, Analytics, and Software\nAI/ML architectures, federated/reinforcement learning, and ethical AI/ML\nData science, data integration, and security/privacy\nSoftware practices, algorithmic bias, and user experiences\nExplore more research in this theme\nResearchers in this area\nKeywords\nJob title\n- Any -\n'Dino' volleyball head coach (women & men)\n--\n100% Secondment\n2025 Chair of the Social Sciences and Humanities Research Council Adjudication Committee (SSHRC IG) Grant\n2026 Financial Accounting and Reporting Section Midyear Meeting (FARS) Track chair\n2026 University of Calgary Research Excellence Chair\n36657\n892\nA/DoD\nAAAS Science & Technology Policy Fellow\nAB Biomonitoring Project Mgr\nABLawg Editor\nAca Programs Specialist\nAcad Advs Stdnt Success Ctr\nAcad Development Specialist\nAcademic\nAcademic Administrative Assistant\nAcademic Advisor Exploratory\nAcademic Advisor, Exploratory Students (First Generation)\nAcademic and Clinical Department Head\nAcademic and Ops Coordinator, CNAR\nAcademic Assistant\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship (45122) 2024 - Present\nAcademic Co-Lead for Democracy, Justice, and Sustainability in the University of Calgary Institutes for Transdisciplinary Scholarship 2024 - Present\nAcademic Co-Lead, Health & Life\nAcademic Coach\nAcademic Coach | Masinihakēwikamik\nAcademic Coordinator - Collaborative Creativity for Social Innovation & Strategic Design Graduate Program\nAcademic Coordinator Blackfoot Language/Culture Programs\nAcademic Coordinator MEd Research Step 3\nAcademic Coordinator, International Doctoral Research Seminar\nAcademic Coordinator, MEd in School Counselling Program\nAcademic Coordinator, MEd Program in School & Applied Child Psychology\nAcademic Department Head\nAcademic Dev Specialist\nAcademic Dev. Specialist Int\nAcademic Devel Specialist\nAcademic Development Specialist\nAcademic Development Specialist & Coordinator, Neurodiversity Immersive Campus Experience (NICE)\nAcademic Development Specialist & NICE Coordinator\nAcademic Development Specialist (Equitable Success Initiatives)\nAcademic Development Specialist (Equity-Deserving Students)\nAcademic Development Specialist, Neurodiversity & Access to Learning\nAcademic Diplomacy Summer Student\nAcademic Director\nAcademic Director (School and Applied Child Psychology), Integrated Services in Education\nAcademic Director (Work-Integrated Learning)\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Equity, Diversity, and Inclusion\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments (46362) 2024-2026\nAcademic Director for lesbian, gay, bisexual, transgender, queer, two-spirit+ (LGBTQ2S+) equity, inclusion, and intersectionality with the Office of Institutional Commitments 2024-2026\nAcademic Director of Research\nAcademic Director, Academic Leadership Academy\nAcademic Director, Centre for Health Policy\nAcademic Director, Entrepreneurial Thinking\nAcademic Director, Hunter Hub for Entrepreneurial Thinking\nAcademic Director, Mental Health & Well-being\nAcademic Director, Prairie Regional Research Date Centre\nAcademic Director, Private Equity Governance Program\nAcademic Director, Professional Learning and Outreach\nAcademic Director, UCalgary Pluralism Initiative\nAcademic Director, Undergraduate Research Experiences\nAcademic Director, Work-Integrated Learning\nAcademic Head\nAcademic Lead\nAcademic Lead (37533) Healthcare Innovation and Design Graduate Certificate\nAcademic Lead Evolve to Innovate (e2i)\nAcademic Lead, Teaching & Learning Grants\nAcademic Lead, Teaching and Learning Grants Program\nAcademic Lead, Teaching and Learning Research\nAcademic Lead, Undergraduate Research\nAcademic Lead, University of Calgary Teaching & Learning Grants\nAcademic Ops Coordinator, SAR\nAcademic Preparation Instructor\nAcademic Program Assistant\nAcademic Program Co-Coordinator - Contextualizing Curriculum, Pedagogy, and Learning\nAcademic Program Specialist\nAcademic Programs Coordinator\nAcademic Programs Specialist\nAcademic Project Manager\nAcademic Relations Coordinator\nAcademic Scheduling Analyst\nAcademic Services Coordinator\nAcademic Strategist\nAcademic Strategist, Exploratory Students (First Generation)\nAcademic Success Tutor\nAcademic Support Administrator\nAcademic Technologist\nAcc. Payable Team Lead\nAccess Advisor\nAccommodations therapist\nAccounting Clerk\nAccounting Intern\nAccounting Student\nAccounts Administrator\nAccounts and Office Assistant\nAccounts Payable Specialist\nAccounts Receivable Specialist\nAccreditation & Physician Serv\nAccreditation Chair\nAcct Intern\nAcedmic Scheduler\nACHRI Programs Research Assistant\nActing Associate Dean\nActing Associate Dean (Graduate and Postdoctoral Scholars)\nActing Associate Dean (Research)\nActing Associate Dean (Teaching Learning and Student Engagement)\nActing Associate Dean, Undergraduate Programs\nActing AVP\nActing Co-Department Head\nActing Dean\nActing Department Head\nActing Deputy Head Research\nActing Director\nActing Director, Community Engagement\nActing Executive Director\nActing Head\nActing Senior Director\nActing Senior Director, Taylor Institute for Teaching and Learning\nActing Technical Services Manager\nActivity Program Facilitator\nACWA Instrumentation Laboratory Technician\nACWA Program Coordinator\nACWA Research Lab Manager\nAdjuct Professor\nAdjunct\nAdjunct Academic Professor\nAdjunct Assistant Professor\nAdjunct Assistant Professor (Retired)\nAdjunct Assistant Professor (Teaching)\nAdjunct Assistant"
+  }
+ ]
 }

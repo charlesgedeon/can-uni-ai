@@ -2,7 +2,7 @@
  "institution": "Nipissing University",
  "province": "Ontario",
  "base": "https://www.nipissingu.ca/",
- "requests": 20,
+ "requests": 32,
  "directoryPages": [
   "https://www.nipissingu.ca/"
  ],

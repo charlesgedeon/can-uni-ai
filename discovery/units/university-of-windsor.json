@@ -2,13 +2,271 @@
  "institution": "University of Windsor",
  "province": "Ontario",
  "base": "https://www.uwindsor.ca/",
- "requests": 23,
+ "requests": 92,
  "directoryPages": [
   "https://www.uwindsor.ca/",
-  "https://www.future.uwindsor.ca/medical-pathway/"
+  "https://www.future.uwindsor.ca/medical-pathway/",
+  "https://www.uwindsor.ca/faculty-staff"
  ],
- "units": [],
- "scannedUnits": 0,
+ "units": [
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Human Resources",
+   "name": "Department of Human Resources",
+   "url": "http://www.uwindsor.ca/hr",
+   "prefix": "uwindsor.ca/hr/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business",
+   "department": "",
+   "name": "Business",
+   "url": "https://www.uwindsor.ca/business/",
+   "prefix": "uwindsor.ca/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Support UWindsor",
+   "name": "Support UWindsor",
+   "url": "https://www.uwindsor.ca/supportuwindsor",
+   "prefix": "uwindsor.ca/supportuwindsor/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Brightspace",
+   "name": "Brightspace",
+   "url": "https://brightspace.uwindsor.ca/",
+   "prefix": "brightspace.uwindsor.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "About UWindsor",
+   "name": "About UWindsor",
+   "url": "https://www.uwindsor.ca/about-the-university",
+   "prefix": "uwindsor.ca/about-the-university/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "People, Equity and Inclusion",
+   "name": "People, Equity and Inclusion",
+   "url": "https://www.uwindsor.ca/vp-people-equity-inclusion/",
+   "prefix": "uwindsor.ca/vp-people-equity-inclusion/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Visitor Information",
+   "name": "Visitor Information",
+   "url": "https://www.uwindsor.ca/visit-us",
+   "prefix": "uwindsor.ca/visit-us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Campus Maps",
+   "name": "Campus Maps",
+   "url": "https://uwindsor.ca/map",
+   "prefix": "uwindsor.ca/map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Parking",
+   "name": "Parking",
+   "url": "https://www.uwindsor.ca/parking/",
+   "prefix": "uwindsor.ca/parking/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "International Programs",
+   "name": "International Programs",
+   "url": "https://www.uwindsor.ca/intl/",
+   "prefix": "uwindsor.ca/intl/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Co-operative Education",
+   "name": "Co-operative Education",
+   "url": "https://www.uwindsor.ca/coop-workplace-partnerships/",
+   "prefix": "uwindsor.ca/coop-workplace-partnerships/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Arts, Humanities, and Social Sciences",
+   "name": "Arts, Humanities, and Social Sciences",
+   "url": "https://www.uwindsor.ca/fahss",
+   "prefix": "uwindsor.ca/fahss/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Education",
+   "name": "Education",
+   "url": "https://www.uwindsor.ca/education/",
+   "prefix": "uwindsor.ca/education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Nursing",
+   "name": "Nursing",
+   "url": "https://www.uwindsor.ca/nursing/",
+   "prefix": "uwindsor.ca/nursing/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Engineering",
+   "name": "Engineering",
+   "url": "https://www.uwindsor.ca/engineering/",
+   "prefix": "uwindsor.ca/engineering/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Business",
+   "name": "Business",
+   "url": "https://www.uwindsor.ca/odette/",
+   "prefix": "uwindsor.ca/odette/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Human Kinetics",
+   "name": "Human Kinetics",
+   "url": "https://www.uwindsor.ca/hk",
+   "prefix": "uwindsor.ca/hk/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Science",
+   "name": "Science",
+   "url": "https://www.uwindsor.ca/science",
+   "prefix": "uwindsor.ca/science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Research Partnerships",
+   "name": "Research Partnerships",
+   "url": "https://www.uwindsor.ca/research-partnerships/",
+   "prefix": "uwindsor.ca/research-partnerships/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Research Ethics",
+   "name": "Research Ethics",
+   "url": "https://www.uwindsor.ca/research-ethics-board/",
+   "prefix": "uwindsor.ca/research-ethics-board/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Research Safety",
+   "name": "Research Safety",
+   "url": "https://www.uwindsor.ca/researchsafetycommittee/",
+   "prefix": "uwindsor.ca/researchsafetycommittee/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Animal Care",
+   "name": "Animal Care",
+   "url": "https://www.uwindsor.ca/animal-care-committee/",
+   "prefix": "uwindsor.ca/animal-care-committee/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Leddy Library",
+   "name": "Leddy Library",
+   "url": "http://leddy.uwindsor.ca/",
+   "prefix": "leddy.uwindsor.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "UWill Discover",
+   "name": "UWill Discover",
+   "url": "https://www.uwindsor.ca/uwilldiscover/",
+   "prefix": "uwindsor.ca/uwilldiscover/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Athletics + Recreation Services",
+   "name": "Athletics + Recreation Services",
+   "url": "https://www.uwindsor.ca/recreation-and-fitness",
+   "prefix": "uwindsor.ca/recreation-and-fitness/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Student Accessibility Services",
+   "name": "Student Accessibility Services",
+   "url": "https://www.uwindsor.ca/studentaccessibility/",
+   "prefix": "uwindsor.ca/studentaccessibility/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Residence",
+   "name": "Residence",
+   "url": "https://www.uwindsor.ca/residence/",
+   "prefix": "uwindsor.ca/residence/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Food Services",
+   "name": "Food Services",
+   "url": "https://www.uwindsor.ca/food/",
+   "prefix": "uwindsor.ca/food/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Equity, Diversity, Inclusion, Belonging, and Reconciliation",
+   "name": "Equity, Diversity, Inclusion, Belonging, and Reconciliation",
+   "url": "https://www.uwindsor.ca/business/odetteedibr",
+   "prefix": "uwindsor.ca/business/odetteedibr/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "University Directory",
+   "name": "University Directory",
+   "url": "https://www.uwindsor.ca/directory",
+   "prefix": "uwindsor.ca/directory/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "UWindsor mobile apps",
+   "name": "UWindsor mobile apps",
+   "url": "https://www.uwindsor.ca/app/",
+   "prefix": "uwindsor.ca/app/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Emergency and Crisis Services",
+   "name": "Emergency and Crisis Services",
+   "url": "https://www.uwindsor.ca/emergency-services",
+   "prefix": "uwindsor.ca/emergency-services/"
+  }
+ ],
+ "scannedUnits": 31,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

@@ -2,7 +2,7 @@
  "institution": "Algoma University",
  "province": "Ontario",
  "base": "https://algomau.ca/",
- "requests": 71,
+ "requests": 82,
  "directoryPages": [
   "https://algomau.ca/",
   "https://algomau.ca/faculty-resources/",
@@ -55,6 +55,14 @@
    "name": "Department of Biology",
    "url": "https://algomau.ca/academics/programs/biology/",
    "prefix": "algomau.ca/academics/programs/biology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Administration",
+   "department": "",
+   "name": "Business Administration",
+   "url": "https://algomau.ca/academics/programs/business-administration/",
+   "prefix": "algomau.ca/academics/programs/business-administration/"
   },
   {
    "level": "Department or Program",
@@ -226,57 +234,22 @@
   },
   {
    "level": "Department or Program",
-   "faculty": "Faculty of Business and Professional Studies",
-   "department": "Academics",
-   "name": "Academics",
-   "url": "https://algomau.ca/academics/",
-   "prefix": "algomau.ca/academics/"
-  }
- ],
- "scannedUnits": 23,
- "aiUrlsInUnits": 3,
- "candidates": [
-  {
-   "url": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/using-generative-ai-responsibly/",
-   "unit": {
-    "level": "Department or Program",
-    "faculty": "Faculty of Business and Professional Studies",
-    "department": "Academics",
-    "name": "Academics",
-    "url": "https://algomau.ca/academics/",
-    "prefix": "algomau.ca/academics/"
-   },
-   "how": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/using-generative-ai-responsibly/",
-   "kind": "html",
-   "title": "Using Generative AI Responsibly at Algoma University - Algoma University",
-   "textLength": 1493,
-   "aiMentions": 18,
-   "policyWords": 15,
-   "text": "Home > Academics > Academic Integrity Office > Academic Integrity for Students > Using Generative AI Responsibly at Algoma University\nUsing Generative AI Responsibly at Algoma University\nWith the rapid rise of tools like ChatGPT, Copilot, and Gemini, it’s more important than ever for students to understand when and how these technologies can be used in academic work.\nTypes of Academic Integrity Violations\nGuidance\nAppealing a Notice of Offence\nSupport and Resources\nTo help you navigate this, Algoma University has developed the Guidelines for the Responsible Use of Generative AI by Students, approved by Senate on May 2, 2025. These guidelines explain:\nWhen the use of Generative AI is allowed—and when it isn’t\nHow AI use relates to academic integrity\nWhat counts as ethical and responsible use of AI in your learning\nHow to protect your privacy when using AI tools\nBest practices for completing your coursework responsibly , including tips on how to protect your work, demonstrate authorship, and avoid unintentional academic integrity violations when using AI tools\nWhether you’ve used AI before or are just getting started, it’s essential to understand how to use these tools responsibly at university.\nClick here to read the full student guidelines on the responsible use of Generative AI.\nIf you’re unsure about anything in the guidelines or have questions about using AI in a specific course, talk to your instructor or contact the Academic Integrity Office at [email protected] ."
+   "faculty": "Business Administration",
+   "department": "Download our Viewbook",
+   "name": "Download our Viewbook",
+   "url": "https://algomau.ca/au-viewbook/",
+   "prefix": "algomau.ca/au-viewbook/"
   },
   {
-   "url": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/",
-   "unit": {
-    "level": "Department or Program",
-    "faculty": "Faculty of Business and Professional Studies",
-    "department": "Academics",
-    "name": "Academics",
-    "url": "https://algomau.ca/academics/",
-    "prefix": "algomau.ca/academics/"
-   },
-   "how": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/",
-   "kind": "html",
-   "title": "Guidelines for the Responsible Use of Generative AI in Teaching and Learning - Algoma University",
-   "textLength": 1627,
-   "aiMentions": 17,
-   "policyWords": 17,
-   "text": "Home > Academics > Academic Integrity Office > Faculty Resources on Academic Integrity > Guidelines for the Responsible Use of Generative AI in Teaching and Learning\nGuidelines for the Responsible Use of Generative AI in Teaching and Learning\nAs the use of generative AI tools continues to grow in higher education, instructors at Algoma University are encouraged to reflect carefully on how these tools are used in their teaching practices and classroom environments.\nFiling a Notice of Offence\nBalance of Probabilities\nFaculty Support Tools\nTo support this, the Teaching and Learning and Technical Support Committee has prepared official guidelines that outline key principles, ethical considerations, and recommended practices related to generative AI in instruction and assessment.These guidelines were approved by the Algoma University Senate on May 2, 2025.\nThese guidelines address important topics, including:\nWhen and how generative AI can be used in course design and teaching\nWhat instructors should communicate to students about AI use in their courses\nHow AI relates to academic integrity and the university’s policy on misconduct\nEthical and privacy concerns when using AI tools in assessments or feedback\nRecommendations for transparent and responsible AI use by both faculty and students\nWhether you prohibit the use of AI in your classroom or integrate it into your teaching, this resource will help you make informed, policy-aligned decisions that protect student learning and uphold academic standards.\nClick here to read the full Guidelines for the Responsible Use of Generative AI in Teaching and Learning."
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "View Academic Calendar",
+   "name": "View Academic Calendar",
+   "url": "https://algomau.ca/academic-calendar-au/",
+   "prefix": "algomau.ca/academic-calendar-au/"
   }
- ]
+ ],
+ "scannedUnits": 25,
+ "aiUrlsInUnits": 0,
+ "candidates": []
 }

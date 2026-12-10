@@ -2,15 +2,152 @@
  "institution": "St. Mary’s University (Calgary)",
  "province": "Alberta",
  "base": "https://stmu.ca/",
- "requests": 49,
+ "requests": 83,
  "directoryPages": [
   "https://stmu.ca/",
   "https://stmu.ca/faculty/",
   "https://stmu.ca/campus-life/student-clubs/health-well-being/stmu-cares-faculty/",
   "https://stmu.ca/academics/"
  ],
- "units": [],
- "scannedUnits": 0,
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Management Studies",
+   "department": "",
+   "name": "Management Studies",
+   "url": "https://stmu.ca/subject-guide/management-studies/",
+   "prefix": "stmu.ca/subject-guide/management-studies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Woitas Centre for Inclusive Education",
+   "name": "Woitas Centre for Inclusive Education",
+   "url": "https://stmu.ca/woitascentre/",
+   "prefix": "stmu.ca/woitascentre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Pastoral Certificate in Catholic Theological Studies",
+   "name": "Pastoral Certificate in Catholic Theological Studies",
+   "url": "https://stmu.ca/certificate-in-catholic-ministry/",
+   "prefix": "stmu.ca/certificate-in-catholic-ministry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Upgrading",
+   "name": "Upgrading",
+   "url": "https://stmu.ca/upgrading/",
+   "prefix": "stmu.ca/upgrading/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Student Experience & Support",
+   "name": "Student Experience & Support",
+   "url": "https://stmu.ca/campus-life/",
+   "prefix": "stmu.ca/campus-life/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "My Student Experience",
+   "name": "My Student Experience",
+   "url": "https://stmu.ca/my-student-experience/",
+   "prefix": "stmu.ca/my-student-experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Prayer Guild",
+   "name": "Prayer Guild",
+   "url": "https://stmu.ca/prayerguild/",
+   "prefix": "stmu.ca/prayerguild/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Accommodations & Accessibility",
+   "name": "Accommodations & Accessibility",
+   "url": "https://stmu.ca/accommodations-accessibility/",
+   "prefix": "stmu.ca/accommodations-accessibility/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Faculty and Sessional Lecturers",
+   "name": "Faculty and Sessional Lecturers",
+   "url": "https://stmu.ca/faculty",
+   "prefix": "stmu.ca/faculty/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Board of Governors",
+   "name": "Board of Governors",
+   "url": "https://stmu.ca/board-of-governors/",
+   "prefix": "stmu.ca/board-of-governors/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Building for Purpose Capital Campaign",
+   "name": "Building for Purpose Capital Campaign",
+   "url": "https://stmu.ca/bfp/",
+   "prefix": "stmu.ca/bfp/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Marian Update",
+   "name": "Marian Update",
+   "url": "https://stmu.ca/brighterfutures/",
+   "prefix": "stmu.ca/brighterfutures/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Facilities",
+   "name": "Facilities",
+   "url": "https://stmu.ca/facilities/",
+   "prefix": "stmu.ca/facilities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Rentals",
+   "name": "Rentals",
+   "url": "https://stmu.ca/rentals/",
+   "prefix": "stmu.ca/rentals/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Parking",
+   "name": "Parking",
+   "url": "https://stmu.ca/parking/",
+   "prefix": "stmu.ca/parking/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Summer Camps",
+   "name": "Summer Camps",
+   "url": "https://stmu.ca/summer-camps/",
+   "prefix": "stmu.ca/summer-camps/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Studies",
+   "department": "Privacy Policy",
+   "name": "Privacy Policy",
+   "url": "https://stmu.ca/privacy-policy",
+   "prefix": "stmu.ca/privacy-policy/"
+  }
+ ],
+ "scannedUnits": 17,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

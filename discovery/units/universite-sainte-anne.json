@@ -2,7 +2,7 @@
  "institution": "Université Sainte-Anne",
  "province": "Nova Scotia",
  "base": "https://www.usainteanne.ca/",
- "requests": 20,
+ "requests": 32,
  "directoryPages": [
   "https://www.usainteanne.ca/",
   "https://www.usainteanne.ca/en/academics"

@@ -2,13 +2,92 @@
  "institution": "British Columbia Institute of Technology",
  "province": "British Columbia",
  "base": "https://www.bcit.ca/",
- "requests": 21,
+ "requests": 67,
  "directoryPages": [
   "https://www.bcit.ca/",
   "https://www.bcit.ca/about/schools/"
  ],
- "units": [],
- "scannedUnits": 0,
- "aiUrlsInUnits": 0,
- "candidates": []
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Explore the School of Business + Media",
+   "department": "",
+   "name": "Explore the School of Business + Media",
+   "url": "https://www.bcit.ca/business-media/",
+   "prefix": "bcit.ca/business-media/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Explore the School of Business + Media",
+   "department": "Learning Hub",
+   "name": "Learning Hub",
+   "url": "https://learn.bcit.ca/",
+   "prefix": "learn.bcit.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Explore the School of Business + Media",
+   "department": "About the School",
+   "name": "About the School",
+   "url": "https://www.bcit.ca/business-media/about-the-school/",
+   "prefix": "bcit.ca/business-media/about-the-school/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Explore the School of Business + Media",
+   "department": "Study",
+   "name": "Study",
+   "url": "https://www.bcit.ca/business-media/study/",
+   "prefix": "bcit.ca/business-media/study/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Explore the School of Business + Media",
+   "department": "Industry",
+   "name": "Industry",
+   "url": "https://www.bcit.ca/business-media/industry-services/",
+   "prefix": "bcit.ca/business-media/industry-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Explore the School of Business + Media",
+   "department": "Attend an Info Session",
+   "name": "Attend an Info Session",
+   "url": "https://www.bcit.ca/infosessions/",
+   "prefix": "bcit.ca/infosessions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Explore the School of Business + Media",
+   "department": "More contact numbers",
+   "name": "More contact numbers",
+   "url": "https://www.bcit.ca/contacts/",
+   "prefix": "bcit.ca/contacts/"
+  }
+ ],
+ "scannedUnits": 7,
+ "aiUrlsInUnits": 1,
+ "candidates": [
+  {
+   "url": "https://www.bcit.ca/business-media/industry-services/corporate-training/ai-fluency/",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Explore the School of Business + Media",
+    "department": "Industry",
+    "name": "Industry",
+    "url": "https://www.bcit.ca/business-media/industry-services/",
+    "prefix": "bcit.ca/business-media/industry-services/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.bcit.ca/business-media/industry-services/corporate-training/ai-fluency/",
+   "kind": "html",
+   "title": "AI Fluency Foundations for Business Microcredential – BCIT",
+   "textLength": 6985,
+   "aiMentions": 40,
+   "policyWords": 3,
+   "text": "School of Business + Media\nIndustry Services\nCorporate Training\nAI Fluency Foundations for Business Microcredential\nAI Fluency Foundations for Business Microcredential\nPage Sidebar Navigation\nSchool of Business + Media About BCIT Business + Media Dean's Welcome\nFull-time Faculty & Staff Accounting, Finance, and Insurance\nBroadcast and Media Production\nBusiness Administration\nDigital Arts, Media & Design\nMarketing Management\nOperations Management\nSubject Matter Experts\nFuture Students High School Students\nHigh School Case Competition\nStudent Testimonials Daniella, Tourism Management Diploma\nJacob, Business Management Diploma\nJessica, Operations & Management Engineering Diploma\nMariana, Business Management Diploma\nPoonam, Accounting Diploma\nSierra, Global Supply Chain Management Diploma\nTravis, Broadcast & Online Journalism Diploma\nAcademic Resources for New Students\nFinancial Aid and Awards\nSupport Services\nStudent Clubs\nAreas of Study Accounting, Finance, and Insurance\nBroadcast and Media Production Broadcast Information Videos\nBusiness Administration\nDigital Arts, Media and Design\nMarketing Management\nOperations Management Project Management Workshops\nAPICS Certification\nSCMP Designation\nAdvanced Placement and Prior Learning Programs\nFlexible Learning: Part-time Courses and Microcredentials\nGraduate Certificate Programs\nIndustry Services Corporate Training Corporate Workshops\nAI Fluency Foundations for Business Microcredential\nESG Fundamentals Microcredential\nExpert Corporate Facilitators\nContact Us\nBusiness Consulting Projects Business Information Technology Management\nBusiness Management\nGlobal Supply Chain Management\nMarketing Management\nOperations & Management Engineering\nStrategic Human Resources Management\nSustainable Business Leadership\nFrequently Asked Questions\nInternships & Practicums Digital Content Creation and Performance\nDigital Design and Development\nDigital Marketing and Brand Strategy\nMultimedia Journalism\nNew Media Design & Web Development\nPrint Manufacturing & Design\nTelevision, Film, and Video\nTourism Marketing and Sales\nEntrepreneurship\nProfessional Real Estate\nProfessional Sales\nInclusive Learning and Enrichment Programs Summer Field Schools\nDisney Cultural Exchange Program\nContact Us\nHigh School Visits High School Visits Registration Form\nResearch Business Research Projects\nContacts\nContact Us Newsletter\nThe AI Fluency Foundations for Business Microcredential is an introductory program designed specifically for small and medium-sized enterprises (SMEs) seeking to build foundational knowledge in artificial intelligence. This course demystifies AI, clarifying what it is—and what it is not—while guiding you through practical applications tailored to your business context. As the essential ‘human in the loop’, you will learn to confidently direct your AI partner with clarity and purpose.\nAI is not a calculator; it is a probabilistic tool capable of generating a wide and variable range of possible solutions. Your expertise transforms these outputs into actionable business value. Through hands-on practice, you will discover how to select the right AI tools, implement effective guardrails, and frame business challenges to maximize results. The true impact of AI is realized when paired with your professional judgment, clear direction, and a deep understanding of your organizational goals.\nJoin us to gain the skills and confidence to leverage AI responsibly and effectively—empowering your business to innovate and thrive in a rapidly evolving digital landscape.\nWhat you will learn?\nUnderstand AI Basics: Learn what AI is (and isn’t) and how it can create value for your business.\nUse AI Responsibly: Apply AI within Canadian regulations, business policies, and ethical standards.\nBoost Productivity: Harness AI tools to save time on writing, research, and repetitive tasks.\nIntegrate AI into Operations: Introduce AI across your organization using change management strategies and embed it into daily workflows.\nBuild Practical Solutions: Design a simple AI tool or automated workflow to solve a real business challenge.\nAhead of the Curve: Each module includes a “how to keep up” segment and a curated resource list to help you track trends and updates.\nWhat you can expect from the program?\nHands-On Approach: Live demos, small-group work, and practical exercises to build confidence and competence.\nCohort-based: receive individual attention and connect with fellow participants to build your network.\nFormat: Five modules, plus self-directed studies.\nToggle expand all/collapse all\nFoundations One — Foundations: What AI Is and How LLMs Work\nAI is everywhere, but what does it really do? This course introduces participants to AI, Generative AI (GenAI), and Large Language Models (LLMs), explaining what these technologies are and what they are not. Participants will explore how LLMs generate outputs, their strengths and limitations, and when they should not be applied. Through interactive exercises and real-world examples, participants will practice prompt design, compare model responses, and refine outputs to build confidence in using AI as a responsible and effective thinking partner.\nClose\nFoundations Two — Practical AI for Work: Prompting, Research, and Writing\nAI can streamline tasks such as writing, research, and brainstorming, but effective use requires structure and safeguards. This course focuses on using AI as a reliable thinking partner while maintaining accuracy and control. Participants will learn proven prompting techniques, iterative refinement, and verification strategies to reduce errors. The course also explores how to delegate routine tasks to AI, freeing time for higher-value work.\nClose\nFoundations Three - Operationalizing AI: Exploring Opportunities for Adoption\nMove beyond experiments and turn AI into measurable business value. This course shows how to integrate AI into daily workflows, build a personal action plan, and introduce AI across teams using practical change‑ma"
+  }
+ ]
 }

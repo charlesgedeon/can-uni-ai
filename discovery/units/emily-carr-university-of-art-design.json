@@ -2,7 +2,7 @@
  "institution": "Emily Carr University of Art + Design",
  "province": "British Columbia",
  "base": "https://www.ecuad.ca/",
- "requests": 20,
+ "requests": 32,
  "directoryPages": [
   "https://www.ecuad.ca/"
  ],

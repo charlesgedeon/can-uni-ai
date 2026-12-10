@@ -2,7 +2,7 @@
  "institution": "Acadia University",
  "province": "Nova Scotia",
  "base": "https://www2.acadiau.ca/",
- "requests": 24,
+ "requests": 52,
  "directoryPages": [
   "https://www2.acadiau.ca/home.html",
   "https://www2.acadiau.ca/academics.html",
@@ -11,8 +11,41 @@
   "https://www2.acadiau.ca/student-services/accessible-learning-services/faculty-support.html",
   "https://www2.acadiau.ca/online/faculty.html"
  ],
- "units": [],
- "scannedUnits": 0,
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Home",
+   "department": "",
+   "name": "Home",
+   "url": "https://business.acadiau.ca/home.html",
+   "prefix": "business.acadiau.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Home",
+   "department": "Typical Four-Year BBA Program",
+   "name": "Typical Four-Year BBA Program",
+   "url": "https://business.acadiau.ca/programs/typical-four-year-bba-program.html",
+   "prefix": "business.acadiau.ca/programs/typical-four-year-bba-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Home",
+   "department": "Launchbox",
+   "name": "Launchbox",
+   "url": "https://launchbox.acadiau.ca/",
+   "prefix": "launchbox.acadiau.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Home",
+   "department": "Email",
+   "name": "Email",
+   "url": "https://business.acadiau.ca/&",
+   "prefix": "business.acadiau.ca/&/"
+  }
+ ],
+ "scannedUnits": 4,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

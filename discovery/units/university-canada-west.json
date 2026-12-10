@@ -2,7 +2,7 @@
  "institution": "University Canada West",
  "province": "British Columbia",
  "base": "https://www.ucanwest.ca/",
- "requests": 30,
+ "requests": 42,
  "directoryPages": [
   "https://www.ucanwest.ca/",
   "https://www.ucanwest.ca/directory",

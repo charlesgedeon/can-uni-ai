@@ -2,7 +2,7 @@
  "institution": "Thompson Rivers University",
  "province": "British Columbia",
  "base": "https://www.tru.ca/",
- "requests": 16,
+ "requests": 103,
  "directoryPages": [
   "https://www.tru.ca/",
   "https://www.tru.ca/staff/",
@@ -242,9 +242,399 @@
    "name": "School of Trades and Technology",
    "url": "https://www.tru.ca/trades.html",
    "prefix": "tru.ca/trades/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "",
+   "name": "Risk and Safety Services, Thompson Rivers University",
+   "url": "https://www.tru.ca/risk-management-services.html",
+   "prefix": "tru.ca/risk-management-services/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Insurance and Loss Prevention, Risk and Safety Services, Thompson Rivers University",
+   "department": "",
+   "name": "Insurance and Loss Prevention, Risk and Safety Services, Thompson Rivers University",
+   "url": "https://www.tru.ca/risk-management-services/insurance.html",
+   "prefix": "tru.ca/risk-management-services/insurance/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "department": "",
+   "name": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "url": "https://www.tru.ca/risk-management-services/safety.html",
+   "prefix": "tru.ca/risk-management-services/safety/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Community Safety and Emergency Management",
+   "department": "",
+   "name": "Community Safety and Emergency Management",
+   "url": "https://www.tru.ca/risk-management-services/community-safety-and-emergency-management.html",
+   "prefix": "tru.ca/risk-management-services/community-safety-and-emergency-management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Enterprise Risk Management",
+   "department": "",
+   "name": "Enterprise Risk Management",
+   "url": "https://www.tru.ca/risk-management-services/enterprise-risk-management.html",
+   "prefix": "tru.ca/risk-management-services/enterprise-risk-management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Community Safety Council: Thompson Rivers University",
+   "department": "",
+   "name": "Community Safety Council: Thompson Rivers University",
+   "url": "https://www.tru.ca/risk-management-services/community-safety-council.html",
+   "prefix": "tru.ca/risk-management-services/community-safety-council/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "About: Risk and Safety Services: Thompson Rivers University",
+   "department": "",
+   "name": "About: Risk and Safety Services: Thompson Rivers University",
+   "url": "https://www.tru.ca/risk-management-services/about-contact.html",
+   "prefix": "tru.ca/risk-management-services/about-contact/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Emergency Evacuation Zones",
+   "department": "",
+   "name": "Emergency Evacuation Zones",
+   "url": "https://www.tru.ca/risk-management-services/emergency-evacuation-zones.html",
+   "prefix": "tru.ca/risk-management-services/emergency-evacuation-zones/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "tru.ca/business/",
+   "department": "",
+   "name": "tru.ca/business/",
+   "url": "https://www.tru.ca/business/",
+   "prefix": "tru.ca/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "A-Z Sitemap",
+   "name": "A-Z Sitemap",
+   "url": "https://www.tru.ca/sitemap",
+   "prefix": "tru.ca/sitemap/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Wolfie's Campus Store",
+   "name": "Wolfie's Campus Store",
+   "url": "https://thebookstore.tru.ca/",
+   "prefix": "thebookstore.tru.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Kamloops Campus Map",
+   "name": "Kamloops Campus Map",
+   "url": "https://www.tru.ca/map",
+   "prefix": "tru.ca/map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Future Students Home",
+   "name": "Future Students Home",
+   "url": "https://www.tru.ca/future",
+   "prefix": "tru.ca/future/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Current Students Home",
+   "name": "Current Students Home",
+   "url": "https://www.tru.ca/current",
+   "prefix": "tru.ca/current/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Student Awards & Financial Aid",
+   "name": "Student Awards & Financial Aid",
+   "url": "https://www.tru.ca/awards.html",
+   "prefix": "tru.ca/awards/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "TRU Open Learning Home",
+   "name": "TRU Open Learning Home",
+   "url": "https://www.tru.ca/distance",
+   "prefix": "tru.ca/distance/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Indigenous Home",
+   "name": "Indigenous Home",
+   "url": "https://www.tru.ca/indigenous.html",
+   "prefix": "tru.ca/indigenous/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "International Home",
+   "name": "International Home",
+   "url": "https://www.tru.ca/truworld.html",
+   "prefix": "tru.ca/truworld/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "TRU Wildfire",
+   "name": "TRU Wildfire",
+   "url": "https://www.tru.ca/wildfire.html",
+   "prefix": "tru.ca/wildfire/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Moodle",
+   "name": "Moodle",
+   "url": "https://moodle.tru.ca/",
+   "prefix": "moodle.tru.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Williams Lake",
+   "name": "Williams Lake",
+   "url": "https://www.tru.ca/williamslake",
+   "prefix": "tru.ca/williamslake/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Bachelor Degrees",
+   "name": "Bachelor Degrees",
+   "url": "https://www.tru.ca/programs.html",
+   "prefix": "tru.ca/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Student Services",
+   "name": "Student Services",
+   "url": "https://www.tru.ca/student-services.html",
+   "prefix": "tru.ca/student-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Exam Schedule",
+   "name": "Exam Schedule",
+   "url": "https://www.tru.ca/exams",
+   "prefix": "tru.ca/exams/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Mentor Program",
+   "name": "Mentor Program",
+   "url": "https://www.tru.ca/indigenous/current-students/programming.html",
+   "prefix": "tru.ca/indigenous/current-students/programming/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Study Abroad",
+   "name": "Study Abroad",
+   "url": "https://www.tru.ca/studyabroad",
+   "prefix": "tru.ca/studyabroad/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Persons Requiring Assistance Program",
+   "name": "Persons Requiring Assistance Program",
+   "url": "https://www.tru.ca/risk-management-services/safety/safety-programs/persons-requiring-assistance-program.html",
+   "prefix": "tru.ca/risk-management-services/safety/safety-programs/persons-requiring-assistance-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Terms & Privacy",
+   "name": "Terms & Privacy",
+   "url": "https://www.tru.ca/disclaimer",
+   "prefix": "tru.ca/disclaimer/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Emergency Information",
+   "name": "Emergency Information",
+   "url": "https://www.tru.ca/alerts",
+   "prefix": "tru.ca/alerts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "TRU Policy",
+   "name": "TRU Policy",
+   "url": "https://www.tru.ca/policy",
+   "prefix": "tru.ca/policy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Donors",
+   "name": "Donors",
+   "url": "https://www.tru.ca/foundation",
+   "prefix": "tru.ca/foundation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk and Safety Services, Thompson Rivers University",
+   "department": "Conference Centre",
+   "name": "Conference Centre",
+   "url": "https://www.tru.ca/conferencecentre",
+   "prefix": "tru.ca/conferencecentre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Insurance and Loss Prevention, Risk and Safety Services, Thompson Rivers University",
+   "department": "Vehicles",
+   "name": "Vehicles",
+   "url": "https://www.tru.ca/risk-management-services/insurance/vehicle-insurance.html",
+   "prefix": "tru.ca/risk-management-services/insurance/vehicle-insurance/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Insurance and Loss Prevention, Risk and Safety Services, Thompson Rivers University",
+   "department": "Claims",
+   "name": "Claims",
+   "url": "https://www.tru.ca/risk-management-services/insurance/insurance-claims.html",
+   "prefix": "tru.ca/risk-management-services/insurance/insurance-claims/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "department": "BC Wildfires",
+   "name": "BC Wildfires",
+   "url": "https://www.tru.ca/risk-management-services/safety/bc-wildfires.html",
+   "prefix": "tru.ca/risk-management-services/safety/bc-wildfires/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "department": "Communicable Disease Prevention",
+   "name": "Communicable Disease Prevention",
+   "url": "https://www.tru.ca/risk-management-services/safety/institutional-safety-plan.html",
+   "prefix": "tru.ca/risk-management-services/safety/institutional-safety-plan/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "department": "Safety Programs",
+   "name": "Safety Programs",
+   "url": "https://www.tru.ca/risk-management-services/safety/safety-programs.html",
+   "prefix": "tru.ca/risk-management-services/safety/safety-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "department": "Indoor Air Quality",
+   "name": "Indoor Air Quality",
+   "url": "https://www.tru.ca/risk-management-services/safety/indoor-air-quality.html",
+   "prefix": "tru.ca/risk-management-services/safety/indoor-air-quality/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "department": "Heat Stress Management",
+   "name": "Heat Stress Management",
+   "url": "https://www.tru.ca/risk-management-services/safety/heat-stress-management.html",
+   "prefix": "tru.ca/risk-management-services/safety/heat-stress-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "department": "Working Alone",
+   "name": "Working Alone",
+   "url": "https://www.tru.ca/risk-management-services/safety/working-alone.html",
+   "prefix": "tru.ca/risk-management-services/safety/working-alone/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "department": "Chemical Management",
+   "name": "Chemical Management",
+   "url": "https://www.tru.ca/risk-management-services/safety/hechmet-chemical-inventory-system.html",
+   "prefix": "tru.ca/risk-management-services/safety/hechmet-chemical-inventory-system/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Health and Safety: Risk and Safety Services: Thompson Rivers University",
+   "department": "Water Safety",
+   "name": "Water Safety",
+   "url": "https://www.tru.ca/risk-management-services/safety/water-safety.html",
+   "prefix": "tru.ca/risk-management-services/safety/water-safety/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Community Safety and Emergency Management",
+   "department": "Alerts and TRU SAFE",
+   "name": "Alerts and TRU SAFE",
+   "url": "https://www.tru.ca/risk-management-services/community-safety-and-emergency-management/alerts.html",
+   "prefix": "tru.ca/risk-management-services/community-safety-and-emergency-management/alerts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Community Safety and Emergency Management",
+   "department": "Security",
+   "name": "Security",
+   "url": "https://www.tru.ca/risk-management-services/community-safety-and-emergency-management/security.html",
+   "prefix": "tru.ca/risk-management-services/community-safety-and-emergency-management/security/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Community Safety and Emergency Management",
+   "department": "Safety and Security Cameras",
+   "name": "Safety and Security Cameras",
+   "url": "https://www.tru.ca/risk-management-services/community-safety-and-emergency-management/safety-and-security-cameras.html",
+   "prefix": "tru.ca/risk-management-services/community-safety-and-emergency-management/safety-and-security-cameras/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Community Safety and Emergency Management",
+   "department": "Safety Guides",
+   "name": "Safety Guides",
+   "url": "https://www.tru.ca/risk-management-services/community-safety-and-emergency-management/safety-guides.html",
+   "prefix": "tru.ca/risk-management-services/community-safety-and-emergency-management/safety-guides/"
   }
  ],
- "scannedUnits": 0,
- "aiUrlsInUnits": 0,
- "candidates": []
+ "scannedUnits": 46,
+ "aiUrlsInUnits": 4,
+ "candidates": [
+  {
+   "url": "https://www.tru.ca/current/academic-supports/writing-centre/writing-centre-services/ai.html",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Risk and Safety Services, Thompson Rivers University",
+    "department": "Current Students Home",
+    "name": "Current Students Home",
+    "url": "https://www.tru.ca/current",
+    "prefix": "tru.ca/current/"
+   },
+   "how": "unit page",
+   "anchor": "Academic Integrity and GenAI",
+   "status": 200,
+   "finalUrl": "https://www.tru.ca/current/academic-supports/writing-centre/writing-centre-services/ai.html",
+   "kind": "html",
+   "title": "Academic Integrity and GenAI",
+   "textLength": 2594,
+   "aiMentions": 23,
+   "policyWords": 19,
+   "text": "Academic Integrity and GenAI\nCurrent Students\nAcademic Integrity\nThe Writing Centre supports students’ understanding of how to follow Academic Integrity\npolicies at TRU, including things like academic writing, citation styles, and how to responsibly\nuse generative Artificial Intelligence tools to support (but not replace) your learning.\nThe Writing Centre actively works to increase awareness of the ethical and academic integrity\nimplications of Generative Artificial Intelligence (GenAI) tools. Tutors are trained to identify\npossible GenAI use and teach students the process for transparently documenting and appropriately\nciting GenAI in their academic work.\nCurrently, the decision to allow GenAI tools in students’ academic work is at the discretion of their\ninstructor; therefore, students must have explicit permission from their instructors to use AI in their\nacademic work.\nDocumenting AI use\nIf permission is granted, the best practice for integrating AI in your academic work is to document and\ncite AI use.\nDocument: you need to include acknowledgement of the GenAI tool used and for what purpose, the\nprompts used to generate content, and a note about the modifications.\nCite: (in-text and bibliographic)\nOur APA, Chicago, and MLA guides have been updated to include in-text and bibliographic\nexamples!\nInclude the original output with the submission (usually in an appendix).\nInformation sessions Understanding Academic Integrity and Responsible Use of Generative AI\nStudents interested in learning more about Academic Integrity at TRU and how to responsibly\nuse Artificial Intelligence in an academic context can book an appointment for an Information Session\nwith a TRU Writing Centre tutor. Info session appointments can only be done in-person or online via\nsynchronous video call.\nUnderstanding Academic Integrity\nIn our “Understanding Academic Integrity Info Session” appointments, tutors review key terms from our\nAcademic\nIntegrity Policy ED 05-0 , explain the differences between plagiarism and fabrication, explore\nwhat constitutes common knowledge, discuss student and faculty rights and responsibilities, and\nprovide resources and supports.\nResponsible Use of AI\nIn our “Responsible Use of AI Info Session” appointments, tutors help students familiarize themselves\nwith the policies and guidelines regarding AI use at TRU, understand what “responsible” use of GenAI\nmeans, discuss the ethical concerns and limitations of AI tools, and explore resources and tools that\nsupport understanding and using AI tools for writing and research.\nBook an appointment on WCOnline"
+  }
+ ]
 }

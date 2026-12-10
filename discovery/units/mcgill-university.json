@@ -2,7 +2,7 @@
  "institution": "McGill University",
  "province": "Quebec",
  "base": "https://www.mcgill.ca/",
- "requests": 79,
+ "requests": 118,
  "directoryPages": [
   "https://www.mcgill.ca/",
   "https://www.mcgill.ca/faculties/",
@@ -72,9 +72,119 @@
    "name": "Faculté des sciences de l'agriculture et de l'environnement",
    "url": "https://www.mcgill.ca/faculties/faculte-des-sciences-de-lagriculture-et-de-lenvironnement",
    "prefix": "mcgill.ca/faculties/faculte-des-sciences-de-lagriculture-et-de-lenvironnement/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "",
+   "name": "McGill Desautels Faculty of Management",
+   "url": "https://www.mcgill.ca/desautels/",
+   "prefix": "mcgill.ca/desautels/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "Initiatives & Institutes",
+   "name": "Initiatives & Institutes",
+   "url": "https://www.mcgill.ca/desautels/initiatives-institutes",
+   "prefix": "mcgill.ca/desautels/initiatives-institutes/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "our programs",
+   "name": "our programs",
+   "url": "https://www.mcgill.ca/desautels/programs",
+   "prefix": "mcgill.ca/desautels/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "Anicet Fangwa",
+   "name": "Anicet Fangwa",
+   "url": "https://www.mcgill.ca/desautels/anicet-fangwa",
+   "prefix": "mcgill.ca/desautels/anicet-fangwa/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "Research Excellence",
+   "name": "Research Excellence",
+   "url": "https://www.mcgill.ca/desautels/research",
+   "prefix": "mcgill.ca/desautels/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "Student Life",
+   "name": "Student Life",
+   "url": "https://www.mcgill.ca/desautels/students",
+   "prefix": "mcgill.ca/desautels/students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "McGill Executive Institute website",
+   "name": "McGill Executive Institute website",
+   "url": "https://executive.mcgill.ca/",
+   "prefix": "executive.mcgill.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "Privacy notice",
+   "name": "Privacy notice",
+   "url": "https://www.mcgill.ca/privacy-notice",
+   "prefix": "mcgill.ca/privacy-notice/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "Academic Integrity",
+   "name": "Academic Integrity",
+   "url": "https://www.mcgill.ca/desautels/academic-integrity",
+   "prefix": "mcgill.ca/desautels/academic-integrity/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "Search the Desautels directory",
+   "name": "Search the Desautels directory",
+   "url": "https://www.mcgill.ca/desautels/people",
+   "prefix": "mcgill.ca/desautels/people/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McGill Desautels Faculty of Management",
+   "department": "Cookie notice",
+   "name": "Cookie notice",
+   "url": "https://www.mcgill.ca/cookie-notice",
+   "prefix": "mcgill.ca/cookie-notice/"
   }
  ],
- "scannedUnits": 0,
- "aiUrlsInUnits": 0,
- "candidates": []
+ "scannedUnits": 11,
+ "aiUrlsInUnits": 5,
+ "candidates": [
+  {
+   "url": "https://www.mcgill.ca/desautels/about/ai-mcgill-desautels",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "McGill Desautels Faculty of Management",
+    "department": "",
+    "name": "McGill Desautels Faculty of Management",
+    "url": "https://www.mcgill.ca/desautels/",
+    "prefix": "mcgill.ca/desautels/"
+   },
+   "how": "unit page",
+   "anchor": "AI at McGill Desautels",
+   "status": 200,
+   "finalUrl": "https://www.mcgill.ca/desautels/about/ai-mcgill-desautels",
+   "kind": "html",
+   "title": "AI at McGill Desautels | McGill Desautels Faculty of Management - McGill University",
+   "textLength": 13556,
+   "aiMentions": 69,
+   "policyWords": 4,
+   "text": "AI at McGill Desautels | McGill Desautels Faculty of Management - McGill University\nOffline\nError loading page resources\nPlease try to reload the page to display it correctly. For more information, see this article .\n'>\nMcGill University\nFr\nEnter your keywords\nMain navigation\nHome\nAbout\nPrograms Undergraduate Undergraduate Programs\nBachelor of Commerce\nGraduate MBA Full Time\nMM in Analytics\nMM in Finance\nMM in Retailing\nMBA/Law\nMBA Japan\nGlobal Manufacturing and Supply Chain Management\nGraduate Certificate in Healthcare Management\nGraduate Certificate in Professional Accounting\nExecutive McGill Executive Institute\nInternational Masters for Health Leadership\nMcGill-HEC Montréal Executive MBA\nChina MBA for Executives\nDoctoral PhD in Management\nFinancial Literacy McGill Personal Finance Essentials\nEntrepreneurship McGill Dobson Centre for Entrepreneurship\nResearch\nStudents\nAlumni\nPeople\nCareer Management\nInitiatives & Institutes Equity, Diversity and Inclusion (EDI)\nLaidley Centre for Business Ethics and Equity (LCBEE)\nSustainability\nSustainable Growth Initiative (SGI)\nEntrepreneurship & Innovation Initiative (E&I)\nMcGill Dobson Centre for Entrepreneurship\nManaging Disruption: Analytics, Advanced Digital Technologies and AI (AAAI)\nData Sphere Lab\nRetail Innovation Lab\nMarcel Desautels Institute for Integrated Management (MDIIM)\nInstitute for Transforming Healthcare\nStories\nEvents\nMcGill.CA / McGill Desautels Faculty of Management / About\nSection menu\nMcGill Desautels at a Glance\nMarcel Desautels\nAdministration & Governance\nStrategic Framework\nCode of ethics\nAcademic Integrity\nLewtas Office of Experiential Learning\nAI at McGill Desautels\nMcGill Luxembourg Centre for Finance\nBlended Learning\nIMPACT report\nWorking at McGill Desautels\nResources\nIntranet\nContact\nAI at McGill Desautels\nMcGill Desautels has a long and evolving tradition of engagement with artificial intelligence and advanced digital technologies. Faculty, students, and alumni contribute to impactful research, innovative teaching, and entrepreneurial initiatives that explore how AI is transforming organizations, markets, and society.\nWith world-class scholars and thought leaders, McGill Desautels integrates technical, managerial, and ethical perspectives to prepare students and decision-makers to lead in an AI-enabled world. AI-related courses and experiences are offered across undergraduate and graduate programs, emphasizing both foundational understanding and responsible management of emerging technologies.\nInitiatives | Research | Student experience | Teaching | News | Events\nInitiatives\nDriving AI innovation\nAI-related research and engagement at McGill Desautels are anchored by multiple interdisciplinary initiatives that connect academic inquiry with industry and societal impact.\nManaging Disruption\nThe Managing Disruption: Analytics, Advanced Digital Technologies and AI (AAAI) initiative serves as a focal point for research, teaching, and engagement related to artificial intelligence, analytics, and emerging digital technologies. AAAI supports interdisciplinary academic research, fosters collaboration across McGill and partner institutions, and connects faculty and students with industry and community stakeholders. Its activities span areas such as AI, blockchain, Internet of Things (IoT), and the metaverse, encouraging critical inquiry into how disruptive technologies reshape business models, governance, and society.\nVisit AAAI ⇗\nThe DataSphere Lab\nThe DataSphere Lab mobilizes academics, students, and industry leaders to advance applied analytics, machine learning, and AI solutions. With a strong emphasis on real-world impact, particularly in retail and consumer-facing industries, the Lab provides a platform for students to work on data-driven projects that improve decision-making, operational efficiency, and time to insight. Through hands-on collaboration with industry partners, the DataSphere Lab bridges academic expertise and practical implementation.\nVisit the DataSphere Lab ⇗\nResearch\nThe intersection of AI and business\nExplore AI research\nResearch at McGill Desautels examines artificial intelligence as both a technological capability and a transformative force in business and society. Faculty conduct interdisciplinary research at the intersection of analytics, information systems, operations, and strategy, advancing knowledge on how AI is developed, adopted, and governed in organizational contexts.\nScholars at McGill Desautels explore the managerial, economic, and ethical dimensions of AI, including data-driven decision-making, algorithmic accountability, responsible AI, and the impact of advanced digital technologies on firms, markets, and stakeholders. By combining rigorous analytical methods with real-world relevance, this research informs practice, policy, and education, and contributes to global conversations on the future of AI in business.\nFeatured stories\n→ McGill Researchers Win Prestigious NFRF Grant\nA team co-led by Dr. Jiangbo Yu, Assistant Professor of Civil Engineering at McGill University, and Dr. Sameer Borwankar, Assistant Professor of the Desautels Faculty of Management at McGill University, has been awarded the New Frontiers in Research Fund (NFRF) 2024 Exploration Grant for an ambitious interdisciplinary initiative that will explore how artificial intelligence can transform the way citizens engage in public decision-making... continue reading .\n→ The state of artificial intelligence in Canada\nIn a recent white paper, Professor Maxime Cohen, Academic Director of the Bensadoun School of Retail Management and Scale AI Chair in Data Science for Retail at the Desautels Faculty of Management, examines Canada’s position in the dynamic global AI landscape. Drawing upon both academic research and industry insights, he discusses how Canada’s early leadership in artificial intelligence stemmed from world-class universities, robust public investment, and a dedication to responsible AI development... continue rea"
+  }
+ ]
 }

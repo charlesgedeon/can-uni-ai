@@ -2,7 +2,7 @@
  "institution": "Mount Royal University",
  "province": "Alberta",
  "base": "https://www.mtroyal.ca/",
- "requests": 21,
+ "requests": 65,
  "directoryPages": [
   "https://www.mtroyal.ca/",
   "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/index.htm"
@@ -55,9 +55,113 @@
    "name": "School of Computing Sciences and Mathematics",
    "url": "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/MathematicsComputing/index.htm",
    "prefix": "mtroyal.ca/programscourses/facultiesschoolscentres/sciencetechnology/departments/mathematicscomputing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Facilities Management",
+   "department": "",
+   "name": "Facilities Management",
+   "url": "https://www.mtroyal.ca/FacilitiesManagement/index.htm",
+   "prefix": "mtroyal.ca/facilitiesmanagement/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Bissett School of Business",
+   "department": "",
+   "name": "Bissett School of Business",
+   "url": "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/Business/index.htm",
+   "prefix": "mtroyal.ca/programscourses/facultiesschoolscentres/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Programs & Courses Home",
+   "name": "Programs & Courses Home",
+   "url": "https://www.mtroyal.ca/ProgramsCourses/index.htm",
+   "prefix": "mtroyal.ca/programscourses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "MRU Camps",
+   "name": "MRU Camps",
+   "url": "https://www.mtroyal.ca/mrucamps/index.htm",
+   "prefix": "mtroyal.ca/mrucamps/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Indigenization and Decolonization",
+   "name": "Indigenization and Decolonization",
+   "url": "https://www.mtroyal.ca/IndigenousMountRoyal/index.htm",
+   "prefix": "mtroyal.ca/indigenousmountroyal/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Student Services Home",
+   "name": "Student Services Home",
+   "url": "https://www.mtroyal.ca/StudentServices/index.htm",
+   "prefix": "mtroyal.ca/studentservices/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Student Central",
+   "name": "Student Central",
+   "url": "https://www.mtroyal.ca/StudentCentral/index.htm",
+   "prefix": "mtroyal.ca/studentcentral/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Academic Support",
+   "name": "Academic Support",
+   "url": "https://www.mtroyal.ca/AcademicSupport/index.htm",
+   "prefix": "mtroyal.ca/academicsupport/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Campus Services Home",
+   "name": "Campus Services Home",
+   "url": "https://www.mtroyal.ca/CampusServices/index.htm",
+   "prefix": "mtroyal.ca/campusservices/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Safety & Risk",
+   "name": "Safety & Risk",
+   "url": "https://www.mtroyal.ca/SafetyRiskDepartment/index.htm",
+   "prefix": "mtroyal.ca/safetyriskdepartment/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Academic Calendar",
+   "name": "Academic Calendar",
+   "url": "https://catalog.mtroyal.ca/",
+   "prefix": "catalog.mtroyal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Campus Store",
+   "name": "Campus Store",
+   "url": "https://bookstore.mtroyal.ca/",
+   "prefix": "bookstore.mtroyal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Safe Disclosure",
+   "name": "Safe Disclosure",
+   "url": "https://www.mtroyal.ca/OfficeOfSafeDisclosure/index.htm",
+   "prefix": "mtroyal.ca/officeofsafedisclosure/"
   }
  ],
- "scannedUnits": 0,
+ "scannedUnits": 13,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

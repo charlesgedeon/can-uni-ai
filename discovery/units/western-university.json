@@ -2,7 +2,7 @@
  "institution": "Western University",
  "province": "Ontario",
  "base": "https://www.uwo.ca/",
- "requests": 25,
+ "requests": 87,
  "directoryPages": [
   "https://www.uwo.ca/",
   "https://www.uwo.ca/faculty_staff/index.html",
@@ -12,8 +12,225 @@
   "https://music.uwo.ca/",
   "https://www.uwo.ca/academics/"
  ],
- "units": [],
- "scannedUnits": 0,
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Current Students",
+   "department": "",
+   "name": "Current Students",
+   "url": "https://wcs.uwo.ca/contentManagement.do?method=load&code=CM000680",
+   "prefix": "wcs.uwo.ca/contentmanagement.do/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Pre-Ivey Experiences",
+   "department": "",
+   "name": "Pre-Ivey Experiences",
+   "url": "https://www.ivey.uwo.ca/pre-ivey-experiences/",
+   "prefix": "ivey.uwo.ca/pre-ivey-experiences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Ivey Purchasing Managers Index",
+   "department": "",
+   "name": "Ivey Purchasing Managers Index",
+   "url": "https://iveypmi.uwo.ca/",
+   "prefix": "iveypmi.uwo.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "",
+   "name": "C.B. \"Bud\" Johnston Library (Business)",
+   "url": "https://www.lib.uwo.ca/business/",
+   "prefix": "lib.uwo.ca/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Ivey Brand",
+   "department": "",
+   "name": "Ivey Brand",
+   "url": "https://www.ivey.uwo.ca/iveybrand/",
+   "prefix": "ivey.uwo.ca/iveybrand/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Commerce at Western",
+   "department": "",
+   "name": "Commerce at Western",
+   "url": "https://commerce.uwo.ca/",
+   "prefix": "commerce.uwo.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pre-Ivey Experiences",
+   "department": "Business Foundations Courses Homepage",
+   "name": "Business Foundations Courses Homepage",
+   "url": "https://www.ivey.uwo.ca/pre-ivey-experiences/business-foundations-courses/",
+   "prefix": "ivey.uwo.ca/pre-ivey-experiences/business-foundations-courses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pre-Ivey Experiences",
+   "department": "Advanced Entry Opportunity (AEO)",
+   "name": "Advanced Entry Opportunity (AEO)",
+   "url": "https://www.ivey.uwo.ca/pre-ivey-experiences/advanced-entry-opportunity-aeo/",
+   "prefix": "ivey.uwo.ca/pre-ivey-experiences/advanced-entry-opportunity-aeo/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pre-Ivey Experiences",
+   "department": "Summer Leadership Program",
+   "name": "Summer Leadership Program",
+   "url": "https://www.ivey.uwo.ca/pre-ivey-experiences/ivey-summer-leadership-program/",
+   "prefix": "ivey.uwo.ca/pre-ivey-experiences/ivey-summer-leadership-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pre-Ivey Experiences",
+   "department": "HBA Program",
+   "name": "HBA Program",
+   "url": "https://www.ivey.uwo.ca/pre-ivey-experiences/lead-program/",
+   "prefix": "ivey.uwo.ca/pre-ivey-experiences/lead-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ivey Purchasing Managers Index",
+   "department": "Historic Data",
+   "name": "Historic Data",
+   "url": "https://iveypmi.uwo.ca/historic-data/",
+   "prefix": "iveypmi.uwo.ca/historic-data/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ivey Purchasing Managers Index",
+   "department": "Ivey PMI FAQ",
+   "name": "Ivey PMI FAQ",
+   "url": "https://iveypmi.uwo.ca/faq/",
+   "prefix": "iveypmi.uwo.ca/faq/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "Parking",
+   "name": "Parking",
+   "url": "http://www.uwo.ca/parking/",
+   "prefix": "uwo.ca/parking/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "Campus A-Z",
+   "name": "Campus A-Z",
+   "url": "http://www.uwo.ca/a-z.html",
+   "prefix": "uwo.ca/a-z/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "Services",
+   "name": "Services",
+   "url": "https://www.lib.uwo.ca/business/services.html",
+   "prefix": "lib.uwo.ca/business/services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "Historical Company Records",
+   "name": "Historical Company Records",
+   "url": "https://www.lib.uwo.ca/business/records/index.html",
+   "prefix": "lib.uwo.ca/business/records/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "Research Resources",
+   "name": "Research Resources",
+   "url": "https://www.lib.uwo.ca/business/research.html",
+   "prefix": "lib.uwo.ca/business/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "Study Space",
+   "name": "Study Space",
+   "url": "https://www.lib.uwo.ca/business/studyspace.html",
+   "prefix": "lib.uwo.ca/business/studyspace/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "Visiting the Business Library",
+   "name": "Visiting the Business Library",
+   "url": "https://www.lib.uwo.ca/business/location.html",
+   "prefix": "lib.uwo.ca/business/location/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "Contact the Business Library",
+   "name": "Contact the Business Library",
+   "url": "https://www.lib.uwo.ca/business/businesscontactus.html",
+   "prefix": "lib.uwo.ca/business/businesscontactus/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "C.B. \"Bud\" Johnston Library (Business)",
+   "department": "Terms of Use",
+   "name": "Terms of Use",
+   "url": "https://www.uwo.ca/terms-of-use.html",
+   "prefix": "uwo.ca/terms-of-use/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ivey Brand",
+   "department": "Toolkit (Downloads) Overview",
+   "name": "Toolkit (Downloads) Overview",
+   "url": "https://www.ivey.uwo.ca/iveybrand/toolkit-downloads/",
+   "prefix": "ivey.uwo.ca/iveybrand/toolkit-downloads/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ivey Brand",
+   "department": "Requests and Approval Forms",
+   "name": "Requests and Approval Forms",
+   "url": "https://www.ivey.uwo.ca/iveybrand/requests/",
+   "prefix": "ivey.uwo.ca/iveybrand/requests/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Commerce at Western",
+   "department": "Getting Started",
+   "name": "Getting Started",
+   "url": "https://commerce.uwo.ca/getting_started/index.html",
+   "prefix": "commerce.uwo.ca/getting_started/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Commerce at Western",
+   "department": "Policy & Procedures",
+   "name": "Policy & Procedures",
+   "url": "https://commerce.uwo.ca/codes_of_procedure/index.html",
+   "prefix": "commerce.uwo.ca/codes_of_procedure/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Commerce at Western",
+   "department": "Documentation",
+   "name": "Documentation",
+   "url": "https://commerce.uwo.ca/documentation/index.html",
+   "prefix": "commerce.uwo.ca/documentation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Commerce at Western",
+   "department": "Incident and Breach Reporting",
+   "name": "Incident and Breach Reporting",
+   "url": "https://commerce.uwo.ca/incident_and_breach_reporting/index.html",
+   "prefix": "commerce.uwo.ca/incident_and_breach_reporting/"
+  }
+ ],
+ "scannedUnits": 27,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

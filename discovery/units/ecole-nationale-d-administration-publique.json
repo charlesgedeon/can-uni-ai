@@ -2,7 +2,7 @@
  "institution": "École nationale d’administration publique",
  "province": "Quebec",
  "base": "https://enap.ca/",
- "requests": 20,
+ "requests": 32,
  "directoryPages": [
   "https://enap.ca/"
  ],

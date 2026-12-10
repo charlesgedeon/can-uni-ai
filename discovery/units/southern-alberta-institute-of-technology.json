@@ -2,7 +2,7 @@
  "institution": "Southern Alberta Institute of Technology",
  "province": "Alberta",
  "base": "https://www.sait.ca/",
- "requests": 40,
+ "requests": 61,
  "directoryPages": [
   "https://www.sait.ca/",
   "https://www.sait.ca/about-sait/academic-integrity/non-academic-conduct-for-faculty-and-staff",
@@ -74,6 +74,14 @@
    "name": "School of Health and Public Safety's Life Saver Award",
    "url": "https://www.sait.ca/assets/documents/sait-schools/school-of-health-and-public-safety/hps-lifesaver-form.pdf",
    "prefix": "sait.ca/assets/documents/sait-schools/school-of-health-and-public-safety/hps-lifesaver-form.pdf/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://www.sait.ca/sait-schools/school-of-business",
+   "prefix": "sait.ca/sait-schools/school-of-business/"
   },
   {
    "level": "Department or Program",
@@ -170,9 +178,65 @@
    "name": "Website Feedback",
    "url": "https://www.sait.ca/website-feedback",
    "prefix": "sait.ca/website-feedback/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Academic Advising",
+   "name": "Academic Advising",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/school-of-business-academic-advising",
+   "prefix": "sait.ca/sait-schools/school-of-business/school-of-business-academic-advising/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Accounting and Finance Programs",
+   "name": "Accounting and Finance Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/accounting-finance-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/accounting-finance-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Human Resource Management Programs",
+   "name": "Human Resource Management Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/human-resource-management-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/human-resource-management-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Leadership and Coaching Programs",
+   "name": "Leadership and Coaching Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/leadership-coaching-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/leadership-coaching-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Office and Administration Programs",
+   "name": "Office and Administration Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/office-administration-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/office-administration-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Supply Chain Programs",
+   "name": "Supply Chain Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/supply-chain-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/supply-chain-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "School Directory",
+   "name": "School Directory",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/school-of-business-directory",
+   "prefix": "sait.ca/sait-schools/school-of-business/school-of-business-directory/"
   }
  ],
- "scannedUnits": 13,
+ "scannedUnits": 21,
  "aiUrlsInUnits": 1,
  "candidates": []
 }

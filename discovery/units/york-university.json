@@ -2,7 +2,7 @@
  "institution": "York University",
  "province": "Ontario",
  "base": "https://www.yorku.ca/",
- "requests": 80,
+ "requests": 92,
  "directoryPages": [
   "https://www.yorku.ca/",
   "https://www.yorku.ca/about/our-faculties/",

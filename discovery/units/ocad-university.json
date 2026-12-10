@@ -2,10 +2,11 @@
  "institution": "OCAD University",
  "province": "Ontario",
  "base": "https://www.ocadu.ca/",
- "requests": 28,
+ "requests": 41,
  "directoryPages": [
   "https://www.ocadu.ca/",
   "https://www.ocadu.ca/student-services/centre-emerging-artists-and-designers/career-development/graduate-school-fair",
+  "https://www.ocadu.ca/academics/school-continuing-studies",
   "https://www.ocadu.ca/academics/faculty-arts-science",
   "https://www.ocadu.ca/academics/faculty-design",
   "https://www.ocadu.ca/academics/faculty-art",

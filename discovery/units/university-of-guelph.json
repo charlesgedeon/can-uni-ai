@@ -2,7 +2,7 @@
  "institution": "University of Guelph",
  "province": "Ontario",
  "base": "https://www.uoguelph.ca/",
- "requests": 110,
+ "requests": 125,
  "directoryPages": [
   "https://www.uoguelph.ca/",
   "https://www.uoguelph.ca/academics/",
@@ -322,6 +322,14 @@
    "prefix": "ovc.uoguelph.ca/population-medicine/"
   },
   {
+   "level": "Faculty or School",
+   "faculty": "Gordon S. Lang School of Business and Economics",
+   "department": "",
+   "name": "Gordon S. Lang School of Business and Economics",
+   "url": "https://www.uoguelph.ca/business",
+   "prefix": "uoguelph.ca/business/"
+  },
+  {
    "level": "Department or Program",
    "faculty": "School of Hospitality, Food and Tourism Management",
    "department": "CourseLink",
@@ -608,9 +616,17 @@
    "name": "Site Map for University of Guelph",
    "url": "https://www.uoguelph.ca/sitemap/",
    "prefix": "uoguelph.ca/sitemap/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gordon S. Lang School of Business and Economics",
+   "department": "John F. Wood Centre",
+   "name": "John F. Wood Centre",
+   "url": "https://www.uoguelph.ca/wood-centre/",
+   "prefix": "uoguelph.ca/wood-centre/"
   }
  ],
- "scannedUnits": 37,
+ "scannedUnits": 39,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

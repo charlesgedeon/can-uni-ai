@@ -2,7 +2,7 @@
  "institution": "Université de Saint-Boniface",
  "province": "Manitoba",
  "base": "https://ustboniface.ca/",
- "requests": 20,
+ "requests": 32,
  "directoryPages": [
   "https://ustboniface.ca/"
  ],

@@ -2,15 +2,24 @@
  "institution": "Université Laval",
  "province": "Quebec",
  "base": "https://www.ulaval.ca/",
- "requests": 33,
+ "requests": 47,
  "directoryPages": [
   "https://www.ulaval.ca/",
   "https://www.ulaval.ca/facultes",
   "https://www.ulaval.ca/en/faculties",
   "https://www.ulaval.ca/en/academics"
  ],
- "units": [],
- "scannedUnits": 0,
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Gestion du mot de passe",
+   "department": "",
+   "name": "Gestion du mot de passe",
+   "url": "https://monportail.ulaval.ca/gestion-mot-de-passe/",
+   "prefix": "monportail.ulaval.ca/gestion-mot-de-passe/"
+  }
+ ],
+ "scannedUnits": 1,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

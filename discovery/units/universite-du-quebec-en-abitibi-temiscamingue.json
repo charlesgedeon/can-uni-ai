@@ -2,12 +2,147 @@
  "institution": "Université du Québec en Abitibi-Témiscamingue",
  "province": "Quebec",
  "base": "https://www.uqat.ca/",
- "requests": 19,
+ "requests": 68,
  "directoryPages": [
   "https://www.uqat.ca/"
  ],
- "units": [],
- "scannedUnits": 0,
- "aiUrlsInUnits": 0,
- "candidates": []
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Gestion",
+   "department": "",
+   "name": "Gestion",
+   "url": "https://www.uqat.ca/etudes/gestion/",
+   "prefix": "uqat.ca/etudes/gestion/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "L'UQAT",
+   "name": "L'UQAT",
+   "url": "https://www.uqat.ca/uqat",
+   "prefix": "uqat.ca/uqat/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Nous joindre",
+   "name": "Nous joindre",
+   "url": "https://www.uqat.ca/nous-joindre",
+   "prefix": "uqat.ca/nous-joindre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Effectuer une recherche",
+   "name": "Effectuer une recherche",
+   "url": "https://www.uqat.ca/chercher",
+   "prefix": "uqat.ca/chercher/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Se connecter",
+   "name": "Se connecter",
+   "url": "https://monsymbiose.uqat.ca/",
+   "prefix": "monsymbiose.uqat.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "En savoir plus",
+   "name": "En savoir plus",
+   "url": "https://offrefc.uqat.ca/?cvProvider=ffq7JXcbr822Wh5ppltTJA%253d%253d",
+   "prefix": "offrefc.uqat.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Formation continue",
+   "name": "Formation continue",
+   "url": "https://www.uqat.ca/formation-continue/",
+   "prefix": "uqat.ca/formation-continue/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Info travaux",
+   "name": "Info travaux",
+   "url": "https://www.uqat.ca/info-travaux/",
+   "prefix": "uqat.ca/info-travaux/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Soutien technique",
+   "name": "Soutien technique",
+   "url": "https://www.uqat.ca/soutien-technique/",
+   "prefix": "uqat.ca/soutien-technique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Bibliothèque",
+   "name": "Bibliothèque",
+   "url": "http://bibliotheque.uqat.ca/",
+   "prefix": "bibliotheque.uqat.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Symbiose (Intranet)",
+   "name": "Symbiose (Intranet)",
+   "url": "https://symbiose.uqat.ca/",
+   "prefix": "symbiose.uqat.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Moodle",
+   "name": "Moodle",
+   "url": "http://moodle.uqat.ca/",
+   "prefix": "moodle.uqat.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Mesures d'urgence",
+   "name": "Mesures d'urgence",
+   "url": "https://www.uqat.ca/mesures-urgence/",
+   "prefix": "uqat.ca/mesures-urgence/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion",
+   "department": "Politique d'utilisation et de confidentialité de l'UQAT",
+   "name": "Politique d'utilisation et de confidentialité de l'UQAT",
+   "url": "https://www.uqat.ca/politique-utilisation/",
+   "prefix": "uqat.ca/politique-utilisation/"
+  }
+ ],
+ "scannedUnits": 14,
+ "aiUrlsInUnits": 1,
+ "candidates": [
+  {
+   "url": "https://www.uqat.ca/uqat/ia/",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Gestion",
+    "department": "L'UQAT",
+    "name": "L'UQAT",
+    "url": "https://www.uqat.ca/uqat",
+    "prefix": "uqat.ca/uqat/"
+   },
+   "how": "unit page",
+   "anchor": "Intelligence artificielle à l'UQAT",
+   "status": 200,
+   "finalUrl": "https://www.uqat.ca/uqat/ia/",
+   "kind": "html",
+   "title": "Intelligence artificielle à l'UQAT - L'Université du Québec en Abitibi-Témiscamingue",
+   "textLength": 4311,
+   "aiMentions": 21,
+   "policyWords": 4,
+   "text": "*:first-child]:mt-0 px-3 md:px-5 text-center text-white relative z-10\"> L'IA à l'UQAT : Une approche humaine\nAccueil\nL'UQAT\nL'IA à l'UQAT : Une approche humaine\n*:first-child]:mt-0 px-3 md:px-5\"> Une transformation qui interpelle l'enseignement supérieur\nLes avancées rapides de l'intelligence artificielle (IA), et plus particulièrement de l'intelligence artificielle générative (IAG), transforment déjà le monde de l'enseignement supérieur. Ces technologies offrent des possibilités inédites pour soutenir la pédagogie, enrichir la recherche et stimuler la créativité. Toutefois, leur émergence s'accompagne d'importants défis : enjeux éthiques, protection des renseignements personnels, intégrité académique, biais et discriminations potentielles, ainsi que considérations sociales et environnementales.\nConsciente de ces réalités, l'UQAT choisit d'aborder l'IA avec responsabilité, prudence et esprit critique, tout en reconnaissant son potentiel transformateur.\n*:first-child]:mt-0 px-3 md:px-5\"> Création d’un comité institutionnel pour orienter les actions de l’UQAT autour de trois grands chantiers :\nCadre institutionnel et directives;\nFormation et accompagnement de la communauté universitaire;\nProgrammes de recherche aux cycles supérieurs.\n*:first-child]:mt-0 px-3 md:px-5\"> Une position institutionnelle fondée sur la responsabilité\nDans le respect de sa mission et de ses valeurs, l'UQAT s'engage à maintenir un équilibre entre innovation et vigilance, dans une perspective où la réussite étudiante et le respect de l'humain demeurent au cœur de ses priorités. Ainsi, l'Université :\nsensibilise et forme sa communauté universitaire à un usage éthique, intègre et responsable des outils d'IAG;\nadopte des balises institutionnelles pour encadrer l'utilisation de l'IA dans l'enseignement, l'apprentissage et la recherche;\nprend des mesures pour assurer la conformité avec les lois, règlements et politiques institutionnelles en vigueur;\nagit avec prudence et discernement , afin que toute intégration de l'IA repose sur une évaluation réfléchie de ses bénéfices, de ses limites et de ses impacts pédagogiques, sociaux, légaux et environnementaux.\nDes balises pour guider la communauté universitaire dans ce virage technologique\nLes balises pour l'utilisation de l'IA à l'UQAT visent à assurer que ces technologies soient mobilisées dans le respect des lois, des règlements institutionnels et des valeurs universitaires. Elles rappellent notamment que :\nl'IA peut soutenir les activités d'enseignement et de recherche, mais ne saurait en aucun cas se substituer au jugement humain;\nla confidentialité, la sécurité des données et la protection des renseignements personnels constituent des conditions incontournables d'utilisation;\nla transparence et l'intégrité intellectuelle demeurent fondamentales, tant pour l'évaluation des apprentissages que pour les activités de recherche;\nle développement de la littératie de l'IA est au cœur de nos priorités, afin que chaque membre de la communauté puisse adopter une posture critique et éclairée.\nTélécharger les balises institutionnelles sur l'utilisation de l'IA à l'UQAT (s'ouvre dans un nouvel onglet, fichier PDF) (PDF) Une gouvernance de l'IA alignée sur nos valeurs\nFidèle à ses valeurs d'humanité, de créativité et d'audace, l'UQAT souhaite que la gouvernance de l'IA soit porteuse de sens, d'innovation et de responsabilité. Cela signifie :\nHumaine : l'IA doit demeurer un outil au service des personnes et de leur autonomie, et non l'inverse;\nCréative : l'exploration des possibilités offertes par l'IA doit enrichir les pratiques pédagogiques, la recherche et la création;\nAudacieuse : l'Université adopte une posture proactive et réfléchie, assumant ses choix avec prudence, mais aussi avec la volonté d'innover de manière responsable.\nÀ travers cette position, l'UQAT réaffirme son rôle d'acteur attentif, engagé et responsable face aux transformations que connaît l'enseignement supérieur. En intégrant l'IA avec prudence et discernement, l'Université entend mettre en place un cadre qui favorise l'innovation, tout en protégeant les valeurs fondamentales qui fondent sa mission : la réussite des étudiantes et étudiants, le respect de l'humain et l'intégrité académique .\n*:first-child]:mt-0 px-3 md:px-5\"> Information\nCourriel : ia@uqat.ca"
+  }
+ ]
 }

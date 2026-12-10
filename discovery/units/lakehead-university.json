@@ -2,7 +2,7 @@
  "institution": "Lakehead University",
  "province": "Ontario",
  "base": "https://www.lakeheadu.ca/",
- "requests": 25,
+ "requests": 43,
  "directoryPages": [
   "https://www.lakeheadu.ca/",
   "https://www.lakeheadu.ca/admissions/se-resources",
@@ -20,9 +20,33 @@
    "name": "School of Nursing",
    "url": "https://www.lakeheadu.ca/programs/departments/nursing",
    "prefix": "lakeheadu.ca/programs/departments/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Administration",
+   "department": "",
+   "name": "Business Administration",
+   "url": "https://www.lakeheadu.ca/programs/departments/business",
+   "prefix": "lakeheadu.ca/programs/departments/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "Set Campus",
+   "name": "Set Campus",
+   "url": "https://www.lakeheadu.ca/options?redirect=3262",
+   "prefix": "lakeheadu.ca/options/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "A-Z Index",
+   "name": "A-Z Index",
+   "url": "https://www.lakeheadu.ca/az",
+   "prefix": "lakeheadu.ca/az/"
   }
  ],
- "scannedUnits": 0,
+ "scannedUnits": 3,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

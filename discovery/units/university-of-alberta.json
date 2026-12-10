@@ -2,7 +2,7 @@
  "institution": "University of Alberta",
  "province": "Alberta",
  "base": "https://www.ualberta.ca/",
- "requests": 80,
+ "requests": 116,
  "directoryPages": [
   "https://www.ualberta.ca/en/index.html",
   "https://www.ualberta.ca/en/faculties/index.html",
@@ -56,9 +56,81 @@
    "name": "College of Social Sciences and Humanities",
    "url": "https://www.ualberta.ca/social-sciences-humanities/index.html",
    "prefix": "ualberta.ca/social-sciences-humanities/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Alberta School of Business",
+   "department": "",
+   "name": "Alberta School of Business",
+   "url": "https://www.ualberta.ca/en/business/index.html?utm_source=redir&utm_medium=redir&utm_campaign=redir&utm_content=redir-business.ualberta.ca",
+   "prefix": "ualberta.ca/en/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Email + Apps",
+   "name": "Email + Apps",
+   "url": "https://apps.ualberta.ca/",
+   "prefix": "apps.ualberta.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Canvas",
+   "name": "Canvas",
+   "url": "https://canvas.ualberta.ca/",
+   "prefix": "canvas.ualberta.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Directors Education Program",
+   "name": "Directors Education Program",
+   "url": "https://www.ualberta.ca/en/business/programs/professional-development/directors-education.html",
+   "prefix": "ualberta.ca/en/business/programs/professional-development/directors-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Municipal Management and Leadership Program",
+   "name": "Municipal Management and Leadership Program",
+   "url": "https://www.ualberta.ca/en/business/programs/professional-development/executive-certificate-in-municipal-leadership/index.html",
+   "prefix": "ualberta.ca/en/business/programs/professional-development/executive-certificate-in-municipal-leadership/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "PRIME PROGRAM",
+   "name": "PRIME PROGRAM",
+   "url": "https://www.ualberta.ca/en/business/student-services/prime/index.html",
+   "prefix": "ualberta.ca/en/business/student-services/prime/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Doctor of Philosophy in Business program",
+   "name": "Doctor of Philosophy in Business program",
+   "url": "https://www.ualberta.ca/en/business/programs/phd/index.html",
+   "prefix": "ualberta.ca/en/business/programs/phd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Bookstore",
+   "name": "Bookstore",
+   "url": "https://bookstore.ualberta.ca/",
+   "prefix": "bookstore.ualberta.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "ProdStage",
+   "name": "ProdStage",
+   "url": "https://www.ualberta.ca/ProdStage",
+   "prefix": "ualberta.ca/prodstage/"
   }
  ],
- "scannedUnits": 0,
+ "scannedUnits": 9,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

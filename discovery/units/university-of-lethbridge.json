@@ -2,7 +2,7 @@
  "institution": "University of Lethbridge",
  "province": "Alberta",
  "base": "https://www.ulethbridge.ca/",
- "requests": 81,
+ "requests": 117,
  "directoryPages": [
   "https://www.ulethbridge.ca/",
   "https://www.ulethbridge.ca/directory",
@@ -66,9 +66,161 @@
    "name": "School of Liberal Education",
    "url": "https://www.ulethbridge.ca/liberal-education",
    "prefix": "ulethbridge.ca/liberal-education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business, Dhillon School of",
+   "department": "",
+   "name": "Business, Dhillon School of",
+   "url": "https://www.ulethbridge.ca/dhillon",
+   "prefix": "ulethbridge.ca/dhillon/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Webmail",
+   "name": "Webmail",
+   "url": "https://www.ulethbridge.ca/webmail",
+   "prefix": "ulethbridge.ca/webmail/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Accreditations",
+   "name": "Accreditations",
+   "url": "https://www.ulethbridge.ca/dhillon/accreditations-memberships-and-affiliations",
+   "prefix": "ulethbridge.ca/dhillon/accreditations-memberships-and-affiliations/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Our Standards",
+   "name": "Our Standards",
+   "url": "https://www.ulethbridge.ca/dhillon/our-standards",
+   "prefix": "ulethbridge.ca/dhillon/our-standards/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "About Navjeet (Bob) Dhillon",
+   "name": "About Navjeet (Bob) Dhillon",
+   "url": "https://www.ulethbridge.ca/dhillon/about-navjeet-bob-dhillon",
+   "prefix": "ulethbridge.ca/dhillon/about-navjeet-bob-dhillon/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Study",
+   "name": "Study",
+   "url": "https://www.ulethbridge.ca/dhillon/study",
+   "prefix": "ulethbridge.ca/dhillon/study/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Diplomas",
+   "name": "Diplomas",
+   "url": "https://www.ulethbridge.ca/dhillon/diplomas",
+   "prefix": "ulethbridge.ca/dhillon/diplomas/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Masters programs",
+   "name": "Masters programs",
+   "url": "https://www.ulethbridge.ca/dhillon/masters-programs",
+   "prefix": "ulethbridge.ca/dhillon/masters-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Professional development",
+   "name": "Professional development",
+   "url": "https://www.ulethbridge.ca/dhillon/professional-development",
+   "prefix": "ulethbridge.ca/dhillon/professional-development/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Dean's honour list",
+   "name": "Dean's honour list",
+   "url": "https://www.ulethbridge.ca/dhillon/deans-honour-list",
+   "prefix": "ulethbridge.ca/dhillon/deans-honour-list/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Student experience",
+   "name": "Student experience",
+   "url": "https://www.ulethbridge.ca/dhillon/student-experience",
+   "prefix": "ulethbridge.ca/dhillon/student-experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Work-based learning",
+   "name": "Work-based learning",
+   "url": "https://www.ulethbridge.ca/dhillon/work-based-learning",
+   "prefix": "ulethbridge.ca/dhillon/work-based-learning/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Student support",
+   "name": "Student support",
+   "url": "https://www.ulethbridge.ca/dhillon/student-support",
+   "prefix": "ulethbridge.ca/dhillon/student-support/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Scholarship Dinner",
+   "name": "Scholarship Dinner",
+   "url": "https://www.ulethbridge.ca/dhillon/scholarship-dinner",
+   "prefix": "ulethbridge.ca/dhillon/scholarship-dinner/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "All Relations- A Virtual Sharing Circle",
+   "name": "All Relations- A Virtual Sharing Circle",
+   "url": "https://www.ulethbridge.ca/dhillon/all-relations-virtual-sharing-circle",
+   "prefix": "ulethbridge.ca/dhillon/all-relations-virtual-sharing-circle/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Sedona's Faculty Activity Reporting",
+   "name": "Sedona's Faculty Activity Reporting",
+   "url": "https://www.ulethbridge.ca/dhillon/sedonas-faculty-activity-reporting",
+   "prefix": "ulethbridge.ca/dhillon/sedonas-faculty-activity-reporting/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Student Enrolment and Registrar Services",
+   "name": "Student Enrolment and Registrar Services",
+   "url": "https://www.ulethbridge.ca/ross",
+   "prefix": "ulethbridge.ca/ross/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Visitors and community",
+   "name": "Visitors and community",
+   "url": "https://www.ulethbridge.ca/community",
+   "prefix": "ulethbridge.ca/community/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, Dhillon School of",
+   "department": "Calgary Campus",
+   "name": "Calgary Campus",
+   "url": "https://www.ulethbridge.ca/calgary",
+   "prefix": "ulethbridge.ca/calgary/"
   }
  ],
- "scannedUnits": 0,
+ "scannedUnits": 19,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

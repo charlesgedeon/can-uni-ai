@@ -2,7 +2,7 @@
  "institution": "University of Toronto",
  "province": "Ontario",
  "base": "https://www.utoronto.ca/",
- "requests": 20,
+ "requests": 32,
  "directoryPages": [
   "https://www.utoronto.ca/"
  ],

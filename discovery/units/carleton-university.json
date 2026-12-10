@@ -2,11 +2,11 @@
  "institution": "Carleton University",
  "province": "Ontario",
  "base": "https://carleton.ca/",
- "requests": 269,
+ "requests": 286,
  "directoryPages": [
   "https://carleton.ca/",
   "https://carleton.ca/academics/",
-  "https://cufed.carleton.ca/adfs/oauth2/authorize?scope=openid%20email%20profile&resource=bfcfb991-13f6-4f57-982a-7f54ad7f5569&state=eyJjc3JmIjoiMGMxNTAyMTVlN2Q3ZjE2NmI3YTUyNmMyZTk0YzI1Y2MiLCJyZWRpcmVjdCI6Imh0dHBzOlwvXC9pLmNhcmxldG9uLmNhXC8iLCJvcmlnaW4iOiJodHRwczpcL1wvaS5jYXJsZXRvbi5jYVwvd3AtbG9naW4ucGhwIn0%3D&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fi.carleton.ca%2Fwp-login.php&client_id=51d20bf6-68d3-4a18-969b-835db103234d",
+  "https://cufed.carleton.ca/adfs/oauth2/authorize?scope=openid%20email%20profile&resource=bfcfb991-13f6-4f57-982a-7f54ad7f5569&state=eyJjc3JmIjoiNzIxZGU4ZWMzMDBlZTU1N2MxMDU5YTgyMTkyNWQzNGMiLCJyZWRpcmVjdCI6Imh0dHBzOlwvXC9pLmNhcmxldG9uLmNhXC8iLCJvcmlnaW4iOiJodHRwczpcL1wvaS5jYXJsZXRvbi5jYVwvd3AtbG9naW4ucGhwIn0%3D&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fi.carleton.ca%2Fwp-login.php&client_id=51d20bf6-68d3-4a18-969b-835db103234d",
   "https://carleton.ca/academics/departments/",
   "https://carleton.ca/directories/"
  ],
@@ -292,6 +292,14 @@
    "prefix": "sprott.carleton.ca/"
   },
   {
+   "level": "Faculty or School",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "",
+   "name": "Clayton H. Riddell Graduate Program in Political Management",
+   "url": "https://carleton.ca/politicalmanagement/",
+   "prefix": "carleton.ca/politicalmanagement/"
+  },
+  {
    "level": "Department or Program",
    "faculty": "School of Business, The Sprott",
    "department": "Bachelor of Accounting",
@@ -574,14 +582,6 @@
   {
    "level": "Department or Program",
    "faculty": "School of Business, The Sprott",
-   "department": "Dept & Faculties",
-   "name": "Dept & Faculties",
-   "url": "https://carleton.ca/academics/",
-   "prefix": "carleton.ca/academics/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "School of Business, The Sprott",
    "department": "Housing",
    "name": "Housing",
    "url": "https://housing.carleton.ca/",
@@ -614,44 +614,103 @@
   {
    "level": "Department or Program",
    "faculty": "School of Business, The Sprott",
-   "department": "Giving to Carleton",
-   "name": "Giving to Carleton",
-   "url": "https://futurefunder.carleton.ca/",
-   "prefix": "futurefunder.carleton.ca/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "School of Business, The Sprott",
    "department": "Athletics & Recreation",
    "name": "Athletics & Recreation",
    "url": "https://athletics.carleton.ca/",
    "prefix": "athletics.carleton.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Scholarships and Funding",
+   "name": "Scholarships and Funding",
+   "url": "https://carleton.ca/politicalmanagement/scholarships-and-funding/",
+   "prefix": "carleton.ca/politicalmanagement/scholarships-and-funding/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Program Overview",
+   "name": "Program Overview",
+   "url": "https://carleton.ca/politicalmanagement/welcome-message/",
+   "prefix": "carleton.ca/politicalmanagement/welcome-message/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Non-Degree Students",
+   "name": "Non-Degree Students",
+   "url": "https://carleton.ca/politicalmanagement/nondegree-students/",
+   "prefix": "carleton.ca/politicalmanagement/nondegree-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Course Descriptions",
+   "name": "Course Descriptions",
+   "url": "https://carleton.ca/politicalmanagement/course-descriptions/",
+   "prefix": "carleton.ca/politicalmanagement/course-descriptions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Practicum",
+   "name": "Practicum",
+   "url": "https://carleton.ca/politicalmanagement/practicum/",
+   "prefix": "carleton.ca/politicalmanagement/practicum/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Frequently Asked Questions",
+   "name": "Frequently Asked Questions",
+   "url": "https://carleton.ca/politicalmanagement/faqs/",
+   "prefix": "carleton.ca/politicalmanagement/faqs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Our People",
+   "name": "Our People",
+   "url": "https://carleton.ca/politicalmanagement/our-people/",
+   "prefix": "carleton.ca/politicalmanagement/our-people/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Testimonials",
+   "name": "Testimonials",
+   "url": "https://carleton.ca/politicalmanagement/testimonials/",
+   "prefix": "carleton.ca/politicalmanagement/testimonials/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Employment Opportunities",
+   "name": "Employment Opportunities",
+   "url": "https://carleton.ca/politicalmanagement/employment-opportunities/",
+   "prefix": "carleton.ca/politicalmanagement/employment-opportunities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Arthur Kroeger College",
+   "name": "Arthur Kroeger College",
+   "url": "http://carleton.ca/akcollege/",
+   "prefix": "carleton.ca/akcollege/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "More info",
+   "name": "More info",
+   "url": "https://carleton.ca/politicalmanagement/apply-here/",
+   "prefix": "carleton.ca/politicalmanagement/apply-here/"
   }
  ],
- "scannedUnits": 43,
- "aiUrlsInUnits": 14,
+ "scannedUnits": 53,
+ "aiUrlsInUnits": 13,
  "candidates": [
-  {
-   "url": "https://futurefunder.carleton.ca/leonard-shifrin-and-louise-dulude-canadian-social-policy-emerging-reporter-fund-supports-reporting-project-on-the-role-of-ai-on-indigenous-communities/",
-   "unit": {
-    "level": "Department or Program",
-    "faculty": "School of Business, The Sprott",
-    "department": "Giving to Carleton",
-    "name": "Giving to Carleton",
-    "url": "https://futurefunder.carleton.ca/",
-    "prefix": "futurefunder.carleton.ca/"
-   },
-   "how": "sitemap",
-   "anchor": "",
-   "status": 200,
-   "finalUrl": "https://futurefunder.carleton.ca/leonard-shifrin-and-louise-dulude-canadian-social-policy-emerging-reporter-fund-supports-reporting-project-on-the-role-of-ai-on-indigenous-communities/",
-   "kind": "html",
-   "title": "Carleton FutureFunder",
-   "textLength": 6152,
-   "aiMentions": 11,
-   "policyWords": 4,
-   "text": "By: Brier Cook\nThanks to the support of a generous donor, graduating Carleton journalism student Ali Al Ashoor will continue pursuing his months-long reporting project looking at the policy solutions for how artificial intelligence has misrepresented, under-represented, and even distorted Indigenous communities in Canada.\nThe endowed fund intends to support upper-year or graduate journalism students pursuing reporting and research projects on topics of progressive social policy and the pursuit of equitable decision-making.\nAward recipient, Ali Al Ashoor, & Louise Dulude\nThe fund is named after Louise Dulude and her late husband Leonard Shifrin who dedicated their life’s work to reducing poverty and advancing women’s issues. It is one of eight new donor-supported Emerging Reporting Funds created by the Carleton University School of Journalism, which aim to kickstart the careers of upper-year and graduating students who wish to pursue reporting projects in diverse areas such as social justice, science, and in-depth reporting.\nAl Ashoor is the first student to receive support through the fund and he plans to use it to answer an important question: What role does artificial intelligence (AI) play in reconciliation?\nAl Ashoor came to Canada in 2018 to begin a new life and to study journalism and history at Carleton. His passion for social justice reporting began in 2011 when he witnessed first-hand the inaccuracies in news coverage of the Arab Spring protests in his home country of Saudi Arabia.\nIn November 2023, Al Ashoor took Carleton’s Introduction to Indigenous-Settler Encounters course where he and his classmates were told to ask the free version of Chat GPT – the AI chatbot – questions about Indigenous history as part of a class exercise. Al Ashoor was surprised to discover that the information the chatbot relayed rarely considered Indigenous Peoples, cultures, or history.\nAl Ashoor’s reporting project on the role of AI in building a renewed relationship with Indigenous Peoples began from there. He started by spending over a month asking Chat GPT questions about Canada’s colonial history and interviewed Canadian studies instructor Samantha Stevens and Montreal-based Abundant Intelligences Senior Program Manager, Vanessa Raymond, on the topic.\nIn his initial reporting, he found that, because Chat GPT answers user prompts based on data available from the internet, it often relayed inaccurate information about Indigenous communities.\nAl Ashoor applied to the Leonard Shifrin and Louise Dulude Canadian Social Policy Emerging Reporter Fund knowing his future reporting would require extensive research and visits to Indigenous communities.\n“The missing part of my research is the day-to-day lives of Indigenous Peoples,” said Al Ashoor. “My moral and ethical duty as a journalist is to go and report from the ground.”\nCelebrating Louise Dulude’s Generosity and the Future of Journalism\nOn May 15, 2023, the Carleton University School of Journalism hosted a celebration in the Reader’s Digest Resource Centre to honour Louise Dulude’s exceptional generosity and to hear from Al Ashoor about his reporting plans.\nCanadian Senator Kim Pate delivered a keynote speech on the important role journalism has historically served and will continue to play in creating a more equitable society.\nAllan Thompson, Louise Dulude, Ali Al Ashoor, & Sen. Kim Pate\n“It is vitally important that we have access to journalists in the context where the narrative that otherwise exists is dictated by those who have the most power, resources, and other forms of privilege,” said Senator Pate. “It strikes me that at a time when the trust in our public institutions is diminishing because we have failed to meet the needs of those who have the least, there’s an opportunity for us to work together to address those issues, highlight those issues, and demand better and more.”\nAllan Thompson, Director of Carleton’s School of Journalism and Communication introduced Senator Pate and explained how the award will allow promising students and new graduates, like Al Ashoor, to hit the ground running and gain the professional experience needed to produce meaningful work without the financial burden often involved in pursuing this type of focused, intensive reporting.\nThis award and seven other Emerging Reporter Funds are a part of The Future of Journalism Initiative (FJI) – a collaborative research hub at Carleton dedicated to advancing knowledge and understanding of journalism practice in society.\n“Days like this are a real bright spot for those involved in journalism education,” said Thompson. “It’s enormously valuable to have donors like Louise who are willing to step up and help us find resources to add to what’s available for some of our most promising students as they head out into a really challenging marketplace,” said Thompson.\nAl Ashoor also spoke directly to Carleton faculty, staff, friends, and Louise Dulude herself about his future reporting plans. Al Ashoor said he intends to use a portion of the funds to visit Indigenous communities this summer, attend a conference on the topic of AI and journalism in Toronto, and purchase Chat GPT Plus to examine how it differs from the widely available free version.\nFinally, he’s going to produce a story that he hopes will change the way policymakers, governments, and tech giants think about their role in disseminating and perpetuating misinformation with and through AI.\n“I would like to thank Louise Dulude for your years of dedicated work and for having the vision to create an award like this. For young journalists like me heading into an uncertain industry, it’s important to have this kind of support,” said Al Ashoor. “I hope that my work can help to continue your dedicated years of advocacy.”\nTo learn more about the Leonard Shifrin and Louise Dulude Canadian Social Policy Emerging Reporter Fund , as well as the other Emerging Reporter Funds developed through The Future of Journalism Initiative (F"
-  },
   {
    "url": "https://carleton.ca/tim/trustworthy-ai-lab/",
    "unit": {

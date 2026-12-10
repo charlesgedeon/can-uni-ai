@@ -2,7 +2,7 @@
  "institution": "Université du Québec en Outaouais",
  "province": "Quebec",
  "base": "https://uqo.ca/",
- "requests": 21,
+ "requests": 98,
  "directoryPages": [
   "https://uqo.ca/",
   "https://uqo.ca/departements-modules"
@@ -15,9 +15,313 @@
    "name": "École des arts et cultures",
    "url": "https://uqo.ca/edac",
    "prefix": "uqo.ca/edac/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "",
+   "name": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "url": "https://uqo.ca/gestion",
+   "prefix": "uqo.ca/gestion/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Nous joindre",
+   "name": "Nous joindre",
+   "url": "https://uqo.ca/joindre",
+   "prefix": "uqo.ca/joindre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Connexion",
+   "name": "Connexion",
+   "url": "https://uqo.ca/user",
+   "prefix": "uqo.ca/user/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Inscription",
+   "name": "Inscription",
+   "url": "https://uqo.ca/inscription",
+   "prefix": "uqo.ca/inscription/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Études de premier cycle",
+   "name": "Études de premier cycle",
+   "url": "https://uqo.ca/recherche-programmes?cycle%5B0%5D=1er&trimestre_all=1&regime=&lieu=&contingente=",
+   "prefix": "uqo.ca/recherche-programmes/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Futur.es étudiant.es",
+   "name": "Futur.es étudiant.es",
+   "url": "https://uqo.ca/futurs-etudiants",
+   "prefix": "uqo.ca/futurs-etudiants/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Nous rencontrer",
+   "name": "Nous rencontrer",
+   "url": "https://uqo.ca/tournee",
+   "prefix": "uqo.ca/tournee/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Journée portes ouvertes",
+   "name": "Journée portes ouvertes",
+   "url": "https://uqo.ca/portes-ouvertes",
+   "prefix": "uqo.ca/portes-ouvertes/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Visite virtuelle",
+   "name": "Visite virtuelle",
+   "url": "https://uqo.ca/360",
+   "prefix": "uqo.ca/360/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Visites guidées",
+   "name": "Visites guidées",
+   "url": "https://uqo.ca/visite-guidee",
+   "prefix": "uqo.ca/visite-guidee/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Situation de handicap",
+   "name": "Situation de handicap",
+   "url": "https://uqo.ca/accommodements",
+   "prefix": "uqo.ca/accommodements/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Stages rémunérés",
+   "name": "Stages rémunérés",
+   "url": "https://uqo.ca/stages",
+   "prefix": "uqo.ca/stages/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Formation continue",
+   "name": "Formation continue",
+   "url": "https://formation-continue.uqo.ca/",
+   "prefix": "formation-continue.uqo.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Services aux étudiant.es",
+   "name": "Services aux étudiant.es",
+   "url": "https://uqo.ca/123",
+   "prefix": "uqo.ca/123/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Événements",
+   "name": "Événements",
+   "url": "https://uqo.ca/activites",
+   "prefix": "uqo.ca/activites/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Sports universitaires",
+   "name": "Sports universitaires",
+   "url": "https://uqo.ca/torrents",
+   "prefix": "uqo.ca/torrents/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Centre sportif",
+   "name": "Centre sportif",
+   "url": "https://uqo.ca/centre-sportif",
+   "prefix": "uqo.ca/centre-sportif/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Café-bar Le Tonik",
+   "name": "Café-bar Le Tonik",
+   "url": "https://uqo.ca/tonik",
+   "prefix": "uqo.ca/tonik/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Stationnement et transport",
+   "name": "Stationnement et transport",
+   "url": "https://uqo.ca/stationnement",
+   "prefix": "uqo.ca/stationnement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Galerie UQO",
+   "name": "Galerie UQO",
+   "url": "https://galerie.uqo.ca/",
+   "prefix": "galerie.uqo.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Clinique de services psychologiques",
+   "name": "Clinique de services psychologiques",
+   "url": "https://uqo.ca/cspuqo",
+   "prefix": "uqo.ca/cspuqo/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Café-bar L'Antithèse",
+   "name": "Café-bar L'Antithèse",
+   "url": "https://uqo.ca/lantithese",
+   "prefix": "uqo.ca/lantithese/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Financement externe",
+   "name": "Financement externe",
+   "url": "https://uqo.ca/financement-externe",
+   "prefix": "uqo.ca/financement-externe/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Financement interne",
+   "name": "Financement interne",
+   "url": "https://uqo.ca/financement-interne",
+   "prefix": "uqo.ca/financement-interne/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Camp de jour",
+   "name": "Camp de jour",
+   "url": "https://uqo.ca/camp",
+   "prefix": "uqo.ca/camp/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Actualités",
+   "name": "Actualités",
+   "url": "https://uqo.ca/medias",
+   "prefix": "uqo.ca/medias/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Directions et services",
+   "name": "Directions et services",
+   "url": "https://uqo.ca/direction-services",
+   "prefix": "uqo.ca/direction-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Départements et modules",
+   "name": "Départements et modules",
+   "url": "https://uqo.ca/departements-modules",
+   "prefix": "uqo.ca/departements-modules/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Fondation UQO",
+   "name": "Fondation UQO",
+   "url": "https://uqo.ca/fondation-de-luqo",
+   "prefix": "uqo.ca/fondation-de-luqo/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Bottin du personnel",
+   "name": "Bottin du personnel",
+   "url": "https://uqo.ca/bottin",
+   "prefix": "uqo.ca/bottin/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Collation des grades",
+   "name": "Collation des grades",
+   "url": "https://uqo.ca/collation",
+   "prefix": "uqo.ca/collation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Nouvelles en archive",
+   "name": "Nouvelles en archive",
+   "url": "https://uqo.ca/archives",
+   "prefix": "uqo.ca/archives/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Développement durable",
+   "name": "Développement durable",
+   "url": "https://uqo.ca/developpement-durable",
+   "prefix": "uqo.ca/developpement-durable/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Équité, diversité et inclusion",
+   "name": "Équité, diversité et inclusion",
+   "url": "https://uqo.ca/edi",
+   "prefix": "uqo.ca/edi/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Innovation numérique",
+   "name": "Innovation numérique",
+   "url": "https://uqo.ca/innovation-numerique",
+   "prefix": "uqo.ca/innovation-numerique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Services aux publics",
+   "name": "Services aux publics",
+   "url": "https://uqo.ca/grand-public",
+   "prefix": "uqo.ca/grand-public/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Mesure d'urgence",
+   "name": "Mesure d'urgence",
+   "url": "https://uqo.ca/mesures-durgence",
+   "prefix": "uqo.ca/mesures-durgence/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Étudier en gestion: en administration, en sciences comptables, en relations industrielles et en ressources humaines",
+   "department": "Politique de confidentialité",
+   "name": "Politique de confidentialité",
+   "url": "https://uqo.ca/politique-de-confidentialite",
+   "prefix": "uqo.ca/politique-de-confidentialite/"
   }
  ],
- "scannedUnits": 0,
- "aiUrlsInUnits": 0,
+ "scannedUnits": 38,
+ "aiUrlsInUnits": 12,
  "candidates": []
 }

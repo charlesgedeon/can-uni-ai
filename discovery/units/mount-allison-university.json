@@ -2,15 +2,320 @@
  "institution": "Mount Allison University",
  "province": "New Brunswick",
  "base": "https://mta.ca/",
- "requests": 23,
+ "requests": 109,
  "directoryPages": [
   "https://mta.ca/",
   "https://mta.ca/about/faculties-and-departments",
   "https://mta.ca/academics",
   "https://mta.ca/faculty-staff"
  ],
- "units": [],
- "scannedUnits": 0,
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Facilities Management",
+   "department": "",
+   "name": "Facilities Management",
+   "url": "https://mta.ca/facilities-management",
+   "prefix": "mta.ca/facilities-management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "",
+   "name": "Ron Joyce Centre for Business Studies",
+   "url": "https://mta.ca/current-students/ron-joyce-centre-business-studies",
+   "prefix": "mta.ca/current-students/ron-joyce-centre-business-studies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Parents & Families",
+   "name": "Parents & Families",
+   "url": "https://mta.ca/parents-families",
+   "prefix": "mta.ca/parents-families/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Visitors",
+   "name": "Visitors",
+   "url": "https://mta.ca/visitors",
+   "prefix": "mta.ca/visitors/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Academic calendar",
+   "name": "Academic calendar",
+   "url": "https://mta.ca/academic-calendar",
+   "prefix": "mta.ca/academic-calendar/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "E-mail",
+   "name": "E-mail",
+   "url": "https://mta.ca/mta-email",
+   "prefix": "mta.ca/mta-email/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Self Service",
+   "name": "Self Service",
+   "url": "https://selfservice.mta.ca/",
+   "prefix": "selfservice.mta.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Experience MtA",
+   "name": "Experience MtA",
+   "url": "https://experience.mta.ca/",
+   "prefix": "experience.mta.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "FixIt",
+   "name": "FixIt",
+   "url": "https://mta.ca/fixit",
+   "prefix": "mta.ca/fixit/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Life @ MtA overview",
+   "name": "Life @ MtA overview",
+   "url": "https://mta.ca/life-at-mta",
+   "prefix": "mta.ca/life-at-mta/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "For employers and partners",
+   "name": "For employers and partners",
+   "url": "https://mta.ca/employers-and-partners",
+   "prefix": "mta.ca/employers-and-partners/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "For contractors, vendors, and suppliers",
+   "name": "For contractors, vendors, and suppliers",
+   "url": "https://mta.ca/contractors-vendors-and-suppliers",
+   "prefix": "mta.ca/contractors-vendors-and-suppliers/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Terms of use",
+   "name": "Terms of use",
+   "url": "https://mta.ca/website-terms-use",
+   "prefix": "mta.ca/website-terms-use/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Education program",
+   "name": "Education program",
+   "url": "https://mta.ca/current-students/education-program",
+   "prefix": "mta.ca/current-students/education-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Health Studies program",
+   "name": "Health Studies program",
+   "url": "https://mta.ca/current-students/health-studies-program",
+   "prefix": "mta.ca/current-students/health-studies-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "American Studies program",
+   "name": "American Studies program",
+   "url": "https://mta.ca/current-students/american-studies-program",
+   "prefix": "mta.ca/current-students/american-studies-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Aviation program",
+   "name": "Aviation program",
+   "url": "https://mta.ca/current-students/aviation-program",
+   "prefix": "mta.ca/current-students/aviation-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Biology",
+   "name": "Department of Biology",
+   "url": "https://mta.ca/current-students/department-biology",
+   "prefix": "mta.ca/current-students/department-biology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Canadian Studies program",
+   "name": "Canadian Studies program",
+   "url": "https://mta.ca/current-students/canadian-studies-program",
+   "prefix": "mta.ca/current-students/canadian-studies-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Chemistry and Biochemistry",
+   "name": "Department of Chemistry and Biochemistry",
+   "url": "https://mta.ca/current-students/department-chemistry-and-biochemistry",
+   "prefix": "mta.ca/current-students/department-chemistry-and-biochemistry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Classics",
+   "name": "Department of Classics",
+   "url": "https://mta.ca/current-students/department-classics",
+   "prefix": "mta.ca/current-students/department-classics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Community Engaged Learning program",
+   "name": "Community Engaged Learning program",
+   "url": "https://mta.ca/current-students/community-engaged-learning-program",
+   "prefix": "mta.ca/current-students/community-engaged-learning-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Drama Studies program",
+   "name": "Drama Studies program",
+   "url": "https://mta.ca/current-students/drama-and-screen-studies-program",
+   "prefix": "mta.ca/current-students/drama-and-screen-studies-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Economics",
+   "name": "Department of Economics",
+   "url": "https://mta.ca/current-students/department-economics",
+   "prefix": "mta.ca/current-students/department-economics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of English",
+   "name": "Department of English",
+   "url": "https://mta.ca/current-students/department-english",
+   "prefix": "mta.ca/current-students/department-english/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Geography and Environment",
+   "name": "Department of Geography and Environment",
+   "url": "https://mta.ca/current-students/department-geography-and-environment",
+   "prefix": "mta.ca/current-students/department-geography-and-environment/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of History",
+   "name": "Department of History",
+   "url": "https://mta.ca/current-students/department-history",
+   "prefix": "mta.ca/current-students/department-history/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Mathematics and Computer Science",
+   "name": "Department of Mathematics and Computer Science",
+   "url": "https://mta.ca/current-students/department-mathematics-and-computer-science",
+   "prefix": "mta.ca/current-students/department-mathematics-and-computer-science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Modern Languages and Literatures",
+   "name": "Department of Modern Languages and Literatures",
+   "url": "https://mta.ca/current-students/department-modern-languages-and-literatures",
+   "prefix": "mta.ca/current-students/department-modern-languages-and-literatures/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Music",
+   "name": "Department of Music",
+   "url": "https://mta.ca/current-students/department-music",
+   "prefix": "mta.ca/current-students/department-music/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Philosophy",
+   "name": "Department of Philosophy",
+   "url": "https://mta.ca/current-students/department-philosophy",
+   "prefix": "mta.ca/current-students/department-philosophy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Physics",
+   "name": "Department of Physics",
+   "url": "https://mta.ca/current-students/department-physics",
+   "prefix": "mta.ca/current-students/department-physics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Politics and International Relations",
+   "name": "Department of Politics and International Relations",
+   "url": "https://mta.ca/current-students/department-politics-and-international-relations",
+   "prefix": "mta.ca/current-students/department-politics-and-international-relations/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Psychology",
+   "name": "Department of Psychology",
+   "url": "https://mta.ca/current-students/department-psychology",
+   "prefix": "mta.ca/current-students/department-psychology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Religious Studies",
+   "name": "Department of Religious Studies",
+   "url": "https://mta.ca/current-students/department-religious-studies",
+   "prefix": "mta.ca/current-students/department-religious-studies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Department of Sociology",
+   "name": "Department of Sociology",
+   "url": "https://mta.ca/current-students/department-sociology",
+   "prefix": "mta.ca/current-students/department-sociology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Visual and Material Culture Studies program",
+   "name": "Visual and Material Culture Studies program",
+   "url": "https://mta.ca/current-students/visual-and-material-culture-studies-program",
+   "prefix": "mta.ca/current-students/visual-and-material-culture-studies-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Ron Joyce Centre for Business Studies",
+   "department": "Feminist and Gender Studies program",
+   "name": "Feminist and Gender Studies program",
+   "url": "https://mta.ca/current-students/feminist-and-gender-studies-program",
+   "prefix": "mta.ca/current-students/feminist-and-gender-studies-program/"
+  }
+ ],
+ "scannedUnits": 38,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

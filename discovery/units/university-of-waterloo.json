@@ -2,13 +2,414 @@
  "institution": "University of Waterloo",
  "province": "Ontario",
  "base": "https://uwaterloo.ca/",
- "requests": 21,
+ "requests": 123,
  "directoryPages": [
   "https://uwaterloo.ca/",
   "https://uwaterloo.ca/faculties-academics"
  ],
- "units": [],
- "scannedUnits": 0,
- "aiUrlsInUnits": 0,
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "",
+   "name": "Creativity. Technology. Business.",
+   "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business",
+   "prefix": "uwaterloo.ca/stratford-school-of-interaction-design-and-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "",
+   "name": "Conrad School of Entrepreneurship and Business",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Geography and Environmental Management",
+   "department": "",
+   "name": "Geography and Environmental Management",
+   "url": "https://uwaterloo.ca/geography-environmental-management/",
+   "prefix": "uwaterloo.ca/geography-environmental-management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Management Science and Engineering",
+   "department": "",
+   "name": "Management Science and Engineering",
+   "url": "https://uwaterloo.ca/management-science-engineering/",
+   "prefix": "uwaterloo.ca/management-science-engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Science and Business",
+   "department": "",
+   "name": "Science and Business",
+   "url": "https://uwaterloo.ca/science-and-business/",
+   "prefix": "uwaterloo.ca/science-and-business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Faculties & Academics",
+   "name": "Faculties & Academics",
+   "url": "https://uwaterloo.ca/faculties-academics/",
+   "prefix": "uwaterloo.ca/faculties-academics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Offices & Services",
+   "name": "Offices & Services",
+   "url": "https://uwaterloo.ca/offices-services/",
+   "prefix": "uwaterloo.ca/offices-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Support Waterloo",
+   "name": "Support Waterloo",
+   "url": "https://uwaterloo.ca/support/",
+   "prefix": "uwaterloo.ca/support/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "International Exchange",
+   "name": "International Exchange",
+   "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/international-exchange",
+   "prefix": "uwaterloo.ca/stratford-school-of-interaction-design-and-business/international-exchange/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Visiting the Stratford School",
+   "name": "Visiting the Stratford School",
+   "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/visit-us",
+   "prefix": "uwaterloo.ca/stratford-school-of-interaction-design-and-business/visit-us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Resources and Services",
+   "name": "Resources and Services",
+   "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/resources-and-services",
+   "prefix": "uwaterloo.ca/stratford-school-of-interaction-design-and-business/resources-and-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Global Business and Digital Arts Undergraduate Information",
+   "name": "Global Business and Digital Arts Undergraduate Information",
+   "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/global-business-and-digital-arts",
+   "prefix": "uwaterloo.ca/stratford-school-of-interaction-design-and-business/global-business-and-digital-arts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Master of Digital Experience Innovation Graduate Information",
+   "name": "Master of Digital Experience Innovation Graduate Information",
+   "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/master-digital-experience-innovation",
+   "prefix": "uwaterloo.ca/stratford-school-of-interaction-design-and-business/master-digital-experience-innovation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "CAMPUS WELLNESS",
+   "name": "CAMPUS WELLNESS",
+   "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/campus-wellness",
+   "prefix": "uwaterloo.ca/stratford-school-of-interaction-design-and-business/campus-wellness/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "THE OFFICE OF EQUITY, DIVERSITY, INCLUSION AND ANTI-RACISM",
+   "name": "THE OFFICE OF EQUITY, DIVERSITY, INCLUSION AND ANTI-RACISM",
+   "url": "https://uwaterloo.ca/human-rights-equity-inclusion/",
+   "prefix": "uwaterloo.ca/human-rights-equity-inclusion/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "THE OFFICE OF INDIGENOUS RELATIONS",
+   "name": "THE OFFICE OF INDIGENOUS RELATIONS",
+   "url": "https://uwaterloo.ca/indigenous",
+   "prefix": "uwaterloo.ca/indigenous/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Campus map Campus map",
+   "name": "Campus map Campus map",
+   "url": "https://uwaterloo.ca/map/",
+   "prefix": "uwaterloo.ca/map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Campus status",
+   "name": "Campus status",
+   "url": "https://uwaterloo.ca/campus-status",
+   "prefix": "uwaterloo.ca/campus-status/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Emergency notifications",
+   "name": "Emergency notifications",
+   "url": "https://uwaterloo.ca/emergency-notifications/",
+   "prefix": "uwaterloo.ca/emergency-notifications/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Creativity. Technology. Business.",
+   "department": "Learn how &rarr;",
+   "name": "Learn how &rarr;",
+   "url": "https://uwaterloo.ca/on-it",
+   "prefix": "uwaterloo.ca/on-it/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "Blog",
+   "name": "Blog",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/blog",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/blog/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "Partnerships",
+   "name": "Partnerships",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/partnerships",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/partnerships/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "Entrepreneurship Hub",
+   "name": "Entrepreneurship Hub",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/entrepreneurship-hub",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/entrepreneurship-hub/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "In memory of Professor Wayne Chang",
+   "name": "In memory of Professor Wayne Chang",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/memory-professor-wayne-chang",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/memory-professor-wayne-chang/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "Undergraduate students",
+   "name": "Undergraduate students",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/undergraduate-students",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/undergraduate-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "Business, Entrepreneurship, Technology (BET) Courses",
+   "name": "Business, Entrepreneurship, Technology (BET) Courses",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/bet-courses",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/bet-courses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "Capstone Catalyst Program",
+   "name": "Capstone Catalyst Program",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/undergraduate-students/capstone-catalyst-program",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/undergraduate-students/capstone-catalyst-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "Graduate students",
+   "name": "Graduate students",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/graduate-students",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/graduate-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "MBET specializations",
+   "name": "MBET specializations",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/mbetspecializations",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/mbetspecializations/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "MBET vs. MBA",
+   "name": "MBET vs. MBA",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/what-makes-mbet-different",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/what-makes-mbet-different/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Conrad School of Entrepreneurship and Business",
+   "department": "The Conrad School Learn more about us",
+   "name": "The Conrad School Learn more about us",
+   "url": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/about-conrad-school-entrepreneurship-and-business",
+   "prefix": "uwaterloo.ca/conrad-school-entrepreneurship-business/about-conrad-school-entrepreneurship-and-business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Geography and Environmental Management",
+   "department": "Profiles",
+   "name": "Profiles",
+   "url": "https://uwaterloo.ca/geography-environmental-management/profiles",
+   "prefix": "uwaterloo.ca/geography-environmental-management/profiles/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Geography and Environmental Management",
+   "department": "Research at GEM",
+   "name": "Research at GEM",
+   "url": "https://uwaterloo.ca/geography-environmental-management/research",
+   "prefix": "uwaterloo.ca/geography-environmental-management/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Geography and Environmental Management",
+   "department": "GEM professors",
+   "name": "GEM professors",
+   "url": "https://uwaterloo.ca/geography-environmental-management/contacts?title=&group%5B60%5D=60",
+   "prefix": "uwaterloo.ca/geography-environmental-management/contacts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Science and Engineering",
+   "department": "Our people",
+   "name": "Our people",
+   "url": "https://uwaterloo.ca/management-science-engineering/our-people",
+   "prefix": "uwaterloo.ca/management-science-engineering/our-people/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Science and Engineering",
+   "department": "Resources | Facilities",
+   "name": "Resources | Facilities",
+   "url": "https://uwaterloo.ca/management-science-engineering/resources-facilities",
+   "prefix": "uwaterloo.ca/management-science-engineering/resources-facilities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Science and Engineering",
+   "department": "Undergraduate students",
+   "name": "Undergraduate students",
+   "url": "https://uwaterloo.ca/management-science-engineering/undergraduate-students",
+   "prefix": "uwaterloo.ca/management-science-engineering/undergraduate-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Science and Engineering",
+   "department": "Graduate students",
+   "name": "Graduate students",
+   "url": "https://uwaterloo.ca/management-science-engineering/graduate-studies",
+   "prefix": "uwaterloo.ca/management-science-engineering/graduate-studies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Science and Engineering",
+   "department": "Positions available",
+   "name": "Positions available",
+   "url": "https://uwaterloo.ca/management-science-engineering/positions-available",
+   "prefix": "uwaterloo.ca/management-science-engineering/positions-available/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering Openings Career Opportunities",
+   "department": "",
+   "name": "Faculty of Engineering Openings Career Opportunities",
+   "url": "https://uwaterloo.ca/engineering/faculty-and-staff/faculty-openings",
+   "prefix": "uwaterloo.ca/engineering/faculty-and-staff/faculty-openings/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Science and Engineering",
+   "department": "Have questions? Contact Us",
+   "name": "Have questions? Contact Us",
+   "url": "https://uwaterloo.ca/management-science-engineering/contact-us",
+   "prefix": "uwaterloo.ca/management-science-engineering/contact-us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Science and Engineering",
+   "department": "GRADUATE STUDENTS",
+   "name": "GRADUATE STUDENTS",
+   "url": "https://uwaterloo.ca/management-science-engineering/graduate-students",
+   "prefix": "uwaterloo.ca/management-science-engineering/graduate-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Science and Engineering",
+   "department": "Waterloo Analytics and Optimization Lab (WANOPT)",
+   "name": "Waterloo Analytics and Optimization Lab (WANOPT)",
+   "url": "https://uwaterloo.ca/analytics-optimization-lab/",
+   "prefix": "uwaterloo.ca/analytics-optimization-lab/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Science and Business",
+   "department": "About Science and Business",
+   "name": "About Science and Business",
+   "url": "https://uwaterloo.ca/science-and-business/about-science-and-business-0",
+   "prefix": "uwaterloo.ca/science-and-business/about-science-and-business-0/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Science and Business",
+   "department": "Contacts",
+   "name": "Contacts",
+   "url": "https://uwaterloo.ca/science-and-business/contacts",
+   "prefix": "uwaterloo.ca/science-and-business/contacts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Science and Business",
+   "department": "WatSolve Consulting Group",
+   "name": "WatSolve Consulting Group",
+   "url": "https://uwaterloo.ca/science-and-business/watsolve-consulting-group",
+   "prefix": "uwaterloo.ca/science-and-business/watsolve-consulting-group/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Science and Business",
+   "department": "Blog",
+   "name": "Blog",
+   "url": "https://uwaterloo.ca/science-and-business/blog",
+   "prefix": "uwaterloo.ca/science-and-business/blog/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Science and Business",
+   "department": "Science and Financial Management (ScFM)",
+   "name": "Science and Financial Management (ScFM)",
+   "url": "https://uwaterloo.ca/science-and-business/science-and-financial-management-scfm",
+   "prefix": "uwaterloo.ca/science-and-business/science-and-financial-management-scfm/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Science and Business",
+   "department": "Current Undergraduate Students",
+   "name": "Current Undergraduate Students",
+   "url": "https://uwaterloo.ca/science-and-business/current-undergraduate-students",
+   "prefix": "uwaterloo.ca/science-and-business/current-undergraduate-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Science and Business",
+   "department": "Future undergraduate students",
+   "name": "Future undergraduate students",
+   "url": "https://uwaterloo.ca/science-and-business/future-undergraduate-students",
+   "prefix": "uwaterloo.ca/science-and-business/future-undergraduate-students/"
+  }
+ ],
+ "scannedUnits": 49,
+ "aiUrlsInUnits": 3,
  "candidates": []
 }

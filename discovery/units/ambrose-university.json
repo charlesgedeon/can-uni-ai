@@ -2,7 +2,7 @@
  "institution": "Ambrose University",
  "province": "Alberta",
  "base": "https://ambrose.edu/",
- "requests": 58,
+ "requests": 69,
  "directoryPages": [
   "https://ambrose.edu/",
   "https://ambrose.edu/meet-ambrose/faculty/",
@@ -46,20 +46,20 @@
    "prefix": "ambrose.edu/academics/school-of-education/"
   },
   {
+   "level": "Faculty or School",
+   "faculty": "Bachelor of Arts: Business Administration Concentration Program",
+   "department": "",
+   "name": "Bachelor of Arts: Business Administration Concentration Program",
+   "url": "https://ambrose.edu/programs/business-administration-ba-three-year/",
+   "prefix": "ambrose.edu/programs/business-administration-ba-three-year/"
+  },
+  {
    "level": "Department or Program",
    "faculty": "School of Business",
    "department": "Meet Ambrose",
    "name": "Meet Ambrose",
    "url": "https://ambrose.edu/meet-ambrose/",
    "prefix": "ambrose.edu/meet-ambrose/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "School of Business",
-   "department": "Academics",
-   "name": "Academics",
-   "url": "https://ambrose.edu/academics/",
-   "prefix": "ambrose.edu/academics/"
   },
   {
    "level": "Department or Program",

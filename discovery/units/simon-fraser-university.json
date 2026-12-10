@@ -2,13 +2,13 @@
  "institution": "Simon Fraser University",
  "province": "British Columbia",
  "base": "https://www.sfu.ca/",
- "requests": 24,
+ "requests": 56,
  "directoryPages": [
   "https://www.sfu.ca/",
   "https://www.sfu.ca/about/leadership-governance-strategy/leadership/vp-research-innovation.html",
   "https://www.sfu.ca/research/research-priorities/strategic-research-plan/implementation-plan/supporting-early-career-researchers-faculty.html",
   "https://www.sfu.ca/programs/what-can-i-study/faculties-departments.html",
-  "https://login.microsoftonline.com/04e8677e-c989-47b9-8619-d83d5a5f6c67/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQU1GWTlTbCs1WmdOWGJOajFIR0VSaVNmc3JOdDBuekpmeXF3b0tYaThNK3UzZ2F2NGZ0Smp4bXNleDR3WVVtSnJlSWw5SURVVlBLN2k0N2F1WW9RcXFEZGVDdDFzMEVZR3F1NWVIa2NvMVN1MTAyV0tvMzZUVk5HM3ZWZElSOFk0QUFBQUJpejVaNjNHcjVJK0dBVitCYW1vQm9IK1NTZUxUQWxJZ009In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1NRlk5U2wrNVpnTlhiTmoxSEdFUmlTZnNyTnQwbnpKZnlxd29LWGk4TSt1M2dhdjRmdEpqeG1zZXg0d1lVbUpyUT09IiwieSI6IkFBQUFNT0lsOUlEVVZQSzdpNDdhdVlvUXFxRGRlQ3QxczBFWUdxdTVlSGtjbzFTdTEwMldLbzM2VFZORzN2VmRJUjhZNEE9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=178A55616204B61DF25C5AC30AC8B36393252F683E8BB8F1%2D3C8F954AF4E936995645B9D2CDCCED64E008AFE33C1292486EB3508BB8301E18&redirect%5Furi=https%3A%2F%2F1sfu%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFFNElBUklTQ1FPcUhHbkFWVGRGRWFCdU1JJTJCV2JUZWVHaFJJSnMzektEdGJqVHJHRk1DRVpCR3B1YWNNdUNJZzJ0MW1EMThjMXZzWkk5a0pTT0JCbURkRlJKUjMzcTQ4JTJGWHJ5MFR1NVV3OWFoZkFYWmN0Q2R6MiUyRlVpdFRDSjBwN1VPZkprVVhBSG9HMVRPWE5rQkcxaG4yWk4wRVAyem1Ua1N6NDVoTzVUREZsVXpZT0JBOUdVSGhjZzNqUDhJSUtiZnAyQU53S3QwOTVKN1MzUm1jQmJCdnBpT3lheXg2eTlWUEZUUkxRZiUyQkVQanBHRm1waUpmU3NiVW5ONmhobkMlMkJLcUpFSHNwJTJGJTJGclBNeG5EZXNLOG9IdGR4OGYlMkJzamUxR0gwTXJaJTJGdGNNWGpFcnBwQmpGMHlSdm9ncDgxU0R5MmtlVFp5bzQxM05FeTVGRU52cVhCdWMzMDhTUlZIeU04RkM3YlRkdW5YYklRUWd4VDltMmZQb1FWcmV2R1hlaURkMkpVU1dyZ25SVW1lSTE5TGFRNzUzNmdUM0R5T3ZnYWxQVklISWptaiUyRmxEZEtpam5NJTNE&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d32757a2%2De047%2D0001%2D6d4f%2D5ad9ee124ba7"
+  "https://login.microsoftonline.com/04e8677e-c989-47b9-8619-d83d5a5f6c67/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUpOblQ2cFJxdnowYVhmZXVKa0RIWGpCbkh1dFRYWUZtVTl5dG13ZHQxdnZjL0pMbjhpZEZuK0VJVFZMRFFGNVBzcC9HeVNlNW9KdjVsRTZGcFFMbFdJdEpjcEdaVGh1WkozZXRTRkFWSXhaU2xIRXU5SUZQTHlyWWF5ZWJWMW92Z0FBQUJpVWxDM0VadTRCS2JmRWxtTENYOUF3U2RkOEhmOTNjMUU9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1KTm5UNnBScXZ6MGFYZmV1SmtESFhqQm5IdXRUWFlGbVU5eXRtd2R0MXZ2Yy9KTG44aWRGbitFSVRWTERRRjVQZz09IiwieSI6IkFBQUFNTXAvR3lTZTVvSnY1bEU2RnBRTGxXSXRKY3BHWlRodVpKM2V0U0ZBVkl4WlNsSEV1OUlGUEx5cllheWViVjFvdmc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=F971BC21DDB736657D43FE6CA9B3AACE04C99F73D7B4CA80%2DA0D7F86B0B3B7A74C58CC5F7D111133DF16FC1682C4EE9585EFAE025142CE7C1&redirect%5Furi=https%3A%2F%2F1sfu%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFFNElBUklTQ1FPcUhHbkFWVGRGRWFCdU1JJTJCV2JUZWVHaFJJSnMzektEdGJqVHJHRk1DRVpCR3B1YWNNdUNJZzJ0MW1EMThjMXZzWkk5a0pTT0JCbURkRlJKUjMzcTQ4JTJGWHJ5MFR1NVV3OHdubXcyREZBVThLRnVIdWlaeTlXOHpEbFlOdUY4WG5MJTJGbXhBYzA2TkRtNFp2b2JpWW5yeE1FcXRJcUd5ZVZXM04lMkZtckoyWmpWZVZrVmR2dzRZaTlQbiUyQnppQml2ZTU0aHVTejVVald6bjVkczYlMkZOS0hQdEdCRU4wQkIwbHpscUhVM0dpM0Y4TzRWUWZDMHpJS3JSNFNhSjZCVlJTSUklMkYyNmJ2ZTRpNEN4b1BNeldCWnJMS0tDcGdnJTJGR0N2akg3Ym1icnhDVjBmZDdTUGVBQlFLU2lWenJ3bWxZSEJpalBoRGRRTHBSSGF4Z3gzRHlmWTNYdGxCWWx6ZzM3OHRuRlU1N1RRRnQlMkZvN1pFemF0bUtCY1pud2RTUHAwb0ppQVdKb0NCZUtMNzhRZThYUVBMWXptOXRXQVlLVU9yU1hxZ29pZzFKdA&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=b12857a2%2D50e1%2D0001%2D6d4f%2D57cbad126d4c"
  ],
  "units": [
   {
@@ -82,9 +82,81 @@
    "name": "School of Medicine",
    "url": "https://www.sfu.ca/medicine.html",
    "prefix": "sfu.ca/medicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Beedie School of Business",
+   "department": "",
+   "name": "Beedie School of Business",
+   "url": "https://www.sfu.ca/beedie.html",
+   "prefix": "sfu.ca/beedie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business and Leadership",
+   "department": "",
+   "name": "Business and Leadership",
+   "url": "https://www.sfu.ca/continuing-studies/program-area/business-and-leadership.html",
+   "prefix": "sfu.ca/continuing-studies/program-area/business-and-leadership/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Beedie School of Business",
+   "department": "Partners & Employers",
+   "name": "Partners & Employers",
+   "url": "https://www.sfu.ca/beedie/partners-employers.html",
+   "prefix": "sfu.ca/beedie/partners-employers/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Beedie School of Business",
+   "department": "Canvas",
+   "name": "Canvas",
+   "url": "https://canvas.sfu.ca/",
+   "prefix": "canvas.sfu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Beedie School of Business",
+   "department": "Student Experience",
+   "name": "Student Experience",
+   "url": "https://www.sfu.ca/beedie/student-experience.html",
+   "prefix": "sfu.ca/beedie/student-experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Beedie School of Business",
+   "department": "Faculty & Research",
+   "name": "Faculty & Research",
+   "url": "https://www.sfu.ca/beedie/faculty-and-research.html",
+   "prefix": "sfu.ca/beedie/faculty-and-research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Beedie School of Business",
+   "department": "Safety & Risk",
+   "name": "Safety & Risk",
+   "url": "https://www.sfu.ca/srs",
+   "prefix": "sfu.ca/srs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Beedie School of Business",
+   "department": "Emergency Information",
+   "name": "Emergency Information",
+   "url": "https://www.sfu.ca/emergency",
+   "prefix": "sfu.ca/emergency/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Beedie School of Business",
+   "department": "Technology Leadership Program",
+   "name": "Technology Leadership Program",
+   "url": "https://www.sfu.ca/beedie/programs/executive-education/open-enrolment-programs/technology-leadership-program.html",
+   "prefix": "sfu.ca/beedie/programs/executive-education/open-enrolment-programs/technology-leadership-program/"
   }
  ],
- "scannedUnits": 0,
- "aiUrlsInUnits": 0,
+ "scannedUnits": 9,
+ "aiUrlsInUnits": 1,
  "candidates": []
 }

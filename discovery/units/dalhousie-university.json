@@ -2,7 +2,7 @@
  "institution": "Dalhousie University",
  "province": "Nova Scotia",
  "base": "https://www.dal.ca/",
- "requests": 83,
+ "requests": 135,
  "directoryPages": [
   "https://www.dal.ca/",
   "https://www.dal.ca/life-at-dal/dalcard/faculty-staff.html",
@@ -474,9 +474,153 @@
    "name": "Department of Psychology & Neuroscience",
    "url": "https://www.dal.ca/faculty/science/psychology_neuroscience.html",
    "prefix": "dal.ca/faculty/science/psychology_neuroscience/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Management",
+   "department": "",
+   "name": "Faculty of Management",
+   "url": "https://www.dal.ca/faculty/management.html",
+   "prefix": "dal.ca/faculty/management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Family & Friends",
+   "name": "Family & Friends",
+   "url": "https://www.dal.ca/parents-and-families.html",
+   "prefix": "dal.ca/parents-and-families/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Campus Maps",
+   "name": "Campus Maps",
+   "url": "https://campusmap.dal.ca/",
+   "prefix": "campusmap.dal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Dal Online",
+   "name": "Dal Online",
+   "url": "https://dalonline.dal.ca/",
+   "prefix": "dalonline.dal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Brightspace",
+   "name": "Brightspace",
+   "url": "https://www.dal.ca/brightspace",
+   "prefix": "dal.ca/brightspace/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "OpenDal",
+   "name": "OpenDal",
+   "url": "https://registeratcontinuingeducation.dal.ca/",
+   "prefix": "registeratcontinuingeducation.dal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Study",
+   "name": "Study",
+   "url": "https://www.dal.ca/study.html",
+   "prefix": "dal.ca/study/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Life at Dal",
+   "name": "Life at Dal",
+   "url": "https://www.dal.ca/life-at-dal.html",
+   "prefix": "dal.ca/life-at-dal/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Research and Innovation",
+   "name": "Research and Innovation",
+   "url": "https://www.dal.ca/research-and-innovation.html",
+   "prefix": "dal.ca/research-and-innovation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "For Current Students",
+   "name": "For Current Students",
+   "url": "https://www.dal.ca/faculty/management/current-students.html",
+   "prefix": "dal.ca/faculty/management/current-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Student Experience",
+   "name": "Student Experience",
+   "url": "https://www.dal.ca/faculty/management/student-experience.html",
+   "prefix": "dal.ca/faculty/management/student-experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Programs",
+   "name": "Programs",
+   "url": "https://www.dal.ca/faculty/management/programs.html",
+   "prefix": "dal.ca/faculty/management/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Contact Dalhousie",
+   "name": "Contact Dalhousie",
+   "url": "http://www.dal.ca/contact_us.html",
+   "prefix": "dal.ca/contact_us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Campus Directory",
+   "name": "Campus Directory",
+   "url": "http://directory.dal.ca/",
+   "prefix": "directory.dal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Management Career Services",
+   "name": "Management Career Services",
+   "url": "http://dal.ca/mcs",
+   "prefix": "dal.ca/mcs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Privacy Statement",
+   "name": "Privacy Statement",
+   "url": "http://www.dal.ca/privacy_statement.html",
+   "prefix": "dal.ca/privacy_statement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Terms of Use",
+   "name": "Terms of Use",
+   "url": "http://www.dal.ca/terms_of_use.html",
+   "prefix": "dal.ca/terms_of_use/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Media Centre",
+   "name": "Media Centre",
+   "url": "http://media.dal.ca/",
+   "prefix": "media.dal.ca/"
   }
  ],
- "scannedUnits": 1,
- "aiUrlsInUnits": 0,
+ "scannedUnits": 19,
+ "aiUrlsInUnits": 1,
  "candidates": []
 }

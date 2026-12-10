@@ -2,7 +2,7 @@
  "institution": "University of Saskatchewan",
  "province": "Saskatchewan",
  "base": "https://www.usask.ca/",
- "requests": 21,
+ "requests": 87,
  "directoryPages": [
   "https://www.usask.ca/",
   "https://www.usask.ca/colleges.php",
@@ -32,9 +32,241 @@
    "name": "School of Public Health",
    "url": "https://sph.usask.ca/",
    "prefix": "sph.usask.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Agribusiness",
+   "department": "",
+   "name": "Agribusiness",
+   "url": "https://admissions.usask.ca/agribusiness.php",
+   "prefix": "admissions.usask.ca/agribusiness/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business",
+   "department": "",
+   "name": "Business",
+   "url": "https://admissions.usask.ca/business.php",
+   "prefix": "admissions.usask.ca/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Economics",
+   "department": "",
+   "name": "Business Economics",
+   "url": "https://admissions.usask.ca/business-economics.php",
+   "prefix": "admissions.usask.ca/business-economics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Food Industry Management",
+   "department": "",
+   "name": "Food Industry Management",
+   "url": "https://admissions.usask.ca/food-industry-management.php",
+   "prefix": "admissions.usask.ca/food-industry-management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Indigenous Business Administration",
+   "department": "",
+   "name": "Indigenous Business Administration",
+   "url": "https://admissions.usask.ca/indigenous-business-administration.php",
+   "prefix": "admissions.usask.ca/indigenous-business-administration/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Management",
+   "department": "",
+   "name": "Management",
+   "url": "https://admissions.usask.ca/management.php",
+   "prefix": "admissions.usask.ca/management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Supply Chain Management",
+   "department": "",
+   "name": "Supply Chain Management",
+   "url": "https://admissions.usask.ca/supply-chain-management.php",
+   "prefix": "admissions.usask.ca/supply-chain-management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "",
+   "name": "Welcome to Edwards School of Business",
+   "url": "https://edwards.usask.ca/",
+   "prefix": "edwards.usask.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Agribusiness",
+   "department": "P A WS",
+   "name": "P A WS",
+   "url": "https://paws.usask.ca/",
+   "prefix": "paws.usask.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Agribusiness",
+   "department": "Find a program",
+   "name": "Find a program",
+   "url": "https://admissions.usask.ca/programs/find-a-program.php",
+   "prefix": "admissions.usask.ca/programs/find-a-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Agribusiness",
+   "department": "Study in Prince Albert",
+   "name": "Study in Prince Albert",
+   "url": "https://pa.usask.ca/",
+   "prefix": "pa.usask.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Agriculture and Bioresources",
+   "department": "",
+   "name": "College of Agriculture and Bioresources",
+   "url": "https://admissions.usask.ca/colleges/agbio.php",
+   "prefix": "admissions.usask.ca/colleges/agbio/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Arts and Science",
+   "department": "",
+   "name": "College of Arts and Science",
+   "url": "https://admissions.usask.ca/colleges/arts-and-science.php",
+   "prefix": "admissions.usask.ca/colleges/arts-and-science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Economics",
+   "department": "Economics Department",
+   "name": "Economics Department",
+   "url": "https://artsandscience.usask.ca/economics/",
+   "prefix": "artsandscience.usask.ca/economics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "PhD in Applied Economics",
+   "name": "PhD in Applied Economics",
+   "url": "https://appliedecon.usask.ca/",
+   "prefix": "appliedecon.usask.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Find a Program",
+   "name": "Find a Program",
+   "url": "https://www.edwards.usask.ca/programs/execed/search/",
+   "prefix": "edwards.usask.ca/programs/execed/search/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Research Home",
+   "name": "Research Home",
+   "url": "https://www.edwards.usask.ca/research",
+   "prefix": "edwards.usask.ca/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "BRIDGE Knowledge Centre",
+   "name": "BRIDGE Knowledge Centre",
+   "url": "https://www.edwards.usask.ca/bridge/",
+   "prefix": "edwards.usask.ca/bridge/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Edwards Entrepreneurship Summer Youth Camp",
+   "name": "Edwards Entrepreneurship Summer Youth Camp",
+   "url": "https://www.edwards.usask.ca/entrepreneurshipexploration/",
+   "prefix": "edwards.usask.ca/entrepreneurshipexploration/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Entrepreneurship by Edwards",
+   "name": "Entrepreneurship by Edwards",
+   "url": "https://www.edwards.usask.ca/entrepreneur/",
+   "prefix": "edwards.usask.ca/entrepreneur/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Marcoux Leadership Program",
+   "name": "Marcoux Leadership Program",
+   "url": "https://www.edwards.usask.ca/centres/marcoux/",
+   "prefix": "edwards.usask.ca/centres/marcoux/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Prairie Business Summit",
+   "name": "Prairie Business Summit",
+   "url": "https://www.edwards.usask.ca/pbs/",
+   "prefix": "edwards.usask.ca/pbs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Edwards Career Services",
+   "name": "Edwards Career Services",
+   "url": "https://www.edwards.usask.ca/employers/",
+   "prefix": "edwards.usask.ca/employers/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Bachelor of Commerce",
+   "name": "Bachelor of Commerce",
+   "url": "https://edwards.usask.ca/undergrad/",
+   "prefix": "edwards.usask.ca/undergrad/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Certificates",
+   "name": "Certificates",
+   "url": "https://edwards.usask.ca/ug/",
+   "prefix": "edwards.usask.ca/ug/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Executive Education",
+   "name": "Executive Education",
+   "url": "https://edwards.usask.ca/execed/",
+   "prefix": "edwards.usask.ca/execed/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Prince Albert",
+   "name": "Prince Albert",
+   "url": "https://www.edwards.usask.ca/princealbert",
+   "prefix": "edwards.usask.ca/princealbert/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Launch tour",
+   "name": "Launch tour",
+   "url": "https://edwards.usask.ca/tour/",
+   "prefix": "edwards.usask.ca/tour/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Welcome to Edwards School of Business",
+   "department": "Talk to an advisor",
+   "name": "Talk to an advisor",
+   "url": "https://www.edwards.usask.ca/chat/?unibuddy=buddies%2Fstaff&ub_medium=product&ub_source=Chat%20Bubble&ub_content=Staff%20Button",
+   "prefix": "edwards.usask.ca/chat/"
   }
  ],
- "scannedUnits": 0,
+ "scannedUnits": 27,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

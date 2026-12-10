@@ -2,7 +2,7 @@
  "institution": "Royal Military College of Canada",
  "province": "Ontario",
  "base": "https://www.rmc-cmr.ca/",
- "requests": 17,
+ "requests": 29,
  "directoryPages": [
   "https://www.rmc-cmr.ca/en",
   "https://www.rmc-cmr.ca/en/list-instructors-a-z",
@@ -194,9 +194,65 @@
    "name": "The Division of Graduate Studies",
    "url": "https://www.rmc-cmr.ca/en/registrars-office/graduate-studies-division",
    "prefix": "rmc-cmr.ca/en/registrars-office/graduate-studies-division/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Search",
+   "department": "",
+   "name": "Search",
+   "url": "https://www.rmc-cmr.ca/en/search/site/business",
+   "prefix": "rmc-cmr.ca/en/search/site/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Search",
+   "department": "",
+   "name": "Search",
+   "url": "https://www.rmc-cmr.ca/en/search/site/commerce",
+   "prefix": "rmc-cmr.ca/en/search/site/commerce/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Search",
+   "department": "",
+   "name": "Search",
+   "url": "https://www.rmc-cmr.ca/en/search/site/management",
+   "prefix": "rmc-cmr.ca/en/search/site/management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Search",
+   "department": "",
+   "name": "Search",
+   "url": "https://www.rmc-cmr.ca/en/search/site/school%20of%20business",
+   "prefix": "rmc-cmr.ca/en/search/site/school%20of%20business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Search",
+   "department": "",
+   "name": "Search",
+   "url": "https://www.rmc-cmr.ca/en/search/site/faculty%20of%20business",
+   "prefix": "rmc-cmr.ca/en/search/site/faculty%20of%20business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Search",
+   "department": "",
+   "name": "Search",
+   "url": "https://www.rmc-cmr.ca/en/search/site/business%20school",
+   "prefix": "rmc-cmr.ca/en/search/site/business%20school/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Search",
+   "department": "",
+   "name": "Search",
+   "url": "https://www.rmc-cmr.ca/en/search/site/gestion",
+   "prefix": "rmc-cmr.ca/en/search/site/gestion/"
   }
  ],
- "scannedUnits": 1,
+ "scannedUnits": 8,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

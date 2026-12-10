@@ -2,7 +2,7 @@
  "institution": "Redeemer University",
  "province": "Ontario",
  "base": "https://www.redeemer.ca/",
- "requests": 47,
+ "requests": 63,
  "directoryPages": [
   "https://www.redeemer.ca/",
   "https://www.redeemer.ca/education/",
@@ -68,28 +68,36 @@
    "prefix": "redeemer.ca/contact/administrative-departments/"
   },
   {
-   "level": "Department or Program",
-   "faculty": "School of Business",
-   "department": "Mentorship",
+   "level": "Faculty or School",
+   "faculty": "Business Programs",
+   "department": "",
+   "name": "Business Programs",
+   "url": "https://www.redeemer.ca/business/programs/",
+   "prefix": "redeemer.ca/business/programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Mentorship",
+   "department": "",
    "name": "Mentorship",
    "url": "https://www.redeemer.ca/business/mentorship/",
    "prefix": "redeemer.ca/business/mentorship/"
   },
   {
-   "level": "Department or Program",
-   "faculty": "School of Business",
-   "department": "Co-op",
+   "level": "Faculty or School",
+   "faculty": "Co-op",
+   "department": "",
    "name": "Co-op",
    "url": "https://www.redeemer.ca/business/co-op/",
    "prefix": "redeemer.ca/business/co-op/"
   },
   {
-   "level": "Department or Program",
-   "faculty": "School of Business",
-   "department": "Business Programs",
-   "name": "Business Programs",
-   "url": "https://www.redeemer.ca/business/programs/",
-   "prefix": "redeemer.ca/business/programs/"
+   "level": "Faculty or School",
+   "faculty": "Management",
+   "department": "",
+   "name": "Management",
+   "url": "https://www.redeemer.ca/programs/management/",
+   "prefix": "redeemer.ca/programs/management/"
   },
   {
    "level": "Department or Program",
@@ -132,7 +140,7 @@
    "prefix": "redeemer.ca/privacy-and-terms-of-use/"
   }
  ],
- "scannedUnits": 12,
+ "scannedUnits": 13,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

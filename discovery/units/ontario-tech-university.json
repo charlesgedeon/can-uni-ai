@@ -2,7 +2,7 @@
  "institution": "Ontario Tech University",
  "province": "Ontario",
  "base": "https://ontariotechu.ca/",
- "requests": 52,
+ "requests": 67,
  "directoryPages": [
   "https://ontariotechu.ca/",
   "https://gradstudies.ontariotechu.ca/",
@@ -84,6 +84,22 @@
    "prefix": "science.ontariotechu.ca/research/research-seminars/colloquium-series/"
   },
   {
+   "level": "Faculty or School",
+   "faculty": "Bachelor of Commerce",
+   "department": "",
+   "name": "Bachelor of Commerce",
+   "url": "https://businessandit.ontariotechu.ca/undergraduate/bachelor-of-commerce/index.php?utm_medium=short-url&utm_source=mixed&utm_campaign=business",
+   "prefix": "businessandit.ontariotechu.ca/undergraduate/bachelor-of-commerce/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Commerce",
+   "department": "",
+   "name": "Commerce",
+   "url": "https://ontariotechu.ca/programs/undergraduate/business/commerce/?utm_medium=short-url&utm_source=mixed&utm_campaign=commerce",
+   "prefix": "ontariotechu.ca/programs/undergraduate/business/commerce/"
+  },
+  {
    "level": "Department or Program",
    "faculty": "Faculty of Business and IT",
    "department": "Information Technology Pathways program",
@@ -126,14 +142,6 @@
   {
    "level": "Department or Program",
    "faculty": "Faculty of Business and IT",
-   "department": "Donors",
-   "name": "Donors",
-   "url": "https://giving.ontariotechu.ca/",
-   "prefix": "giving.ontariotechu.ca/"
-  },
-  {
-   "level": "Department or Program",
-   "faculty": "Faculty of Business and IT",
    "department": "Partners",
    "name": "Partners",
    "url": "https://partners.ontariotechu.ca/",
@@ -146,9 +154,17 @@
    "name": "Campus map",
    "url": "https://ontariotechu.ca/map",
    "prefix": "ontariotechu.ca/map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Bachelor of Commerce",
+   "department": "Pathways Program",
+   "name": "Pathways Program",
+   "url": "https://businessandit.ontariotechu.ca/undergraduate/bachelor-of-commerce/commerce-pathways-program-direct-entry-and-bridge/index.php",
+   "prefix": "businessandit.ontariotechu.ca/undergraduate/bachelor-of-commerce/commerce-pathways-program-direct-entry-and-bridge/"
   }
  ],
- "scannedUnits": 9,
- "aiUrlsInUnits": 9,
+ "scannedUnits": 11,
+ "aiUrlsInUnits": 10,
  "candidates": []
 }

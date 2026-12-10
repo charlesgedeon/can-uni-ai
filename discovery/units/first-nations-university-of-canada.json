@@ -2,13 +2,62 @@
  "institution": "First Nations University of Canada",
  "province": "Saskatchewan",
  "base": "https://www.fnuniv.ca/",
- "requests": 33,
+ "requests": 55,
  "directoryPages": [
   "https://www.fnuniv.ca/",
   "https://www.fnuniv.ca/academic/faculty/"
  ],
- "units": [],
- "scannedUnits": 0,
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Management & Support Team",
+   "department": "",
+   "name": "Management & Support Team",
+   "url": "https://www.fnuniv.ca/about-us/presidents-office/management-support-team/",
+   "prefix": "fnuniv.ca/about-us/presidents-office/management-support-team/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management & Support Team",
+   "department": "University Services",
+   "name": "University Services",
+   "url": "https://www.fnuniv.ca/university-services/",
+   "prefix": "fnuniv.ca/university-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management & Support Team",
+   "department": "Student Life",
+   "name": "Student Life",
+   "url": "https://www.fnuniv.ca/student-life/",
+   "prefix": "fnuniv.ca/student-life/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management & Support Team",
+   "department": "Shop",
+   "name": "Shop",
+   "url": "https://www.fnuniv.ca/shop/",
+   "prefix": "fnuniv.ca/shop/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management & Support Team",
+   "department": "Us",
+   "name": "Us",
+   "url": "https://www.fnuniv.ca/visit-us/",
+   "prefix": "fnuniv.ca/visit-us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management & Support Team",
+   "department": "Privacy & Disclaimer",
+   "name": "Privacy & Disclaimer",
+   "url": "https://www.fnuniv.ca/privacy-policy/",
+   "prefix": "fnuniv.ca/privacy-policy/"
+  }
+ ],
+ "scannedUnits": 6,
  "aiUrlsInUnits": 0,
  "candidates": []
 }

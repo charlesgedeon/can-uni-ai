@@ -2,13 +2,398 @@
  "institution": "Trent University",
  "province": "Ontario",
  "base": "https://www.trentu.ca/",
- "requests": 79,
+ "requests": 169,
  "directoryPages": [
   "https://www.trentu.ca/",
   "https://www.trentu.ca/about/contact/administrative-departments"
  ],
- "units": [],
- "scannedUnits": 0,
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Facilities Management",
+   "department": "",
+   "name": "Facilities Management",
+   "url": "https://www.trentu.ca/facilitiesmanagement/",
+   "prefix": "trentu.ca/facilitiesmanagement/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Risk Management",
+   "department": "",
+   "name": "Risk Management",
+   "url": "https://www.trentu.ca/riskmanagement/",
+   "prefix": "trentu.ca/riskmanagement/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://www.trentu.ca/business/",
+   "prefix": "trentu.ca/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "MyTrent",
+   "name": "MyTrent",
+   "url": "https://www.trentu.ca/mytrent",
+   "prefix": "trentu.ca/mytrent/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Durham GTA",
+   "name": "Durham GTA",
+   "url": "https://www.trentu.ca/durham/",
+   "prefix": "trentu.ca/durham/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Online",
+   "name": "Online",
+   "url": "https://www.trentu.ca/online/",
+   "prefix": "trentu.ca/online/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Summer Courses",
+   "name": "Summer Courses",
+   "url": "https://www.trentu.ca/summer/",
+   "prefix": "trentu.ca/summer/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Study Abroad",
+   "name": "Study Abroad",
+   "url": "https://www.trentu.ca/studyabroad/",
+   "prefix": "trentu.ca/studyabroad/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Academic Calendar",
+   "name": "Academic Calendar",
+   "url": "https://www.trentu.ca/calendar/",
+   "prefix": "trentu.ca/calendar/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Academic Timetable",
+   "name": "Academic Timetable",
+   "url": "https://www.trentu.ca/timetable/",
+   "prefix": "trentu.ca/timetable/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Academic Skills Centre",
+   "name": "Academic Skills Centre",
+   "url": "https://www.trentu.ca/academicskills/",
+   "prefix": "trentu.ca/academicskills/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Academic Advising",
+   "name": "Academic Advising",
+   "url": "https://www.trentu.ca/advising/",
+   "prefix": "trentu.ca/advising/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Centre for Teaching and Learning",
+   "name": "Centre for Teaching and Learning",
+   "url": "https://www.trentu.ca/teaching/",
+   "prefix": "trentu.ca/teaching/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Athletics",
+   "name": "Athletics",
+   "url": "https://www.trentu.ca/athletics/",
+   "prefix": "trentu.ca/athletics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Campus Security",
+   "name": "Campus Security",
+   "url": "https://www.trentu.ca/security/",
+   "prefix": "trentu.ca/security/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Colleges",
+   "name": "Colleges",
+   "url": "https://www.trentu.ca/colleges/",
+   "prefix": "trentu.ca/colleges/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Communications",
+   "name": "Communications",
+   "url": "https://www.trentu.ca/marketingandrecruitment",
+   "prefix": "trentu.ca/marketingandrecruitment/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Conferences",
+   "name": "Conferences",
+   "url": "https://www.trentu.ca/conferences/",
+   "prefix": "trentu.ca/conferences/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Financial Aid",
+   "name": "Financial Aid",
+   "url": "https://www.trentu.ca/studentfinances",
+   "prefix": "trentu.ca/studentfinances/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Financial Services",
+   "name": "Financial Services",
+   "url": "https://www.trentu.ca/financialservices/",
+   "prefix": "trentu.ca/financialservices/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Health & Wellness",
+   "name": "Health & Wellness",
+   "url": "https://www.trentu.ca/wellness/",
+   "prefix": "trentu.ca/wellness/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Indigenous Services",
+   "name": "Indigenous Services",
+   "url": "https://www.trentu.ca/fphl/",
+   "prefix": "trentu.ca/fphl/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Parking",
+   "name": "Parking",
+   "url": "https://www.trentu.ca/parking/",
+   "prefix": "trentu.ca/parking/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Printshop",
+   "name": "Printshop",
+   "url": "https://www.trentu.ca/print-post/",
+   "prefix": "trentu.ca/print-post/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Recruitment",
+   "name": "Recruitment",
+   "url": "https://www.trentu.ca/futurestudents",
+   "prefix": "trentu.ca/futurestudents/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Residence & Housing",
+   "name": "Residence & Housing",
+   "url": "https://www.trentu.ca/housing/",
+   "prefix": "trentu.ca/housing/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "TrentU Card",
+   "name": "TrentU Card",
+   "url": "https://www.trentu.ca/trentucard/",
+   "prefix": "trentu.ca/trentucard/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Research at Trent",
+   "name": "Research at Trent",
+   "url": "https://www.trentu.ca/researchinnovation",
+   "prefix": "trentu.ca/researchinnovation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Giving to Trent",
+   "name": "Giving to Trent",
+   "url": "https://momentouschange.trentu.ca/",
+   "prefix": "momentouschange.trentu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Governance",
+   "name": "Governance",
+   "url": "https://www.trentu.ca/administration/",
+   "prefix": "trentu.ca/administration/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Indigenous Resources and Initiatives",
+   "name": "Indigenous Resources and Initiatives",
+   "url": "https://www.trentu.ca/indigenous-initiatives/",
+   "prefix": "trentu.ca/indigenous-initiatives/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Repairs and Maintenance Requests",
+   "name": "Repairs and Maintenance Requests",
+   "url": "https://www.trentu.ca/facilitiesmanagement/repairs-and-maintenance-requests",
+   "prefix": "trentu.ca/facilitiesmanagement/repairs-and-maintenance-requests/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Contacts",
+   "name": "Contacts",
+   "url": "https://www.trentu.ca/facilitiesmanagement/contacts",
+   "prefix": "trentu.ca/facilitiesmanagement/contacts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Sustainability Office",
+   "name": "Sustainability Office",
+   "url": "https://www.trentu.ca/sustainabilityoffice/",
+   "prefix": "trentu.ca/sustainabilityoffice/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Nature Areas",
+   "name": "Nature Areas",
+   "url": "https://www.trentu.ca/natureareas/",
+   "prefix": "trentu.ca/natureareas/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Trent Lands Plan",
+   "name": "Trent Lands Plan",
+   "url": "https://www.trentu.ca/trentlandsplan/",
+   "prefix": "trentu.ca/trentlandsplan/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Facilities Management",
+   "department": "Find Us",
+   "name": "Find Us",
+   "url": "https://www.trentu.ca/map/",
+   "prefix": "trentu.ca/map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk Management",
+   "department": "Self Insurance Program",
+   "name": "Self Insurance Program",
+   "url": "https://www.trentu.ca/riskmanagement/insurance-program/self-insurance-program",
+   "prefix": "trentu.ca/riskmanagement/insurance-program/self-insurance-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk Management",
+   "department": "Emergency Management",
+   "name": "Emergency Management",
+   "url": "https://www.trentu.ca/riskmanagement/emergency-management",
+   "prefix": "trentu.ca/riskmanagement/emergency-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk Management",
+   "department": "Enterprise Risk Management (ERM)",
+   "name": "Enterprise Risk Management (ERM)",
+   "url": "https://www.trentu.ca/riskmanagement/enterprise-risk-management-erm",
+   "prefix": "trentu.ca/riskmanagement/enterprise-risk-management-erm/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk Management",
+   "department": "Bring Your Kids to Work",
+   "name": "Bring Your Kids to Work",
+   "url": "https://www.trentu.ca/riskmanagement/bring-your-kids-work",
+   "prefix": "trentu.ca/riskmanagement/bring-your-kids-work/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Risk Management",
+   "department": "Walkhome",
+   "name": "Walkhome",
+   "url": "https://www.trentu.ca/walkhome/",
+   "prefix": "trentu.ca/walkhome/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "The Experience",
+   "name": "The Experience",
+   "url": "https://www.trentu.ca/business/experience",
+   "prefix": "trentu.ca/business/experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Business STRIDE",
+   "name": "Business STRIDE",
+   "url": "https://www.trentu.ca/business/business-stride",
+   "prefix": "trentu.ca/business/business-stride/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Hiring Business Students",
+   "name": "Hiring Business Students",
+   "url": "https://www.trentu.ca/business/hire-co-op",
+   "prefix": "trentu.ca/business/hire-co-op/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Faculty & Research",
+   "name": "Faculty & Research",
+   "url": "https://www.trentu.ca/business/faculty-research",
+   "prefix": "trentu.ca/business/faculty-research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Contact Page",
+   "name": "Contact Page",
+   "url": "https://www.trentu.ca/business/contact",
+   "prefix": "trentu.ca/business/contact/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business Course Planning",
+   "department": "",
+   "name": "School of Business Course Planning",
+   "url": "https://www.trentu.ca/business/experience/school-business-academic-advising",
+   "prefix": "trentu.ca/business/experience/school-business-academic-advising/"
+  }
+ ],
+ "scannedUnits": 47,
  "aiUrlsInUnits": 0,
  "candidates": []
 }
