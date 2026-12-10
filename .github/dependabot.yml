@@ -1,7 +1,11 @@
 # Keeps the GitHub Actions used by the workflows up to date (security fixes).
+# All updates arrive together as one pull request a month.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]
