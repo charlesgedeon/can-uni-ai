@@ -6,7 +6,7 @@ the Monday check found changed. It does the same job as the review step in
 of an API key. If an `ANTHROPIC_API_KEY` secret is ever added, the workflow
 reviews the changes itself and this task finds nothing left to do.
 
-The task runs Mondays at 13:00 UTC, two hours after the check.
+The task runs Mondays at about 13:10 UTC, two hours after the check.
 
 ## Steps
 

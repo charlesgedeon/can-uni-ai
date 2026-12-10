@@ -57,7 +57,7 @@ Settings ▸ Secrets and variables ▸ Actions ▸ Variables.
 ### Without an API key: a scheduled Claude task
 
 The review can also run on a Claude plan instead of API credits. A
-scheduled Claude Code task runs Mondays at 13:00 UTC, two hours after the
+scheduled Claude Code task runs Mondays at about 13:10 UTC, two hours after the
 check. It exports the waiting changes (`review_changes.py --export`), judges
 them with the same instructions the API model gets, records its answers
 (`review_changes.py --import`, which applies the same checks, including the
