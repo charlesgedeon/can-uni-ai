@@ -1,0 +1,13 @@
+{
+ "institution": "Université du Québec en Abitibi-Témiscamingue",
+ "province": "Quebec",
+ "base": "https://www.uqat.ca/",
+ "requests": 19,
+ "directoryPages": [
+  "https://www.uqat.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

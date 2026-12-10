@@ -1,0 +1,14 @@
+{
+ "institution": "Yorkville University",
+ "province": "New Brunswick",
+ "base": "https://www.yorkvilleu.ca/",
+ "requests": 25,
+ "directoryPages": [
+  "https://www.yorkvilleu.ca/",
+  "https://www.yorkvilleu.ca/faculty/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

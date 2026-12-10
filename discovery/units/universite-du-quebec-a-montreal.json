@@ -1,0 +1,16 @@
+{
+ "institution": "Université du Québec à Montréal",
+ "province": "Quebec",
+ "base": "https://uqam.ca/",
+ "requests": 25,
+ "directoryPages": [
+  "https://uqam.ca/",
+  "https://uqam.ca/facultes/",
+  "https://uqam.ca/en/faculties/",
+  "https://uqam.ca/facultes-page/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

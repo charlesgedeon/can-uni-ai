@@ -1,0 +1,14 @@
+{
+ "institution": "Université du Québec à Trois-Rivières",
+ "province": "Quebec",
+ "base": "https://www.uqtr.ca/",
+ "requests": 20,
+ "directoryPages": [
+  "https://www.uqtr.ca/index.shtml",
+  "https://www.uqtr.ca/departements"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

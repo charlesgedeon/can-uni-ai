@@ -2,10 +2,9 @@
  "institution": "University of Toronto",
  "province": "Ontario",
  "base": "https://www.utoronto.ca/",
- "requests": 25,
+ "requests": 20,
  "directoryPages": [
-  "https://www.utoronto.ca/",
-  "https://directory.utoronto.ca/"
+  "https://www.utoronto.ca/"
  ],
  "units": [],
  "scannedUnits": 0,

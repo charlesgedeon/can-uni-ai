@@ -1,0 +1,179 @@
+{
+ "institution": "University of Prince Edward Island",
+ "province": "Prince Edward Island",
+ "base": "https://www.upei.ca/",
+ "requests": 24,
+ "directoryPages": [
+  "https://www.upei.ca/",
+  "https://www.upei.ca/faculties-and-schools",
+  "https://www.upei.ca/directory",
+  "https://www.upei.ca/programs",
+  "https://www.upei.ca/index%2ephp/faculties-and-schools",
+  "https://www.upei.ca/index%2ephp/programs"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.upei.ca/arts",
+   "prefix": "upei.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.upei.ca/education",
+   "prefix": "upei.ca/education/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://www.upei.ca/graduate-studies",
+   "prefix": "upei.ca/graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Indigenous Knowledge, Education, Research, and Applied Studies",
+   "department": "",
+   "name": "Faculty of Indigenous Knowledge, Education, Research, and Applied Studies",
+   "url": "https://www.upei.ca/faculty-of-indigenous-knowledge-education-research-and-applied-studies",
+   "prefix": "upei.ca/faculty-of-indigenous-knowledge-education-research-and-applied-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Medicine",
+   "department": "",
+   "name": "Faculty of Medicine",
+   "url": "https://www.upei.ca/medicine",
+   "prefix": "upei.ca/medicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing",
+   "department": "",
+   "name": "Faculty of Nursing",
+   "url": "https://www.upei.ca/nursing",
+   "prefix": "upei.ca/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.upei.ca/science",
+   "prefix": "upei.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Sustainable Design Engineering",
+   "department": "",
+   "name": "Faculty of Sustainable Design Engineering",
+   "url": "https://www.upei.ca/engineering",
+   "prefix": "upei.ca/engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Mathematical and Computational Sciences",
+   "department": "",
+   "name": "School of Mathematical and Computational Sciences",
+   "url": "https://www.upei.ca/school-of-mathematical-and-computational-sciences",
+   "prefix": "upei.ca/school-of-mathematical-and-computational-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Climate Change and Adaptation",
+   "department": "",
+   "name": "School of Climate Change and Adaptation",
+   "url": "https://www.upei.ca/school-of-climate-change-and-adaptation",
+   "prefix": "upei.ca/school-of-climate-change-and-adaptation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.upei.ca/index%2ephp/arts",
+   "prefix": "upei.ca/index%2ephp/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.upei.ca/index%2ephp/education",
+   "prefix": "upei.ca/index%2ephp/education/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://www.upei.ca/index%2ephp/graduate-studies",
+   "prefix": "upei.ca/index%2ephp/graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Indigenous Knowledge, Education, Research, and Applied Studies",
+   "department": "",
+   "name": "Faculty of Indigenous Knowledge, Education, Research, and Applied Studies",
+   "url": "https://www.upei.ca/index%2ephp/faculty-of-indigenous-knowledge-education-research-and-applied-studies",
+   "prefix": "upei.ca/index%2ephp/faculty-of-indigenous-knowledge-education-research-and-applied-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Medicine",
+   "department": "",
+   "name": "Faculty of Medicine",
+   "url": "https://www.upei.ca/index%2ephp/medicine",
+   "prefix": "upei.ca/index%2ephp/medicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing",
+   "department": "",
+   "name": "Faculty of Nursing",
+   "url": "https://www.upei.ca/index%2ephp/nursing",
+   "prefix": "upei.ca/index%2ephp/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.upei.ca/index%2ephp/science",
+   "prefix": "upei.ca/index%2ephp/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Sustainable Design Engineering",
+   "department": "",
+   "name": "Faculty of Sustainable Design Engineering",
+   "url": "https://www.upei.ca/index%2ephp/engineering",
+   "prefix": "upei.ca/index%2ephp/engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Mathematical and Computational Sciences",
+   "department": "",
+   "name": "School of Mathematical and Computational Sciences",
+   "url": "https://www.upei.ca/index%2ephp/school-of-mathematical-and-computational-sciences",
+   "prefix": "upei.ca/index%2ephp/school-of-mathematical-and-computational-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Climate Change and Adaptation",
+   "department": "",
+   "name": "School of Climate Change and Adaptation",
+   "url": "https://www.upei.ca/index%2ephp/school-of-climate-change-and-adaptation",
+   "prefix": "upei.ca/index%2ephp/school-of-climate-change-and-adaptation/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

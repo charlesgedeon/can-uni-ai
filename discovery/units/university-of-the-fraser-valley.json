@@ -1,0 +1,25 @@
+{
+ "institution": "University of the Fraser Valley",
+ "province": "British Columbia",
+ "base": "https://www.ufv.ca/",
+ "requests": 16,
+ "directoryPages": [
+  "https://www.ufv.ca/",
+  "https://www.ufv.ca/faculties",
+  "https://www.ufv.ca/faculties-and-schools",
+  "https://www.ufv.ca/academics",
+  "https://www.ufv.ca/academics/faculties",
+  "https://www.ufv.ca/academics/faculties-schools",
+  "https://www.ufv.ca/academics/departments",
+  "https://www.ufv.ca/departments",
+  "https://www.ufv.ca/academic-units",
+  "https://www.ufv.ca/schools",
+  "https://www.ufv.ca/en/faculties",
+  "https://www.ufv.ca/en/academics",
+  "https://www.ufv.ca/facultes"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

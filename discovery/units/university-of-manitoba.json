@@ -1,0 +1,15 @@
+{
+ "institution": "University of Manitoba",
+ "province": "Manitoba",
+ "base": "https://umanitoba.ca/",
+ "requests": 19,
+ "directoryPages": [
+  "https://umanitoba.ca/",
+  "https://umanitoba.ca/faculty-and-staff",
+  "https://umanitoba.ca/academics"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

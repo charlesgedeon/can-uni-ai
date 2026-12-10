@@ -1,0 +1,13 @@
+{
+ "institution": "Emily Carr University of Art + Design",
+ "province": "British Columbia",
+ "base": "https://www.ecuad.ca/",
+ "requests": 20,
+ "directoryPages": [
+  "https://www.ecuad.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

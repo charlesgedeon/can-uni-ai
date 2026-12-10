@@ -1,0 +1,63 @@
+{
+ "institution": "Mount Royal University",
+ "province": "Alberta",
+ "base": "https://www.mtroyal.ca/",
+ "requests": 21,
+ "directoryPages": [
+  "https://www.mtroyal.ca/",
+  "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/index.htm"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/Arts/index.htm",
+   "prefix": "mtroyal.ca/programscourses/facultiesschoolscentres/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Communication Studies",
+   "department": "",
+   "name": "School of Communication Studies",
+   "url": "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/Communications/index.htm",
+   "prefix": "mtroyal.ca/programscourses/facultiesschoolscentres/communications/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health, Community and Education",
+   "department": "",
+   "name": "Faculty of Health, Community and Education",
+   "url": "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/HealthCommunityEducation/index.htm",
+   "prefix": "mtroyal.ca/programscourses/facultiesschoolscentres/healthcommunityeducation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing and Midwifery",
+   "department": "",
+   "name": "School of Nursing and Midwifery",
+   "url": "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/HealthCommunityEducation/Departments/SchoolofNursing/index.htm",
+   "prefix": "mtroyal.ca/programscourses/facultiesschoolscentres/healthcommunityeducation/departments/schoolofnursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science and Technology",
+   "department": "",
+   "name": "Faculty of Science and Technology",
+   "url": "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/index.htm",
+   "prefix": "mtroyal.ca/programscourses/facultiesschoolscentres/sciencetechnology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Computing Sciences and Mathematics",
+   "department": "",
+   "name": "School of Computing Sciences and Mathematics",
+   "url": "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/MathematicsComputing/index.htm",
+   "prefix": "mtroyal.ca/programscourses/facultiesschoolscentres/sciencetechnology/departments/mathematicscomputing/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

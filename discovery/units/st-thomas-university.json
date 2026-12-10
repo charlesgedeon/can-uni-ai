@@ -1,0 +1,16 @@
+{
+ "institution": "St. Thomas University",
+ "province": "New Brunswick",
+ "base": "https://www.stu.ca/",
+ "requests": 23,
+ "directoryPages": [
+  "https://www.stu.ca/",
+  "https://www.stu.ca/bachelorofarts/",
+  "https://www.stu.ca/about/faculty--staff/",
+  "https://www.stu.ca/academics/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

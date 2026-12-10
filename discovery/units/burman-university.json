@@ -1,0 +1,18 @@
+{
+ "institution": "Burman University",
+ "province": "Alberta",
+ "base": "https://www.burmanu.ca/",
+ "requests": 24,
+ "directoryPages": [
+  "https://www.burmanu.ca/",
+  "https://www.burmanu.ca/news/2026-08-28/new-publication-burman-psychology-faculty",
+  "https://www.burmanu.ca/academics",
+  "https://www.burmanu.ca/facultyportal",
+  "https://myportal.burmanu.ca/faculty/login.asp",
+  "https://www.burmanu.ca/faculty-staff"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

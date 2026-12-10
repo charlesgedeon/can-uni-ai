@@ -1,0 +1,27 @@
+{
+ "institution": "St. Stephen’s University",
+ "province": "New Brunswick",
+ "base": "https://www.ssu.ca/",
+ "requests": 28,
+ "directoryPages": [
+  "https://www.ssu.ca/",
+  "https://www.ssu.ca/affiliate-faculty-and-guest-lecturers",
+  "https://www.ssu.ca/core-faculty",
+  "https://www.ssu.ca/summerschool",
+  "https://www.ssu.ca/stc",
+  "https://www.ssu.ca/schools"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "SCHOOL OF THEOLOGY & CULTURE",
+   "department": "",
+   "name": "SCHOOL OF THEOLOGY & CULTURE",
+   "url": "https://www.ssu.ca/stc",
+   "prefix": "ssu.ca/stc/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

@@ -1,0 +1,67 @@
+{
+ "institution": "Saint Mary’s University",
+ "province": "Nova Scotia",
+ "base": "https://www.smu.ca/",
+ "requests": 23,
+ "directoryPages": [
+  "https://www.smu.ca/",
+  "https://www.smu.ca/future-students/bcomm-programs/",
+  "https://www.smu.ca/future-students/bsc-programs/",
+  "https://www.smu.ca/future-students/ba-programs/",
+  "https://www.smu.ca/academics/departments/",
+  "https://www.smu.ca/departments/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts Programs",
+   "department": "",
+   "name": "Faculty of Arts Programs",
+   "url": "https://www.smu.ca/future-students/ba-programs/",
+   "prefix": "smu.ca/future-students/ba-programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science Programs",
+   "department": "",
+   "name": "Faculty of Science Programs",
+   "url": "https://www.smu.ca/future-students/bsc-programs/",
+   "prefix": "smu.ca/future-students/bsc-programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.smu.ca/arts/",
+   "prefix": "smu.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.smu.ca/faculty-of-science/",
+   "prefix": "smu.ca/faculty-of-science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Division of Engineering",
+   "name": "Division of Engineering",
+   "url": "https://www.smu.ca/engineering/",
+   "prefix": "smu.ca/engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of the Environment",
+   "department": "",
+   "name": "School of the Environment",
+   "url": "https://www.smu.ca/academics/school-of-the-environment.html?clicktype=footer",
+   "prefix": "smu.ca/academics/school-of-the-environment/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

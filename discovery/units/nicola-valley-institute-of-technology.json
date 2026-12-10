@@ -1,0 +1,13 @@
+{
+ "institution": "Nicola Valley Institute of Technology",
+ "province": "British Columbia",
+ "base": "https://www.nvit.ca/",
+ "requests": 24,
+ "directoryPages": [
+  "https://www.nvit.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

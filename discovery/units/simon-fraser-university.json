@@ -1,0 +1,90 @@
+{
+ "institution": "Simon Fraser University",
+ "province": "British Columbia",
+ "base": "https://www.sfu.ca/",
+ "requests": 24,
+ "directoryPages": [
+  "https://www.sfu.ca/",
+  "https://www.sfu.ca/about/leadership-governance-strategy/leadership/vp-research-innovation.html",
+  "https://www.sfu.ca/research/research-priorities/strategic-research-plan/implementation-plan/supporting-early-career-researchers-faculty.html",
+  "https://www.sfu.ca/programs/what-can-i-study/faculties-departments.html",
+  "https://login.microsoftonline.com/04e8677e-c989-47b9-8619-d83d5a5f6c67/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQU1GWTlTbCs1WmdOWGJOajFIR0VSaVNmc3JOdDBuekpmeXF3b0tYaThNK3UzZ2F2NGZ0Smp4bXNleDR3WVVtSnJlSWw5SURVVlBLN2k0N2F1WW9RcXFEZGVDdDFzMEVZR3F1NWVIa2NvMVN1MTAyV0tvMzZUVk5HM3ZWZElSOFk0QUFBQUJpejVaNjNHcjVJK0dBVitCYW1vQm9IK1NTZUxUQWxJZ009In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1NRlk5U2wrNVpnTlhiTmoxSEdFUmlTZnNyTnQwbnpKZnlxd29LWGk4TSt1M2dhdjRmdEpqeG1zZXg0d1lVbUpyUT09IiwieSI6IkFBQUFNT0lsOUlEVVZQSzdpNDdhdVlvUXFxRGRlQ3QxczBFWUdxdTVlSGtjbzFTdTEwMldLbzM2VFZORzN2VmRJUjhZNEE9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=178A55616204B61DF25C5AC30AC8B36393252F683E8BB8F1%2D3C8F954AF4E936995645B9D2CDCCED64E008AFE33C1292486EB3508BB8301E18&redirect%5Furi=https%3A%2F%2F1sfu%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFFNElBUklTQ1FPcUhHbkFWVGRGRWFCdU1JJTJCV2JUZWVHaFJJSnMzektEdGJqVHJHRk1DRVpCR3B1YWNNdUNJZzJ0MW1EMThjMXZzWkk5a0pTT0JCbURkRlJKUjMzcTQ4JTJGWHJ5MFR1NVV3OWFoZkFYWmN0Q2R6MiUyRlVpdFRDSjBwN1VPZkprVVhBSG9HMVRPWE5rQkcxaG4yWk4wRVAyem1Ua1N6NDVoTzVUREZsVXpZT0JBOUdVSGhjZzNqUDhJSUtiZnAyQU53S3QwOTVKN1MzUm1jQmJCdnBpT3lheXg2eTlWUEZUUkxRZiUyQkVQanBHRm1waUpmU3NiVW5ONmhobkMlMkJLcUpFSHNwJTJGJTJGclBNeG5EZXNLOG9IdGR4OGYlMkJzamUxR0gwTXJaJTJGdGNNWGpFcnBwQmpGMHlSdm9ncDgxU0R5MmtlVFp5bzQxM05FeTVGRU52cVhCdWMzMDhTUlZIeU04RkM3YlRkdW5YYklRUWd4VDltMmZQb1FWcmV2R1hlaURkMkpVU1dyZ25SVW1lSTE5TGFRNzUzNmdUM0R5T3ZnYWxQVklISWptaiUyRmxEZEtpam5NJTNE&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d32757a2%2De047%2D0001%2D6d4f%2D5ad9ee124ba7"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Applied Sciences",
+   "department": "",
+   "name": "Faculty of Applied Sciences",
+   "url": "https://www.sfu.ca/fas.html",
+   "prefix": "sfu.ca/fas/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts and Social Sciences",
+   "department": "",
+   "name": "Faculty of Arts and Social Sciences",
+   "url": "https://www.sfu.ca/fass",
+   "prefix": "sfu.ca/fass/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.sfu.ca/education.html",
+   "prefix": "sfu.ca/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Communication, Art and Technology",
+   "department": "",
+   "name": "Faculty of Communication, Art and Technology",
+   "url": "https://www.sfu.ca/fcat.html",
+   "prefix": "sfu.ca/fcat/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Environment",
+   "department": "",
+   "name": "Faculty of Environment",
+   "url": "https://www.sfu.ca/fenv",
+   "prefix": "sfu.ca/fenv/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://www.sfu.ca/gradstudies.html",
+   "prefix": "sfu.ca/gradstudies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Sciences",
+   "department": "",
+   "name": "Faculty of Health Sciences",
+   "url": "https://www.sfu.ca/fhs.html",
+   "prefix": "sfu.ca/fhs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.sfu.ca/science",
+   "prefix": "sfu.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Medicine",
+   "department": "",
+   "name": "School of Medicine",
+   "url": "https://www.sfu.ca/medicine.html",
+   "prefix": "sfu.ca/medicine/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

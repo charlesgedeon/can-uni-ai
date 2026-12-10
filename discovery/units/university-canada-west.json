@@ -1,0 +1,19 @@
+{
+ "institution": "University Canada West",
+ "province": "British Columbia",
+ "base": "https://www.ucanwest.ca/",
+ "requests": 30,
+ "directoryPages": [
+  "https://www.ucanwest.ca/",
+  "https://www.ucanwest.ca/directory",
+  "https://www.ucanwest.ca/academics/library/faculty-research-support",
+  "https://www.ucanwest.ca/academics",
+  "https://www.ucanwest.ca/admissions/high-school-counsellors",
+  "https://www.ucanwest.ca/programs/faculty-development",
+  "https://www.ucanwest.ca/about/university-initiatives/sustainability/academics"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

@@ -1,0 +1,250 @@
+{
+ "institution": "Thompson Rivers University",
+ "province": "British Columbia",
+ "base": "https://www.tru.ca/",
+ "requests": 16,
+ "directoryPages": [
+  "https://www.tru.ca/",
+  "https://www.tru.ca/staff/",
+  "https://www.tru.ca/law.html",
+  "https://www.tru.ca/distance/about/olfm.html",
+  "https://www.tru.ca/tourism/faculty-and-staff.html",
+  "https://www.tru.ca/sustainability/awards-and-grants/sustainability-research-grants-for-faculty-and-students.html",
+  "https://www.tru.ca/sustainability/awards-and-grants/sustainability-grant-funds.html",
+  "https://www.tru.ca/studyabroad/programs/field-school.html",
+  "https://www.tru.ca/trades/resources/mexico-field-school.html",
+  "https://www.tru.ca/trades.html",
+  "https://www.tru.ca/nursing/faculty.html",
+  "https://www.tru.ca/nursing/indigenous-nursing/initiatives.html",
+  "https://www.tru.ca/nursing.html"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Adventure, Culinary Arts and Tourism",
+   "department": "",
+   "name": "Faculty of Adventure, Culinary Arts and Tourism",
+   "url": "https://www.tru.ca/act.html",
+   "prefix": "tru.ca/act/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.tru.ca/arts.html",
+   "prefix": "tru.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education and Social Work",
+   "department": "",
+   "name": "Faculty of Education and Social Work",
+   "url": "https://www.tru.ca/edsw.html",
+   "prefix": "tru.ca/edsw/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of English Language Learning and Teaching",
+   "name": "Department of English Language Learning and Teaching",
+   "url": "https://www.tru.ca/edsw/schools-and-departments/ellt.html",
+   "prefix": "tru.ca/edsw/schools-and-departments/ellt/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of English Language Learning and Teaching Faculty",
+   "name": "Department of English Language Learning and Teaching Faculty",
+   "url": "https://www.tru.ca/edsw/schools-and-departments/ellt/faculty.html",
+   "prefix": "tru.ca/edsw/schools-and-departments/ellt/faculty/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of University and Employment Preparation",
+   "name": "Department of University and Employment Preparation",
+   "url": "https://www.tru.ca/edsw/schools-and-departments/uprep.html",
+   "prefix": "tru.ca/edsw/schools-and-departments/uprep/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Law",
+   "department": "",
+   "name": "Faculty of Law",
+   "url": "https://www.tru.ca/law.html",
+   "prefix": "tru.ca/law/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.tru.ca/science.html",
+   "prefix": "tru.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Student Development",
+   "department": "",
+   "name": "Faculty of Student Development",
+   "url": "https://www.tru.ca/student-development.html",
+   "prefix": "tru.ca/student-development/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts Contact",
+   "department": "",
+   "name": "Faculty of Arts Contact",
+   "url": "https://www.tru.ca/marcomdev/christian-test/Faculty_of_Arts_Contact.html",
+   "prefix": "tru.ca/marcomdev/christian-test/faculty_of_arts_contact/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing programs",
+   "department": "",
+   "name": "School of Nursing programs",
+   "url": "https://www.tru.ca/marcomdev/christian-test/programs-list-2023-alt/nursing.html",
+   "prefix": "tru.ca/marcomdev/christian-test/programs-list-2023-alt/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Adventure, Culinary Arts and Tourism",
+   "department": "",
+   "name": "Faculty of Adventure, Culinary Arts and Tourism",
+   "url": "https://www.tru.ca/marcomdev/greg/act.html",
+   "prefix": "tru.ca/marcomdev/greg/act/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.tru.ca/marcomdev/greg/science.html",
+   "prefix": "tru.ca/marcomdev/greg/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.tru.ca/marcomdev/haniyeh/science.html",
+   "prefix": "tru.ca/marcomdev/haniyeh/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.tru.ca/marcomdev/haniyeh/arts.html",
+   "prefix": "tru.ca/marcomdev/haniyeh/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing",
+   "department": "",
+   "name": "School of Nursing",
+   "url": "https://www.tru.ca/marcomdev/haniyeh/nursing-new.html",
+   "prefix": "tru.ca/marcomdev/haniyeh/nursing-new/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing Initiatives",
+   "department": "",
+   "name": "School of Nursing Initiatives",
+   "url": "https://www.tru.ca/marcomdev/haniyeh/nursing-new/indigenous-nursing/initiatives.html",
+   "prefix": "tru.ca/marcomdev/haniyeh/nursing-new/indigenous-nursing/initiatives/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of University and Employment Preparation",
+   "name": "Department of University and Employment Preparation",
+   "url": "https://www.tru.ca/marcomdev/Mark_Aaron/ueprep.html",
+   "prefix": "tru.ca/marcomdev/mark_aaron/ueprep/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of English Language Learning and Teaching",
+   "name": "Department of English Language Learning and Teaching",
+   "url": "https://www.tru.ca/marcomdev/Mark_Aaron/ellt.html",
+   "prefix": "tru.ca/marcomdev/mark_aaron/ellt/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Trades and Technology Shape your future",
+   "department": "",
+   "name": "School of Trades and Technology Shape your future",
+   "url": "https://www.tru.ca/marcomdev/todd/shape-your-future-trades.html",
+   "prefix": "tru.ca/marcomdev/todd/shape-your-future-trades/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing",
+   "department": "",
+   "name": "School of Nursing",
+   "url": "https://www.tru.ca/marcomdev/todd/nursing.html",
+   "prefix": "tru.ca/marcomdev/todd/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science - 1 Zone",
+   "department": "",
+   "name": "Faculty of Science - 1 Zone",
+   "url": "https://www.tru.ca/marcomdev/todd/science-1-zone.html",
+   "prefix": "tru.ca/marcomdev/todd/science-1-zone/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education and Social Work",
+   "department": "",
+   "name": "Faculty of Education and Social Work",
+   "url": "https://www.tru.ca/marcomdev/todd/edsw.html",
+   "prefix": "tru.ca/marcomdev/todd/edsw/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Trades and Technology",
+   "department": "",
+   "name": "School of Trades and Technology",
+   "url": "https://www.tru.ca/marcomdev/todd/trades.html",
+   "prefix": "tru.ca/marcomdev/todd/trades/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Trades and Technology Shape your future",
+   "department": "",
+   "name": "School of Trades and Technology Shape your future",
+   "url": "https://www.tru.ca/programs/shape-your-future-trades.html",
+   "prefix": "tru.ca/programs/shape-your-future-trades/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing",
+   "department": "",
+   "name": "School of Nursing",
+   "url": "https://www.tru.ca/nursing.html",
+   "prefix": "tru.ca/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing Initiatives",
+   "department": "",
+   "name": "School of Nursing Initiatives",
+   "url": "https://www.tru.ca/nursing/indigenous-nursing/initiatives.html",
+   "prefix": "tru.ca/nursing/indigenous-nursing/initiatives/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Trades and Technology",
+   "department": "",
+   "name": "School of Trades and Technology",
+   "url": "https://www.tru.ca/trades.html",
+   "prefix": "tru.ca/trades/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

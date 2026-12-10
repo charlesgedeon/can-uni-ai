@@ -1,0 +1,25 @@
+{
+ "institution": "Canadian Mennonite University",
+ "province": "Manitoba",
+ "base": "https://www.cmu.ca/",
+ "requests": 16,
+ "directoryPages": [
+  "https://www.cmu.ca/",
+  "https://www.cmu.ca/csma/",
+  "https://login.microsoftonline.com/82ed8bd3-0c15-4e6d-9c8a-f394ccb4df84/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUs0M2RUM2JKUlk1L3ZoNndrdjEyNVVFNXlDZlpXaFBOL3pjcFJEVHFuWmFjbnRNdzg0cFdzTVFNVnd3NUFyb1dIdFdXSUZNR3dGMG40VFc5V0gxbC95K1JYZTlsMzJ3VlFBc1dsL01rWTlOQlhNcHViUVR4MVJJdFhzYyt0bWFSZ0FBQUJqT0lKOXUrdERHYmNMZTFRbGFZSXMyeGdWM0tUM1lGSVE9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1LNDNkVDNiSlJZNS92aDZ3a3YxMjVVRTV5Q2ZaV2hQTi96Y3BSRFRxblphY250TXc4NHBXc01RTVZ3dzVBcm9XQT09IiwieSI6IkFBQUFNSHRXV0lGTUd3RjBuNFRXOVdIMWwveStSWGU5bDMyd1ZRQXNXbC9Na1k5TkJYTXB1YlFUeDFSSXRYc2MrdG1hUmc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=E9496D0D3567D00162BAF472C0A3E511E86EC35DA36A0D39%2D4423A40AADFB3879BBEA5F56D245108B4A276D52733A7A57FC165F3024FB0797&redirect%5Furi=https%3A%2F%2Fstudentcmu%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFFNElBUklTQ1glMkYlMkZKbTJ5RUlGQkVaQ05sZU9yWjlXaUdoUklKczN6S0R0YmpUckdGTUNFWkJHcHVhY011Q0lnOEZvOFJnRGJ3WWUzdiUyQkdzT29kYyUyQnBJY1YlMkJMQW8zRk1oSWZCM2c0ckxBSW5ldCUyRjVnOGdhaDlRc0hHWE1pWUVGMEFNVmdEenpSRUIlMkZBOGlZJTJGV0FpREtJekpnJTJGbzFkTHJ4clZibWNWSGNuRTJJUUYzOU1pMFdPSUZ5WUglMkJhVkhCVU5GeDAwTTFRWkltYmlDWmMlMkJPdWFtamhYMDdjRnVOb2Z5c1pqTlJjdkElMkJpWjJudGp3QXRGbnhSa2pXMURDY1NHY1hFdTJsNjJzZXBiellHME9jekElMkZ3SmtWR3RXYkdnOGg5WlF2U011JTJGaE14b2pZZTE4MndUT0d2ZjVrRnNxJTJCaXUwMUgwcmxwYW5Xa0xPZVpSVmJjVjhrd2xrMUszdGNHV0I0THNYdyUyRklXNkREcHBKMkFkQWEzOVdpV0xkUkhSaCUyQkM2ZENXekZFWjMwQ25LVmY4NFNhajF6VkpVc0hITmlXQVJIaDN2Y29oRm1SenpIUSUzRCUzRA&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=dc2757a2%2D908b%2Df000%2D86ba%2Dbaa6353bda8b",
+  "https://www.cmu.ca/about/faculty-staff",
+  "https://www.cmu.ca/graduate-studies/gstm",
+  "https://www.cmu.ca/admissions/counsellors",
+  "https://www.cmu.ca/faculties",
+  "https://www.cmu.ca/faculties-and-schools",
+  "https://www.cmu.ca/programs/",
+  "https://www.cmu.ca/programs/faculties",
+  "https://www.cmu.ca/programs/faculties-schools",
+  "https://www.cmu.ca/programs/departments",
+  "https://www.cmu.ca/departments"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

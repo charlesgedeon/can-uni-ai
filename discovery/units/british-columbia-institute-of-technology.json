@@ -1,0 +1,14 @@
+{
+ "institution": "British Columbia Institute of Technology",
+ "province": "British Columbia",
+ "base": "https://www.bcit.ca/",
+ "requests": 21,
+ "directoryPages": [
+  "https://www.bcit.ca/",
+  "https://www.bcit.ca/about/schools/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

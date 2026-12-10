@@ -1,0 +1,13 @@
+{
+ "institution": "Athabasca University",
+ "province": "Alberta",
+ "base": "https://www.athabascau.ca/",
+ "requests": 53,
+ "directoryPages": [
+  "https://www.athabascau.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

@@ -1,0 +1,23 @@
+{
+ "institution": "Université du Québec en Outaouais",
+ "province": "Quebec",
+ "base": "https://uqo.ca/",
+ "requests": 21,
+ "directoryPages": [
+  "https://uqo.ca/",
+  "https://uqo.ca/departements-modules"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "École des arts et cultures",
+   "department": "",
+   "name": "École des arts et cultures",
+   "url": "https://uqo.ca/edac",
+   "prefix": "uqo.ca/edac/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

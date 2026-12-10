@@ -1,0 +1,239 @@
+{
+ "institution": "Université de Moncton",
+ "province": "New Brunswick",
+ "base": "https://www.umoncton.ca/",
+ "requests": 20,
+ "directoryPages": [
+  "https://www.umoncton.ca/",
+  "https://www.umoncton.ca/facultes"
+ ],
+ "units": [
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculté des études supérieures et de la recherche",
+   "url": "https://www.umoncton.ca/fesr/",
+   "prefix": "umoncton.ca/fesr/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de foresterie",
+   "department": "",
+   "name": "École de foresterie",
+   "url": "https://www.umoncton.ca/umce-foresterie/",
+   "prefix": "umoncton.ca/umce-foresterie/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département d'administration",
+   "name": "Département d'administration",
+   "url": "https://www.umoncton.ca/umcm-administration/node/5",
+   "prefix": "umoncton.ca/umcm-administration/node/5/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de comptabilité",
+   "name": "Département de comptabilité",
+   "url": "https://www.umoncton.ca/umcm-administration/node/6",
+   "prefix": "umoncton.ca/umcm-administration/node/6/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département d'anglais",
+   "name": "Département d'anglais",
+   "url": "https://www.umoncton.ca/umcm-fass-anglais/",
+   "prefix": "umoncton.ca/umcm-fass-anglais/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département d'art dramatique",
+   "name": "Département d'art dramatique",
+   "url": "https://www.umoncton.ca/umcm-fass-artdramatique/",
+   "prefix": "umoncton.ca/umcm-fass-artdramatique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département des arts visuels",
+   "name": "Département des arts visuels",
+   "url": "https://www.umoncton.ca/umcm-fass-artsvisuels/",
+   "prefix": "umoncton.ca/umcm-fass-artsvisuels/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département d'histoire et de géographie",
+   "name": "Département d'histoire et de géographie",
+   "url": "https://www.umoncton.ca/umcm-fass-histgeo/",
+   "prefix": "umoncton.ca/umcm-fass-histgeo/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de musique",
+   "name": "Département de musique",
+   "url": "https://www.umoncton.ca/umcm-fass-musique/",
+   "prefix": "umoncton.ca/umcm-fass-musique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de philosophie",
+   "name": "Département de philosophie",
+   "url": "https://www.umoncton.ca/umcm-fass-philosophie/",
+   "prefix": "umoncton.ca/umcm-fass-philosophie/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de sociologie et de criminologie",
+   "name": "Département de sociologie et de criminologie",
+   "url": "https://www.umoncton.ca/umcm-fass-sociologie/",
+   "prefix": "umoncton.ca/umcm-fass-sociologie/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de traduction et des langues",
+   "name": "Département de traduction et des langues",
+   "url": "https://www.umoncton.ca/umcm-fass-traduction/",
+   "prefix": "umoncton.ca/umcm-fass-traduction/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de travail social",
+   "department": "",
+   "name": "École de travail social",
+   "url": "https://www.umoncton.ca/umcm-fass-travailsocial/",
+   "prefix": "umoncton.ca/umcm-fass-travailsocial/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des hautes études publiques",
+   "department": "",
+   "name": "École des hautes études publiques",
+   "url": "https://www.umoncton.ca/umcm-fass-hep/",
+   "prefix": "umoncton.ca/umcm-fass-hep/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de génie civil",
+   "name": "Département de génie civil",
+   "url": "https://www.umoncton.ca/umcm-ingenierie-civil/",
+   "prefix": "umoncton.ca/umcm-ingenierie-civil/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de génie électrique",
+   "name": "Département de génie électrique",
+   "url": "https://www.umoncton.ca/umcm-ingenierie-electrique/",
+   "prefix": "umoncton.ca/umcm-ingenierie-electrique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de génie mécanique",
+   "name": "Département de génie mécanique",
+   "url": "https://www.umoncton.ca/umcm-ingenierie-mecanique/",
+   "prefix": "umoncton.ca/umcm-ingenierie-mecanique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de chimie et biochimie",
+   "name": "Département de chimie et biochimie",
+   "url": "https://www.umoncton.ca/umcm-sciences-chimiebiochimie/",
+   "prefix": "umoncton.ca/umcm-sciences-chimiebiochimie/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de biologie",
+   "name": "Département de biologie",
+   "url": "https://www.umoncton.ca/umcm-sciences-biologie/",
+   "prefix": "umoncton.ca/umcm-sciences-biologie/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département d'informatique",
+   "name": "Département d'informatique",
+   "url": "https://www.umoncton.ca/umcm-sciences-informatique/",
+   "prefix": "umoncton.ca/umcm-sciences-informatique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de mathématiques et statistique",
+   "name": "Département de mathématiques et statistique",
+   "url": "https://www.umoncton.ca/umcm-sciences-mathstat/",
+   "prefix": "umoncton.ca/umcm-sciences-mathstat/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de physique et d'astronomie",
+   "name": "Département de physique et d'astronomie",
+   "url": "https://www.umoncton.ca/umcm-sciences-physiqueastronomie/",
+   "prefix": "umoncton.ca/umcm-sciences-physiqueastronomie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de kinésiologie et de loisir",
+   "department": "",
+   "name": "École de kinésiologie et de loisir",
+   "url": "https://www.umoncton.ca/umcm-fsssc-kinesiologieloisir/",
+   "prefix": "umoncton.ca/umcm-fsssc-kinesiologieloisir/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de psychologie",
+   "department": "",
+   "name": "École de psychologie",
+   "url": "https://www.umoncton.ca/umcm-fsssc-psychologie/",
+   "prefix": "umoncton.ca/umcm-fsssc-psychologie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de science infirmière",
+   "department": "",
+   "name": "École de science infirmière",
+   "url": "https://www.umoncton.ca/umcm-fsssc-scienceinfirmiere/",
+   "prefix": "umoncton.ca/umcm-fsssc-scienceinfirmiere/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des sciences des aliments, de nutrition et d'études familiales",
+   "department": "",
+   "name": "École des sciences des aliments, de nutrition et d'études familiales",
+   "url": "https://www.umoncton.ca/umcm-fsssc-esanef/",
+   "prefix": "umoncton.ca/umcm-fsssc-esanef/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département d'enseignement au primaire et de psychopédagogie",
+   "name": "Département d'enseignement au primaire et de psychopédagogie",
+   "url": "https://www.umoncton.ca/umcm-education/node/57",
+   "prefix": "umoncton.ca/umcm-education/node/57/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département d'enseignement au secondaire et des ressources humaines",
+   "name": "Département d'enseignement au secondaire et des ressources humaines",
+   "url": "https://www.umoncton.ca/umcm-education/node/58",
+   "prefix": "umoncton.ca/umcm-education/node/58/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

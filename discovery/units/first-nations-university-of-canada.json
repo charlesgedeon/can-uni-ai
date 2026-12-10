@@ -1,0 +1,14 @@
+{
+ "institution": "First Nations University of Canada",
+ "province": "Saskatchewan",
+ "base": "https://www.fnuniv.ca/",
+ "requests": 33,
+ "directoryPages": [
+  "https://www.fnuniv.ca/",
+  "https://www.fnuniv.ca/academic/faculty/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

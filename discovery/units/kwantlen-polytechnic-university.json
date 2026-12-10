@@ -1,0 +1,88 @@
+{
+ "institution": "Kwantlen Polytechnic University",
+ "province": "British Columbia",
+ "base": "https://www.kpu.ca/",
+ "requests": 28,
+ "directoryPages": [
+  "https://www.kpu.ca/",
+  "https://www.kpu.ca/faculty-staff",
+  "https://www.kpu.ca/design",
+  "https://www.kpu.ca/melville",
+  "https://www.kpu.ca/trades",
+  "https://www.kpu.ca/science",
+  "https://www.kpu.ca/health",
+  "https://www.kpu.ca/arts",
+  "https://www.kpu.ca/acp",
+  "https://www.kpu.ca/we-are-kpu",
+  "https://www.kpu.ca/faculties"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Academic & Career Preparation",
+   "department": "",
+   "name": "Faculty of Academic & Career Preparation",
+   "url": "https://www.kpu.ca/acp",
+   "prefix": "kpu.ca/acp/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.kpu.ca/arts",
+   "prefix": "kpu.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health",
+   "department": "",
+   "name": "Faculty of Health",
+   "url": "https://www.kpu.ca/health",
+   "prefix": "kpu.ca/health/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.kpu.ca/science-hort",
+   "prefix": "kpu.ca/science-hort/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Trades and Technology",
+   "department": "",
+   "name": "Faculty of Trades and Technology",
+   "url": "https://www.kpu.ca/trades",
+   "prefix": "kpu.ca/trades/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.kpu.ca/science",
+   "prefix": "kpu.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.kpu.ca/dev/science",
+   "prefix": "kpu.ca/dev/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Student Association (FOHSA)",
+   "department": "",
+   "name": "Faculty of Health Student Association (FOHSA)",
+   "url": "https://www.kpu.ca/health/fohsa/about",
+   "prefix": "kpu.ca/health/fohsa/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

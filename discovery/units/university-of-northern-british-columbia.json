@@ -1,0 +1,14 @@
+{
+ "institution": "University of Northern British Columbia",
+ "province": "British Columbia",
+ "base": "https://www.unbc.ca/",
+ "requests": 21,
+ "directoryPages": [
+  "https://www.unbc.ca/",
+  "https://www.unbc.ca/faculty-and-staff"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

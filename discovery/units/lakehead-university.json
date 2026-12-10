@@ -1,0 +1,28 @@
+{
+ "institution": "Lakehead University",
+ "province": "Ontario",
+ "base": "https://www.lakeheadu.ca/",
+ "requests": 25,
+ "directoryPages": [
+  "https://www.lakeheadu.ca/",
+  "https://www.lakeheadu.ca/admissions/se-resources",
+  "https://www.lakeheadu.ca/admissions/upcoming-school-visits",
+  "https://www.lakeheadu.ca/programs/faculties",
+  "https://www.lakeheadu.ca/programs/departments",
+  "https://www.lakeheadu.ca/faculty-and-staff",
+  "https://www.lakeheadu.ca/programs"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing",
+   "department": "",
+   "name": "School of Nursing",
+   "url": "https://www.lakeheadu.ca/programs/departments/nursing",
+   "prefix": "lakeheadu.ca/programs/departments/nursing/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

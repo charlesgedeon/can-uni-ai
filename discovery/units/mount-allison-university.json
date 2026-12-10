@@ -1,0 +1,16 @@
+{
+ "institution": "Mount Allison University",
+ "province": "New Brunswick",
+ "base": "https://mta.ca/",
+ "requests": 23,
+ "directoryPages": [
+  "https://mta.ca/",
+  "https://mta.ca/about/faculties-and-departments",
+  "https://mta.ca/academics",
+  "https://mta.ca/faculty-staff"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

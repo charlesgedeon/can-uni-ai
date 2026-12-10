@@ -1,0 +1,218 @@
+{
+ "institution": "Capilano University",
+ "province": "British Columbia",
+ "base": "https://www.capilanou.ca/",
+ "requests": 35,
+ "directoryPages": [
+  "https://www.capilanou.ca/",
+  "https://www.capilanou.ca/about-capu/get-to-know-us/events/items/idea-school-of-design-info-session---dec-15.php",
+  "https://www.capilanou.ca/student-services/resources/graduation/convocation-ceremonies/ceremony-info/faculty-involvement/",
+  "https://www.capilanou.ca/student-services/career-services/faculty--staff/",
+  "https://www.capilanou.ca/student-services/accessibility-services/information-for-faculty/",
+  "https://www.capilanou.ca/student-services/academic-services/learning-support/open-education/open-education-for-faculty/",
+  "https://www.capilanou.ca/admissions/apply-to-capu/report-your-high-school-grades/",
+  "https://www.capilanou.ca/programs--courses/capu-for-you/work-integrated-learning-at-capu/for-faculty/faculty-specific-resources/",
+  "https://www.capilanou.ca/programs--courses/capu-for-you/work-integrated-learning-at-capu/for-faculty/",
+  "https://www.capilanou.ca/programs--courses/capu-for-you/study-abroad/field-schools/past-field-schools/",
+  "https://www.capilanou.ca/programs--courses/capu-for-you/study-abroad/field-schools/",
+  "https://www.capilanou.ca/programs--courses/capu-for-you/high-school-counsellors-and-career-advisors/high-school-counsellors-and-career-advisors-event/",
+  "https://www.capilanou.ca/programs--courses/capu-for-you/high-school-counsellors-and-career-advisors/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Humanities",
+   "department": "",
+   "name": "School of Humanities",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/arts--sciences/school-of-humanities/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/arts--sciences/school-of-humanities/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Science, Technology, Engineering & Mathematics (STEM)",
+   "department": "",
+   "name": "School of Science, Technology, Engineering & Mathematics (STEM)",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/arts--sciences/school-of-science-technology-engineering--mathematics-stem/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/arts--sciences/school-of-science-technology-engineering--mathematics-stem/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Social Sciences",
+   "department": "",
+   "name": "School of Social Sciences",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/arts--sciences/school-of-social-sciences/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/arts--sciences/school-of-social-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/business--professional-studies/school-of-business/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/business--professional-studies/school-of-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Communication",
+   "department": "",
+   "name": "School of Communication",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/business--professional-studies/school-of-communication/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/business--professional-studies/school-of-communication/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Legal Studies",
+   "department": "",
+   "name": "School of Legal Studies",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/business--professional-studies/school-of-legal-studies/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/business--professional-studies/school-of-legal-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Access & Academic Preparation",
+   "department": "",
+   "name": "School of Access & Academic Preparation",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/education-health--human-development/school-of-access--academic-preparation/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/education-health--human-development/school-of-access--academic-preparation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Allied Health",
+   "department": "",
+   "name": "School of Allied Health",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/education-health--human-development/school-of-allied-health/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/education-health--human-development/school-of-allied-health/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Education & Childhood Studies",
+   "department": "",
+   "name": "School of Education & Childhood Studies",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/education-health--human-development/school-of-education--childhood-studies/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/education-health--human-development/school-of-education--childhood-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Motion Picture Arts",
+   "department": "",
+   "name": "School of Motion Picture Arts",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/fine--applied-arts/school-of-motion-picture-arts/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/fine--applied-arts/school-of-motion-picture-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Performing Arts",
+   "department": "",
+   "name": "School of Performing Arts",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/fine--applied-arts/school-of-performing-arts/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/fine--applied-arts/school-of-performing-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Animation & Visual Effects",
+   "department": "",
+   "name": "School of Animation & Visual Effects",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/fine--applied-arts/school-of-animation--visual-effects/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/fine--applied-arts/school-of-animation--visual-effects/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Kinesiology",
+   "department": "",
+   "name": "School of Kinesiology",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/global--community-studies/school-of-kinesiology/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/global--community-studies/school-of-kinesiology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Outdoor Recreation Management",
+   "department": "",
+   "name": "School of Outdoor Recreation Management",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/global--community-studies/school-of-outdoor-recreation-management/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/global--community-studies/school-of-outdoor-recreation-management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Administration",
+   "department": "",
+   "name": "School of Public Administration",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/global--community-studies/school-of-public-administration/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/global--community-studies/school-of-public-administration/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Tourism Management",
+   "department": "",
+   "name": "School of Tourism Management",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/global--community-studies/school-of-tourism-management/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/global--community-studies/school-of-tourism-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Programs & Courses",
+   "name": "Programs & Courses",
+   "url": "https://www.capilanou.ca/programs--courses/",
+   "prefix": "capilanou.ca/programs--courses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "NBC IDA Indigenous Screenwriting Program",
+   "name": "NBC IDA Indigenous Screenwriting Program",
+   "url": "https://www.capilanou.ca/programs--courses/capu-for-you/indigenous-digital-accelerator/ida-programs/nbc-ida-indigenous-screenwriting-program/",
+   "prefix": "capilanou.ca/programs--courses/capu-for-you/indigenous-digital-accelerator/ida-programs/nbc-ida-indigenous-screenwriting-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Your Early Support Program",
+   "name": "Your Early Support Program",
+   "url": "https://www.capilanou.ca/student-services/health-services/counselling--mental-health/your-early-support-program/",
+   "prefix": "capilanou.ca/student-services/health-services/counselling--mental-health/your-early-support-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Elder-in-Residence Program",
+   "name": "Elder-in-Residence Program",
+   "url": "https://www.capilanou.ca/student-services/indigenous-services/elder-in-residence-program/",
+   "prefix": "capilanou.ca/student-services/indigenous-services/elder-in-residence-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Food Security Program",
+   "name": "Food Security Program",
+   "url": "https://www.capilanou.ca/student-services/community/well-being/food-security-program/",
+   "prefix": "capilanou.ca/student-services/community/well-being/food-security-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "About CapU",
+   "name": "About CapU",
+   "url": "https://www.capilanou.ca/about-capu/",
+   "prefix": "capilanou.ca/about-capu/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "See our graduate achievements",
+   "name": "See our graduate achievements",
+   "url": "https://www.capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/business--professional-studies/school-of-business/student-achievements/",
+   "prefix": "capilanou.ca/programs--courses/search--select/explore-our-areas-of-study/business--professional-studies/school-of-business/student-achievements/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Copyright Policy",
+   "name": "Copyright Policy",
+   "url": "https://www.capilanou.ca/copyright-policy/",
+   "prefix": "capilanou.ca/copyright-policy/"
+  }
+ ],
+ "scannedUnits": 13,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

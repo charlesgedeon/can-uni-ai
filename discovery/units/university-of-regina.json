@@ -1,0 +1,91 @@
+{
+ "institution": "University of Regina",
+ "province": "Saskatchewan",
+ "base": "https://www.uregina.ca/",
+ "requests": 24,
+ "directoryPages": [
+  "https://www.uregina.ca/",
+  "https://www.uregina.ca/high-school/guidance-counsellors/index.html",
+  "https://www.uregina.ca/high-school/index.html",
+  "https://cas.cc.uregina.ca/cas/login?service=https%3A%2F%2Fursource.uregina.ca%2Findex.html",
+  "https://www.uregina.ca/academics/faculty-directory.html",
+  "https://www.uregina.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.uregina.ca/arts/",
+   "prefix": "uregina.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.uregina.ca/education/",
+   "prefix": "uregina.ca/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering & Applied Science",
+   "department": "",
+   "name": "Faculty of Engineering & Applied Science",
+   "url": "https://www.uregina.ca/engineering/",
+   "prefix": "uregina.ca/engineering/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies & Research",
+   "url": "https://www.uregina.ca/gradstudies/",
+   "prefix": "uregina.ca/gradstudies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Kinesiology & Health Studies",
+   "department": "",
+   "name": "Faculty of Kinesiology & Health Studies",
+   "url": "https://www.uregina.ca/kinesiology-health-studies/index.html",
+   "prefix": "uregina.ca/kinesiology-health-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Media, Art, and Performance",
+   "department": "",
+   "name": "Faculty of Media, Art, and Performance",
+   "url": "https://www.uregina.ca/media-art-performance/index.html",
+   "prefix": "uregina.ca/media-art-performance/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing",
+   "department": "",
+   "name": "Faculty of Nursing",
+   "url": "https://www.uregina.ca/nursing/",
+   "prefix": "uregina.ca/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.uregina.ca/science/",
+   "prefix": "uregina.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Work",
+   "department": "",
+   "name": "Faculty of Social Work",
+   "url": "https://www.uregina.ca/socialwork/",
+   "prefix": "uregina.ca/socialwork/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}
