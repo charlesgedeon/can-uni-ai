@@ -201,7 +201,7 @@ async function scan(inst) {
     if (host === phost && !mainHosts.has(host)) return under;
     // english.example.ca, linked from the faculty
     if (!mainHosts.has(host)) return segs.length === 0 && !CENTRAL_HOST.test(u.hostname);
-    if (segs.length && CENTRAL_SEG.test(segs[0])) return false;
+    if (segs.length && CENTRAL_SEG.test(segs[0].replace(/\.(html?|php|aspx?)$/i, ""))) return false;
     // /english/ next to /arts/
     return segs.length === 1 || (host === phost && under);
   };
