@@ -1,16 +1,41 @@
 Institution,Level,Faculty or School,Department or Program,Name As Linked,URL
-University of Alberta,Faculty or School,English Language School,,English Language School,https://www.ualberta.ca/en/education/programs/english-language-school/index.html
 University of Alberta,Faculty or School,College of Health Sciences,,College of Health Sciences,https://www.ualberta.ca/en/health-sciences/index.html
 University of Alberta,Faculty or School,College of Natural + Applied Sciences,,College of Natural + Applied Sciences,https://www.ualberta.ca/en/natural-applied-sciences/index.html
 University of Alberta,Faculty or School,College of Social Sciences + Humanities,,College of Social Sciences + Humanities,https://www.ualberta.ca/en/social-sciences-humanities/index.html
 University of Alberta,Faculty or School,School of Public Health,,School of Public Health,https://www.ualberta.ca/en/public-health/index.html
 University of Alberta,Faculty or School,Faculty of Education,,Faculty of Education,https://www.ualberta.ca/en/education/index.html
-University of Alberta,Faculty or School,Moving Forward: Faculty of Education Restructure,,Moving Forward: Faculty of Education Restructure,https://www.ualberta.ca/en/education/about-us/moving-forward/index.html
-University of Alberta,Department or Program,,Aboriginal Teacher Education Program,Aboriginal Teacher Education Program,https://www.ualberta.ca/en/aboriginal-teacher-education-program/index.html
 University of Alberta,Faculty or School,College of Social Sciences and Humanities,,College of Social Sciences and Humanities,https://www.ualberta.ca/social-sciences-humanities/index.html
+University of Alberta,Department or Program,College of Health Sciences,Email + Apps,Email + Apps,https://apps.ualberta.ca/
+University of Alberta,Department or Program,College of Health Sciences,Canvas,Canvas,https://canvas.ualberta.ca/
+University of Alberta,Department or Program,College of Health Sciences,Education,Education,https://www.ualberta.ca/en/health-sciences/education/index.html
+University of Alberta,Department or Program,College of Health Sciences,Services,Services,https://www.ualberta.ca/en/health-sciences/services/index.html
+University of Alberta,Department or Program,College of Health Sciences,Rehabilitation Medicine,Rehabilitation Medicine,https://www.ualberta.ca/rehabilitation/index.html
 University of Alberta,Faculty or School,School of Public Health,,School of Public Health,https://www.ualberta.ca/public-health/index.html
+University of Alberta,Department or Program,College of Health Sciences,Pharmacy + Pharmaceutical Sciences,Pharmacy + Pharmaceutical Sciences,https://www.ualberta.ca/pharmacy/index.html
+University of Alberta,Department or Program,College of Health Sciences,Nursing,Nursing,https://www.ualberta.ca/nursing/index.html
+University of Alberta,Department or Program,College of Health Sciences,"Kinesiology, Sport, + Recreation","Kinesiology, Sport, + Recreation",https://www.ualberta.ca/kinesiology-sport-recreation/index.html
+University of Alberta,Department or Program,College of Health Sciences,Medicine + Dentistry,Medicine + Dentistry,https://www.ualberta.ca/medicine/index.html
+University of Alberta,Department or Program,College of Health Sciences,Bookstore,Bookstore,https://bookstore.ualberta.ca/
+University of Alberta,Department or Program,College of Health Sciences,ProdStage,ProdStage,https://www.ualberta.ca/ProdStage
+University of Alberta,Department or Program,College of Natural + Applied Sciences,Education,Education,https://www.ualberta.ca/en/natural-applied-sciences/education/index.html
+University of Alberta,Department or Program,College of Natural + Applied Sciences,Initiatives,Initiatives,https://www.ualberta.ca/en/natural-applied-sciences/initiatives/index.html
+University of Alberta,Department or Program,College of Natural + Applied Sciences,"Agricultural, Life & Environmental Sciences","Agricultural, Life & Environmental Sciences",https://www.ualberta.ca/agriculture-life-environment-sciences/index.html
+University of Alberta,Department or Program,College of Natural + Applied Sciences,Engineering,Engineering,https://www.ualberta.ca/engineering/index.html
+University of Alberta,Department or Program,College of Natural + Applied Sciences,Science,Science,https://www.ualberta.ca/science/index.html
+University of Alberta,Department or Program,College of Social Sciences + Humanities,Education,Education,https://www.ualberta.ca/en/social-sciences-humanities/education/index.html
+University of Alberta,Department or Program,College of Social Sciences + Humanities,Alberta School of Business,Alberta School of Business,https://www.ualberta.ca/business/index.html
+University of Alberta,Department or Program,College of Social Sciences + Humanities,Arts,Arts,https://www.ualberta.ca/arts/index.html
+University of Alberta,Department or Program,College of Social Sciences + Humanities,Education,Education,https://www.ualberta.ca/education/index.html
 University of Alberta,Department or Program,School of Public Health,MPH in General Public Health Program,MPH in General Public Health Program,https://www.ualberta.ca/en/public-health/programs/mph-programs/index.html
+University of Alberta,Department or Program,School of Public Health,Student Resources,Student Resources,https://www.ualberta.ca/en/public-health/student-resources/index.html
 University of Alberta,Faculty or School,School of Public Health Students' Association,,School of Public Health Students' Association,https://www.ualberta.ca/en/public-health/student-resources/school-of-public-health-students-association.html
+University of Alberta,Department or Program,School of Public Health,Programs,Programs,https://www.ualberta.ca/en/public-health/programs/index.html
+University of Alberta,Department or Program,School of Public Health,Research,Research,https://www.ualberta.ca/en/public-health/research/index.html
+University of Alberta,Department or Program,Faculty of Education,Aboriginal Teacher Education Program,Aboriginal Teacher Education Program,https://www.ualberta.ca/en/aboriginal-teacher-education-program/index.html
+University of Alberta,Department or Program,Faculty of Education,Research & Teaching,Research & Teaching,https://www.ualberta.ca/en/education/research-and-teaching/index.html
+University of Alberta,Department or Program,Faculty of Education,Student Services,Student Services,https://www.ualberta.ca/en/education/student-services/index.html
+University of Alberta,Department or Program,Faculty of Education,Professional Learning,Professional Learning,https://www.ualberta.ca/en/education/professional-learning/index.html
+University of Alberta,Department or Program,Faculty of Education,I-STEAM Pathways,I-STEAM Pathways,https://isteam-pathways.ualberta.ca/
 University of Calgary,Faculty or School,Faculty of Arts,,Faculty of Arts,https://arts.ucalgary.ca/
 University of Calgary,Institution,,,Faculty of Graduate Studies,https://grad.ucalgary.ca/
 University of Calgary,Faculty or School,Faculty of Kinesiology,,Faculty of Kinesiology,https://kinesiology.ucalgary.ca/
@@ -21,48 +46,139 @@ University of Calgary,Faculty or School,Faculty of Social Work,,Faculty of Socia
 University of Calgary,Faculty or School,Faculty of Veterinary Medicine,,Faculty of Veterinary Medicine,https://vet.ucalgary.ca/
 University of Calgary,Faculty or School,"School of Architecture, Planning and Landscape",,"School of Architecture, Planning and Landscape",https://sapl.ucalgary.ca/
 University of Calgary,Faculty or School,School of Public Policy,,School of Public Policy,https://spp.ucalgary.ca/
-University of Calgary,Department or Program,,University Entrance Program,University Entrance Program,https://ucalgary.ca/future-students/open-studies/university-entrance-program
-University of Calgary,Department or Program,,Faculty of Social Work - Professional Development Program,Faculty of Social Work - Professional Development Program,https://www.ucalgary.ca/pd/
-University of Calgary,Department or Program,,Managing my program,Managing my program,https://grad.ucalgary.ca/current/managing-my-program
-University of Calgary,Department or Program,Faculty of Social Work,Faculty of Social Work - Professional Development Program,Faculty of Social Work - Professional Development Program,https://socialwork.ucalgary.ca/pd
-University of Calgary,Department or Program,,Academic Turnaround Program,Academic Turnaround Program,https://haskayne.ucalgary.ca/current-students/undergraduate/academic-information/academic-turnaround
-University of Calgary,Department or Program,,BComm Honours Program,BComm Honours Program,https://haskayne.ucalgary.ca/current-students/undergraduate/academic-information/bcomm-honours
-University of Calgary,Department or Program,,Haskayne Indigenous Pathway Program,Haskayne Indigenous Pathway Program,https://haskayne.ucalgary.ca/current-students/undergraduate/academic-information/haskayne-indigenous-pathway-program
-University of Calgary,Faculty or School,View the Faculty of Arts Viewbook (pdf),,View the Faculty of Arts Viewbook (pdf),https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-arts.pdf
-University of Calgary,Faculty or School,View the Faculty of Kinesiology Viewbook (PDF),,View the Faculty of Kinesiology Viewbook (PDF),https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-kinesiology.pdf
-University of Calgary,Faculty or School,View the Faculty of Science Viewbook (PDF),,View the Faculty of Science Viewbook (PDF),https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-science.pdf
-University of Calgary,Faculty or School,View the Faculty of Social Work Viewbook (PDF),,View the Faculty of Social Work Viewbook (PDF),https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-social-work.pdf
-University of Calgary,Department or Program,,Privacy Management Program,Privacy Management Program,https://www.ucalgary.ca/legal-services/access-information-privacy/privacy-management-program
-University of Calgary,Department or Program,,Indigenous Pathways Program,Indigenous Pathways Program,https://schulich.ucalgary.ca/future-students/undergraduate/admissions/indigenous-pathways-program
-University of Calgary,Department or Program,,How to choose your major/program,How to choose your major/program,https://schulich.ucalgary.ca/current-students/undergraduate/first-year-students/how-choose-your-major
-University of Calgary,Department or Program,School of Public Policy,Fellowship Program,Fellowship Program,https://spp.ucalgary.ca/home/fellow-program
-University of Calgary,Department or Program,"School of Architecture, Planning and Landscape",Indigenous Pathways Program,Indigenous Pathways Program,https://sapl.ucalgary.ca/future-students/undergraduate/bachelor-design-city-innovation/indigenous-pathways-program
-University of Calgary,Faculty or School,Get to know our faculty & their research,,Get to know our faculty & their research,https://sapl.ucalgary.ca/research
+University of Calgary,Faculty or School,Faculty of Social Work - Professional Development Program,,Faculty of Social Work - Professional Development Program,https://www.ucalgary.ca/pd/
+University of Calgary,Faculty or School,Faculty of Social Work - Professional Development Program,,Faculty of Social Work - Professional Development Program,https://socialwork.ucalgary.ca/pd
+University of Calgary,Department or Program,Faculty of Arts,IRISS,IRISS,https://www.ucalgary.ca/iriss/
+University of Calgary,Department or Program,Faculty of Arts,ARCHIBUS,ARCHIBUS,https://myfacilities.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Arts,People and Culture,People and Culture,https://www.ucalgary.ca/hr/
+University of Calgary,Department or Program,Faculty of Arts,UCalgary Directory,UCalgary Directory,https://profiles.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Arts,Active Living,Active Living,https://www.ucalgary.ca/activeliving/
+University of Calgary,Department or Program,Faculty of Arts,UCalgary Maps,UCalgary Maps,https://www.ucalgary.ca/map/
+University of Calgary,Department or Program,Faculty of Arts,Cumming School of Medicine,Cumming School of Medicine,https://cumming.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Arts,Haskayne School of Business,Haskayne School of Business,https://haskayne.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Arts,Schulich School of Engineering,Schulich School of Engineering,https://schulich.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Arts,Werklund School of Education,Werklund School of Education,https://werklund.ucalgary.ca/
 University of Calgary,Department or Program,Faculty of Arts,Indigenous Pathway Program,Indigenous Pathway Program,https://arts.ucalgary.ca/future-students/undergraduate-experience/explore-programs/indigenous-pathway-program
-University of Calgary,Institution,,,Financing grad school,https://www.ucalgary.ca/future-students/graduate/finance
 University of Calgary,Department or Program,Faculty of Arts,Arts Co-operative Education Program,Arts Co-operative Education Program,https://arts.ucalgary.ca/current-students/undergraduate/arts-co-operative-education-program
+University of Calgary,Department or Program,Faculty of Arts,Managing my program,Managing my program,https://grad.ucalgary.ca/current/managing-my-program
+University of Calgary,Department or Program,Faculty of Arts,Departments and Schools,Departments and Schools,https://arts.ucalgary.ca/departments-and-schools
+University of Calgary,Department or Program,Faculty of Arts,Anthropology and Archaeology,Anthropology and Archaeology,https://arts.ucalgary.ca/anthropology-archaeology
+University of Calgary,Department or Program,Faculty of Arts,Art and Art History,Art and Art History,https://arts.ucalgary.ca/art-art-history
+University of Calgary,Department or Program,Faculty of Arts,"Communication, Media and Film","Communication, Media and Film",https://arts.ucalgary.ca/communication-media-film
+University of Calgary,Department or Program,Faculty of Arts,Creative and Performing Arts,Creative and Performing Arts,https://arts.ucalgary.ca/creative-performing-arts
+University of Calgary,Department or Program,Faculty of Arts,Economics,Economics,https://arts.ucalgary.ca/economics
+University of Calgary,Department or Program,Faculty of Arts,Geography,Geography,https://arts.ucalgary.ca/geography
+University of Calgary,Department or Program,Faculty of Arts,History,History,https://arts.ucalgary.ca/history
+University of Calgary,Department or Program,Faculty of Arts,"Languages, Linguistics, Literatures and Cultures","Languages, Linguistics, Literatures and Cultures",https://arts.ucalgary.ca/languages-linguistics-literatures-cultures
+University of Calgary,Department or Program,Faculty of Arts,Philosophy,Philosophy,https://arts.ucalgary.ca/philosophy
+University of Calgary,Department or Program,Faculty of Arts,Political Science,Political Science,https://arts.ucalgary.ca/political-science
+University of Calgary,Department or Program,Faculty of Arts,Psychology,Psychology,https://arts.ucalgary.ca/psychology
+University of Calgary,Department or Program,Faculty of Arts,Sociology,Sociology,https://arts.ucalgary.ca/sociology
 University of Calgary,Department or Program,Faculty of Arts,Calgary Distinguished Writers' Program,Calgary Distinguished Writers' Program,https://arts.ucalgary.ca/about/community/calgary-distinguished-writers-program
-University of Calgary,Faculty or School,Why join the Faculty of Arts?,,Why join the Faculty of Arts?,https://arts.ucalgary.ca/future-students/undergraduate-experience/why-arts
-University of Calgary,Faculty or School,Why join the Faculty of Arts?,,Why join the Faculty of Arts?,https://arts.ucalgary.ca/future-students/graduate-experience/why-arts
+University of Calgary,Department or Program,Faculty of Arts,"Centre for Military, Security and Strategic Studies","Centre for Military, Security and Strategic Studies",https://arts.ucalgary.ca/centre-military-security-strategic-studies
+University of Calgary,Department or Program,Faculty of Arts,Campus security,Campus security,https://www.ucalgary.ca/security/
+University of Calgary,Department or Program,Faculty of Arts,Contacts,Contacts,https://arts.ucalgary.ca/contacts
+University of Calgary,Department or Program,Faculty of Arts,Learn more about Arts scholarship,Learn more about Arts scholarship,https://arts.ucalgary.ca/research
+University of Calgary,Department or Program,Faculty of Arts,Website Terms & Conditions,Website Terms & Conditions,https://www.ucalgary.ca/website-terms-conditions
 University of Calgary,Department or Program,Faculty of Kinesiology,Honours Program,Honours Program,https://kinesiology.ucalgary.ca/current-students/undergraduates/degree-requirements/honours-program
+University of Calgary,Department or Program,Faculty of Kinesiology,Active@UCalgary,Active@UCalgary,https://kinesiology.ucalgary.ca/activeucalgary
+University of Calgary,Department or Program,Faculty of Kinesiology,Olympic Oval,Olympic Oval,https://oval.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Kinesiology,Outdoor Centre,Outdoor Centre,https://www.ucalgary.ca/outdoorcentre/
+University of Calgary,Department or Program,Faculty of Kinesiology,Sport Medicine Centre,Sport Medicine Centre,https://sport-med.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Kinesiology,Contacts,Contacts,https://kinesiology.ucalgary.ca/contacts
 University of Calgary,Department or Program,Faculty of Law,The JD Program,The JD Program,https://law.ucalgary.ca/future-students/our-jd-programs/jd
 University of Calgary,Department or Program,Faculty of Law,Indigenous Summer LSAT Prep Program,Indigenous Summer LSAT Prep Program,https://law.ucalgary.ca/future-students/how-apply-jd-programs/Indigenous-LSAT-Prep-Program
 University of Calgary,Department or Program,Faculty of Law,Foreign Trained Lawyers Program,Foreign Trained Lawyers Program,https://law.ucalgary.ca/future-students/post-jdllb-certificate-programs/foreign-trained-lawyers-program
-University of Calgary,Faculty or School,Find someone at the law school,,Find someone at the law school,https://law.ucalgary.ca/contacts
+University of Calgary,Department or Program,Faculty of Law,Professional Development in the FTLP,Professional Development in the FTLP,https://law.ucalgary.ca/professional-development-in-the-ftlp
+University of Calgary,Department or Program,Faculty of Law,Family Justice,Family Justice,https://familyjustice.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Law,Legal Services,Legal Services,https://law.ucalgary.ca/legal-services
+University of Calgary,Department or Program,Faculty of Law,Work with Us,Work with Us,http://law.careers.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Law,Contacts,Contacts,https://law.ucalgary.ca/contacts
+University of Calgary,Department or Program,Faculty of Law,Discover the possibilities,Discover the possibilities,https://law.ucalgary.ca/future-students
+University of Calgary,Department or Program,Faculty of Law,Tools for current students,Tools for current students,https://law.ucalgary.ca/current-students
+University of Calgary,Department or Program,Faculty of Law,our Research Areas,our Research Areas,https://law.ucalgary.ca/research
+University of Calgary,Department or Program,Faculty of Nursing,Routes,Routes,https://nursing.ucalgary.ca/undergraduate
 University of Calgary,Department or Program,Faculty of Nursing,Change of Program,Change of Program,https://nursing.ucalgary.ca/future-students/undergraduate/routes/change-program
+University of Calgary,Department or Program,Faculty of Nursing,NCLEX Results,NCLEX Results,https://nursing.ucalgary.ca/nclex
 University of Calgary,Department or Program,Faculty of Nursing,Managing my program,Managing my program,https://nursing.ucalgary.ca/current-students/undergraduate/managing-my-program
+University of Calgary,Department or Program,Faculty of Nursing,Education Verification,Education Verification,https://nursing.ucalgary.ca/education-verification
+University of Calgary,Department or Program,Faculty of Nursing,We've got your back,We've got your back,https://nursing.ucalgary.ca/we-got-your-back
+University of Calgary,Department or Program,Faculty of Nursing,Power in Numbers,Power in Numbers,https://nursing.ucalgary.ca/power-in-numbers
 University of Calgary,Department or Program,Faculty of Nursing,Managing my program,Managing my program,https://nursing.ucalgary.ca/current-students/graduate
-University of Calgary,Faculty or School,Faculty of Nursing,,Faculty of Nursing,https://nursing.ucalgary.ca/innovation-and-research
+University of Calgary,Department or Program,Faculty of Nursing,Graduate Students' Association (GSA),Graduate Students' Association (GSA),https://gsa.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Nursing,Innovation and Research,Innovation and Research,https://nursing.ucalgary.ca/innovation-and-research
+University of Calgary,Department or Program,Faculty of Nursing,Experts at a Glance,Experts at a Glance,https://nursing.ucalgary.ca/experts
+University of Calgary,Department or Program,Faculty of Nursing,Nursing Research Office,Nursing Research Office,https://nursing.ucalgary.ca/nursing-research-office
+University of Calgary,Department or Program,Faculty of Nursing,Teaching and Learning,Teaching and Learning,https://nursing.ucalgary.ca/teaching-and-learning
+University of Calgary,Department or Program,Faculty of Nursing,Taylor Institute for Teaching and Learning,Taylor Institute for Teaching and Learning,https://taylorinstitute.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Nursing,Awards & Recognition,Awards & Recognition,https://nursing.ucalgary.ca/awards
+University of Calgary,Department or Program,Faculty of Nursing,Breakfast Lecture Series,Breakfast Lecture Series,https://nursing.ucalgary.ca/breakfast-series
+University of Calgary,Department or Program,Faculty of Nursing,Connect with us,Connect with us,https://nursing.ucalgary.ca/connect
+University of Calgary,Department or Program,Faculty of Nursing,Giving to UCalgary Nursing,Giving to UCalgary Nursing,https://nursing.ucalgary.ca/giving
+University of Calgary,Department or Program,Faculty of Nursing,Giving to UCalgary,Giving to UCalgary,https://ucalgary.ca/giving
+University of Calgary,Department or Program,Faculty of Nursing,History,History,https://nursing.ucalgary.ca/history
+University of Calgary,Department or Program,Faculty of Nursing,Strategic Plan Archives,Strategic Plan Archives,https://nursing.ucalgary.ca/stratplan
+University of Calgary,Department or Program,Faculty of Nursing,"Equity, Diversity, Inclusion and Accessibility (EDIA)","Equity, Diversity, Inclusion and Accessibility (EDIA)",https://nursing.ucalgary.ca/equity-diversity-inclusion
+University of Calgary,Department or Program,Faculty of Nursing,The Leader in All of Us Conference,The Leader in All of Us Conference,https://nursing.ucalgary.ca/theleaderinallofus
+University of Calgary,Department or Program,Faculty of Nursing,Contacts,Contacts,https://nursing.ucalgary.ca/contacts
+University of Calgary,Department or Program,Faculty of Nursing,Clinical Simulation Learning Centre,Clinical Simulation Learning Centre,https://nursing.ucalgary.ca/clinical-simulation-learning-centre
+University of Calgary,Department or Program,Faculty of Nursing,Quick Links,Quick Links,https://nursing.ucalgary.ca/quick-links
+University of Calgary,Department or Program,Faculty of Nursing,Parking,Parking,https://www.ucalgary.ca/parking/
+University of Calgary,Department or Program,Faculty of Nursing,Emergency Response,Emergency Response,https://www.ucalgary.ca/emergencyplan/
 University of Calgary,Department or Program,Faculty of Science,Indigenous Pathway Program,Indigenous Pathway Program,https://science.ucalgary.ca/future-students/undergraduate/indigenous-pathway-program
 University of Calgary,Department or Program,Faculty of Science,Kennedy Scholars Program,Kennedy Scholars Program,https://science.ucalgary.ca/future-students/undergraduate/kennedy-scholars-program
-University of Calgary,Faculty or School,Faculty Office,,Faculty Office,https://science.ucalgary.ca/about/faculty-office
-University of British Columbia,Department or Program,,Tec de Monterrey — UBC Joint Academic Program,Tec de Monterrey — UBC Joint Academic Program,http://www.tec.ubc.ca/
-University of British Columbia,Department or Program,,UBC-Ritsumeikan Exchange Program,UBC-Ritsumeikan Exchange Program,http://www.rits.ubc.ca/
-University of British Columbia,Department or Program,,Arts Co-op Program,Arts Co-op Program,https://artscoop.ubc.ca/
-University of British Columbia,Department or Program,,Forestry Co-op Program,Forestry Co-op Program,http://www.forestry.ubc.ca/co-op/
-University of British Columbia,Department or Program,,Science Co-op Program,Science Co-op Program,http://www.sciencecoop.ubc.ca/
-University of British Columbia,Department or Program,,Community Leadership Program,Community Leadership Program,http://clp.ubc.ca/
-University of British Columbia,Department or Program,,Master of Educational Technology Program,Master of Educational Technology Program,http://met.ubc.ca/
+University of Calgary,Department or Program,Faculty of Science,Data Science,Data Science,https://science.ucalgary.ca/data-science
+University of Calgary,Department or Program,Faculty of Science,Information Security,Information Security,https://science.ucalgary.ca/information-security
+University of Calgary,Department or Program,Faculty of Science,Quantum Computing,Quantum Computing,https://science.ucalgary.ca/quantum-computing
+University of Calgary,Department or Program,Faculty of Science,Course Outlines & Outcomes,Course Outlines & Outcomes,https://science.ucalgary.ca/courses-and-outlines
+University of Calgary,Department or Program,Faculty of Science,Student Wellness,Student Wellness,https://www.ucalgary.ca/wellness-services
+University of Calgary,Department or Program,Faculty of Science,Research & Innovation,Research & Innovation,https://science.ucalgary.ca/research-innovation
+University of Calgary,Institution,Faculty of Science,,Innovation Postdoctoral Fellowship Program Form,https://science.ucalgary.ca/innovation-postdoctoral-award-program
+University of Calgary,Department or Program,Faculty of Science,Hunter Hub for Entrepreneurial Thinking,Hunter Hub for Entrepreneurial Thinking,https://www.ucalgary.ca/hunter-hub
+University of Calgary,Department or Program,Faculty of Science,Institute for Quantum Science and Technology,Institute for Quantum Science and Technology,http://iqst.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Science,"Institute for Security, Privacy, and Information Assurance","Institute for Security, Privacy, and Information Assurance",http://ispia.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Science,Rothney Astrophysical Observatory,Rothney Astrophysical Observatory,http://www.ucalgary.ca/rao
+University of Calgary,Department or Program,Faculty of Science,Connections,Connections,https://science.ucalgary.ca/connections
+University of Calgary,Department or Program,Faculty of Science,Classroom Activities Grant Request,Classroom Activities Grant Request,https://science.ucalgary.ca/classroom-activities-grant-request
+University of Calgary,Department or Program,Faculty of Science,Travel Support Award Request,Travel Support Award Request,https://science.ucalgary.ca/travel-support-award-request
+University of Calgary,Department or Program,Faculty of Science,ACWA,ACWA,https://ucalgary.ca/acwa/
+University of Calgary,Department or Program,Faculty of Science,Departments & Programs,Departments & Programs,https://science.ucalgary.ca/departments-programs
+University of Calgary,Department or Program,Faculty of Science,Biological Sciences,Biological Sciences,https://science.ucalgary.ca/biological-sciences
+University of Calgary,Department or Program,Faculty of Science,Chemistry,Chemistry,https://science.ucalgary.ca/chemistry
+University of Calgary,Department or Program,Faculty of Science,Computer Science,Computer Science,https://science.ucalgary.ca/computer-science
+University of Calgary,Department or Program,Faculty of Science,"Earth, Energy, and Environment","Earth, Energy, and Environment",https://science.ucalgary.ca/earth
+University of Calgary,Department or Program,Faculty of Science,Mathematics and Statistics,Mathematics and Statistics,https://science.ucalgary.ca/mathematics-statistics
+University of Calgary,Department or Program,Faculty of Science,Physics and Astronomy,Physics and Astronomy,https://science.ucalgary.ca/physics-astronomy
+University of Calgary,Department or Program,Faculty of Science,Professional Programs,Professional Programs,https://science.ucalgary.ca/professional-programs
+University of Calgary,Department or Program,Faculty of Science,Computational Media Design,Computational Media Design,https://science.ucalgary.ca/computational-media-design
+University of Calgary,Department or Program,Faculty of Science,Career Opportunities,Career Opportunities,http://science.careers.ucalgary.ca/
+University of Calgary,Department or Program,Faculty of Science,Contacts,Contacts,https://science.ucalgary.ca/contacts
+University of Calgary,Department or Program,Faculty of Science,our greatest hits!,our greatest hits!,https://science.ucalgary.ca/science-goes-gold
+University of Calgary,Department or Program,Faculty of Science,Learn about our Strategic Priorities,Learn about our Strategic Priorities,https://science.ucalgary.ca/strategic-plan-2024-2030
+University of Calgary,Department or Program,Faculty of Social Work,Field Education,Field Education,https://socialwork.ucalgary.ca/field-education
+University of Calgary,Department or Program,Faculty of Social Work,Contacts,Contacts,https://socialwork.ucalgary.ca/contacts
+University of Calgary,Department or Program,Faculty of Social Work,Calgary Campus,Calgary Campus,https://socialwork.ucalgary.ca/calgary-campus-contacts
+University of Calgary,Department or Program,Faculty of Social Work,Edmonton Campus,Edmonton Campus,https://socialwork.ucalgary.ca/edmonton-campus-contacts
+University of Calgary,Department or Program,Faculty of Social Work,Lethbridge Campus,Lethbridge Campus,https://socialwork.ucalgary.ca/lethbridge-campus-contacts
+University of Calgary,Department or Program,Faculty of Social Work,Register for an info session,Register for an info session,https://socialwork.ucalgary.ca/bsw-information-session
+University of Calgary,Department or Program,Faculty of Social Work,Website Feedback,Website Feedback,https://socialwork.ucalgary.ca/contact-web-team
+University of Calgary,Department or Program,Faculty of Veterinary Medicine,Services & Units,Services & Units,https://vet.ucalgary.ca/services-units
+University of Calgary,Department or Program,Faculty of Veterinary Medicine,Diagnostic Services Unit,Diagnostic Services Unit,https://vet.ucalgary.ca/dsu
+University of Calgary,Department or Program,Faculty of Veterinary Medicine,VETNet,VETNet,https://vet.ucalgary.ca/vetnet/
+University of Calgary,Department or Program,Faculty of Veterinary Medicine,"UCalgary Equity, Diversity and Inclusion","UCalgary Equity, Diversity and Inclusion",https://www.ucalgary.ca/equity-diversity-inclusion/
+University of Calgary,Department or Program,Faculty of Veterinary Medicine,Research at UCVM,Research at UCVM,https://vet.ucalgary.ca/research
+University of Calgary,Department or Program,"School of Architecture, Planning and Landscape",Indigenous Pathways Program,Indigenous Pathways Program,https://sapl.ucalgary.ca/future-students/undergraduate/bachelor-design-city-innovation/indigenous-pathways-program
+University of Calgary,Department or Program,"School of Architecture, Planning and Landscape",What's Happening,What's Happening,https://sapl.ucalgary.ca/whats-happening
+University of Calgary,Department or Program,"School of Architecture, Planning and Landscape",Contacts,Contacts,https://sapl.ucalgary.ca/contact-us
+University of Calgary,Department or Program,"School of Architecture, Planning and Landscape",programs,programs,https://sapl.ucalgary.ca/future-students
+University of Calgary,Department or Program,"School of Architecture, Planning and Landscape",Get to know our faculty & their research,Get to know our faculty & their research,https://sapl.ucalgary.ca/research
+University of Calgary,Department or Program,School of Public Policy,Fellowship Program,Fellowship Program,https://spp.ucalgary.ca/home/fellow-program
+University of Calgary,Department or Program,School of Public Policy,Areas of Focus,Areas of Focus,https://spp.ucalgary.ca/areas-focus
+University of Calgary,Department or Program,School of Public Policy,Publications,Publications,https://spp.ucalgary.ca/publications
+University of Calgary,Department or Program,School of Public Policy,Read paper,Read paper,https://spp.ucalgary.ca/Response-to-Consultation-Proposed-Federal-Reforms
+University of Calgary,Department or Program,School of Public Policy,Read report,Read report,https://spp.ucalgary.ca/MSMEsBiodiversRegExpos
+University of Calgary,Department or Program,School of Public Policy,Read report,Read report,https://spp.ucalgary.ca/measuring-and-evaluating-the-frequency-and-intensity-of-food-bank-use
+University of Calgary,Department or Program,Faculty of Social Work - Professional Development Program,Privacy Management Program,Privacy Management Program,https://www.ucalgary.ca/legal-services/access-information-privacy/privacy-management-program
 Brandon University,Faculty or School,Faculty of Arts,,Faculty of Arts,https://www.brandonu.ca/arts/
 Brandon University,Faculty or School,Faculty of Education,,Faculty of Education,https://www.brandonu.ca/education/
 Brandon University,Institution,,,Faculty of Graduate Studies,https://www.brandonu.ca/graduate-studies/
@@ -70,64 +186,63 @@ Brandon University,Faculty or School,Faculty of Science,,Faculty of Science,http
 Brandon University,Faculty or School,Faculty of Health Studies,,Faculty of Health Studies,https://www.brandonu.ca/health-studies/
 Brandon University,Faculty or School,School of Music,,School of Music,https://www.brandonu.ca/music/
 Brandon University,Faculty or School,"Faculty of Health Studies Equity, Diversity, and Inclusion",,"Faculty of Health Studies Equity, Diversity, and Inclusion",https://www.brandonu.ca/health-studies/fhs-equity-diversity-and-inclusion-committee/
-Brandon University,Department or Program,,Gender and Women’s Studies Program,Gender and Women’s Studies Program,https://www.brandonu.ca/gender-women-studies/
-Brandon University,Faculty or School,Arts Faculty Council Minutes,,Arts Faculty Council Minutes,https://www.brandonu.ca/arts/dean/arts-faculty-council-minutes/
-Acadia University,Department or Program,,TESOL Program,TESOL Program,https://tesol.acadiau.ca/
-Acadia University,Department or Program,,Post-Care Tuition Waiver Program,Post-Care Tuition Waiver Program,https://www2.acadiau.ca/student-services/scholarships-financial-aid/future-students/postcare_waiver_program.html
-Acadia University,Department or Program,,Grocery Shuttle Program,Grocery Shuttle Program,https://www2.acadiau.ca/international/current-students/grocery-shuttle-program.html
-Acadia University,Department or Program,,International Student Employment Program,International Student Employment Program,https://cel.acadiau.ca/international-student-employment-program-students.html
-Acadia University,Department or Program,,Co-op program,Co-op program,https://co-op.acadiau.ca/
-Acadia University,Faculty or School,Applied Bioscience (BSc) Faculty of Pure and Applied Science,,Applied Bioscience (BSc) Faculty of Pure and Applied Science,https://www2.acadiau.ca/academics/undergraduate/bioscience.html
-Acadia University,Faculty or School,Biology (BSc) Faculty of Pure and Applied Science,,Biology (BSc) Faculty of Pure and Applied Science,https://www2.acadiau.ca/academics/undergraduate/biology.html
-Acadia University,Faculty or School,Business Administration (BBA) Faculty of Professional Studies,,Business Administration (BBA) Faculty of Professional Studies,https://www2.acadiau.ca/academics/undergraduate/business-administration.html
-Acadia University,Faculty or School,"Chemistry (BASc, CAS) Faculty of Pure and Applied Science",,"Chemistry (BASc, CAS) Faculty of Pure and Applied Science",https://www2.acadiau.ca/academics/undergraduate/chemistry.html
-Acadia University,Faculty or School,Classical Studies (BA) Faculty of Arts,,Classical Studies (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/classics.html
-Acadia University,Faculty or School,Community Development (BCD) Faculty of Professional Studies,,Community Development (BCD) Faculty of Professional Studies,https://www2.acadiau.ca/academics/undergraduate/community-development.html
-Acadia University,Faculty or School,"Computer Science (BCS, BACS, BSc) Faculty of Pure and Applied Science",,"Computer Science (BCS, BACS, BSc) Faculty of Pure and Applied Science",https://www2.acadiau.ca/academics/undergraduate/computer-science.html
-Acadia University,Faculty or School,Creative Arts (BA) Faculty of Arts,,Creative Arts (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/creative-arts.html
-Acadia University,Faculty or School,Economics (BA) Faculty of Arts,,Economics (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/economics.html
-Acadia University,Faculty or School,Education (BEd) Faculty of Professional Studies,,Education (BEd) Faculty of Professional Studies,https://www2.acadiau.ca/academics/undergraduate/education.html
-Acadia University,Faculty or School,"Engineering (BASc, CAS) Faculty of Pure and Applied Science",,"Engineering (BASc, CAS) Faculty of Pure and Applied Science",https://www2.acadiau.ca/academics/undergraduate/engineering-applied-science.html
-Acadia University,Faculty or School,English (BA) Faculty of Arts,,English (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/english.html
-Acadia University,Faculty or School,"Environmental & Sustainability Studies (BA, BCD) Faculty of Arts",,"Environmental & Sustainability Studies (BA, BCD) Faculty of Arts",https://www2.acadiau.ca/academics/undergraduate/environmental-sustainability-studies.html
-Acadia University,Faculty or School,Environmental Geoscience (BSc) Faculty of Pure and Applied Science,,Environmental Geoscience (BSc) Faculty of Pure and Applied Science,https://www2.acadiau.ca/academics/undergraduate/environmental-geoscience.html
-Acadia University,Faculty or School,Environmental Science (BSc) Faculty of Pure & Applied Studies,,Environmental Science (BSc) Faculty of Pure & Applied Studies,https://www2.acadiau.ca/academics/undergraduate/environmental-science.html
-Acadia University,Faculty or School,French (BA) Faculty of Arts,,French (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/french.html
-Acadia University,Faculty or School,Geology (BSc) Faculty of Pure and Applied Science,,Geology (BSc) Faculty of Pure and Applied Science,https://www2.acadiau.ca/academics/undergraduate/geology.html
-Acadia University,Faculty or School,History (BA) Faculty of Arts,,History (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/history.html
-Acadia University,Faculty or School,Kinesiology (BKin) Faculty of Professional Studies,,Kinesiology (BKin) Faculty of Professional Studies,https://www2.acadiau.ca/academics/undergraduate/kinesiology.html
-Acadia University,Faculty or School,Law and Society (BA) Faculty of Arts,,Law and Society (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/law-and-society.html
-Acadia University,Faculty or School,"Mathematics & Statistics (BSc, BA) Faculty of Pure & Applied Science",,"Mathematics & Statistics (BSc, BA) Faculty of Pure & Applied Science",https://www2.acadiau.ca/academics/undergraduate/mathematics-and-statistics.html
-Acadia University,Faculty or School,Mathematics Education (Integrated BSc + BEd) Faculty of Pure & Applied Science,,Mathematics Education (Integrated BSc + BEd) Faculty of Pure & Applied Science,https://www2.acadiau.ca/academics/undergraduate/mathematics-education.html
-Acadia University,Faculty or School,"Music (BM, BAM) Faculty of Professional Studies",,"Music (BM, BAM) Faculty of Professional Studies",https://www2.acadiau.ca/academics/undergraduate/music.html
-Acadia University,Faculty or School,Nursing (BScN) Faculty of Professional Studies,,Nursing (BScN) Faculty of Professional Studies,https://www2.acadiau.ca/academics/undergraduate/nursing.html
-Acadia University,Faculty or School,Nutrition & Dietetics (BSN) Faculty of Pure & Applied Studies,,Nutrition & Dietetics (BSN) Faculty of Pure & Applied Studies,https://www2.acadiau.ca/academics/undergraduate/nutrition-dietetics.html
-Acadia University,Faculty or School,Philosophy (BA) Faculty of Arts,,Philosophy (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/philosophy.html
-Acadia University,Faculty or School,Physics (BSc) Faculty of Pure & Applied Science,,Physics (BSc) Faculty of Pure & Applied Science,https://www2.acadiau.ca/academics/undergraduate/physics.html
-Acadia University,Faculty or School,Politics (BA) Faculty of Arts,,Politics (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/politics.html
-Acadia University,Faculty or School,"Psychology (BSc, BA) Faculty of Pure & Applied Science",,"Psychology (BSc, BA) Faculty of Pure & Applied Science",https://www2.acadiau.ca/academics/undergraduate/psychology.html
-Acadia University,Faculty or School,Sociology (BA) Faculty of Arts,,Sociology (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/sociology.html
-Acadia University,Faculty or School,Women's & Gender Studies (BA) Faculty of Arts,,Women's & Gender Studies (BA) Faculty of Arts,https://www2.acadiau.ca/academics/undergraduate/womens-gender.html
-Acadia University,Faculty or School,Applied Geomatics (MSc) Faculty of Pure and Applied Science,,Applied Geomatics (MSc) Faculty of Pure and Applied Science,https://www2.acadiau.ca/academics/graduate/applied-geomatics.html
-Acadia University,Faculty or School,Applied Kinesiology (MAK) Faculty of Professional Studies,,Applied Kinesiology (MAK) Faculty of Professional Studies,https://www2.acadiau.ca/academics/graduate/applied-kinesiology.html
-Acadia University,Faculty or School,Biology (MSc) Faculty of Pure and Applied Science,,Biology (MSc) Faculty of Pure and Applied Science,https://www2.acadiau.ca/academics/graduate/biology.html
-Acadia University,Faculty or School,Chemistry (MSc) Faculty of Pure and Applied Science,,Chemistry (MSc) Faculty of Pure and Applied Science,https://www2.acadiau.ca/academics/graduate/chemistry.html
-Acadia University,Faculty or School,Community Development (MCD) Faculty of Professional Studies,,Community Development (MCD) Faculty of Professional Studies,https://www2.acadiau.ca/academics/graduate/community-development.html
-Acadia University,Faculty or School,Computer Science (MSc) Faculty of Pure and Applied Science,,Computer Science (MSc) Faculty of Pure and Applied Science,https://www2.acadiau.ca/academics/graduate/computer-science.html
-Acadia University,Faculty or School,Education (MEd) Faculty of Professional Studies,,Education (MEd) Faculty of Professional Studies,https://med.acadiau.ca/home.html
-Acadia University,Faculty or School,English (MA) Faculty of Arts,,English (MA) Faculty of Arts,https://www2.acadiau.ca/academics/graduate/english.html
-Acadia University,Faculty or School,Environmental Science (MSc) Faculty of Pure & Applied Studies,,Environmental Science (MSc) Faculty of Pure & Applied Studies,https://www2.acadiau.ca/academics/graduate/environmental-science.html
-Acadia University,Faculty or School,Geology (MSc) Faculty of Pure and Applied Science,,Geology (MSc) Faculty of Pure and Applied Science,https://www2.acadiau.ca/academics/graduate/geology.html
-Acadia University,Faculty or School,Mathematics & Statistics (MSc) Faculty of Pure & Applied Science,,Mathematics & Statistics (MSc) Faculty of Pure & Applied Science,https://www2.acadiau.ca/academics/graduate/mathematics-and-statistics.html
-Acadia University,Faculty or School,Politics (MA) Faculty of Arts,,Politics (MA) Faculty of Arts,https://www2.acadiau.ca/academics/graduate/politics.html
-Acadia University,Faculty or School,Psychology (MSc) Faculty of Pure & Applied Science,,Psychology (MSc) Faculty of Pure & Applied Science,https://www2.acadiau.ca/academics/graduate/psychology.html
-Acadia University,Faculty or School,Social & Political Thought (MA) Faculty of Arts,,Social & Political Thought (MA) Faculty of Arts,https://www2.acadiau.ca/academics/graduate/social-political-thought.html
-Acadia University,Faculty or School,Sociology (MA) Faculty of Arts,,Sociology (MA) Faculty of Arts,https://www2.acadiau.ca/academics/graduate/sociology.html
-Acadia University,Department or Program,Environmental Geoscience (BSc) Faculty of Pure and Applied Science,Visit the Earth and Environmental Science Department,Visit the Earth and Environmental Science Department,https://ees.acadiau.ca/
-Acadia University,Department or Program,Physics (BSc) Faculty of Pure & Applied Science,Visit the Physics Department,Visit the Physics Department,https://physics.acadiau.ca/
-Acadia University,Department or Program,"Psychology (BSc, BA) Faculty of Pure & Applied Science",Visit the Psychology Department,Visit the Psychology Department,https://psychology.acadiau.ca/
-Dalhousie University,Department or Program,,Truro Start Program,Truro Start Program,https://www.dal.ca/study/ways-to-learn/truro-start-program.html
-Dalhousie University,Department or Program,,Find a Program,Find a Program,https://www.dal.ca/study/programs.html
+Brandon University,Department or Program,Faculty of Arts,Campus Map,Campus Map,https://www.brandonu.ca/campus-map/
+Brandon University,Department or Program,Faculty of Arts,Services,Services,https://www.brandonu.ca/services/
+Brandon University,Department or Program,Faculty of Arts,Anthropology,Anthropology,https://www.brandonu.ca/anthropology
+Brandon University,Department or Program,Faculty of Arts,Business Administration,Business Administration,https://www.brandonu.ca/business-administration
+Brandon University,Department or Program,Faculty of Arts,Economics,Economics,https://www.brandonu.ca/economics
+Brandon University,Department or Program,Faculty of Arts,"English, Drama & Creative Writing","English, Drama & Creative Writing",https://www.brandonu.ca/english
+Brandon University,Department or Program,Faculty of Arts,Francophone Studies & Languages,Francophone Studies & Languages,https://www.brandonu.ca/languages
+Brandon University,Department or Program,Faculty of Arts,Gender and Women’s Studies Program,Gender and Women’s Studies Program,https://www.brandonu.ca/gender-women-studies/
+Brandon University,Department or Program,Faculty of Arts,History,History,https://www.brandonu.ca/history
+Brandon University,Department or Program,Faculty of Arts,Native Studies,Native Studies,https://www.brandonu.ca/native-studies
+Brandon University,Department or Program,Faculty of Arts,Philosophy,Philosophy,https://www.brandonu.ca/philosophy
+Brandon University,Department or Program,Faculty of Arts,Political Science,Political Science,https://www.brandonu.ca/political-science
+Brandon University,Department or Program,Faculty of Arts,Religion,Religion,https://www.brandonu.ca/religion
+Brandon University,Department or Program,Faculty of Arts,Rural Development,Rural Development,https://www.brandonu.ca/rural-development
+Brandon University,Department or Program,Faculty of Arts,Sociology,Sociology,https://www.brandonu.ca/sociology
+Brandon University,Department or Program,Faculty of Arts,IshKaabatens Waasa Gaa Inaabateg Department of Visual Art,IshKaabatens Waasa Gaa Inaabateg Department of Visual Art,https://www.brandonu.ca/visual-art
+Brandon University,Department or Program,Faculty of Arts,Geography,Geography,https://www.brandonu.ca/geography/
+Brandon University,Department or Program,Faculty of Arts,Applied Disaster and Emergency Studies,Applied Disaster and Emergency Studies,https://www.brandonu.ca/ades/
+Brandon University,Department or Program,Faculty of Arts,Psychology,Psychology,https://www.brandonu.ca/psychology/
+Brandon University,Department or Program,Faculty of Arts,BU Course Calendar,BU Course Calendar,https://www.brandonu.ca/calendar/
+Brandon University,Department or Program,Faculty of Arts,Student Services,Student Services,https://www.brandonu.ca/student-services/
+Brandon University,Department or Program,Faculty of Arts,Office Of The Dean,Office Of The Dean,https://www.brandonu.ca/arts/dean/
+Brandon University,Department or Program,Faculty of Arts,Departments & Programs,Departments & Programs,https://www.brandonu.ca/arts/departments-programs/
+Brandon University,Department or Program,Faculty of Education,Undergraduate Degrees,Undergraduate Degrees,https://www.brandonu.ca/education/programs/
+Brandon University,Department or Program,Faculty of Education,Master of Education,Master of Education,https://www.brandonu.ca/master-education/
+Brandon University,Department or Program,Faculty of Education,Professional Development,Professional Development,https://www.brandonu.ca/education/pdu/
+Brandon University,Department or Program,Faculty of Education,Indigenous Education (PENT),Indigenous Education (PENT),https://www.brandonu.ca/pent/
+Brandon University,Department or Program,Faculty of Education,Field Experience,Field Experience,https://www.brandonu.ca/education/field-experience/
+Brandon University,Department or Program,Faculty of Science,Biology,Biology,https://www.brandonu.ca/biology/
+Brandon University,Department or Program,Faculty of Science,Chemistry,Chemistry,https://www.brandonu.ca/chemistry/
+Brandon University,Department or Program,Faculty of Science,Environmental Science,Environmental Science,https://www.brandonu.ca/environmental-science/
+Brandon University,Department or Program,Faculty of Science,Geology,Geology,https://www.brandonu.ca/geology/
+Brandon University,Department or Program,Faculty of Science,Mathematics and Computer Science,Mathematics and Computer Science,https://www.brandonu.ca/math-compsci/
+Brandon University,Department or Program,Faculty of Science,Physics and Astronomy,Physics and Astronomy,https://www.brandonu.ca/physics
+Brandon University,Department or Program,Faculty of Science,Master of Science (Environmental & Life Sciences),Master of Science (Environmental & Life Sciences),https://www.brandonu.ca/mels/
+Brandon University,Department or Program,Faculty of Science,Environmental Science Laboratories,Environmental Science Laboratories,https://www.brandonu.ca/enviroscience-labs/
+Brandon University,Department or Program,Faculty of Science,Micro Analytical Facilities,Micro Analytical Facilities,https://www.brandonu.ca/microscope
+Brandon University,Department or Program,Faculty of Science,Brandon University Astronomical Observatory,Brandon University Astronomical Observatory,https://brandonu.ca/observatory
+Brandon University,Department or Program,Faculty of Science,Office of the Dean,Office of the Dean,https://www.brandonu.ca/science/dean/
+Brandon University,Department or Program,Faculty of Science,Departments and Programs,Departments and Programs,https://www.brandonu.ca/science/departments-and-programs/
+Brandon University,Department or Program,Faculty of Science,Research Facilities,Research Facilities,https://www.brandonu.ca/science/research/
+Brandon University,Department or Program,Faculty of Science,Science Seminar Series,Science Seminar Series,https://www.brandonu.ca/science/seminar-series/
+Brandon University,Department or Program,Faculty of Science,Spotlight on Science,Spotlight on Science,https://www.brandonu.ca/science/spotlight-on-science/
+Brandon University,Department or Program,Faculty of Health Studies,Centre for Critical Studies of Rural Mental Health,Centre for Critical Studies of Rural Mental Health,https://www.brandonu.ca/health-studies/ccsrmh/
+Brandon University,Department or Program,Faculty of Health Studies,Office of the Dean,Office of the Dean,https://www.brandonu.ca/health-studies/dean/
+Brandon University,Department or Program,Faculty of Health Studies,Program Advising,Program Advising,https://www.brandonu.ca/health-studies/program-advising/
+Brandon University,Department or Program,Faculty of Health Studies,Degree/Transition Programs,Degree/Transition Programs,https://www.brandonu.ca/health-studies/programs/
+Brandon University,Department or Program,Faculty of Health Studies,Academic Faculty,Academic Faculty,https://www.brandonu.ca/health-studies/faculty-and-staff/
+Brandon University,Department or Program,Faculty of Health Studies,Forms,Forms,https://www.brandonu.ca/health-studies/forms/
+Brandon University,Department or Program,Faculty of Health Studies,Career Opportunities,Career Opportunities,https://www.brandonu.ca/health-studies/employment-opportunities/
+Brandon University,Department or Program,School of Music,Undergraduate and Graduate degree programs,Undergraduate and Graduate degree programs,https://www.brandonu.ca/music/programs/
+Brandon University,Department or Program,School of Music,Departments and Faculty,Departments and Faculty,https://www.brandonu.ca/music/dept-faculty/
+Brandon University,Department or Program,School of Music,Open House,Open House,https://www.brandonu.ca/music/open-house/
+Brandon University,Department or Program,School of Music,Pro Series,Pro Series,https://www.brandonu.ca/music/pro-series/
+Brandon University,Department or Program,School of Music,Festivals and Workshops,Festivals and Workshops,https://www.brandonu.ca/music/festivals-and-workshops/
+Brandon University,Department or Program,School of Music,Brandon University Jazz Festival,Brandon University Jazz Festival,https://www.brandonu.ca/music/brandon-university-jazz-festival/
+Brandon University,Department or Program,School of Music,Eckhardt-Gramatté Conservatory of Music,Eckhardt-Gramatté Conservatory of Music,https://www.brandonu.ca/music/eckhardt-gramatte-conservatory-of-music/
 Dalhousie University,Faculty or School,School of Architecture,,School of Architecture,https://www.dal.ca/faculty/architecture-planning/school-of-architecture.html
 Dalhousie University,Faculty or School,School of Planning,,School of Planning,https://www.dal.ca/faculty/architecture-planning/school-of-planning.html
 Dalhousie University,Department or Program,,Department of Classics,Department of Classics,https://www.dal.ca/faculty/arts/classics.html
@@ -141,8 +256,6 @@ Dalhousie University,Department or Program,,Department of Political Science,Depa
 Dalhousie University,Department or Program,,Department of Russian Studies,Department of Russian Studies,https://www.dal.ca/faculty/arts/russian-studies.html
 Dalhousie University,Department or Program,,Department of Sociology and Social Anthropology,Department of Sociology and Social Anthropology,https://www.dal.ca/faculty/arts/sociology-social-anthropology.html
 Dalhousie University,Department or Program,,Department of Spanish and Latin American Studies,Department of Spanish and Latin American Studies,https://www.dal.ca/faculty/arts/spanish.html
-Dalhousie University,Faculty or School,Learn more about the Faculty of Computer Science.,,Learn more about the Faculty of Computer Science.,https://www.dal.ca/faculty/computerscience.html
-Dalhousie University,Faculty or School,Learn more about the Faculty of Dentistry.,,Learn more about the Faculty of Dentistry.,https://www.dal.ca/faculty/dentistry.html
 Dalhousie University,Department or Program,,Department of Civil and Resource Engineering,Department of Civil and Resource Engineering,https://www.dal.ca/faculty/engineering/civil-resource.html
 Dalhousie University,Department or Program,,Department of Electrical and Computer Engineering,Department of Electrical and Computer Engineering,https://www.dal.ca/faculty/engineering/electrical.html
 Dalhousie University,Department or Program,,Department of Engineering Mathematics and Internetworking,Department of Engineering Mathematics and Internetworking,https://www.dal.ca/faculty/engineering/math-internetworking.html
@@ -150,7 +263,6 @@ Dalhousie University,Department or Program,,Department of Industrial Engineering
 Dalhousie University,Department or Program,,Department of Mechanical Engineering,Department of Mechanical Engineering,https://www.dal.ca/faculty/engineering/mechanical.html
 Dalhousie University,Department or Program,,Department of Process Engineering and Applied Science,Department of Process Engineering and Applied Science,https://www.dal.ca/faculty/engineering/peas.html
 Dalhousie University,Faculty or School,School of Biomedical Engineering,,School of Biomedical Engineering,https://www.dal.ca/faculty/school-biomedical-engineering.html
-Dalhousie University,Institution,,,Learn more about the Faculty of Graduate Studies.,https://www.dal.ca/faculty/gradstudies.html
 Dalhousie University,Faculty or School,School of Health Administration,,School of Health Administration,https://www.dal.ca/faculty/health/health-administration.html
 Dalhousie University,Faculty or School,School of Health Sciences,,School of Health Sciences,https://www.dal.ca/faculty/health/health-sciences.html
 Dalhousie University,Faculty or School,School of Communication Sciences and Disorders,,School of Communication Sciences and Disorders,https://www.dal.ca/faculty/health/scsd.html
@@ -160,7 +272,6 @@ Dalhousie University,Faculty or School,College of Pharmacy,,College of Pharmacy,
 Dalhousie University,Faculty or School,School of Physiotherapy,,School of Physiotherapy,https://www.dal.ca/faculty/health/school-of-physiotherapy.html
 Dalhousie University,Faculty or School,School of Social Work,,School of Social Work,https://www.dal.ca/faculty/health/socialwork.html
 Dalhousie University,Faculty or School,School of Health and Human Performance,,School of Health and Human Performance,https://www.dal.ca/faculty/health/health-humanperformance.html
-Dalhousie University,Faculty or School,Learn more about the Faculty of Management.,,Learn more about the Faculty of Management.,https://www.dal.ca/faculty/management.html
 Dalhousie University,Department or Program,,"Department of Anesthesia, Pain Management and Peroperative Medicine","Department of Anesthesia, Pain Management and Peroperative Medicine",https://medicine.dal.ca/departments/department-sites/anesthesia.html
 Dalhousie University,Department or Program,,Department of Biochemistry & Molecular Biology,Department of Biochemistry & Molecular Biology,https://medicine.dal.ca/departments/department-sites/biochemistry-molecular-biology.html
 Dalhousie University,Department or Program,,Department of Bioethics,Department of Bioethics,https://medicine.dal.ca/departments/department-sites/bioethics.html
@@ -186,28 +297,72 @@ Dalhousie University,Department or Program,,Department of Biology,Department of 
 Dalhousie University,Department or Program,,Department of Chemistry,Department of Chemistry,https://www.dal.ca/faculty/science/chemistry.html
 Dalhousie University,Department or Program,,Department of Earth and Environmental Sciences,Department of Earth and Environmental Sciences,https://www.dal.ca/faculty/science/earth-environmental-sciences.html
 Dalhousie University,Department or Program,,Department of Economics,Department of Economics,https://www.dal.ca/faculty/science/economics.html
-Dalhousie University,Department or Program,,Marine Affairs Program,Marine Affairs Program,https://www.dal.ca/faculty/science/marine-affairs-program.html
 Dalhousie University,Department or Program,,Department of Mathematics & Statistics,Department of Mathematics & Statistics,https://www.dal.ca/faculty/science/math-stats.html
 Dalhousie University,Department or Program,,Department of Oceanography,Department of Oceanography,https://www.dal.ca/faculty/science/oceanography.html
 Dalhousie University,Department or Program,,Department of Physics & Atmospheric Science,Department of Physics & Atmospheric Science,https://www.dal.ca/faculty/science/physics.html
 Dalhousie University,Department or Program,,Department of Psychology & Neuroscience,Department of Psychology & Neuroscience,https://www.dal.ca/faculty/science/psychology_neuroscience.html
-Dalhousie University,Faculty or School,Learn more about the Faculty of Open Learning & Career Development.,,Learn more about the Faculty of Open Learning & Career Development.,https://www.dal.ca/faculty/open.html
+Dalhousie University,Department or Program,School of Architecture,Family & Friends,Family & Friends,https://www.dal.ca/parents-and-families.html
+Dalhousie University,Department or Program,School of Architecture,Campus Maps,Campus Maps,https://campusmap.dal.ca/
+Dalhousie University,Department or Program,School of Architecture,Dal Online,Dal Online,https://dalonline.dal.ca/
+Dalhousie University,Department or Program,School of Architecture,Brightspace,Brightspace,https://www.dal.ca/brightspace
+Dalhousie University,Department or Program,School of Architecture,OpenDal,OpenDal,https://registeratcontinuingeducation.dal.ca/
+Dalhousie University,Department or Program,School of Architecture,Study,Study,https://www.dal.ca/study.html
+Dalhousie University,Department or Program,School of Architecture,Life at Dal,Life at Dal,https://www.dal.ca/life-at-dal.html
+Dalhousie University,Department or Program,School of Architecture,Research and Innovation,Research and Innovation,https://www.dal.ca/research-and-innovation.html
 Dalhousie University,Faculty or School,Faculty of Architecture and Planning,,Faculty of Architecture and Planning,https://www.dal.ca/faculty/architecture-planning.html
+Dalhousie University,Department or Program,School of Architecture,For Current Students,For Current Students,https://www.dal.ca/faculty/architecture-planning/school-of-architecture/current-students.html
+Dalhousie University,Department or Program,School of Architecture,Free Labs,Free Labs,https://www.dal.ca/faculty/architecture-planning/school-of-architecture/free-labs.html
+Dalhousie University,Department or Program,School of Architecture,For Employers,For Employers,https://www.dal.ca/faculty/architecture-planning/school-of-architecture/employers.html
 Dalhousie University,Department or Program,School of Architecture,Professional Architecture Program,Professional Architecture Program,https://www.dal.ca/faculty/architecture-planning/school-of-architecture/programs/beds-march-program.html
-Dalhousie University,Faculty or School,Contact the Faculty of Computer Science,,Contact the Faculty of Computer Science,https://www.dal.ca/faculty/computerscience/about/contact.html
+Dalhousie University,Department or Program,School of Architecture,Campus Directory,Campus Directory,https://directory.dal.ca/
+Dalhousie University,Department or Program,School of Architecture,Libraries,Libraries,https://www.dal.ca/libraries.html
+Dalhousie University,Department or Program,School of Architecture,For Employers,For Employers,https://www.dal.ca/hire-dal.html
+Dalhousie University,Department or Program,School of Architecture,Privacy Statement,Privacy Statement,https://www.dal.ca/privacy.html
+Dalhousie University,Department or Program,School of Architecture,Terms of Use,Terms of Use,https://www.dal.ca/terms-of-use.html
+Dalhousie University,Department or Program,School of Planning,For Current Students,For Current Students,https://www.dal.ca/faculty/architecture-planning/school-of-planning/current-students.html
+Dalhousie University,Department or Program,School of Planning,Employers,Employers,https://www.dal.ca/faculty/architecture-planning/school-of-planning/employers.html
+Dalhousie University,Department or Program,School of Planning,Funding,Funding,https://www.dal.ca/faculty/architecture-planning/school-of-planning/Student-funding.html
+Dalhousie University,Department or Program,School of Planning,SHIFT+ Planning Conference,SHIFT+ Planning Conference,https://www.dal.ca/faculty/architecture-planning/school-of-planning/planning_conference.html
+Dalhousie University,Department or Program,School of Planning,Programs,Programs,https://www.dal.ca/faculty/architecture-planning/school-of-planning/programs.html
+Dalhousie University,Department or Program,School of Planning,Our Research,Our Research,https://www.dal.ca/faculty/architecture-planning/school-of-planning/research.html
 Dalhousie University,Faculty or School,Faculty of Medicine,,Faculty of Medicine,https://medicine.dal.ca/
+Dalhousie University,Department or Program,School of Biomedical Engineering,For Current Students,For Current Students,https://www.dal.ca/faculty/school-biomedical-engineering/current-students.html
+Dalhousie University,Department or Program,School of Biomedical Engineering,Our People,Our People,https://www.dal.ca/faculty/school-biomedical-engineering/our-people.html
+Dalhousie University,Department or Program,School of Biomedical Engineering,Education,Education,https://www.dal.ca/faculty/school-biomedical-engineering/education.html
+Dalhousie University,Department or Program,School of Biomedical Engineering,Conduct Research,Conduct Research,https://www.dal.ca/faculty/school-biomedical-engineering/research.html
+Dalhousie University,Department or Program,School of Health Administration,Mentoring,Mentoring,https://www.dal.ca/faculty/health/health-administration/our-community.html
 Dalhousie University,Faculty or School,Faculty of Health,,Faculty of Health,https://www.dal.ca/faculty/health.html
-Dalhousie University,Department or Program,School of Health Administration,Master of Health Administration (MHA) program,Master of Health Administration (MHA) program,https://www.dal.ca/faculty/health/health-administration/programs/MHA.html
+Dalhousie University,Department or Program,School of Health Administration,programs,programs,https://www.dal.ca/faculty/health/health-administration/programs.html
+Dalhousie University,Department or Program,School of Health Administration,Research,Research,https://www.dal.ca/faculty/health/health-administration/research.html
+Dalhousie University,Department or Program,School of Health Sciences,For Current Students,For Current Students,https://www.dal.ca/faculty/health/health-sciences/current-students.html
+Dalhousie University,Department or Program,School of Health Sciences,Programs,Programs,https://www.dal.ca/faculty/health/health-sciences/programs.html
+Dalhousie University,Department or Program,School of Health Sciences,"Learning about, from and with one another","Learning about, from and with one another",http://www.dal.ca/ipe
 Dalhousie University,Department or Program,School of Health Sciences,four-year BHSc program,four-year BHSc program,https://www.dal.ca/faculty/health/health-sciences/programs/undergraduate-programs.html
+Dalhousie University,Department or Program,School of Communication Sciences and Disorders,For Current Students,For Current Students,https://www.dal.ca/faculty/health/scsd/current-students.html
+Dalhousie University,Department or Program,School of Communication Sciences and Disorders,Clinical Education,Clinical Education,https://www.dal.ca/faculty/health/scsd/clinical-education.html
+Dalhousie University,Department or Program,School of Communication Sciences and Disorders,Our Clinics,Our Clinics,https://www.dal.ca/faculty/health/scsd/speech-and-audio-clinics.html
+Dalhousie University,Department or Program,School of Communication Sciences and Disorders,Programs,Programs,https://www.dal.ca/faculty/health/scsd/programs.html
 Dalhousie University,Department or Program,School of Communication Sciences and Disorders,Hearing-Aid Assistance Program,Hearing-Aid Assistance Program,https://www.dal.ca/faculty/health/scsd/speech-and-audio-clinics/DHAAP.html
-Dalhousie University,Department or Program,School of Occupational Therapy,Learn more about the MSc(OT) – Entry Level Program,Learn more about the MSc(OT) – Entry Level Program,https://www.dal.ca/faculty/health/occupational-therapy/programs/msc-ot-entry-level.html
+Dalhousie University,Department or Program,School of Communication Sciences and Disorders,Learn about research at SCSD,Learn about research at SCSD,https://www.dal.ca/faculty/health/scsd/research.html
+Dalhousie University,Department or Program,School of Communication Sciences and Disorders,Privacy Statement,Privacy Statement,https://www.dal.ca/privacy_statement.html
+Dalhousie University,Department or Program,School of Communication Sciences and Disorders,Terms of Use,Terms of Use,https://www.dal.ca/terms_of_use.html
+Dalhousie University,Department or Program,School of Communication Sciences and Disorders,Media Centre,Media Centre,http://media.dal.ca/
+Dalhousie University,Department or Program,School of Nursing,Our People,Our People,https://www.dal.ca/faculty/health/nursing/faculty-staff.html
+Dalhousie University,Department or Program,School of Nursing,"CIHR Nursing Chair,","CIHR Nursing Chair,",https://www.dal.ca/faculty/health/nursing/CIHR_Nursing_Chair-Indigenous_Health_Research.html
+Dalhousie University,Department or Program,School of Occupational Therapy,programs,programs,https://www.dal.ca/faculty/health/occupational-therapy/programs.html
+Dalhousie University,Department or Program,School of Occupational Therapy,Student Career Services,Student Career Services,http://careerservicescentre.dal.ca/
 Dalhousie University,Department or Program,College of Pharmacy,PharmD Program,PharmD Program,https://www.dal.ca/faculty/health/pharmacy/programs/undergraduate-program/pharmd.html
-Dalhousie University,Faculty or School,Learn about our faculty researchers,,Learn about our faculty researchers,https://www.dal.ca/faculty/health/school-of-physiotherapy/research/faculty-researchers.html
+Dalhousie University,Department or Program,College of Pharmacy,Exploring new territory,Exploring new territory,https://www.dal.ca/faculty/health/pharmacy/research.html
+Dalhousie University,Department or Program,School of Physiotherapy,PT Community,PT Community,https://www.dal.ca/faculty/health/school-of-physiotherapy/Community.html
+Dalhousie University,Department or Program,School of Physiotherapy,Programs,Programs,https://www.dal.ca/faculty/health/school-of-physiotherapy/programs.html
+Dalhousie University,Department or Program,School of Physiotherapy,Giving Opportunities,Giving Opportunities,https://www.dal.ca/giving.html
+Dalhousie University,Department or Program,School of Social Work,For Current Students,For Current Students,https://www.dal.ca/faculty/health/socialwork/current-students.html
 Dalhousie University,Department or Program,School of Social Work,BSW Program,BSW Program,https://www.dal.ca/faculty/health/socialwork/programs/bachelor-of-social-work.html
 Dalhousie University,Department or Program,School of Social Work,MSW Program,MSW Program,https://www.dal.ca/faculty/health/socialwork/programs/master-of-social-work.html
+Dalhousie University,Department or Program,School of Social Work,Student Accommodations,Student Accommodations,https://www.dal.ca/faculty/health/socialwork/student_accommodations.html
+Dalhousie University,Department or Program,School of Social Work,Teaching Assistant Positions,Teaching Assistant Positions,https://www.dal.ca/faculty/health/socialwork/job-postings--teaching-assistants-.html
+Dalhousie University,Department or Program,School of Social Work,Sessional Lecturer Positions,Sessional Lecturer Positions,https://www.dal.ca/faculty/health/socialwork/sessional-job-postings.html
 Dalhousie University,Department or Program,School of Social Work,"eight schools, one college and one program","eight schools, one college and one program",https://www.dal.ca/faculty/healthprofessions/programs/schools---college.html
-Dalhousie University,Faculty or School,Learn more about our faculty and their research specializations.,,Learn more about our faculty and their research specializations.,https://www.dal.ca/faculty/health/socialwork/faculty-staff/our-faculty.html
-Dalhousie University,Faculty or School,Contact Faculty of Management,,Contact Faculty of Management,https://www.dal.ca/faculty/management/about/contact.html
 University of Ottawa,Faculty or School,Faculty of Arts,,Faculty of Arts,https://www.uottawa.ca/faculty-arts/
 University of Ottawa,Faculty or School,Faculty of Education,,Faculty of Education,https://www.uottawa.ca/faculty-education/
 University of Ottawa,Faculty or School,Faculty of Engineering,,Faculty of Engineering,https://www.uottawa.ca/faculty-engineering/
@@ -225,6 +380,15 @@ University of Ottawa,Faculty or School,Faculté de médecine,,Faculté de médec
 University of Ottawa,Faculty or School,Faculté des sciences,,Faculté des sciences,https://www.uottawa.ca/faculte-sciences/
 University of Ottawa,Faculty or School,Faculté des sciences sociales,,Faculté des sciences sociales,https://www.uottawa.ca/faculte-sciences-sociales/
 University of Ottawa,Faculty or School,École de gestion Telfer,,École de gestion Telfer,https://telfer.uottawa.ca/fr/
+University of Ottawa,Department or Program,Faculty of Arts,Study,Study,https://www.uottawa.ca/study/
+University of Ottawa,Department or Program,Faculty of Arts,Campus life,Campus life,https://www.uottawa.ca/campus-life/
+University of Ottawa,Department or Program,Faculty of Arts,Research and innovation,Research and innovation,https://www.uottawa.ca/research-innovation/
+University of Ottawa,Department or Program,Faculty of Arts,At a glance,At a glance,https://www.uottawa.ca/faculty-arts/learn-more
+University of Ottawa,Department or Program,Faculty of Arts,Leadership Team,Leadership Team,https://www.uottawa.ca/faculty-arts/office-dean
+University of Ottawa,Department or Program,Faculty of Arts,Governance,Governance,https://www.uottawa.ca/faculty-arts/governance-admin
+University of Ottawa,Department or Program,Faculty of Arts,Awards,Awards,https://www.uottawa.ca/faculty-arts/awards
+University of Ottawa,Department or Program,Faculty of Arts,Undergraduate Office,Undergraduate Office,https://www.uottawa.ca/faculty-arts/student-life-services
+University of Ottawa,Department or Program,Faculty of Arts,Graduate Office,Graduate Office,https://www.uottawa.ca/faculty-arts/graduate-studies-office
 University of Ottawa,Department or Program,Faculty of Arts,Department of Classics and Religious Studies,Department of Classics and Religious Studies,https://www.uottawa.ca/faculty-arts/classics-religious-studies
 University of Ottawa,Department or Program,Faculty of Arts,Department of Communication,Department of Communication,https://www.uottawa.ca/faculty-arts/communication
 University of Ottawa,Department or Program,Faculty of Arts,Department of English,Department of English,https://www.uottawa.ca/faculty-arts/english
@@ -239,43 +403,216 @@ University of Ottawa,Faculty or School,School of Information Studies,,School of 
 University of Ottawa,Department or Program,Faculty of Arts,Department of Theatre,Department of Theatre,https://www.uottawa.ca/faculty-arts/theatre
 University of Ottawa,Faculty or School,School of Translation and Interpretation,,School of Translation and Interpretation,https://www.uottawa.ca/faculty-arts/translation-interpretation
 University of Ottawa,Department or Program,Faculty of Arts,Department of Visual Arts,Department of Visual Arts,https://www.uottawa.ca/faculty-arts/visual-arts
-University of Ottawa,Faculty or School,Governance and Faculty regulations,,Governance and Faculty regulations,https://www.uottawa.ca/faculty-education/about/governance
+University of Ottawa,Department or Program,Faculty of Arts,Institute of Indigenous Research and Studies,Institute of Indigenous Research and Studies,https://www.uottawa.ca/faculty-arts/institute-indigenous-research-studies
+University of Ottawa,Department or Program,Faculty of Arts,Arts Innovation Labs,Arts Innovation Labs,https://www.uottawa.ca/faculty-arts/arts-innovation-labs
+University of Ottawa,Department or Program,Faculty of Arts,Projects and Recipients,Projects and Recipients,https://www.uottawa.ca/faculty-arts/learning-futures-fund
+University of Ottawa,Department or Program,Faculty of Arts,Research and partnerships,Research and partnerships,https://www.uottawa.ca/faculty-arts/research-partnerships
+University of Ottawa,Department or Program,Faculty of Education,Find a professor,Find a professor,https://www.uottawa.ca/faculty-education/our-professors
+University of Ottawa,Institution,Faculty of Education,,Undergraduate studies,https://www.uottawa.ca/faculty-education/undergraduate-studies
+University of Ottawa,Institution,Faculty of Education,,Graduate studies,https://www.uottawa.ca/faculty-education/graduate-studies
+University of Ottawa,Department or Program,Faculty of Education,Professional development,Professional development,https://www.uottawa.ca/faculty-education/professional-development
+University of Ottawa,Department or Program,Faculty of Education,Accreditations,Accreditations,https://www.uottawa.ca/faculty-education/accreditations
+University of Ottawa,Department or Program,Faculty of Education,Scholarships and bursaries,Scholarships and bursaries,https://www.uottawa.ca/faculty-education/scholarships-bursaries
+University of Ottawa,Institution,Faculty of Education,,Graduate studies office,https://www.uottawa.ca/faculty-education/graduate-studies-resources
+University of Ottawa,Institution,Faculty of Education,,Undergraduate studies office,https://www.uottawa.ca/faculty-education/undergraduate-studies-resources
+University of Ottawa,Department or Program,Faculty of Education,Resource Centre,Resource Centre,https://www.uottawa.ca/faculty-education/faculty-education-resource-centre
+University of Ottawa,Department or Program,Faculty of Education,Research and teaching assistantships,Research and teaching assistantships,https://www.uottawa.ca/faculty-education/research-teaching-assistantships
+University of Ottawa,Department or Program,Faculty of Education,Registration to the Ontario College of Teachers,Registration to the Ontario College of Teachers,https://www.uottawa.ca/faculty-education/registration-ontario-college-teachers
+University of Ottawa,Department or Program,Faculty of Education,Student Associations,Student Associations,https://www.uottawa.ca/faculty-education/student-associations
+University of Ottawa,Department or Program,Faculty of Education,Support the Faculty,Support the Faculty,https://www.uottawa.ca/faculty-education/support
+University of Ottawa,Department or Program,Faculty of Education,Information sessions,Information sessions,https://www.uottawa.ca/faculty-education/information-sessions
+University of Ottawa,Department or Program,Faculty of Education,Conferences,Conferences,https://www.uottawa.ca/faculty-education/conferences
+University of Ottawa,Department or Program,Faculty of Education,Jean-Paul Dionne Symposium,Jean-Paul Dionne Symposium,https://www.uottawa.ca/faculty-education/jean-paul-dionne-symposium
+University of Ottawa,Department or Program,Faculty of Education,International Symposium Series,International Symposium Series,https://www.uottawa.ca/faculty-education/international-symposium-series
+University of Ottawa,Department or Program,Faculty of Education,Research Conversation Series,Research Conversation Series,https://www.uottawa.ca/faculty-education/research-conversation-series
+University of Ottawa,Department or Program,Faculty of Education,CARFfI activities,CARFfI activities,https://www.uottawa.ca/faculty-education/carffi-activities
+University of Ottawa,Department or Program,Faculty of Education,"Equity, Diverty, Inclusion Hub","Equity, Diverty, Inclusion Hub",https://www.uottawa.ca/faculty-education/equity-diversity-inclusion-antiracism
+University of Ottawa,Department or Program,Faculty of Education,Indigenous Rights in Education,Indigenous Rights in Education,https://www.uottawa.ca/faculty-education/indigenous-rights-education-enacting-our-responsibilities
+University of Ottawa,Department or Program,Faculty of Education,Racial Justice,Racial Justice,https://www.uottawa.ca/faculty-education/racial-justice
+University of Ottawa,Department or Program,Faculty of Education,Education and Climate Action,Education and Climate Action,https://www.uottawa.ca/faculty-education/year-action-education-climate
+University of Ottawa,Department or Program,Faculty of Education,"Equity, Diversity, Inclusion, and Antiracism Action Plan","Equity, Diversity, Inclusion, and Antiracism Action Plan",https://www.uottawa.ca/faculty-education/equity-diversity-inclusion-action-plan
+University of Ottawa,Department or Program,Faculty of Education,Learn more about our innovative research.,Learn more about our innovative research.,https://www.uottawa.ca/faculty-education/research
+University of Ottawa,Department or Program,Faculty of Education,Members in the media,Members in the media,https://www.uottawa.ca/faculty-education/faculty-education-members-media
+University of Ottawa,Department or Program,Faculty of Education,Academic support,Academic support,https://www.uottawa.ca/faculty-education/academic-support
+University of Ottawa,Department or Program,Faculty of Education,Francis Bangou,Francis Bangou,https://www.uottawa.ca/faculty-education/francis-bangou
+University of Ottawa,Department or Program,Faculty of Education,John Ranellucci,John Ranellucci,https://www.uottawa.ca/faculty-education/john-ranellucci
+University of Ottawa,Department or Program,Faculty of Education,El Hadji Yaya Koné,El Hadji Yaya Koné,https://www.uottawa.ca/faculty-education/el-hadji-yaya-kone
+University of Ottawa,Department or Program,Faculty of Education,Claire Isabelle,Claire Isabelle,https://www.uottawa.ca/faculty-education/claire-isabelle
+University of Ottawa,Department or Program,Faculty of Education,Mirela Moldoveanu,Mirela Moldoveanu,https://www.uottawa.ca/faculty-education/mirela-moldoveanu
+University of Ottawa,Department or Program,Faculty of Education,Christine Tippett,Christine Tippett,https://www.uottawa.ca/faculty-education/christine-tippett
+University of Ottawa,Department or Program,Faculty of Education,Michelle Schira Hagerman,Michelle Schira Hagerman,https://www.uottawa.ca/faculty-education/michelle-schira-hagerman
+University of Ottawa,Department or Program,Faculty of Education,Amal Boultif,Amal Boultif,https://www.uottawa.ca/faculty-education/amal-boultif
+University of Ottawa,Department or Program,Faculty of Education,Emmanuel Duplàa,Emmanuel Duplàa,https://www.uottawa.ca/faculty-education/emmanuel-duplaa
 University of Ottawa,Faculty or School,Faculty of Education Resource Centre,,Faculty of Education Resource Centre,https://www.uottawa.ca/faculty-education/faculty-education-resource-centre-2024
+University of Ottawa,Department or Program,Faculty of Engineering,Leadership and governance,Leadership and governance,https://www.uottawa.ca/faculty-engineering/leadership-governance
+University of Ottawa,Department or Program,Faculty of Engineering,Awards,Awards,https://www.uottawa.ca/faculty-engineering/awards
+University of Ottawa,Department or Program,Faculty of Engineering,Accreditation,Accreditation,https://www.uottawa.ca/faculty-engineering/accreditation
+University of Ottawa,Department or Program,Faculty of Engineering,"Equity, diversity and inclusion","Equity, diversity and inclusion",https://www.uottawa.ca/faculty-engineering/equity-diversity-inclusion
+University of Ottawa,Department or Program,Faculty of Engineering,Chemical and Biological Engineering,Chemical and Biological Engineering,https://www.uottawa.ca/faculty-engineering/department-chemical-biological-engineering
+University of Ottawa,Department or Program,Faculty of Engineering,Civil Engineering,Civil Engineering,https://www.uottawa.ca/faculty-engineering/department-civil-engineering
+University of Ottawa,Department or Program,Faculty of Engineering,Mechanical Engineering,Mechanical Engineering,https://www.uottawa.ca/faculty-engineering/department-mechanical-engineering
 University of Ottawa,Faculty or School,School of Engineering Design and Teaching Innovation,,School of Engineering Design and Teaching Innovation,https://www.uottawa.ca/faculty-engineering/school-engineering-design-teaching-innovation
 University of Ottawa,Faculty or School,School of Electrical Engineering and Computer Science,,School of Electrical Engineering and Computer Science,https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science
-University of Ottawa,Faculty or School,Engineering Sales School,,Engineering Sales School,https://www.uottawa.ca/faculty-engineering/graduate-studies/programs/sales-school
+University of Ottawa,Institution,Faculty of Engineering,,Undergraduate studies,https://www.uottawa.ca/faculty-engineering/undergraduate-studies
+University of Ottawa,Institution,Faculty of Engineering,,Graduate studies,https://www.uottawa.ca/faculty-engineering/graduate-studies
+University of Ottawa,Department or Program,Faculty of Engineering,Online programs,Online programs,https://www.uottawa.ca/faculty-engineering/online-programs
+University of Ottawa,Department or Program,Faculty of Engineering,Student hub,Student hub,https://www.uottawa.ca/faculty-engineering/student-hub
+University of Ottawa,Department or Program,Faculty of Engineering,Entrepreneurship and design,Entrepreneurship and design,https://www.uottawa.ca/faculty-engineering/centre-entrepreneurship-engineering-design
+University of Ottawa,Department or Program,Faculty of Engineering,Partnerships,Partnerships,https://www.uottawa.ca/faculty-engineering/partnerships
+University of Ottawa,Department or Program,Faculty of Engineering,Engineering Outreach,Engineering Outreach,https://www.uottawa.ca/faculty-engineering/outreach
 University of Ottawa,Faculty or School,Faculty of Engineering Secondary School,,Faculty of Engineering Secondary School,https://www.uottawa.ca/faculty-engineering/outreach/faculty-engineering-secondary-school
-University of Ottawa,Faculty or School,Simon Nehme Summer Entrepreneurship School,,Simon Nehme Summer Entrepreneurship School,https://www.uottawa.ca/faculty-engineering/centre-entrepreneurship-engineering-design/simon-nehme-summer-entrepreneurship-school
-University of Ottawa,Department or Program,Faculty of Engineering,Department of Chemical and Biological Engineering,Department of Chemical and Biological Engineering,https://www.uottawa.ca/faculty-engineering/department-chemical-biological-engineering
-University of Ottawa,Department or Program,Faculty of Engineering,Department of Civil Engineering,Department of Civil Engineering,https://www.uottawa.ca/faculty-engineering/department-civil-engineering
-University of Ottawa,Department or Program,Faculty of Engineering,Department of Mechanical Engineering,Department of Mechanical Engineering,https://www.uottawa.ca/faculty-engineering/department-mechanical-engineering
+University of Ottawa,Department or Program,Faculty of Engineering,Discover our areas of research,Discover our areas of research,https://www.uottawa.ca/faculty-engineering/research
+University of Ottawa,Department or Program,Faculty of Engineering,Information Technology Services,Information Technology Services,https://www.uottawa.ca/faculty-engineering/it-services
+University of Ottawa,Department or Program,Faculty of Engineering,Health and safety,Health and safety,https://www.uottawa.ca/faculty-engineering/health-safety
+University of Ottawa,Department or Program,Faculty of Health Sciences,Learn more about our programs,Learn more about our programs,https://www.uottawa.ca/faculty-health-sciences/our-programs
+University of Ottawa,Department or Program,Faculty of Health Sciences,About the Faculty,About the Faculty,https://www.uottawa.ca/faculty-health-sciences/about-faculty
+University of Ottawa,Department or Program,Faculty of Health Sciences,Interdisciplinary School of Health Sciences,Interdisciplinary School of Health Sciences,https://www.uottawa.ca/faculty-health-sciences/interdisciplinary
 University of Ottawa,Faculty or School,School of Human Kinetics,,School of Human Kinetics,https://www.uottawa.ca/faculty-health-sciences/human-kinetics
 University of Ottawa,Faculty or School,School of Nursing,,School of Nursing,https://www.uottawa.ca/faculty-health-sciences/nursing
 University of Ottawa,Faculty or School,School of Nutrition Sciences,,School of Nutrition Sciences,https://www.uottawa.ca/faculty-health-sciences/nutrition
 University of Ottawa,Faculty or School,School of Rehabilitation Sciences,,School of Rehabilitation Sciences,https://www.uottawa.ca/faculty-health-sciences/rehabilitation
+University of Ottawa,Department or Program,Faculty of Health Sciences,Academic Office,Academic Office,https://www.uottawa.ca/faculty-health-sciences/academic-office
+University of Ottawa,Department or Program,Faculty of Health Sciences,Mentoring Centre,Mentoring Centre,https://www.uottawa.ca/faculty-health-sciences/mentoring-centre
+University of Ottawa,Department or Program,Faculty of Health Sciences,Practical education requirements,Practical education requirements,https://www.uottawa.ca/faculty-health-sciences/clinical-education
+University of Ottawa,Department or Program,Faculty of Health Sciences,Learn more about our initiatives,Learn more about our initiatives,https://www.uottawa.ca/faculty-health-sciences/equity-diversity-inclusion
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Donner,Donner,https://www.uottawa.ca/donner/
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Études,Études,https://www.uottawa.ca/etudes/
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Vie sur le campus,Vie sur le campus,https://www.uottawa.ca/vie-campus/
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Recherche et innovation,Recherche et innovation,https://www.uottawa.ca/recherche-innovation/
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Notre université,Notre université,https://www.uottawa.ca/notre-universite/
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Mot de la doyenne,Mot de la doyenne,https://www.uottawa.ca/faculte-droit/droit-civil/en-bref
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Professeurs,Professeurs,https://www.uottawa.ca/faculte-droit/droit-civil/corps-professoral
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Personnel,Personnel,https://www.uottawa.ca/faculte-droit/droit-civil/personnel-administratif
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Ordre du mérite,Ordre du mérite,https://www.uottawa.ca/faculte-droit/droit-civil/ordre-du-merite
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Programmes d'études,Programmes d'études,https://www.uottawa.ca/faculte-droit/droit-civil/programmes-etudes
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Échanges étudiants,Échanges étudiants,https://www.uottawa.ca/faculte-droit/droit-civil/echanges-etudiants
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Services aux étudiants,Services aux étudiants,https://www.uottawa.ca/faculte-droit/droit-civil/services-aux-etudiants
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Règlements scolaires,Règlements scolaires,https://www.uottawa.ca/faculte-droit/droit-civil/reglements-scolaires
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Prix et bourses,Prix et bourses,https://www.uottawa.ca/faculte-droit/droit-civil/prix-bourses
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Outils d'inscription,Outils d'inscription,https://www.uottawa.ca/faculte-droit/droit-civil/outils-inscription
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Cours et examens,Cours et examens,https://www.uottawa.ca/faculte-droit/droit-civil/cours-examens
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Concours de plaidoirie,Concours de plaidoirie,https://www.uottawa.ca/faculte-droit/droit-civil/concours-plaidoirie
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Enseignement clinique,Enseignement clinique,https://www.uottawa.ca/faculte-droit/droit-civil/enseignement-clinique
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Étudiants libres,Étudiants libres,https://www.uottawa.ca/faculte-droit/droit-civil/etudiants-speciaux
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Santé mentale et bien-être,Santé mentale et bien-être,https://www.uottawa.ca/faculte-droit/droit-civil/sante-mentale-bien-etre
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Accueil recherche,Accueil recherche,https://www.uottawa.ca/faculte-droit/droit-civil/recherche
 University of Ottawa,Department or Program,Faculté de droit - Droit civil,Programme de chercheuses et chercheurs invités,Programme de chercheuses et chercheurs invités,https://www.uottawa.ca/faculte-droit/droit-civil/recherche/programme-chercheurs-invites
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Revue générale de droit,Revue générale de droit,https://www.uottawa.ca/faculte-droit/droit-civil/revuegeneralededroit
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Jurivision,Jurivision,https://www.uottawa.ca/faculte-droit/droit-civil/jurivision
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Accueil - Diplômé·e·s,Accueil - Diplômé·e·s,https://www.uottawa.ca/faculte-droit/droit-civil/diplomees
 University of Ottawa,Department or Program,Faculté de droit - Droit civil,Programme de droit canadien,Programme de droit canadien,https://www.uottawa.ca/faculte-droit/common-law/programmes/programmes-combines/programme-droit-canadien
-University of Ottawa,Faculty or School,home Faculty of Law,,home Faculty of Law,https://www.uottawa.ca/faculty-law/
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Toutes les interventions médiatiques,Toutes les interventions médiatiques,https://www.uottawa.ca/faculte-droit/droit-civil/la-section-dans-les-medias
+University of Ottawa,Department or Program,Faculté de droit - Droit civil,Bibliothèque,Bibliothèque,https://www.uottawa.ca/bibliotheque/
 University of Ottawa,Department or Program,Faculty of Law - Common Law,Programme de droit canadien,Programme de droit canadien,https://www.uottawa.ca/faculty-law/common-law/programs/combined-programs/programme-droit-canadien
 University of Ottawa,Department or Program,Faculty of Law - Common Law,JD National Program,JD National Program,https://www.uottawa.ca/faculty-law/common-law/programs/jd-national-program
 University of Ottawa,Department or Program,Faculty of Law - Common Law,Law Practice Program,Law Practice Program,https://www.uottawa.ca/faculty-law/common-law/lpp
-University of Ottawa,Department or Program,Faculty of Law - Common Law,International Exchange Program,International Exchange Program,https://www.uottawa.ca/faculty-law/common-law/student-centre/international-exchange-program
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Common Law Student Centre,Common Law Student Centre,https://www.uottawa.ca/faculty-law/common-law/student-centre
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Financial aid and bursaries,Financial aid and bursaries,https://www.uottawa.ca/faculty-law/common-law/financial-aid-bursaries
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Indigenous Law and Legal Traditions,Indigenous Law and Legal Traditions,https://www.uottawa.ca/faculty-law/common-law/aboriginal-law
 University of Ottawa,Department or Program,Faculty of Law - Common Law,Entrepreneurship & Innovation Program,Entrepreneurship & Innovation Program,https://www.uottawa.ca/faculty-law/common-law/entrepreneurship-innovation-program
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Legal Writing,Legal Writing,https://www.uottawa.ca/faculty-law/common-law/legal-writing-academy
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Advocacy,Advocacy,https://www.uottawa.ca/faculty-law/common-law/advocacy
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Dispute Resolution and Professionalism,Dispute Resolution and Professionalism,https://www.uottawa.ca/faculty-law/common-law/dispute-resolution-professionalism
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Environmental Law,Environmental Law,https://www.uottawa.ca/faculty-law/common-law/centre-environmental-law-global-sustainability
+University of Ottawa,Department or Program,Faculty of Law - Common Law,International Law,International Law,https://www.uottawa.ca/faculty-law/common-law/international-law
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Social Justice,Social Justice,https://www.uottawa.ca/faculty-law/common-law/social-justice
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Research Home,Research Home,https://www.uottawa.ca/faculty-law/common-law/research
 University of Ottawa,Department or Program,Faculty of Law - Common Law,Visiting Scholars Program,Visiting Scholars Program,https://www.uottawa.ca/faculty-law/common-law/research/visiting-scholars-program-Greenberg-international-bursary
+University of Ottawa,Department or Program,Faculty of Law - Common Law,Technology Law,Technology Law,http://techlaw.uottawa.ca/
+University of Ottawa,Department or Program,Faculty of Law - Common Law,JD Programs,JD Programs,https://www.uottawa.ca/faculty-law/common-law/programs
+University of Ottawa,Department or Program,Faculty of Medicine,About the Faculty,About the Faculty,https://www.uottawa.ca/faculty-medicine/about-faculty
+University of Ottawa,Department or Program,Faculty of Medicine,Strategic Planning,Strategic Planning,https://www.uottawa.ca/faculty-medicine/strategic-planning
+University of Ottawa,Department or Program,Faculty of Medicine,Leadership Team,Leadership Team,https://www.uottawa.ca/faculty-medicine/leadership-team
+University of Ottawa,Department or Program,Faculty of Medicine,Policies and Bylaws,Policies and Bylaws,https://www.uottawa.ca/faculty-medicine/policies-and-bylaws
+University of Ottawa,Department or Program,Faculty of Medicine,History of the Faculty,History of the Faculty,https://www.uottawa.ca/faculty-medicine/history
+University of Ottawa,Department or Program,Faculty of Medicine,Institutional Partners,Institutional Partners,https://www.uottawa.ca/faculty-medicine/institutional-partners
+University of Ottawa,Department or Program,Faculty of Medicine,Why uOMed?,Why uOMed?,https://www.uottawa.ca/faculty-medicine/why-choose
+University of Ottawa,Department or Program,Faculty of Medicine,Undergraduate Medical Education,Undergraduate Medical Education,https://www.uottawa.ca/faculty-medicine/undergraduate-medical-education
+University of Ottawa,Department or Program,Faculty of Medicine,Postgraduate Medical Education,Postgraduate Medical Education,https://www.uottawa.ca/faculty-medicine/postgraduate-medical-education
+University of Ottawa,Institution,Faculty of Medicine,,Graduate and Postdoctoral Studies,https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral
 University of Ottawa,Institution,Faculty of Medicine,,MD-Graduate Studies Combined Program,https://www.uottawa.ca/faculty-medicine/md-phd
+University of Ottawa,Department or Program,Faculty of Medicine,Translational and Molecular Medicine,Translational and Molecular Medicine,https://www.uottawa.ca/faculty-medicine/translational-molecular
+University of Ottawa,Department or Program,Faculty of Medicine,Ophthalmic Medical Technology,Ophthalmic Medical Technology,https://www.uottawa.ca/faculty-medicine/ophthalmic-medical-technology
+University of Ottawa,Department or Program,Faculty of Medicine,PharmD,PharmD,https://www.uottawa.ca/faculty-medicine/pharmd
+University of Ottawa,Department or Program,Faculty of Medicine,Clinical Departments,Clinical Departments,https://www.uottawa.ca/faculty-medicine/clinical-departments
 University of Ottawa,Faculty or School,School of Epidemiology and Public Health,,School of Epidemiology and Public Health,https://www.uottawa.ca/faculty-medicine/epidemiology
 University of Ottawa,Faculty or School,School of Pharmaceutical Sciences,,School of Pharmaceutical Sciences,https://www.uottawa.ca/faculty-medicine/school-pharmaceutical-sciences
 University of Ottawa,Department or Program,Faculty of Medicine,"Department of Biochemistry Microbiology, Immunology","Department of Biochemistry Microbiology, Immunology",https://www.uottawa.ca/faculty-medicine/biochemistry-microbiology-immunology
 University of Ottawa,Department or Program,Faculty of Medicine,Department of Cellular Molecular Medicine,Department of Cellular Molecular Medicine,https://www.uottawa.ca/faculty-medicine/cellular-molecular
 University of Ottawa,Department or Program,Faculty of Medicine,Department of Innovation in Medical Education,Department of Innovation in Medical Education,https://www.uottawa.ca/faculty-medicine/department-innovation
-University of Ottawa,Faculty or School,Support faculty initiatives,,Support faculty initiatives,https://give.uottawa.ca/page/162065/donate/1?_gl=1*1jmbz5y*_gcl_au*ODc3NDE4MDEzLjE3NDg5NzMwNzkuMTExNTc0MDQ1OS4xNzUzMjgwNzExLjE3NTMyODA3MTM.*_ga*MTUwNTcyNDc4OC4xNzQ4OTczMDc5*_ga_GKVJ53FL3H*czE3NTM4Nzc1OTYkbzEwMCRnMSR0MTc1Mzg3ODUyNSRqNjAkbDAkaDEzNjIzNjEyMg..*_ga_JLV9VPE7GX*czE3NTM4Nzc1OTckbzg0JGcxJHQxNzUzODc4NTIzJGoxJGwwJGgxNTM3NjYxOTky
+University of Ottawa,Department or Program,Faculty of Medicine,Research and Innovation,Research and Innovation,https://www.uottawa.ca/faculty-medicine/research-and-innovation
+University of Ottawa,Department or Program,Faculty of Medicine,Centre for innovation in Medical Education,Centre for innovation in Medical Education,https://www.uottawa.ca/faculty-medicine/centre-innovation-medical-education
+University of Ottawa,Department or Program,Faculty of Medicine,Learner Experience Office,Learner Experience Office,https://www.uottawa.ca/faculty-medicine/learner-experience-office
+University of Ottawa,Department or Program,Faculty of Medicine,Francophone Affairs,Francophone Affairs,https://www.uottawa.ca/faculty-medicine/francophone-affairs
+University of Ottawa,Department or Program,Faculty of Medicine,International and Global Health Office,International and Global Health Office,https://www.uottawa.ca/faculty-medicine/international-global-health-office
+University of Ottawa,Department or Program,Faculty of Medicine,Office of Social Accountability,Office of Social Accountability,https://www.uottawa.ca/faculty-medicine/social-accountability
+University of Ottawa,Department or Program,Faculty of Medicine,Wellness Supports,Wellness Supports,https://www.uottawa.ca/faculty-medicine/wellness-supports
+University of Ottawa,Department or Program,Faculty of Medicine,Report a concern,Report a concern,https://www.uottawa.ca/faculty-medicine/report-concern
+University of Ottawa,Department or Program,Faculty of Medicine,Human Resources,Human Resources,https://www.uottawa.ca/faculty-medicine/human-resources
+University of Ottawa,Department or Program,Faculty of Medicine,Facility Management,Facility Management,https://www.uottawa.ca/faculty-medicine/facility-management
+University of Ottawa,Department or Program,Faculty of Medicine,"Health, Safety and Risk Management","Health, Safety and Risk Management",https://www.uottawa.ca/faculty-medicine/health-safety
+University of Ottawa,Department or Program,Faculty of Medicine,Clinical Placement Risk Management,Clinical Placement Risk Management,https://www.uottawa.ca/faculty-medicine/cprm
+University of Ottawa,Department or Program,Faculty of Medicine,Procurement and Logistics,Procurement and Logistics,https://www.uottawa.ca/faculty-medicine/procurement-logistics
+University of Ottawa,Department or Program,Faculty of Medicine,Information Management,Information Management,https://www.uottawa.ca/faculty-medicine/information-management
+University of Ottawa,Department or Program,Faculty of Medicine,External Relations,External Relations,https://www.uottawa.ca/faculty-medicine/external-relations
+University of Ottawa,Department or Program,Faculty of Medicine,Marketing and Communications,Marketing and Communications,https://www.uottawa.ca/faculty-medicine/marketing-communications-office
+University of Ottawa,Department or Program,Faculty of Medicine,Awards and Prizes,Awards and Prizes,https://www.uottawa.ca/faculty-medicine/awards-prizes
+University of Ottawa,Department or Program,Faculty of Medicine,Translational and Molecular Medicine,Translational and Molecular Medicine,https://www.uottawa.ca/faculty-medicine/translational-molecular-old
+University of Ottawa,Institution,Faculty of Medicine,,Graduate and Postdoctoral Studies,https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral-archived
+University of Ottawa,Department or Program,Faculty of Science,Governance and by-laws,Governance and by-laws,https://www.uottawa.ca/faculty-science/administration-governance
+University of Ottawa,Department or Program,Faculty of Science,Leadership team,Leadership team,https://www.uottawa.ca/faculty-science/leadership-team
+University of Ottawa,Department or Program,Faculty of Science,"Equity, diversity and inclusion","Equity, diversity and inclusion",https://www.uottawa.ca/faculty-science/equity-diversity-inclusion
+University of Ottawa,Department or Program,Faculty of Science,Awards and recognition,Awards and recognition,https://www.uottawa.ca/faculty-science/awards-recognition
+University of Ottawa,Department or Program,Faculty of Science,Professor directories,Professor directories,https://www.uottawa.ca/faculty-science/professors
 University of Ottawa,Department or Program,Faculty of Science,Department of Biology,Department of Biology,https://www.uottawa.ca/faculty-science/biology
 University of Ottawa,Department or Program,Faculty of Science,Department of Chemistry and Biomolecular Sciences,Department of Chemistry and Biomolecular Sciences,https://www.uottawa.ca/faculty-science/chemistry-biomolecular-sciences
 University of Ottawa,Department or Program,Faculty of Science,Department of Earth and Environmental Sciences,Department of Earth and Environmental Sciences,https://www.uottawa.ca/faculty-science/earth-environmental-sciences
 University of Ottawa,Department or Program,Faculty of Science,Department of Mathematics and Statistics,Department of Mathematics and Statistics,https://www.uottawa.ca/faculty-science/mathematics-statistics
 University of Ottawa,Department or Program,Faculty of Science,Department of Physics,Department of Physics,https://www.uottawa.ca/faculty-science/physics
-University of Ottawa,Faculty or School,Research at the Faculty of Science,,Research at the Faculty of Science,https://www.uottawa.ca/faculty-science/research
+University of Ottawa,Institution,Faculty of Science,,Undergraduate studies,https://www.uottawa.ca/faculty-science/undergraduate-studies
+University of Ottawa,Institution,Faculty of Science,,Graduate studies,https://www.uottawa.ca/faculty-science/graduate-studies
+University of Ottawa,Department or Program,Faculty of Science,Student hub,Student hub,https://www.uottawa.ca/faculty-science/student-hub
+University of Ottawa,Department or Program,Faculty of Science,Research at the Faculty of Science,Research at the Faculty of Science,https://www.uottawa.ca/faculty-science/research
+University of Ottawa,Department or Program,Faculty of Science,Entrepreneurial pathways,Entrepreneurial pathways,https://www.uottawa.ca/faculty-science/entrepreneurship-innovation
 University of Ottawa,Department or Program,Faculty of Science,Artist-in-Residence Program,Artist-in-Residence Program,https://www.uottawa.ca/faculty-science/entrepreneurship-innovation/artist-residence-program
+University of Ottawa,Department or Program,Faculty of Science,Facility Management Office,Facility Management Office,https://www.uottawa.ca/faculty-science/facility-management-office
+University of Ottawa,Department or Program,Faculty of Science,Health and safety,Health and safety,https://www.uottawa.ca/faculty-science/health-safety
+University of Ottawa,Department or Program,Faculty of Science,Computer support group,Computer support group,https://www.uottawa.ca/faculty-science/computer-support-group
+University of Ottawa,Department or Program,Faculty of Science,Science Store,Science Store,https://www.uottawa.ca/faculty-science/science-store
+University of Ottawa,Department or Program,Faculty of Science,Electronics shop,Electronics shop,https://www.uottawa.ca/faculty-science/electronics-shop
+University of Ottawa,Department or Program,Faculty of Science,Machine shop,Machine shop,https://www.uottawa.ca/faculty-science/machine-shop
+University of Ottawa,Department or Program,Faculty of Social Sciences,Dean,Dean,https://www.uottawa.ca/faculty-social-sciences/dean
+University of Ottawa,Institution,Faculty of Social Sciences,,"Vice-Dean, Undergraduate Studies",https://www.uottawa.ca/faculty-social-sciences/vice-dean-undergraduate-studies
+University of Ottawa,Institution,Faculty of Social Sciences,,"Vice-Dean, Graduate Studies",https://www.uottawa.ca/faculty-social-sciences/vice-dean-graduate-studies
+University of Ottawa,Department or Program,Faculty of Social Sciences,"Vice-Dean, Research and Professional Development","Vice-Dean, Research and Professional Development",https://www.uottawa.ca/faculty-social-sciences/vice-dean-research
+University of Ottawa,Department or Program,Faculty of Social Sciences,"Vice-Dean, Governance and Internationalization","Vice-Dean, Governance and Internationalization",https://www.uottawa.ca/faculty-social-sciences/vice-dean-governance-internationalization
+University of Ottawa,Department or Program,Faculty of Social Sciences,Indigenous,Indigenous,https://www.uottawa.ca/faculty-social-sciences/indigenous
+University of Ottawa,Department or Program,Faculty of Social Sciences,Governance,Governance,https://www.uottawa.ca/faculty-social-sciences/governance
+University of Ottawa,Department or Program,Faculty of Social Sciences,Awards,Awards,https://www.uottawa.ca/faculty-social-sciences/awards
+University of Ottawa,Department or Program,Faculty of Social Sciences,Personnel,Personnel,https://www.uottawa.ca/faculty-social-sciences/personnel
+University of Ottawa,Department or Program,Faculty of Social Sciences,Find a professor,Find a professor,https://www.uottawa.ca/uniweb/?unit=26&lang=en&title=Professor
+University of Ottawa,Department or Program,Faculty of Social Sciences,Criminology,Criminology,https://www.uottawa.ca/faculty-social-sciences/criminology
+University of Ottawa,Department or Program,Faculty of Social Sciences,Economics,Economics,https://www.uottawa.ca/faculty-social-sciences/economics
+University of Ottawa,Department or Program,Faculty of Social Sciences,Feminist and Gender Studies,Feminist and Gender Studies,https://www.uottawa.ca/faculty-social-sciences/feminist-gender-studies
+University of Ottawa,Department or Program,Faculty of Social Sciences,International Development and Global Studies,International Development and Global Studies,https://www.uottawa.ca/faculty-social-sciences/international-development-global-studies
+University of Ottawa,Department or Program,Faculty of Social Sciences,Political Studies,Political Studies,https://www.uottawa.ca/faculty-social-sciences/political-studies
+University of Ottawa,Department or Program,Faculty of Social Sciences,Psychology,Psychology,https://www.uottawa.ca/faculty-social-sciences/psychology
+University of Ottawa,Department or Program,Faculty of Social Sciences,Public and International Affairs,Public and International Affairs,https://www.uottawa.ca/faculty-social-sciences/public-international-affairs
+University of Ottawa,Department or Program,Faculty of Social Sciences,Social Work,Social Work,https://www.uottawa.ca/faculty-social-sciences/social-work
+University of Ottawa,Department or Program,Faculty of Social Sciences,Sociological and Anthropological Studies,Sociological and Anthropological Studies,https://www.uottawa.ca/faculty-social-sciences/sociological-anthropological-studies
+University of Ottawa,Department or Program,Faculty of Social Sciences,Student Hub,Student Hub,https://www.uottawa.ca/faculty-social-sciences/student-hub
+University of Ottawa,Department or Program,Faculty of Social Sciences,Research at the Faculty,Research at the Faculty,https://www.uottawa.ca/faculty-social-sciences/research
+University of Ottawa,Department or Program,Faculty of Social Sciences,International,International,https://www.uottawa.ca/faculty-social-sciences/international
+University of Ottawa,Department or Program,Faculty of Social Sciences,View our Programs,View our Programs,https://www.uottawa.ca/faculty-social-sciences/programs
+University of Ottawa,Department or Program,Faculty of Social Sciences,Faculty Outreach,Faculty Outreach,https://www.uottawa.ca/faculty-social-sciences/outreach
+University of Ottawa,Department or Program,Faculté des arts,En bref,En bref,https://www.uottawa.ca/faculte-arts/en-savoir-plus
+University of Ottawa,Department or Program,Faculté des arts,Équipe de leadership,Équipe de leadership,https://www.uottawa.ca/faculte-arts/decanat
+University of Ottawa,Department or Program,Faculté des arts,Gouvernance,Gouvernance,https://www.uottawa.ca/faculte-arts/gouvernance-admin
+University of Ottawa,Department or Program,Faculté des arts,Prix,Prix,https://www.uottawa.ca/faculte-arts/prix
+University of Ottawa,Department or Program,Faculté des arts,Communiquez avec nous,Communiquez avec nous,https://www.uottawa.ca/faculte-arts/contactez-nous
+University of Ottawa,Department or Program,Faculté des arts,Bureau du premier cycle,Bureau du premier cycle,https://www.uottawa.ca/faculte-arts/vie-etudiante-services
+University of Ottawa,Institution,Faculté des arts,,Bureau d'études supérieures,https://www.uottawa.ca/faculte-arts/bureau-etudes-superieures
+University of Ottawa,Department or Program,Faculté des arts,Département d'études anciennes et sciences des religions,Département d'études anciennes et sciences des religions,https://www.uottawa.ca/faculte-arts/etudes-anciennes-sciences-religions
 University of Ottawa,Department or Program,Faculté des arts,Département de communication,Département de communication,https://www.uottawa.ca/faculte-arts/communication
 University of Ottawa,Department or Program,Faculté des arts,Département d'English,Département d'English,https://www.uottawa.ca/faculte-arts/english
 University of Ottawa,Department or Program,Faculté des arts,"Département de géographie, environnement et géomatique","Département de géographie, environnement et géomatique",https://www.uottawa.ca/faculte-arts/geographie-environnement-geomatique
@@ -289,32 +626,184 @@ University of Ottawa,Faculty or School,École des sciences de l'information,,Éc
 University of Ottawa,Department or Program,Faculté des arts,Département de théâtre,Département de théâtre,https://www.uottawa.ca/faculte-arts/theatre
 University of Ottawa,Faculty or School,École de traduction et d'interprétation,,École de traduction et d'interprétation,https://www.uottawa.ca/faculte-arts/traduction-interpretation
 University of Ottawa,Department or Program,Faculté des arts,Département d'arts visuels,Département d'arts visuels,https://www.uottawa.ca/faculte-arts/arts-visuels
+University of Ottawa,Department or Program,Faculté des arts,Institut de recherche et d’études autochtones,Institut de recherche et d’études autochtones,https://www.uottawa.ca/faculte-arts/institut-recherche-etudes-autochtones
+University of Ottawa,Department or Program,Faculté des arts,Recherche,Recherche,https://www.uottawa.ca/faculte-arts/recherche-partenariats
+University of Ottawa,Department or Program,Faculté des arts,Les laboratoires d’innovation,Les laboratoires d’innovation,https://www.uottawa.ca/faculte-arts/laboratoires-dinnovation-faculte-arts
+University of Ottawa,Department or Program,Faculté des arts,Projets et récipiendaires,Projets et récipiendaires,https://www.uottawa.ca/faculte-arts/fonds-pour-futur-apprentissage
+University of Ottawa,Department or Program,Faculté des arts,Carte,Carte,http://cartes.uottawa.ca/?building=smd
+University of Ottawa,Department or Program,Faculté de génie,Leadership et gouvernance,Leadership et gouvernance,https://www.uottawa.ca/faculte-genie/leadership-gouvernance
+University of Ottawa,Department or Program,Faculté de génie,Répertoire facultaire,Répertoire facultaire,https://www.uottawa.ca/faculte-genie/repertoire
+University of Ottawa,Department or Program,Faculté de génie,Prix,Prix,https://www.uottawa.ca/faculte-genie/prix
+University of Ottawa,Department or Program,Faculté de génie,Agréments,Agréments,https://www.uottawa.ca/faculte-genie/agrement
+University of Ottawa,Department or Program,Faculté de génie,"Équité, diversité et inclusion","Équité, diversité et inclusion",https://www.uottawa.ca/faculte-genie/equite-diversite-inclusion
+University of Ottawa,Department or Program,Faculté de génie,Génie chimique et biologique,Génie chimique et biologique,https://www.uottawa.ca/faculte-genie/departement-genie-chimique-biologique
+University of Ottawa,Department or Program,Faculté de génie,Génie civil,Génie civil,https://www.uottawa.ca/faculte-genie/departement-genie-civil
+University of Ottawa,Department or Program,Faculté de génie,Génie mécanique,Génie mécanique,https://www.uottawa.ca/faculte-genie/departement-genie-mecanique
 University of Ottawa,Faculty or School,École de conception et d'innovation pédagogique en génie,,École de conception et d'innovation pédagogique en génie,https://www.uottawa.ca/faculte-genie/ecole-conception-innovation-pedagogique-genie
 University of Ottawa,Faculty or School,École de science informatique et de génie électrique,,École de science informatique et de génie électrique,https://www.uottawa.ca/faculte-genie/ecole-science-informatique-genie-electrique
-University of Ottawa,Department or Program,Faculté de génie,Programme en ligne,Programme en ligne,https://www.uottawa.ca/faculte-genie/programmes-en-ligne
+University of Ottawa,Department or Program,Faculté de génie,Études de premier cycle,Études de premier cycle,https://www.uottawa.ca/faculte-genie/etudes-premier-cycle
+University of Ottawa,Institution,Faculté de génie,,Études supérieures,https://www.uottawa.ca/faculte-genie/etudes-superieures
+University of Ottawa,Department or Program,Faculté de génie,Programmes en ligne,Programmes en ligne,https://www.uottawa.ca/faculte-genie/programmes-en-ligne
+University of Ottawa,Department or Program,Faculté de génie,Carrefour étudiant,Carrefour étudiant,https://www.uottawa.ca/faculte-genie/carrefour-etudiant
+University of Ottawa,Department or Program,Faculté de génie,Recherche,Recherche,https://www.uottawa.ca/faculte-genie/recherche
+University of Ottawa,Department or Program,Faculté de génie,Entrepreneuriat et conception,Entrepreneuriat et conception,https://www.uottawa.ca/faculte-genie/centre-genie-entrepreneurial-conception
+University of Ottawa,Department or Program,Faculté de génie,Communauté diplomée,Communauté diplomée,https://www.uottawa.ca/faculte-genie/communaute-diplomee
+University of Ottawa,Department or Program,Faculté de génie,Partenariats,Partenariats,https://www.uottawa.ca/faculte-genie/partenariats
+University of Ottawa,Department or Program,Faculté de génie,Sensibilisation en génie,Sensibilisation en génie,https://www.uottawa.ca/faculte-genie/sensibilisation
 University of Ottawa,Faculty or School,École de vente en génie,,École de vente en génie,https://www.uottawa.ca/faculte-genie/etudes-superieures/programmes/ecole-vente
 University of Ottawa,Faculty or School,École d’entrepreneuriat Simon-Nehme,,École d’entrepreneuriat Simon-Nehme,https://www.uottawa.ca/faculte-genie/centre-genie-entrepreneurial-conception/ecole-ete-entrepreneuriat-simon-nehme
-University of Ottawa,Department or Program,Faculté de génie,Département de génie chimique et biologique,Département de génie chimique et biologique,https://www.uottawa.ca/faculte-genie/departement-genie-chimique-biologique
-University of Ottawa,Department or Program,Faculté de génie,Département de génie civil,Département de génie civil,https://www.uottawa.ca/faculte-genie/departement-genie-civil
-University of Ottawa,Department or Program,Faculté de génie,Département de génie mécanique,Département de génie mécanique,https://www.uottawa.ca/faculte-genie/departement-genie-mecanique
+University of Ottawa,Department or Program,Faculté de génie,Services de technologie de l'information de génie,Services de technologie de l'information de génie,https://www.uottawa.ca/faculte-genie/services-ti
+University of Ottawa,Department or Program,Faculté de génie,Santé et sécurité,Santé et sécurité,https://www.uottawa.ca/faculte-genie/sante-securite
+University of Ottawa,Department or Program,Faculté des sciences de la santé,En savoir plus sur nos programmes,En savoir plus sur nos programmes,https://www.uottawa.ca/faculte-sciences-sante/nos-programmes
+University of Ottawa,Department or Program,Faculté des sciences de la santé,École interdisciplinaire des sciences de la santé,École interdisciplinaire des sciences de la santé,https://www.uottawa.ca/faculte-sciences-sante/interdisciplinaire
 University of Ottawa,Faculty or School,École des sciences de l'activité physique,,École des sciences de l'activité physique,https://www.uottawa.ca/faculte-sciences-sante/activite-physique
 University of Ottawa,Faculty or School,École des sciences infirmières,,École des sciences infirmières,https://www.uottawa.ca/faculte-sciences-sante/sciences-infirmieres
 University of Ottawa,Faculty or School,École des sciences de la nutrition,,École des sciences de la nutrition,https://www.uottawa.ca/faculte-sciences-sante/nutrition
 University of Ottawa,Faculty or School,École des sciences de la réadaptation,,École des sciences de la réadaptation,https://www.uottawa.ca/faculte-sciences-sante/readaptation
+University of Ottawa,Department or Program,Faculté des sciences de la santé,Bureau des études,Bureau des études,https://www.uottawa.ca/faculte-sciences-sante/bureau-etudes
+University of Ottawa,Department or Program,Faculté des sciences de la santé,Centre de mentorat,Centre de mentorat,https://www.uottawa.ca/faculte-sciences-sante/centre-mentorat
+University of Ottawa,Department or Program,Faculté des sciences de la santé,Recherche,Recherche,https://www.uottawa.ca/faculte-sciences-sante/recherche
+University of Ottawa,Department or Program,Faculté des sciences de la santé,Exigences de la formation pratique,Exigences de la formation pratique,https://www.uottawa.ca/faculte-sciences-sante/formation-clinique
+University of Ottawa,Department or Program,Faculté des sciences de la santé,Notre communauté diplômée,Notre communauté diplômée,https://www.uottawa.ca/faculte-sciences-sante/notre-communaute-diplomee
+University of Ottawa,Department or Program,Faculté des sciences de la santé,Plus d’information sur nos initiatives,Plus d’information sur nos initiatives,https://www.uottawa.ca/faculte-sciences-sante/equite-diversite-et-inclusion
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Corps professoral,Corps professoral,https://www.uottawa.ca/faculte-droit/common-law/corps-professoral
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Aperçu des programmes,Aperçu des programmes,https://www.uottawa.ca/faculte-droit/common-law/programmes
 University of Ottawa,Department or Program,Faculté de droit - Common Law,Programme de pratique du droit,Programme de pratique du droit,https://www.uottawa.ca/faculte-droit/common-law/ppd
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Centre étudiant,Centre étudiant,https://www.uottawa.ca/faculte-droit/common-law/centre-etudiant
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Aide financière et bourses,Aide financière et bourses,https://www.uottawa.ca/faculte-droit/common-law/aide-financiere-bourses
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Centre de développement de carrière,Centre de développement de carrière,https://www.uottawa.ca/faculte-droit/common-law/centre-developpement-carriere
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Droit des autochtones et traditions juridiques autochtones,Droit des autochtones et traditions juridiques autochtones,https://www.uottawa.ca/faculte-droit/common-law/droit-autochtones
 University of Ottawa,Department or Program,Faculté de droit - Common Law,Programme d’entrepreneuriat et d’innovation,Programme d’entrepreneuriat et d’innovation,https://www.uottawa.ca/faculte-droit/common-law/entrepreneurship-innovation-program
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Legal Writing Academy (anglais seulement),Legal Writing Academy (anglais seulement),https://www.uottawa.ca/faculte-droit/common-law/legal-writing-academy
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Plaidoirie,Plaidoirie,https://www.uottawa.ca/faculte-droit/common-law/plaidoirie
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Résolution de différends et professionnalisme,Résolution de différends et professionnalisme,https://www.uottawa.ca/faculte-droit/common-law/resolution-differends-professionnalisme
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Droit de l'environnement,Droit de l'environnement,https://www.uottawa.ca/faculte-droit/common-law/centre-droit-environnement-durabilite-mondiale
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Droit international,Droit international,https://www.uottawa.ca/faculte-droit/common-law/droit-international
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Justice sociale,Justice sociale,https://www.uottawa.ca/faculte-droit/common-law/justice-sociale
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Accueil recherche,Accueil recherche,https://www.uottawa.ca/faculte-droit/common-law/recherche
 University of Ottawa,Department or Program,Faculté de droit - Common Law,Programme de chercheur(e)s invité(e)s,Programme de chercheur(e)s invité(e)s,https://www.uottawa.ca/faculte-droit/common-law/recherche/programme-chercheuses-chercheurs-invites-bourse-internationale-Greenberg
+University of Ottawa,Department or Program,Faculté de droit - Common Law,Droit et technologie,Droit et technologie,https://droittech.uottawa.ca/
+University of Ottawa,Department or Program,Faculté de médecine,Planification stratégique,Planification stratégique,https://www.uottawa.ca/faculte-medecine/planification-strategique
+University of Ottawa,Department or Program,Faculté de médecine,Équipe de leadership,Équipe de leadership,https://www.uottawa.ca/faculte-medecine/equipe-leadership
+University of Ottawa,Department or Program,Faculté de médecine,Règlements administratifs,Règlements administratifs,https://www.uottawa.ca/faculte-medecine/politiques-et-reglements
+University of Ottawa,Department or Program,Faculté de médecine,Histoire,Histoire,https://www.uottawa.ca/faculte-medecine/histoire
+University of Ottawa,Department or Program,Faculté de médecine,Partenaires institutionnels,Partenaires institutionnels,https://www.uottawa.ca/faculte-medecine/partenaires-institutionnels
+University of Ottawa,Department or Program,Faculté de médecine,Pourquoi uOMed?,Pourquoi uOMed?,https://www.uottawa.ca/faculte-medecine/pourquoi-choisir
+University of Ottawa,Department or Program,Faculté de médecine,Études médicales de premier cycle,Études médicales de premier cycle,https://www.uottawa.ca/faculte-medecine/premier-cycle-old
+University of Ottawa,Institution,Faculté de médecine,,Études médicales postdoctorales,https://www.uottawa.ca/faculte-medecine/etudes-medicales-postdoctorales
+University of Ottawa,Institution,Faculté de médecine,,Études supérieures et postdoctorales,https://www.uottawa.ca/faculte-medecine/superieures-postdoctorales
+University of Ottawa,Institution,Faculté de médecine,,Programmes combinés de médecine et d'études supérieures,https://www.uottawa.ca/faculte-medecine/md-troisieme-cycle
+University of Ottawa,Department or Program,Faculté de médecine,Médecine moléculaire et translationnelle,Médecine moléculaire et translationnelle,https://www.uottawa.ca/faculte-medecine/moleculaire-translationnelle-old
+University of Ottawa,Department or Program,Faculté de médecine,Technologie médicale en ophtalmologie,Technologie médicale en ophtalmologie,https://www.uottawa.ca/faculte-medecine/technologie-medicale-ophtalmologie
+University of Ottawa,Department or Program,Faculté de médecine,Pharm. D.,Pharm. D.,https://www.uottawa.ca/faculte-medecine/pharmd
+University of Ottawa,Department or Program,Faculté de médecine,Départements cliniques,Départements cliniques,https://www.uottawa.ca/faculte-medecine/departements-cliniques
+University of Ottawa,Department or Program,Faculté de médecine,École d'épidémiologie et de santé publique,École d'épidémiologie et de santé publique,https://www.uottawa.ca/faculte-medecine/epidemiologie
 University of Ottawa,Faculty or School,École des sciences pharmaceutiques,,École des sciences pharmaceutiques,https://www.uottawa.ca/faculte-medecine/ecole-sciences-pharmaceutiques
 University of Ottawa,Department or Program,Faculté de médecine,"Département de biochimie, microbiologie et immunologie","Département de biochimie, microbiologie et immunologie",https://www.uottawa.ca/faculte-medecine/biochimie-microbiologie-immunologie
 University of Ottawa,Department or Program,Faculté de médecine,Département de médecine cellulaire et moléculaire,Département de médecine cellulaire et moléculaire,https://www.uottawa.ca/faculte-medecine/cellulaire-moleculaire
 University of Ottawa,Department or Program,Faculté de médecine,Département d'innovation en éducation médicale,Département d'innovation en éducation médicale,https://www.uottawa.ca/faculte-medecine/departement-innovation
+University of Ottawa,Department or Program,Faculté de médecine,Recherche et innovation,Recherche et innovation,https://www.uottawa.ca/faculte-medecine/recherche-et-innovation
+University of Ottawa,Department or Program,Faculté de médecine,Centre d’innovation en éducation médicale,Centre d’innovation en éducation médicale,https://www.uottawa.ca/faculte-medecine/centre-innovation-education-medicale
+University of Ottawa,Department or Program,Faculté de médecine,Bureau du développement professionnel continu,Bureau du développement professionnel continu,https://www.uottawa.ca/faculte-medecine/formation-continue
+University of Ottawa,Department or Program,Faculté de médecine,Affaires professorales,Affaires professorales,https://www.uottawa.ca/faculte-medecine/affaires-professorales
+University of Ottawa,Department or Program,Faculté de médecine,Bureau d’expérience d’apprentissage,Bureau d’expérience d’apprentissage,https://www.uottawa.ca/faculte-medecine/bureau-experience-apprentissage
+University of Ottawa,Department or Program,Faculté de médecine,Affaires francophones,Affaires francophones,https://www.uottawa.ca/faculte-medecine/affaires-francophones
+University of Ottawa,Department or Program,Faculté de médecine,Bureau de l’internationalisation et de la santé mondiale,Bureau de l’internationalisation et de la santé mondiale,https://www.uottawa.ca/faculte-medecine/bureau-internationalisation-sante-mondiale
+University of Ottawa,Department or Program,Faculté de médecine,Bureau de la responsabilité sociale,Bureau de la responsabilité sociale,https://www.uottawa.ca/faculte-medecine/responsabilite-sociale
+University of Ottawa,Department or Program,Faculté de médecine,Soutien en matière de mieux-être,Soutien en matière de mieux-être,https://www.uottawa.ca/faculte-medecine/soutien-en-matiere-de-mieux-etre
+University of Ottawa,Department or Program,Faculté de médecine,Signalez une préoccupation,Signalez une préoccupation,https://www.uottawa.ca/faculte-medecine/signalez-preoccupation
+University of Ottawa,Department or Program,Faculté de médecine,Ressources humaines,Ressources humaines,https://www.uottawa.ca/faculte-medecine/ressources-humaines
+University of Ottawa,Department or Program,Faculté de médecine,Gestion de l'aménagement et des installations,Gestion de l'aménagement et des installations,https://www.uottawa.ca/faculte-medecine/ressources-physiques-installations
+University of Ottawa,Department or Program,Faculté de médecine,Gestion du risque et de la santé-sécurité,Gestion du risque et de la santé-sécurité,https://www.uottawa.ca/faculte-medecine/sante-securite
+University of Ottawa,Department or Program,Faculté de médecine,"Gestion du risque, stage clinique","Gestion du risque, stage clinique",https://www.uottawa.ca/faculte-medecine/grsc
+University of Ottawa,Department or Program,Faculté de médecine,Approvisionnements et logistique,Approvisionnements et logistique,https://www.uottawa.ca/faculte-medecine/approvisionnements-logistique
+University of Ottawa,Department or Program,Faculté de médecine,La gestion de l'information,La gestion de l'information,https://www.uottawa.ca/faculte-medecine/gestion-information
+University of Ottawa,Department or Program,Faculté de médecine,Relations extérieures,Relations extérieures,https://www.uottawa.ca/faculte-medecine/relations-exterieures
+University of Ottawa,Department or Program,Faculté de médecine,Bureau du marketing et des communications,Bureau du marketing et des communications,https://www.uottawa.ca/faculte-medecine/bureau-marketing-communications
+University of Ottawa,Department or Program,Faculté de médecine,Abonnez-vous au bulletin MedPoint,Abonnez-vous au bulletin MedPoint,https://www.uottawa.ca/faculte-medecine/inscription-medpoint-signup
+University of Ottawa,Department or Program,Faculté de médecine,Études médicales de premier cycle,Études médicales de premier cycle,https://www.uottawa.ca/faculte-medecine/etudes-medicales-premier-cycle
+University of Ottawa,Institution,Faculté de médecine,,Études médicales postdoctorales,https://www.uottawa.ca/faculte-medecine/etudes-medicales-postdoctorales-old2025
+University of Ottawa,Institution,Faculté de médecine,,Études supérieures et postdoctorales,https://www.uottawa.ca/faculte-medecine/superieures-postdoctorales-archived
+University of Ottawa,Department or Program,Faculté de médecine,Demande de participation de la doyenne à des événements,Demande de participation de la doyenne à des événements,https://www.uottawa.ca/faculte-medecine/demande-participation
+University of Ottawa,Department or Program,Faculté des sciences,Gouvernance et règlements,Gouvernance et règlements,https://www.uottawa.ca/faculte-sciences/administration-gouvernance
+University of Ottawa,Department or Program,Faculté des sciences,Équipe de leadership,Équipe de leadership,https://www.uottawa.ca/faculte-sciences/equipe-leadership
+University of Ottawa,Department or Program,Faculté des sciences,"Équité, diversité et inclusion","Équité, diversité et inclusion",https://www.uottawa.ca/faculte-sciences/equite-diversite-inclusion
+University of Ottawa,Department or Program,Faculté des sciences,Prix et distinctions,Prix et distinctions,https://www.uottawa.ca/faculte-sciences/prix-distinctions
+University of Ottawa,Department or Program,Faculté des sciences,Répertoires des professeurs,Répertoires des professeurs,https://www.uottawa.ca/faculte-sciences/professeurs
 University of Ottawa,Department or Program,Faculté des sciences,Département de biologie,Département de biologie,https://www.uottawa.ca/faculte-sciences/biologie
 University of Ottawa,Department or Program,Faculté des sciences,Département de chimie et sciences biomoléculaires,Département de chimie et sciences biomoléculaires,https://www.uottawa.ca/faculte-sciences/chimie-sciences-biomoleculaires
 University of Ottawa,Department or Program,Faculté des sciences,Département des sciences de la Terre et de l'environnement,Département des sciences de la Terre et de l'environnement,https://www.uottawa.ca/faculte-sciences/sciences-terre-environnement
 University of Ottawa,Department or Program,Faculté des sciences,Département de mathématiques et statistique,Département de mathématiques et statistique,https://www.uottawa.ca/faculte-sciences/mathematiques-statistique
 University of Ottawa,Department or Program,Faculté des sciences,Département de physique,Département de physique,https://www.uottawa.ca/faculte-sciences/physique
+University of Ottawa,Department or Program,Faculté des sciences,Études de premier cycle,Études de premier cycle,https://www.uottawa.ca/faculte-sciences/etudes-premier-cycle
+University of Ottawa,Institution,Faculté des sciences,,Études supérieures,https://www.uottawa.ca/faculte-sciences/etudes-superieures
+University of Ottawa,Department or Program,Faculté des sciences,Carrefour étudiant,Carrefour étudiant,https://www.uottawa.ca/faculte-sciences/carrefour-etudiant
+University of Ottawa,Department or Program,Faculté des sciences,Recherche à la Faculté des sciences,Recherche à la Faculté des sciences,https://www.uottawa.ca/faculte-sciences/recherche
+University of Ottawa,Department or Program,Faculté des sciences,Programmes entrepreneuriaux,Programmes entrepreneuriaux,https://www.uottawa.ca/faculte-sciences/entrepreneuriat-innovation
 University of Ottawa,Department or Program,Faculté des sciences,Programme de résidence artistique,Programme de résidence artistique,https://www.uottawa.ca/faculte-sciences/entrepreneuriat-innovation/programme-residence-artistique
-University of Toronto,Department or Program,,Work study program,Work study program,https://www.studentlife.utoronto.ca/work-study-program/
+University of Ottawa,Department or Program,Faculté des sciences,Gestion de l’aménagement et des installations,Gestion de l’aménagement et des installations,https://www.uottawa.ca/faculte-sciences/gestion-installations
+University of Ottawa,Department or Program,Faculté des sciences,Santé et sécurité,Santé et sécurité,https://www.uottawa.ca/faculte-sciences/sante-securite
+University of Ottawa,Department or Program,Faculté des sciences,Équipe de soutien informatique,Équipe de soutien informatique,https://www.uottawa.ca/faculte-sciences/equipe-soutie-informatique
+University of Ottawa,Department or Program,Faculté des sciences,Magasin des sciences,Magasin des sciences,https://www.uottawa.ca/faculte-sciences/magasin-sciences
+University of Ottawa,Department or Program,Faculté des sciences,Atelier d'électronique,Atelier d'électronique,https://www.uottawa.ca/faculte-sciences/atelier-electronique
+University of Ottawa,Department or Program,Faculté des sciences,Atelier d'usinage,Atelier d'usinage,https://www.uottawa.ca/faculte-sciences/atelier-usinage
+University of Ottawa,Department or Program,Faculté des sciences sociales,Décanat,Décanat,https://www.uottawa.ca/faculte-sciences-sociales/decanat
+University of Ottawa,Department or Program,Faculté des sciences sociales,"Vice-décanat, Études de premier cycle","Vice-décanat, Études de premier cycle",https://www.uottawa.ca/faculte-sciences-sociales/vice-decanat-etudes-premier-cycle
+University of Ottawa,Institution,Faculté des sciences sociales,,"Vice-décanat, Études supérieures",https://www.uottawa.ca/faculte-sciences-sociales/vice-decanat-etudes-superieures
+University of Ottawa,Department or Program,Faculté des sciences sociales,"Vice-décanat, Gouvernance et internationalisation","Vice-décanat, Gouvernance et internationalisation",https://www.uottawa.ca/faculte-sciences-sociales/vice-decanat-gouvernance-internationalisation
+University of Ottawa,Department or Program,Faculté des sciences sociales,Autochtone,Autochtone,https://www.uottawa.ca/faculte-sciences-sociales/autochtone
+University of Ottawa,Department or Program,Faculté des sciences sociales,Gouvernance,Gouvernance,https://www.uottawa.ca/faculte-sciences-sociales/gouvernance
+University of Ottawa,Department or Program,Faculté des sciences sociales,Prix,Prix,https://www.uottawa.ca/faculte-sciences-sociales/prix
+University of Ottawa,Department or Program,Faculté des sciences sociales,Personnel,Personnel,https://www.uottawa.ca/faculte-sciences-sociales/personnel
+University of Ottawa,Department or Program,Faculté des sciences sociales,Criminologie,Criminologie,https://www.uottawa.ca/faculte-sciences-sociales/criminologie
+University of Ottawa,Department or Program,Faculté des sciences sociales,Science économique,Science économique,https://www.uottawa.ca/faculte-sciences-sociales/science-economique
+University of Ottawa,Department or Program,Faculté des sciences sociales,Études féministes et de genre,Études féministes et de genre,https://www.uottawa.ca/faculte-sciences-sociales/etudes-feministes-genre
+University of Ottawa,Department or Program,Faculté des sciences sociales,Développement international et mondialisation,Développement international et mondialisation,https://www.uottawa.ca/faculte-sciences-sociales/developpement-international-mondialisation
+University of Ottawa,Department or Program,Faculté des sciences sociales,Études politiques,Études politiques,https://www.uottawa.ca/faculte-sciences-sociales/etudes-politiques
+University of Ottawa,Department or Program,Faculté des sciences sociales,Psychologie,Psychologie,https://www.uottawa.ca/faculte-sciences-sociales/psychologie
+University of Ottawa,Department or Program,Faculté des sciences sociales,Affaires publiques et internationales,Affaires publiques et internationales,https://www.uottawa.ca/faculte-sciences-sociales/affaires-publiques-internationales
+University of Ottawa,Department or Program,Faculté des sciences sociales,Travail social,Travail social,https://www.uottawa.ca/faculte-sciences-sociales/travail-social
+University of Ottawa,Department or Program,Faculté des sciences sociales,Études sociologiques et anthropologiques,Études sociologiques et anthropologiques,https://www.uottawa.ca/faculte-sciences-sociales/etudes-sociologiques-anthropologiques
+University of Ottawa,Department or Program,Faculté des sciences sociales,Carrefour étudiant,Carrefour étudiant,https://www.uottawa.ca/faculte-sciences-sociales/carrefour-etudiant
+University of Ottawa,Department or Program,Faculté des sciences sociales,Recherche à la Faculté,Recherche à la Faculté,https://www.uottawa.ca/faculte-sciences-sociales/recherche
+University of Ottawa,Department or Program,Faculté des sciences sociales,International,International,https://www.uottawa.ca/faculte-sciences-sociales/international
+University of Ottawa,Department or Program,Faculté des sciences sociales,Voir nos programmes,Voir nos programmes,https://www.uottawa.ca/faculte-sciences-sociales/programmes
+University of Ottawa,Department or Program,Faculté des sciences sociales,Sensibilisation aux sciences sociales,Sensibilisation aux sciences sociales,https://www.uottawa.ca/faculte-sciences-sociales/sensibilisation
+University of Ottawa,Department or Program,École de gestion Telfer,Université d'Ottawa,Université d'Ottawa,https://www.uottawa.ca/fr
+University of Ottawa,Department or Program,École de gestion Telfer,Répertoire,Répertoire,https://telfer.uottawa.ca/fr/repertoire/
+University of Ottawa,Department or Program,École de gestion Telfer,Carrefour du savoir Telfer,Carrefour du savoir Telfer,https://telfer.uottawa.ca/fr/carrefour-du-savoir-telfer/
+University of Ottawa,Department or Program,École de gestion Telfer,Bureau de la recherche,Bureau de la recherche,https://telfer.uottawa.ca/fr/research/
+University of Ottawa,Department or Program,École de gestion Telfer,Notre communauté,Notre communauté,https://telfer.uottawa.ca/fr/notre-communaute/
+University of Ottawa,Department or Program,École de gestion Telfer,Bibliothèque de gestion,Bibliothèque de gestion,https://telfer.uottawa.ca/fr/bibliotheque-de-gestion/
+University of Ottawa,Department or Program,École de gestion Telfer,Laboratoire de recherche et d’apprentissage en finance,Laboratoire de recherche et d’apprentissage en finance,https://telfer.uottawa.ca/fr/laboratoire-de-recherche-et-d-apprentissage-en-finance/
+University of Ottawa,Department or Program,École de gestion Telfer,La marque Telfer,La marque Telfer,https://telfer.uottawa.ca/fr/marque/
+University of Ottawa,Department or Program,École de gestion Telfer,Contactez-nous,Contactez-nous,https://telfer.uottawa.ca/fr/contact/
+University of Ottawa,Department or Program,École de gestion Telfer,Nos piliers pour un meilleur Canada,Nos piliers pour un meilleur Canada,https://telfer.uottawa.ca/fr/meilleur-canada/
+University of Ottawa,Department or Program,École de gestion Telfer,Telfer Kanata-Nord,Telfer Kanata-Nord,https://telfer.uottawa.ca/fr/telfer-kanata-nord/
+University of Ottawa,Department or Program,École de gestion Telfer,Cabinet de leadership stratégique,Cabinet de leadership stratégique,https://telfer.uottawa.ca/fr/cabinet-de-leadership-strategique/
+University of Ottawa,Department or Program,École de gestion Telfer,Conseil consultatif des programmes de santé,Conseil consultatif des programmes de santé,https://telfer.uottawa.ca/fr/conseil-consultatif-des-programmes-de-sante/
+University of Ottawa,Department or Program,École de gestion Telfer,Aperçu des programmes &rsaquo;,Aperçu des programmes &rsaquo;,https://telfer.uottawa.ca/fr/programmes/
+University of Ottawa,Department or Program,École de gestion Telfer,B.Com. — Baccalauréat en sciences commerciales,B.Com. — Baccalauréat en sciences commerciales,https://telfer.uottawa.ca/fr/bcom/
+University of Ottawa,Department or Program,École de gestion Telfer,Microprogrammes de premier cycle,Microprogrammes de premier cycle,https://telfer.uottawa.ca/fr/microprogrammes/
+University of Ottawa,Department or Program,École de gestion Telfer,Certificats de premier cycle,Certificats de premier cycle,https://telfer.uottawa.ca/fr/certificats-du-premier-cycle/
+University of Ottawa,Department or Program,École de gestion Telfer,Académies d’été,Académies d’été,https://telfer.uottawa.ca/fr/academies-dete/
+University of Ottawa,Department or Program,École de gestion Telfer,MBA — Maîtrise en administration des affaires,MBA — Maîtrise en administration des affaires,https://telfer.uottawa.ca/fr/mba/
+University of Ottawa,Department or Program,École de gestion Telfer,Microprogramme en gestion financière et comptable intégrée,Microprogramme en gestion financière et comptable intégrée,https://telfer.uottawa.ca/fr/microprogramme-en-gestion-financiere-et-comptable-integree-a-distance/
+University of Ottawa,Department or Program,École de gestion Telfer,MGSS — Maîtrise en gestion des services de santé,MGSS — Maîtrise en gestion des services de santé,https://telfer.uottawa.ca/fr/mha/
+University of Ottawa,Department or Program,École de gestion Telfer,M.Sc. en gestion — Maîtrise ès sciences en gestion,M.Sc. en gestion — Maîtrise ès sciences en gestion,https://telfer.uottawa.ca/fr/mscmgt/
+University of Ottawa,Department or Program,École de gestion Telfer,Ph.D. — Doctorat en gestion,Ph.D. — Doctorat en gestion,https://telfer.uottawa.ca/fr/phd/
+University of Ottawa,Department or Program,École de gestion Telfer,MBA pour cadres,MBA pour cadres,https://telfer.uottawa.ca/fr/emba/
+University of Ottawa,Department or Program,École de gestion Telfer,MBA international pour cadres au Maroc,MBA international pour cadres au Maroc,https://telfer.uottawa.ca/fr/mba-international-pour-cadres-au-maroc
+University of Ottawa,Department or Program,École de gestion Telfer,MGSS pour cadres,MGSS pour cadres,https://telfer.uottawa.ca/fr/mgss-pour-cadres/
+University of Ottawa,Department or Program,École de gestion Telfer,Programmes pour cadres,Programmes pour cadres,https://telfer.uottawa.ca/fr/executiveprograms/
+University of Ottawa,Department or Program,École de gestion Telfer,Étudiants,Étudiants,https://telfer.uottawa.ca/fr/etudiants/
+University of Ottawa,Department or Program,École de gestion Telfer,Diplômés,Diplômés,https://telfer.uottawa.ca/fr/telfer-ensemble-communaute-des-diplomee-et-diplome/
+University of Ottawa,Department or Program,École de gestion Telfer,Professeurs et personnel,Professeurs et personnel,https://telfer.uottawa.ca/fr/professeurs-et-personnel-administratif/
+University of Ottawa,Department or Program,École de gestion Telfer,Employeurs,Employeurs,https://telfer.uottawa.ca/fr/employeurs/
+University of Ottawa,Department or Program,École de gestion Telfer,Donnez,Donnez,https://telfer.uottawa.ca/fr/donnez/
+University of Ottawa,Department or Program,École de gestion Telfer,M.Sc. S.S. Maîtrise ès sciences en systèmes de santé,M.Sc. S.S. Maîtrise ès sciences en systèmes de santé,https://telfer.uottawa.ca/fr/mschs/
+University of Ottawa,Department or Program,École de gestion Telfer,Études interdisciplinaires,Études interdisciplinaires,https://telfer.uottawa.ca/fr/etudes-interdisciplinaires/
+University of Ottawa,Department or Program,École de gestion Telfer,Notre ouverture sur le monde,Notre ouverture sur le monde,https://telfer.uottawa.ca/fr/notre-ouverture-sur-le-monde/
 Concordia University,Faculty or School,Faculty of Arts and Science,,Faculty of Arts and Science,https://www.concordia.ca/artsci.html
 Concordia University,Faculty or School,Faculty of Fine Arts,,Faculty of Fine Arts,https://www.concordia.ca/finearts.html
 Concordia University,Institution,,,School of Graduate Studies,https://www.concordia.ca/gradstudies.html
@@ -324,17 +813,39 @@ Concordia University,Faculty or School,Faculty of Fine Arts,,Faculty of Fine Art
 Concordia University,Institution,,,School of Graduate Studies,https://www.concordia.ca/gradstudies/future-students/programs.html
 Concordia University,Faculty or School,School of Irish Studies,,School of Irish Studies,https://www.concordia.ca/artsci/irish-studies.html
 Concordia University,Faculty or School,School of Community and Public Affairs,,School of Community and Public Affairs,https://www.concordia.ca/artsci/scpa.html
-Concordia University,Institution,,,Why grad school,https://www.concordia.ca/gradstudies/future-students/why-grad-school.html
-Concordia University,Department or Program,,Discover the individualized program,Discover the individualized program,https://www.concordia.ca/gradstudies/future-students/programs/individualized.html
-Concordia University,Department or Program,About the School,Bachelor program,Bachelor program,https://www.concordia.ca/jmsb/programs/undergraduate/bachelor.html
-Concordia University,Faculty or School,About the School,,About the School,https://www.concordia.ca/jmsb/about.html
-Concordia University,Faculty or School,More on research at the Gina Cody School,,More on research at the Gina Cody School,https://www.concordia.ca/ginacody/research.html
-Concordia University,Faculty or School,About the School,,About the School,https://www.concordia.ca/ginacody/about.html
+Concordia University,Department or Program,,Department of Cybersecurity and Intelligent Systems Engineering (CISE),Department of Cybersecurity and Intelligent Systems Engineering (CISE),https://www.concordia.ca/ginacody/cybersecurity-intelligent-systems-eng/programs.html
+Concordia University,Department or Program,Faculty of Arts and Science,Student Hub,Student Hub,https://www.concordia.ca/students.html
+Concordia University,Department or Program,Faculty of Arts and Science,IT services,IT services,https://www.concordia.ca/it.html
+Concordia University,Department or Program,Faculty of Arts and Science,Printing,Printing,https://www.concordia.ca/print.html
+Concordia University,Department or Program,Faculty of Arts and Science,Research overview,Research overview,https://www.concordia.ca/artsci/research.html
+Concordia University,Department or Program,Faculty of Arts and Science,Resources overview,Resources overview,https://www.concordia.ca/artsci/students.html
+Concordia University,Department or Program,Faculty of Arts and Science,Centre for Teaching and Learning,Centre for Teaching and Learning,https://www.concordia.ca/ctl.html
+Concordia University,Department or Program,Faculty of Fine Arts,Academics overview,Academics overview,https://www.concordia.ca/finearts/academics.html
+Concordia University,Department or Program,Faculty of Fine Arts,Research overview,Research overview,https://www.concordia.ca/finearts/research-creation.html
+Concordia University,Department or Program,Faculty of Fine Arts,Milieux Institute,Milieux Institute,https://milieux.concordia.ca/
+Concordia University,Department or Program,Faculty of Fine Arts,All shops & studios,All shops & studios,https://www.concordia.ca/finearts/shops-studios.html
+Concordia University,Department or Program,Faculty of Fine Arts,Centre for Digital Arts (CDA),Centre for Digital Arts (CDA),https://www.concordia.ca/finearts/cda.html
+Concordia University,Department or Program,Faculty of Fine Arts,Funding overview,Funding overview,https://www.concordia.ca/finearts/funding-awards.html
 Concordia University,Department or Program,Faculty of Fine Arts,Travel Grants to Undergraduate Students Program,Travel Grants to Undergraduate Students Program,https://www.concordia.ca/finearts/funding-awards/travel-grants-for-undergraduate-students.html
-Concordia University,Department or Program,About the School,Department of Cybersecurity and Intelligent Systems Engineering (CISE),Department of Cybersecurity and Intelligent Systems Engineering (CISE),https://www.concordia.ca/ginacody/cybersecurity-intelligent-systems-eng/programs.html
-Concordia University,Department or Program,,Concordia Student Exchange program,Concordia Student Exchange program,https://www.concordia.ca/students/exchanges/csep.html
-Concordia University,Faculty or School,Find faculty by research interest,,Find faculty by research interest,https://www.concordia.ca/ginacody/research/expertise.html
-McGill University,Faculty or School,Desautels Faculty of Management,,Desautels Faculty of Management,https://www.mcgill.ca/faculties/desautels-faculty-management
+Concordia University,Department or Program,Faculty of Fine Arts,Student life overview,Student life overview,https://www.concordia.ca/finearts/student-life.html
+Concordia University,Department or Program,Faculty of Fine Arts,Discover the School of Performance,Discover the School of Performance,https://www.concordia.ca/finearts/performance.html
+Concordia University,Department or Program,Faculty of Fine Arts,Art Volt,Art Volt,https://www.concordia.ca/finearts/art-volt.html
+Concordia University,Department or Program,School of Health,Members,Members,https://www.concordia.ca/schoolofhealth/membership.html
+Concordia University,Department or Program,School of Health,Research overview,Research overview,https://www.concordia.ca/schoolofhealth/research.html
+Concordia University,Department or Program,School of Health,Opportunities overview,Opportunities overview,https://www.concordia.ca/schoolofhealth/for-students.html
+Concordia University,Department or Program,School of Health,For the public,For the public,https://www.concordia.ca/schoolofhealth/for-public.html
+Concordia University,Department or Program,School of Health,PERFORM,PERFORM,https://www.concordia.ca/schoolofhealth/perform.html
+Concordia University,Department or Program,Faculty of Arts and Science,Interdisciplinary studies,Interdisciplinary studies,https://www.concordia.ca/artsci/programs/interdisciplinary.html
+Concordia University,Department or Program,Faculty of Arts and Science,Summer institutes,Summer institutes,https://www.concordia.ca/artsci/programs/summer-institutes.html
+Concordia University,Department or Program,Faculty of Arts and Science,Our departments,Our departments,https://www.concordia.ca/artsci/programs/departments.html
+Concordia University,Department or Program,Faculty of Fine Arts,When is our next event?,When is our next event?,https://www.concordia.ca/finearts/academics/future-students/portfolio-day.html
+Concordia University,Department or Program,Faculty of Fine Arts,Étudiant(es) francophones,Étudiant(es) francophones,https://www.concordia.ca/finearts/academics/future-students/etudiants-francophones.html
+Concordia University,Department or Program,School of Irish Studies,Parents,Parents,https://www.concordia.ca/parents.html
+Concordia University,Department or Program,School of Irish Studies,Programs overview,Programs overview,https://www.concordia.ca/artsci/irish-studies/programs.html
+Concordia University,Department or Program,School of Irish Studies,Student life & advising,Student life & advising,https://www.concordia.ca/artsci/irish-studies/student-advising.html
+Concordia University,Department or Program,School of Irish Studies,Foundation,Foundation,https://www.concordia.ca/artsci/irish-studies/foundation.html
+Concordia University,Department or Program,School of Community and Public Affairs,Student life overview,Student life overview,https://www.concordia.ca/artsci/scpa/student-life.html
+Concordia University,Department or Program,School of Community and Public Affairs,Learn more about their research,Learn more about their research,https://www.concordia.ca/artsci/scpa/quescren.html
 McGill University,Faculty or School,Faculty of Dental Medicine and Oral Health Sciences,,Faculty of Dental Medicine and Oral Health Sciences,https://www.mcgill.ca/faculties/faculty-dental-medicine-and-oral-health-sciences
 McGill University,Faculty or School,Faculty of Education,,Faculty of Education,https://www.mcgill.ca/faculties/faculty-education
 McGill University,Faculty or School,Faculty of Engineering,,Faculty of Engineering,https://www.mcgill.ca/faculties/faculty-engineering
@@ -343,17 +854,79 @@ McGill University,Faculty or School,Faculty of Medicine and Health Sciences,,Fac
 McGill University,Faculty or School,Faculty of Science,,Faculty of Science,https://www.mcgill.ca/faculties/faculty-science
 McGill University,Faculty or School,Faculté des arts,,Faculté des arts,https://www.mcgill.ca/faculties/faculte-des-arts
 McGill University,Faculty or School,Faculté des sciences de l'agriculture et de l'environnement,,Faculté des sciences de l'agriculture et de l'environnement,https://www.mcgill.ca/faculties/faculte-des-sciences-de-lagriculture-et-de-lenvironnement
-McGill University,Faculty or School,Sustainable Growth Initiative (SGI) | Desautels Faculty of Management - McGill University,,Sustainable Growth Initiative (SGI) | Desautels Faculty of Management - McGill University,https://www.mcgill.ca/desautels/initiatives-institutes/sustainable-growth-initiative-sgi
+McGill University,Department or Program,Faculty of Dental Medicine and Oral Health Sciences,Faculties and Schools,Faculties and Schools,https://www.mcgill.ca/faculties/
+McGill University,Department or Program,Faculty of Dental Medicine and Oral Health Sciences,Oral and Maxillofacial Surgery (OMFS),Oral and Maxillofacial Surgery (OMFS),https://www.mcgill.ca/omfs/
+McGill University,Department or Program,Faculty of Dental Medicine and Oral Health Sciences,Alan Edward Centre for Research on Pain,Alan Edward Centre for Research on Pain,https://www.mcgill.ca/painresearch/
+McGill University,Department or Program,Faculty of Dental Medicine and Oral Health Sciences,Centre for Bone and Periodontal Research,Centre for Bone and Periodontal Research,https://bone.mcgill.ca/
+McGill University,Department or Program,Faculty of Dental Medicine and Oral Health Sciences,McGill Institute for Advanced Materials (MIAM),McGill Institute for Advanced Materials (MIAM),https://www.mcgill.ca/miam/
+McGill University,Department or Program,Faculty of Dental Medicine and Oral Health Sciences,Facility for Electron Microscopy Research (FEMR),Facility for Electron Microscopy Research (FEMR),https://www.mcgill.ca/femr/
+McGill University,Department or Program,Faculty of Dental Medicine and Oral Health Sciences,Cookie notice,Cookie notice,https://www.mcgill.ca/privacy-notice
 McGill University,Department or Program,Faculty of Education,Department of Integrated Studies in Education (DISE),Department of Integrated Studies in Education (DISE),https://www.mcgill.ca/education/about-us/department-integrated-studies-education-dise
 McGill University,Department or Program,Faculty of Education,Department of Educational and Counselling Psychology (ECP),Department of Educational and Counselling Psychology (ECP),https://www.mcgill.ca/education/about-us/ecp
 McGill University,Department or Program,Faculty of Education,Department of Kinesiology and Physical Education (KPE),Department of Kinesiology and Physical Education (KPE),https://www.mcgill.ca/education/about-us/kinesiology-physical-education-kpe
-McGill University,Faculty or School,Minors within the Faculty of Education,,Minors within the Faculty of Education,https://www.mcgill.ca/education/programs/bachelors-minors/education-minors
+McGill University,Department or Program,Faculty of Education,McGill Institute for Human Development and Well-Being (IHDW),McGill Institute for Human Development and Well-Being (IHDW),https://www.mcgill.ca/ihdw/
+McGill University,Department or Program,Faculty of Engineering,Peter Guo-hua Fu School of Architecture,Peter Guo-hua Fu School of Architecture,https://www.mcgill.ca/architecture/
 McGill University,Faculty or School,School of Urban Planning,,School of Urban Planning,https://www.mcgill.ca/urbanplanning/
+McGill University,Department or Program,Faculty of Engineering,Bioengineering,Bioengineering,https://www.mcgill.ca/bioengineering/
+McGill University,Department or Program,Faculty of Engineering,Chemical Engineering,Chemical Engineering,https://www.mcgill.ca/chemeng/
+McGill University,Department or Program,Faculty of Engineering,Civil Engineering,Civil Engineering,https://www.mcgill.ca/civil/
+McGill University,Department or Program,Faculty of Engineering,Electrical and Computer Engineering,Electrical and Computer Engineering,https://www.mcgill.ca/ece/
+McGill University,Department or Program,Faculty of Engineering,Mechanical Engineering,Mechanical Engineering,https://www.mcgill.ca/mecheng/
+McGill University,Department or Program,Faculty of Engineering,Mining and Materials Engineering,Mining and Materials Engineering,https://www.mcgill.ca/minmat/
+McGill University,Department or Program,Faculty of Engineering,Brace Centre for Water Resources Management,Brace Centre for Water Resources Management,https://www.mcgill.ca/brace/
+McGill University,Department or Program,Faculty of Engineering,Centre for Intelligent Machines (CIM),Centre for Intelligent Machines (CIM),https://www.mcgill.ca/cim/
+McGill University,Department or Program,Faculty of Engineering,MIAE (McGill Institute for Aerospace Engineering),MIAE (McGill Institute for Aerospace Engineering),https://www.mcgill.ca/miae/
+McGill University,Department or Program,Faculty of Law,Institute of Air & Space Law,Institute of Air & Space Law,https://www.mcgill.ca/iasl/
+McGill University,Department or Program,Faculty of Law,Centre for Human Rights and Legal Pluralism,Centre for Human Rights and Legal Pluralism,https://www.mcgill.ca/humanrights/
+McGill University,Department or Program,Faculty of Law,Centre for Intellectual Property Policy,Centre for Intellectual Property Policy,https://www.mcgill.ca/centre-intellectual-property-policy/
+McGill University,Department or Program,Faculty of Law,Quebec Research Centre of Private and Comparative Law,Quebec Research Centre of Private and Comparative Law,https://www.mcgill.ca/centre-crepeau/
 McGill University,Faculty or School,School of Communication Sciences & Disorders,,School of Communication Sciences & Disorders,https://www.mcgill.ca/scsd/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Ingram School of Nursing,Ingram School of Nursing,https://www.mcgill.ca/nursing/
 McGill University,Faculty or School,School of Biomedical Sciences,,School of Biomedical Sciences,https://www.mcgill.ca/sbms/
 McGill University,Faculty or School,School of Medicine,,School of Medicine,https://www.mcgill.ca/schoolofmedicine/
 McGill University,Faculty or School,School of Physical & Occupational Therapy,,School of Physical & Occupational Therapy,https://www.mcgill.ca/spot/
 McGill University,Faculty or School,School of Population and Global Health,,School of Population and Global Health,https://www.mcgill.ca/spgh/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Anatomy and Cell Biology,Anatomy and Cell Biology,https://www.mcgill.ca/anatomy/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Anesthesia,Anesthesia,https://www.mcgill.ca/anesthesia/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Biochemistry,Biochemistry,https://www.mcgill.ca/biochemistry/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Biomedical Engineering,Biomedical Engineering,https://www.mcgill.ca/bme/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Critical care medicine,Critical care medicine,https://www.mcgill.ca/criticalcare/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Diagnostic Radiology,Diagnostic Radiology,https://www.mcgill.ca/radiology/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Emergency Medicine,Emergency Medicine,https://www.mcgill.ca/emergency/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,"Epidemiology, Biostatistics & Occupational Health","Epidemiology, Biostatistics & Occupational Health",https://www.mcgill.ca/epi-biostat-occh/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,"Equity, Ethics and Policy","Equity, Ethics and Policy",https://www.mcgill.ca/equity-ethics-policy/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Family Medicine,Family Medicine,https://www.mcgill.ca/familymed/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Global and Public Health,Global and Public Health,https://www.mcgill.ca/global-public-health/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Human Genetics,Human Genetics,https://www.mcgill.ca/humangenetics/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Medicine,Medicine,https://www.mcgill.ca/deptmedicine/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Microbiology & Immunology,Microbiology & Immunology,https://www.mcgill.ca/microimm/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Neurology & Neurosurgery,Neurology & Neurosurgery,https://www.mcgill.ca/neurology-neurosurgery/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Obstetrics & Gynecology,Obstetrics & Gynecology,https://www.mcgill.ca/obgyn/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Oncology,Oncology,https://www.mcgill.ca/oncology/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Ophthalmology and Visual Sciences,Ophthalmology and Visual Sciences,https://www.mcgill.ca/ophthalmology/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Otolaryngology - Head & Neck Surgery,Otolaryngology - Head & Neck Surgery,https://www.mcgill.ca/ent/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Pathology,Pathology,https://www.mcgill.ca/pathology/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Pediatric Surgery,Pediatric Surgery,https://www.mcgill.ca/pediatricsurgery/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Pediatrics,Pediatrics,https://www.mcgill.ca/peds/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Pharmacology & Therapeutics,Pharmacology & Therapeutics,https://www.mcgill.ca/pharma/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Physiology,Physiology,https://www.mcgill.ca/physiology/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Psychiatry,Psychiatry,https://www.mcgill.ca/psychiatry/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Social Studies of Medicine,Social Studies of Medicine,https://www.mcgill.ca/ssom/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Surgery,Surgery,https://www.mcgill.ca/surgery/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Artificial Cells & Organs Research Centre,Artificial Cells & Organs Research Centre,https://www.mcgill.ca/artcell/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Centre for Research in Neuroscience,Centre for Research in Neuroscience,https://www.mcgill.ca/crn/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,"Centre for Research on Brain, Language and Music","Centre for Research on Brain, Language and Music",https://www.mcgill.ca/brain-language-music/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Centre for Research in Reproduction and Development,Centre for Research in Reproduction and Development,https://www.mcgill.ca/crrd/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Centre for RNA Sciences,Centre for RNA Sciences,https://www.mcgill.ca/rna/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,J.D. MacLean Centre for Tropical Diseases,J.D. MacLean Centre for Tropical Diseases,https://www.mcgill.ca/tropmed/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Ludmer Centre for Neuroinformatics and Mental Health,Ludmer Centre for Neuroinformatics and Mental Health,https://www.mcgill.ca/ludmercentre/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,McGill Centre for Viral Diseases,McGill Centre for Viral Diseases,https://www.mcgill.ca/mcvd/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,McGill Centre for Translational Research in Cancer,McGill Centre for Translational Research in Cancer,https://www.mcgill.ca/translational-research-cancer/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,McGill International TB Centre,McGill International TB Centre,https://www.mcgill.ca/tb/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,McGill Research Centre on Complex Traits,McGill Research Centre on Complex Traits,https://complextraits.centre.mcgill.ca/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Research Centre for Cannabis,Research Centre for Cannabis,https://www.mcgill.ca/cannabis/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Steinberg Centre for Simulation and Interactive Learning,Steinberg Centre for Simulation and Interactive Learning,https://www.mcgill.ca/medsimcentre/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Centre for Medical Education,Centre for Medical Education,https://www.mcgill.ca/ugme/
 McGill University,Department or Program,Faculty of Medicine and Health Sciences,Division of Cardiothoracic Surgery,Division of Cardiothoracic Surgery,https://www.mcgill.ca/cardiacsurgery/
 McGill University,Department or Program,Faculty of Medicine and Health Sciences,Division of Gastroenterology,Division of Gastroenterology,https://www.mcgill.ca/gastroenterology/
 McGill University,Department or Program,Faculty of Medicine and Health Sciences,Division of General Internal Medicine,Division of General Internal Medicine,https://www.mcgill.ca/internalmed/
@@ -363,19 +936,80 @@ McGill University,Department or Program,Faculty of Medicine and Health Sciences,
 McGill University,Department or Program,Faculty of Medicine and Health Sciences,Division of Social and Transcultural Psychiatry,Division of Social and Transcultural Psychiatry,https://www.mcgill.ca/tcpsych/
 McGill University,Department or Program,Faculty of Medicine and Health Sciences,Division of Surgical Research,Division of Surgical Research,https://www.mcgill.ca/surgery/research-mscphd
 McGill University,Department or Program,Faculty of Medicine and Health Sciences,Division of Urology,Division of Urology,https://www.mcgill.ca/urology/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Global Health Programs,Global Health Programs,https://www.mcgill.ca/globalhealth/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Medical Physics Unit,Medical Physics Unit,https://www.mcgill.ca/medphys/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Programs in Whole Person Care,Programs in Whole Person Care,https://www.mcgill.ca/wholepersoncare/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Institute of Health Sciences Education,Institute of Health Sciences Education,https://www.mcgill.ca/ihse/
+McGill University,Department or Program,Faculty of Medicine and Health Sciences,Montreal Neurological Institute,Montreal Neurological Institute,https://www.mcgill.ca/neuro/
+McGill University,Department or Program,Faculty of Science,Bieler School of Environment,Bieler School of Environment,https://www.mcgill.ca/environment/
 McGill University,Faculty or School,School of Computer Science,,School of Computer Science,https://www.cs.mcgill.ca/
+McGill University,Department or Program,Faculty of Science,Atmospheric and Oceanic Sciences,Atmospheric and Oceanic Sciences,https://www.mcgill.ca/meteo/
+McGill University,Department or Program,Faculty of Science,Biology,Biology,https://www.mcgill.ca/biology/
+McGill University,Department or Program,Faculty of Science,Chemistry,Chemistry,https://www.mcgill.ca/chemistry/
+McGill University,Department or Program,Faculty of Science,Earth & Planetary Sciences,Earth & Planetary Sciences,https://www.mcgill.ca/eps/
+McGill University,Department or Program,Faculty of Science,Geography,Geography,https://www.mcgill.ca/geography/
+McGill University,Department or Program,Faculty of Science,Mathematics and Statistics,Mathematics and Statistics,https://www.mcgill.ca/mathstat/
+McGill University,Department or Program,Faculty of Science,Psychology,Psychology,https://www.mcgill.ca/psychology/
+McGill University,Department or Program,Faculty of Science,Redpath Museum,Redpath Museum,https://www.mcgill.ca/redpath/
+McGill University,Department or Program,Faculty of Science,Cognitive Science,Cognitive Science,https://www.mcgill.ca/cogsci/
+McGill University,Department or Program,Faculty of Science,Earth System Science,Earth System Science,https://www.mcgill.ca/earthsystemscience/
+McGill University,Department or Program,Faculty of Science,Neuroscience,Neuroscience,https://www.mcgill.ca/neuroscience/
+McGill University,Department or Program,Faculty of Science,"Sustainability, Science and Society","Sustainability, Science and Society",https://www.mcgill.ca/sss/
+McGill University,Department or Program,Faculty of Science,Bellairs Research Institute,Bellairs Research Institute,https://www.mcgill.ca/bellairs/
+McGill University,Department or Program,Faculty of Science,McGill Arctic Research Station,McGill Arctic Research Station,https://www.mcgill.ca/mars/
+McGill University,Department or Program,Faculty of Science,McGill Subarctic Research Station,McGill Subarctic Research Station,https://www.mcgill.ca/msars/
+McGill University,Department or Program,Faculty of Science,Wilder and Helen Penfield Nature Reserve,Wilder and Helen Penfield Nature Reserve,https://www.mcgill.ca/penfieldreserve/
+McGill University,Department or Program,Faculty of Science,Cell Imaging and Analysis Network,Cell Imaging and Analysis Network,https://www.mcgill.ca/cian/
+McGill University,Department or Program,Faculty of Science,Centre for the Physics of Materials,Centre for the Physics of Materials,https://cpm.research.mcgill.ca/
+McGill University,Department or Program,Faculty of Science,Computational and Data Systems Initiative (CDSI),Computational and Data Systems Initiative (CDSI),https://www.mcgill.ca/cdsi/
+McGill University,Department or Program,Faculty of Science,Nanotools Microfab Laboratory,Nanotools Microfab Laboratory,https://www.mcgill.ca/microfab/
+McGill University,Department or Program,Faculty of Science,Office for Science and Society (OSS),Office for Science and Society (OSS),https://www.mcgill.ca/oss/
+McGill University,Department or Program,Faculty of Science,Phytotron,Phytotron,https://www.mcgill.ca/phytotron/
+McGill University,Department or Program,Faculté des arts,Max Bell School of Public Policy,Max Bell School of Public Policy,https://www.mcgill.ca/maxbellschool/
 McGill University,Faculty or School,School of Social Work,,School of Social Work,https://www.mcgill.ca/socialwork/
 McGill University,Faculty or School,School of Information Studies (SIS),,School of Information Studies (SIS),https://www.mcgill.ca/sis/
 McGill University,Faculty or School,School of Religious Studies,,School of Religious Studies,https://www.mcgill.ca/religiousstudies/
+McGill University,Department or Program,Faculté des arts,Anthropology,Anthropology,https://www.mcgill.ca/anthropology/
+McGill University,Department or Program,Faculté des arts,Art History and Communication Studies,Art History and Communication Studies,https://www.mcgill.ca/ahcs/
+McGill University,Department or Program,Faculté des arts,East Asian Studies,East Asian Studies,https://www.mcgill.ca/eas/
+McGill University,Department or Program,Faculté des arts,Economics,Economics,https://www.mcgill.ca/economics/
+McGill University,Department or Program,Faculté des arts,French Language Centre,French Language Centre,https://www.mcgill.ca/flc/
+McGill University,Department or Program,Faculté des arts,History and Classical Studies,History and Classical Studies,https://www.mcgill.ca/history/
+McGill University,Department or Program,Faculté des arts,"Languages, Literatures and Cultures","Languages, Literatures and Cultures",https://www.mcgill.ca/langlitcultures/
+McGill University,Department or Program,Faculté des arts,Jewish Studies,Jewish Studies,https://www.mcgill.ca/jewishstudies/
+McGill University,Department or Program,Faculté des arts,Linguistics,Linguistics,https://www.mcgill.ca/linguistics/
+McGill University,Department or Program,Faculté des arts,Philosophy,Philosophy,https://www.mcgill.ca/philosophy/
+McGill University,Department or Program,Faculté des arts,Political Science,Political Science,https://www.mcgill.ca/politicalscience/
+McGill University,Department or Program,Faculté des arts,Sociology,Sociology,https://www.mcgill.ca/sociology/
+McGill University,Department or Program,Faculté des arts,Burney Centre,Burney Centre,https://www.mcgill.ca/burneycentre/
+McGill University,Department or Program,Faculté des arts,Centre for International Peace and Security Studies,Centre for International Peace and Security Studies,https://www.mcgill.ca/peace-security/
+McGill University,Department or Program,Faculté des arts,Centre on Population Dynamics,Centre on Population Dynamics,https://www.mcgill.ca/popcentre/
+McGill University,Department or Program,Faculté des arts,Centre for Research on Children and Families,Centre for Research on Children and Families,https://www.mcgill.ca/crcf/
+McGill University,Department or Program,Faculté des arts,"Centre for Society, Technology and Development (STANDD)","Centre for Society, Technology and Development (STANDD)",https://www.mcgill.ca/standd/
+McGill University,Department or Program,Faculté des arts,"Institute for Gender, Sexuality and Feminist Studies","Institute for Gender, Sexuality and Feminist Studies",https://www.mcgill.ca/igsf/
+McGill University,Department or Program,Faculté des arts,Institute of Islamic Studies,Institute of Islamic Studies,https://www.mcgill.ca/islamicstudies/
+McGill University,Department or Program,Faculté des arts,McGill Institute for the Study of Canada,McGill Institute for the Study of Canada,https://www.mcgill.ca/misc/
+McGill University,Department or Program,Faculté des arts,Institute for the Study of International Development,Institute for the Study of International Development,https://www.mcgill.ca/isid/
 McGill University,Faculty or School,School of Human Nutrition,,School of Human Nutrition,https://www.mcgill.ca/nutrition/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Animal Science,Animal Science,https://www.mcgill.ca/animal/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Bioresource Engineering,Bioresource Engineering,https://www.mcgill.ca/bioeng/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Food Science and Agricultural Chemistry,Food Science and Agricultural Chemistry,https://www.mcgill.ca/foodscience/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Natural Resource Sciences - Agricultural Economics,Natural Resource Sciences - Agricultural Economics,https://www.mcgill.ca/nrs/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Plant Science,Plant Science,https://www.mcgill.ca/plant/
 McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Farm Management and Technology Program,Farm Management and Technology Program,https://www.mcgill.ca/fmt/
-McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Faculty of Agricultural and Environmental Sciences Foundation Year Program,Faculty of Agricultural and Environmental Sciences Foundation Year Program,https://www.mcgill.ca/macdonald/undergraduates/new-students/foundation-year
+McGill University,Faculty or School,Faculty of Agricultural and Environmental Sciences Foundation Year Program,,Faculty of Agricultural and Environmental Sciences Foundation Year Program,https://www.mcgill.ca/macdonald/undergraduates/new-students/foundation-year
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Centre for Indigenous Peoples' Nutrition and Environment,Centre for Indigenous Peoples' Nutrition and Environment,https://www.mcgill.ca/cine/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Water Innovation Lab,Water Innovation Lab,https://www.mcgill.ca/h2oinnovation/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Institute of Parasitology,Institute of Parasitology,https://www.mcgill.ca/parasitology/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Institute for Global Food Security,Institute for Global Food Security,https://www.mcgill.ca/globalfoodsecurity/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,Dairy Information Systems Group,Dairy Information Systems Group,https://www.mcgill.ca/dis/
+McGill University,Department or Program,Faculté des sciences de l'agriculture et de l'environnement,McGill University Herbarium,McGill University Herbarium,https://www.mcgill.ca/herbarium/
 University of Saskatchewan,Faculty or School,School of Environment and Sustainability,,School of Environment and Sustainability,https://sens.usask.ca/
 University of Saskatchewan,Faculty or School,School of Rehabilitation Science,,School of Rehabilitation Science,https://rehabscience.usask.ca/
 University of Saskatchewan,Faculty or School,School of Public Health,,School of Public Health,https://sph.usask.ca/
-University of Saskatchewan,Department or Program,School of Environment and Sustainability,Explore SENS's PhD Program,Explore SENS's PhD Program,https://sens.usask.ca/programs1/phd.php
+University of Saskatchewan,Department or Program,School of Environment and Sustainability,P A WS,P A WS,https://paws.usask.ca/
+University of Saskatchewan,Department or Program,School of Environment and Sustainability,SENS's PhD Program,SENS's PhD Program,https://sens.usask.ca/programs1/phd.php
 University of Saskatchewan,Faculty or School,College of Medicine,,College of Medicine,https://medicine.usask.ca/
 University of Saskatchewan,Department or Program,School of Rehabilitation Science,Master of Physical Therapy Program,Master of Physical Therapy Program,https://rehabscience.usask.ca/clinical-ed/clinical-ed-mpt-program.php
 University of Saskatchewan,Department or Program,School of Rehabilitation Science,Master of Occupational Therapy Program,Master of Occupational Therapy Program,https://rehabscience.usask.ca/clinical-ed/clinical-ed-mot-program.php
 University of Saskatchewan,Department or Program,School of Rehabilitation Science,Master of Speech-Language Pathology Program,Master of Speech-Language Pathology Program,https://rehabscience.usask.ca/clinical-ed/clinical-ed-mslp-program.php
-University of Saskatchewan,Faculty or School,About the School,,About the School,https://sph.usask.ca/about-the-school.php

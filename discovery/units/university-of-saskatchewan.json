@@ -2,7 +2,7 @@
  "institution": "University of Saskatchewan",
  "province": "Saskatchewan",
  "base": "https://www.usask.ca/",
- "requests": 47,
+ "requests": 51,
  "directoryPages": [
   "https://www.usask.ca/",
   "https://www.usask.ca/colleges.php",
@@ -36,8 +36,16 @@
   {
    "level": "Department or Program",
    "faculty": "School of Environment and Sustainability",
-   "department": "Explore SENS's PhD Program",
-   "name": "Explore SENS's PhD Program",
+   "department": "P A WS",
+   "name": "P A WS",
+   "url": "https://paws.usask.ca/",
+   "prefix": "paws.usask.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Environment and Sustainability",
+   "department": "SENS's PhD Program",
+   "name": "SENS's PhD Program",
    "url": "https://sens.usask.ca/programs1/phd.php",
    "prefix": "sens.usask.ca/programs1/phd/"
   },
@@ -72,17 +80,9 @@
    "name": "Master of Speech-Language Pathology Program",
    "url": "https://rehabscience.usask.ca/clinical-ed/clinical-ed-mslp-program.php",
    "prefix": "rehabscience.usask.ca/clinical-ed/clinical-ed-mslp-program/"
-  },
-  {
-   "level": "Faculty or School",
-   "faculty": "About the School",
-   "department": "",
-   "name": "About the School",
-   "url": "https://sph.usask.ca/about-the-school.php",
-   "prefix": "sph.usask.ca/about-the-school/"
   }
  ],
- "scannedUnits": 7,
+ "scannedUnits": 8,
  "aiUrlsInUnits": 1,
  "candidates": [
   {
