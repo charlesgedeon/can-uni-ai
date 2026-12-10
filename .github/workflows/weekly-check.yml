@@ -80,7 +80,7 @@ jobs:
         with:
           name: check
           path: .
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install --quiet "anthropic==2.18.0"
