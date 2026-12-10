@@ -19,11 +19,11 @@
 
 ## INCONCLUSIVE
 
-- R007 Emily Carr University of Art + Design: https://ecuad.ca/university-policies/generative-artificial-intelligence/ (HTTP 403) **failed 2 runs in a row**
-- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403) **failed 8 runs in a row**
-- R018 University of Winnipeg: https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html (bot check (HTTP 202)) **failed 6 runs in a row**
-- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403) **failed 8 runs in a row**
-- R198 Royal Roads University: https://www.royalroads.ca/sites/default/files/2026-12/rru_ai_guidance_document_2026-12.pdf (HTTP 403) **failed 2 runs in a row**
+- R007 Emily Carr University of Art + Design: https://ecuad.ca/university-policies/generative-artificial-intelligence/ (HTTP 403) **failed 3 runs in a row**
+- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403) **failed 9 runs in a row**
+- R018 University of Winnipeg: https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html (bot check (HTTP 202)) **failed 7 runs in a row**
+- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403) **failed 9 runs in a row**
+- R198 Royal Roads University: https://www.royalroads.ca/sites/default/files/2026-12/rru_ai_guidance_document_2026-12.pdf (HTTP 403) **failed 3 runs in a row**
 
 ## BLOCKED_BY_ROBOTS
 
