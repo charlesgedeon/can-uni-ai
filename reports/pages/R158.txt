@@ -3,6 +3,7 @@ Final URL: https://ucalgary.ca/student-services/student-success/writing/gen-ai-r
 Title: AI Resources | Chancellor Cuthbertson Student Success Centre | University of Calgary
 Fetched: 2026-12-10
 
+Status message
 Generative Artificial Intelligence Resources
 The Student Success Centre offers resources, workshops, and one-on-one support to help you build your AI literacy skills and gain understanding of how to use AI tools ethically in your coursework.
 This page provides a landing page for students to explore AI resources at the University of Calgary.
