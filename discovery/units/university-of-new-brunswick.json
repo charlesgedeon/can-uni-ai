@@ -1,0 +1,368 @@
+{
+ "institution": "University of New Brunswick",
+ "province": "New Brunswick",
+ "base": "https://www.unb.ca/",
+ "requests": 83,
+ "directoryPages": [
+  "https://www.unb.ca/",
+  "https://www.unb.ca/academics/departments.html",
+  "https://www.unb.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.unb.ca/fredericton/arts/",
+   "prefix": "unb.ca/fredericton/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.unb.ca/saintjohn/arts",
+   "prefix": "unb.ca/saintjohn/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Business",
+   "department": "",
+   "name": "Faculty of Business",
+   "url": "https://www.unb.ca/saintjohn/business",
+   "prefix": "unb.ca/saintjohn/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Management",
+   "department": "",
+   "name": "Faculty of Management",
+   "url": "https://www.unb.ca/fredericton/management/",
+   "prefix": "unb.ca/fredericton/management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Computer Science",
+   "department": "",
+   "name": "Faculty of Computer Science",
+   "url": "https://www.unb.ca/fredericton/cs/",
+   "prefix": "unb.ca/fredericton/cs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.unb.ca/fredericton/education/",
+   "prefix": "unb.ca/fredericton/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering",
+   "department": "",
+   "name": "Faculty of Engineering",
+   "url": "https://www.unb.ca/fredericton/engineering/",
+   "prefix": "unb.ca/fredericton/engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Forestry & Environmental Management",
+   "department": "",
+   "name": "Faculty of Forestry & Environmental Management",
+   "url": "https://www.unb.ca/fredericton/forestry",
+   "prefix": "unb.ca/fredericton/forestry/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Kinesiology",
+   "department": "",
+   "name": "Faculty of Kinesiology",
+   "url": "https://www.unb.ca/fredericton/kinesiology/",
+   "prefix": "unb.ca/fredericton/kinesiology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Law",
+   "department": "",
+   "name": "Faculty of Law",
+   "url": "https://www.unb.ca/fredericton/law/",
+   "prefix": "unb.ca/fredericton/law/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Leadership Studies",
+   "department": "",
+   "name": "School of Leadership Studies",
+   "url": "https://www.unb.ca/leadership-studies/",
+   "prefix": "unb.ca/leadership-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing and Health Sciences",
+   "department": "",
+   "name": "Faculty of Nursing and Health Sciences",
+   "url": "https://www.unb.ca/fredericton/nursing/",
+   "prefix": "unb.ca/fredericton/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing and Health Sciences",
+   "department": "",
+   "name": "Faculty of Nursing and Health Sciences",
+   "url": "https://www.unb.ca/fredericton/nursing/undergraduate/accelerated/index.html",
+   "prefix": "unb.ca/fredericton/nursing/undergraduate/accelerated/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing and Health Sciences",
+   "department": "",
+   "name": "Faculty of Nursing and Health Sciences",
+   "url": "https://www.unb.ca/saintjohn/nhs/",
+   "prefix": "unb.ca/saintjohn/nhs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.unb.ca/fredericton/science/",
+   "prefix": "unb.ca/fredericton/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science, Applied Science & Engineering",
+   "department": "",
+   "name": "Faculty of Science, Applied Science & Engineering",
+   "url": "https://www.unb.ca/saintjohn/sase",
+   "prefix": "unb.ca/saintjohn/sase/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business and Industry",
+   "department": "",
+   "name": "Business and Industry",
+   "url": "https://www.unb.ca/business-and-industry/",
+   "prefix": "unb.ca/business-and-industry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "UNB Phone Directory",
+   "name": "UNB Phone Directory",
+   "url": "https://phonebook.unb.ca/",
+   "prefix": "phonebook.unb.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Parents",
+   "name": "Parents",
+   "url": "https://www.unb.ca/parents/",
+   "prefix": "unb.ca/parents/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Exchange and Study Abroad",
+   "name": "Exchange and Study Abroad",
+   "url": "https://www.unb.ca/exchange/",
+   "prefix": "unb.ca/exchange/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "UNB Bookstores",
+   "name": "UNB Bookstores",
+   "url": "https://www.unb.ca/bookstores/",
+   "prefix": "unb.ca/bookstores/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Graduation",
+   "name": "Graduation",
+   "url": "https://www.unb.ca/graduation/",
+   "prefix": "unb.ca/graduation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Money Matters",
+   "name": "Money Matters",
+   "url": "https://www.unb.ca/moneymatters",
+   "prefix": "unb.ca/moneymatters/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Scholarships",
+   "name": "Scholarships",
+   "url": "https://www.unb.ca/scholarships/index.html",
+   "prefix": "unb.ca/scholarships/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Student Life",
+   "name": "Student Life",
+   "url": "https://www.unb.ca/studentlife",
+   "prefix": "unb.ca/studentlife/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Athletics",
+   "name": "Athletics",
+   "url": "https://www.unb.ca/athletics",
+   "prefix": "unb.ca/athletics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "MBA program",
+   "name": "MBA program",
+   "url": "https://www.unb.ca/saintjohn/business/mba/index.html",
+   "prefix": "unb.ca/saintjohn/business/mba/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "The co-op advantage",
+   "name": "The co-op advantage",
+   "url": "https://www.unb.ca/saintjohn/business/coop/index.html",
+   "prefix": "unb.ca/saintjohn/business/coop/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Simulation competition",
+   "name": "Simulation competition",
+   "url": "https://www.unb.ca/saintjohn/business/competition.html",
+   "prefix": "unb.ca/saintjohn/business/competition/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Research highlights",
+   "name": "Research highlights",
+   "url": "https://www.unb.ca/saintjohn/business/research/index.html",
+   "prefix": "unb.ca/saintjohn/business/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "General info for students",
+   "name": "General info for students",
+   "url": "https://www.unb.ca/saintjohn/business/current/index.html",
+   "prefix": "unb.ca/saintjohn/business/current/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "About UNB",
+   "name": "About UNB",
+   "url": "https://www.unb.ca/aboutunb/",
+   "prefix": "unb.ca/aboutunb/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Campus Security",
+   "name": "Campus Security",
+   "url": "https://www.unb.ca/security/",
+   "prefix": "unb.ca/security/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Conference Services",
+   "name": "Conference Services",
+   "url": "https://www.unb.ca/housing/",
+   "prefix": "unb.ca/housing/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business",
+   "department": "Leadership",
+   "name": "Leadership",
+   "url": "https://unb.ca/leadership",
+   "prefix": "unb.ca/leadership/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Venture Capital Program",
+   "name": "Venture Capital Program",
+   "url": "https://www.unb.ca/fredericton/management/ibec/venture/index.html",
+   "prefix": "unb.ca/fredericton/management/ibec/venture/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Partner with us",
+   "name": "Partner with us",
+   "url": "https://www.unb.ca/fredericton/management/outreach.html",
+   "prefix": "unb.ca/fredericton/management/outreach/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Centre for Financial Studies",
+   "name": "Centre for Financial Studies",
+   "url": "https://www.unb.ca/fredericton/management/cfs/index.html",
+   "prefix": "unb.ca/fredericton/management/cfs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Intl. Business & Entrepreneurship Centre",
+   "name": "Intl. Business & Entrepreneurship Centre",
+   "url": "https://www.unb.ca/fredericton/management/ibec/index.html",
+   "prefix": "unb.ca/fredericton/management/ibec/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Talent",
+   "name": "Talent",
+   "url": "https://www.unb.ca/business-and-industry/talent/",
+   "prefix": "unb.ca/business-and-industry/talent/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Professional Development",
+   "name": "Professional Development",
+   "url": "https://www.unb.ca/business-and-industry/training/",
+   "prefix": "unb.ca/business-and-industry/training/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Facilities",
+   "name": "Facilities",
+   "url": "https://www.unb.ca/business-and-industry/facilities/",
+   "prefix": "unb.ca/business-and-industry/facilities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Brand and Sponsorship",
+   "name": "Brand and Sponsorship",
+   "url": "https://www.unb.ca/business-and-industry/brand/",
+   "prefix": "unb.ca/business-and-industry/brand/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business and Industry",
+   "department": "Strategic partnerships",
+   "name": "Strategic partnerships",
+   "url": "https://www.unb.ca/business-and-industry/partnerships.html",
+   "prefix": "unb.ca/business-and-industry/partnerships/"
+  }
+ ],
+ "scannedUnits": 31,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

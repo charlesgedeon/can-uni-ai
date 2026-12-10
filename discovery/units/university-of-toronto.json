@@ -1,0 +1,13 @@
+{
+ "institution": "University of Toronto",
+ "province": "Ontario",
+ "base": "https://www.utoronto.ca/",
+ "requests": 32,
+ "directoryPages": [
+  "https://www.utoronto.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

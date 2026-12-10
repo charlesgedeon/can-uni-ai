@@ -1,0 +1,13 @@
+{
+ "institution": "St. Francis Xavier University",
+ "province": "Nova Scotia",
+ "base": "https://www.stfx.ca/",
+ "requests": 32,
+ "directoryPages": [
+  "https://www.stfx.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

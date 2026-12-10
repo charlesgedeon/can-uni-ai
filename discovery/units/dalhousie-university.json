@@ -1,0 +1,626 @@
+{
+ "institution": "Dalhousie University",
+ "province": "Nova Scotia",
+ "base": "https://www.dal.ca/",
+ "requests": 135,
+ "directoryPages": [
+  "https://www.dal.ca/",
+  "https://www.dal.ca/life-at-dal/dalcard/faculty-staff.html",
+  "https://www.dal.ca/study/faculties.html",
+  "https://www.dal.ca/information-faculty-staff.html",
+  "https://www.dal.ca/study.html"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Architecture",
+   "department": "",
+   "name": "School of Architecture",
+   "url": "https://www.dal.ca/faculty/architecture-planning/school-of-architecture.html",
+   "prefix": "dal.ca/faculty/architecture-planning/school-of-architecture/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Planning",
+   "department": "",
+   "name": "School of Planning",
+   "url": "https://www.dal.ca/faculty/architecture-planning/school-of-planning.html",
+   "prefix": "dal.ca/faculty/architecture-planning/school-of-planning/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Classics",
+   "name": "Department of Classics",
+   "url": "https://www.dal.ca/faculty/arts/classics.html",
+   "prefix": "dal.ca/faculty/arts/classics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of English",
+   "name": "Department of English",
+   "url": "https://www.dal.ca/faculty/arts/english.html",
+   "prefix": "dal.ca/faculty/arts/english/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of French",
+   "name": "Department of French",
+   "url": "https://www.dal.ca/faculty/arts/french.html",
+   "prefix": "dal.ca/faculty/arts/french/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of German",
+   "name": "Department of German",
+   "url": "https://www.dal.ca/faculty/arts/german.html",
+   "prefix": "dal.ca/faculty/arts/german/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of History",
+   "name": "Department of History",
+   "url": "https://www.dal.ca/faculty/arts/history.html",
+   "prefix": "dal.ca/faculty/arts/history/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of International Development Studies",
+   "name": "Department of International Development Studies",
+   "url": "https://www.dal.ca/faculty/arts/ids.html",
+   "prefix": "dal.ca/faculty/arts/ids/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Philosophy",
+   "name": "Department of Philosophy",
+   "url": "https://www.dal.ca/faculty/arts/philosophy.html",
+   "prefix": "dal.ca/faculty/arts/philosophy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Political Science",
+   "name": "Department of Political Science",
+   "url": "https://www.dal.ca/faculty/arts/politicalscience.html",
+   "prefix": "dal.ca/faculty/arts/politicalscience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Russian Studies",
+   "name": "Department of Russian Studies",
+   "url": "https://www.dal.ca/faculty/arts/russian-studies.html",
+   "prefix": "dal.ca/faculty/arts/russian-studies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Sociology and Social Anthropology",
+   "name": "Department of Sociology and Social Anthropology",
+   "url": "https://www.dal.ca/faculty/arts/sociology-social-anthropology.html",
+   "prefix": "dal.ca/faculty/arts/sociology-social-anthropology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Spanish and Latin American Studies",
+   "name": "Department of Spanish and Latin American Studies",
+   "url": "https://www.dal.ca/faculty/arts/spanish.html",
+   "prefix": "dal.ca/faculty/arts/spanish/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Civil and Resource Engineering",
+   "name": "Department of Civil and Resource Engineering",
+   "url": "https://www.dal.ca/faculty/engineering/civil-resource.html",
+   "prefix": "dal.ca/faculty/engineering/civil-resource/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Electrical and Computer Engineering",
+   "name": "Department of Electrical and Computer Engineering",
+   "url": "https://www.dal.ca/faculty/engineering/electrical.html",
+   "prefix": "dal.ca/faculty/engineering/electrical/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Engineering Mathematics and Internetworking",
+   "name": "Department of Engineering Mathematics and Internetworking",
+   "url": "https://www.dal.ca/faculty/engineering/math-internetworking.html",
+   "prefix": "dal.ca/faculty/engineering/math-internetworking/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Industrial Engineering",
+   "name": "Department of Industrial Engineering",
+   "url": "https://www.dal.ca/faculty/engineering/industrial.html",
+   "prefix": "dal.ca/faculty/engineering/industrial/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Mechanical Engineering",
+   "name": "Department of Mechanical Engineering",
+   "url": "https://www.dal.ca/faculty/engineering/mechanical.html",
+   "prefix": "dal.ca/faculty/engineering/mechanical/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Process Engineering and Applied Science",
+   "name": "Department of Process Engineering and Applied Science",
+   "url": "https://www.dal.ca/faculty/engineering/peas.html",
+   "prefix": "dal.ca/faculty/engineering/peas/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Biomedical Engineering",
+   "department": "",
+   "name": "School of Biomedical Engineering",
+   "url": "https://www.dal.ca/faculty/school-biomedical-engineering.html",
+   "prefix": "dal.ca/faculty/school-biomedical-engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health Administration",
+   "department": "",
+   "name": "School of Health Administration",
+   "url": "https://www.dal.ca/faculty/health/health-administration.html",
+   "prefix": "dal.ca/faculty/health/health-administration/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health Sciences",
+   "department": "",
+   "name": "School of Health Sciences",
+   "url": "https://www.dal.ca/faculty/health/health-sciences.html",
+   "prefix": "dal.ca/faculty/health/health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Communication Sciences and Disorders",
+   "department": "",
+   "name": "School of Communication Sciences and Disorders",
+   "url": "https://www.dal.ca/faculty/health/scsd.html",
+   "prefix": "dal.ca/faculty/health/scsd/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing",
+   "department": "",
+   "name": "School of Nursing",
+   "url": "https://www.dal.ca/faculty/health/nursing.html",
+   "prefix": "dal.ca/faculty/health/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Occupational Therapy",
+   "department": "",
+   "name": "School of Occupational Therapy",
+   "url": "https://www.dal.ca/faculty/health/occupational-therapy.html",
+   "prefix": "dal.ca/faculty/health/occupational-therapy/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Pharmacy",
+   "department": "",
+   "name": "College of Pharmacy",
+   "url": "https://www.dal.ca/faculty/health/pharmacy.html",
+   "prefix": "dal.ca/faculty/health/pharmacy/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Physiotherapy",
+   "department": "",
+   "name": "School of Physiotherapy",
+   "url": "https://www.dal.ca/faculty/health/school-of-physiotherapy.html",
+   "prefix": "dal.ca/faculty/health/school-of-physiotherapy/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Social Work",
+   "department": "",
+   "name": "School of Social Work",
+   "url": "https://www.dal.ca/faculty/health/socialwork.html",
+   "prefix": "dal.ca/faculty/health/socialwork/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health and Human Performance",
+   "department": "",
+   "name": "School of Health and Human Performance",
+   "url": "https://www.dal.ca/faculty/health/health-humanperformance.html",
+   "prefix": "dal.ca/faculty/health/health-humanperformance/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Anesthesia, Pain Management and Peroperative Medicine",
+   "name": "Department of Anesthesia, Pain Management and Peroperative Medicine",
+   "url": "https://medicine.dal.ca/departments/department-sites/anesthesia.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/anesthesia/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Biochemistry & Molecular Biology",
+   "name": "Department of Biochemistry & Molecular Biology",
+   "url": "https://medicine.dal.ca/departments/department-sites/biochemistry-molecular-biology.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/biochemistry-molecular-biology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Bioethics",
+   "name": "Department of Bioethics",
+   "url": "https://medicine.dal.ca/departments/department-sites/bioethics.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/bioethics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Community Health and Epidemiology",
+   "name": "Department of Community Health and Epidemiology",
+   "url": "https://medicine.dal.ca/departments/department-sites/community-health.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/community-health/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Critical Care",
+   "name": "Department of Critical Care",
+   "url": "https://medicine.dal.ca/departments/department-sites/critical-care.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/critical-care/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Diagnostic Radiology",
+   "name": "Department of Diagnostic Radiology",
+   "url": "https://medicine.dal.ca/departments/department-sites/radiology.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/radiology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Emergency Medicine",
+   "name": "Department of Emergency Medicine",
+   "url": "https://medicine.dal.ca/departments/department-sites/emergency.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/emergency/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Family Medicine",
+   "name": "Department of Family Medicine",
+   "url": "https://medicine.dal.ca/departments/department-sites/family.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/family/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Medical Neuroscience",
+   "name": "Department of Medical Neuroscience",
+   "url": "https://medicine.dal.ca/departments/department-sites/medical-neuroscience.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/medical-neuroscience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Medicine",
+   "name": "Department of Medicine",
+   "url": "https://medicine.dal.ca/departments/department-sites/medicine.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/medicine/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Microbiology & Immunology",
+   "name": "Department of Microbiology & Immunology",
+   "url": "https://medicine.dal.ca/departments/department-sites/microbiology.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/microbiology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Obstetrics & Gynaecology",
+   "name": "Department of Obstetrics & Gynaecology",
+   "url": "https://medicine.dal.ca/departments/department-sites/obstetrics.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/obstetrics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Ophthalmology & Visual Sciences",
+   "name": "Department of Ophthalmology & Visual Sciences",
+   "url": "https://medicine.dal.ca/departments/department-sites/ophthalmology.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/ophthalmology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Pathology",
+   "name": "Department of Pathology",
+   "url": "https://medicine.dal.ca/departments/department-sites/pathology.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/pathology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Pediatrics",
+   "name": "Department of Pediatrics",
+   "url": "https://medicine.dal.ca/departments/department-sites/pediatrics.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/pediatrics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Pharmacology",
+   "name": "Department of Pharmacology",
+   "url": "https://medicine.dal.ca/departments/department-sites/pharmacology.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/pharmacology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Physiology & Biophysics",
+   "name": "Department of Physiology & Biophysics",
+   "url": "https://medicine.dal.ca/departments/department-sites/physiology.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/physiology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Psychiatry",
+   "name": "Department of Psychiatry",
+   "url": "https://medicine.dal.ca/departments/department-sites/psychiatry.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/psychiatry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Radiation Oncology",
+   "name": "Department of Radiation Oncology",
+   "url": "https://medicine.dal.ca/departments/department-sites/radiation-oncology.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/radiation-oncology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Surgery",
+   "name": "Department of Surgery",
+   "url": "https://medicine.dal.ca/departments/department-sites/surgery.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/surgery/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Urology",
+   "name": "Department of Urology",
+   "url": "https://medicine.dal.ca/departments/department-sites/urology.html",
+   "prefix": "medicine.dal.ca/departments/department-sites/urology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Biology",
+   "name": "Department of Biology",
+   "url": "https://www.dal.ca/faculty/science/biology.html",
+   "prefix": "dal.ca/faculty/science/biology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Chemistry",
+   "name": "Department of Chemistry",
+   "url": "https://www.dal.ca/faculty/science/chemistry.html",
+   "prefix": "dal.ca/faculty/science/chemistry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Earth and Environmental Sciences",
+   "name": "Department of Earth and Environmental Sciences",
+   "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences.html",
+   "prefix": "dal.ca/faculty/science/earth-environmental-sciences/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Economics",
+   "name": "Department of Economics",
+   "url": "https://www.dal.ca/faculty/science/economics.html",
+   "prefix": "dal.ca/faculty/science/economics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Mathematics & Statistics",
+   "name": "Department of Mathematics & Statistics",
+   "url": "https://www.dal.ca/faculty/science/math-stats.html",
+   "prefix": "dal.ca/faculty/science/math-stats/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Oceanography",
+   "name": "Department of Oceanography",
+   "url": "https://www.dal.ca/faculty/science/oceanography.html",
+   "prefix": "dal.ca/faculty/science/oceanography/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Physics & Atmospheric Science",
+   "name": "Department of Physics & Atmospheric Science",
+   "url": "https://www.dal.ca/faculty/science/physics.html",
+   "prefix": "dal.ca/faculty/science/physics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Psychology & Neuroscience",
+   "name": "Department of Psychology & Neuroscience",
+   "url": "https://www.dal.ca/faculty/science/psychology_neuroscience.html",
+   "prefix": "dal.ca/faculty/science/psychology_neuroscience/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Management",
+   "department": "",
+   "name": "Faculty of Management",
+   "url": "https://www.dal.ca/faculty/management.html",
+   "prefix": "dal.ca/faculty/management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Family & Friends",
+   "name": "Family & Friends",
+   "url": "https://www.dal.ca/parents-and-families.html",
+   "prefix": "dal.ca/parents-and-families/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Campus Maps",
+   "name": "Campus Maps",
+   "url": "https://campusmap.dal.ca/",
+   "prefix": "campusmap.dal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Dal Online",
+   "name": "Dal Online",
+   "url": "https://dalonline.dal.ca/",
+   "prefix": "dalonline.dal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Brightspace",
+   "name": "Brightspace",
+   "url": "https://www.dal.ca/brightspace",
+   "prefix": "dal.ca/brightspace/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "OpenDal",
+   "name": "OpenDal",
+   "url": "https://registeratcontinuingeducation.dal.ca/",
+   "prefix": "registeratcontinuingeducation.dal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Study",
+   "name": "Study",
+   "url": "https://www.dal.ca/study.html",
+   "prefix": "dal.ca/study/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Life at Dal",
+   "name": "Life at Dal",
+   "url": "https://www.dal.ca/life-at-dal.html",
+   "prefix": "dal.ca/life-at-dal/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Research and Innovation",
+   "name": "Research and Innovation",
+   "url": "https://www.dal.ca/research-and-innovation.html",
+   "prefix": "dal.ca/research-and-innovation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "For Current Students",
+   "name": "For Current Students",
+   "url": "https://www.dal.ca/faculty/management/current-students.html",
+   "prefix": "dal.ca/faculty/management/current-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Student Experience",
+   "name": "Student Experience",
+   "url": "https://www.dal.ca/faculty/management/student-experience.html",
+   "prefix": "dal.ca/faculty/management/student-experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Programs",
+   "name": "Programs",
+   "url": "https://www.dal.ca/faculty/management/programs.html",
+   "prefix": "dal.ca/faculty/management/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Contact Dalhousie",
+   "name": "Contact Dalhousie",
+   "url": "http://www.dal.ca/contact_us.html",
+   "prefix": "dal.ca/contact_us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Campus Directory",
+   "name": "Campus Directory",
+   "url": "http://directory.dal.ca/",
+   "prefix": "directory.dal.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Management Career Services",
+   "name": "Management Career Services",
+   "url": "http://dal.ca/mcs",
+   "prefix": "dal.ca/mcs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Privacy Statement",
+   "name": "Privacy Statement",
+   "url": "http://www.dal.ca/privacy_statement.html",
+   "prefix": "dal.ca/privacy_statement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Terms of Use",
+   "name": "Terms of Use",
+   "url": "http://www.dal.ca/terms_of_use.html",
+   "prefix": "dal.ca/terms_of_use/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Media Centre",
+   "name": "Media Centre",
+   "url": "http://media.dal.ca/",
+   "prefix": "media.dal.ca/"
+  }
+ ],
+ "scannedUnits": 19,
+ "aiUrlsInUnits": 1,
+ "candidates": []
+}

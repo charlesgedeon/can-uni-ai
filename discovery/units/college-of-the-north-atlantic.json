@@ -1,0 +1,40 @@
+{
+ "institution": "College of the North Atlantic",
+ "province": "Newfoundland and Labrador",
+ "base": "https://www.cna.nl.ca/",
+ "requests": 35,
+ "directoryPages": [
+  "https://www.cna.nl.ca/",
+  "https://www.cna.nl.ca/programs-courses/school-of-academics-applied-arts-tourism",
+  "https://www.cna.nl.ca/programs-courses/our-schools"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Engineering Technology",
+   "department": "",
+   "name": "School of Engineering Technology",
+   "url": "https://www.cna.nl.ca/programs-courses/school-of-engineering-technology",
+   "prefix": "cna.nl.ca/programs-courses/school-of-engineering-technology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health Sciences",
+   "department": "",
+   "name": "School of Health Sciences",
+   "url": "https://www.cna.nl.ca/programs-courses/school-of-health-sciences",
+   "prefix": "cna.nl.ca/programs-courses/school-of-health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Sustainable Development",
+   "department": "",
+   "name": "School of Sustainable Development",
+   "url": "https://www.cna.nl.ca/programs-courses/school-of-sustainable-development",
+   "prefix": "cna.nl.ca/programs-courses/school-of-sustainable-development/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

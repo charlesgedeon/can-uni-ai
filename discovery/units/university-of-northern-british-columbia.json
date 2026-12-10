@@ -1,0 +1,167 @@
+{
+ "institution": "University of Northern British Columbia",
+ "province": "British Columbia",
+ "base": "https://www.unbc.ca/",
+ "requests": 61,
+ "directoryPages": [
+  "https://www.unbc.ca/",
+  "https://www.unbc.ca/faculty-and-staff"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Employee Travel Booking and Payment",
+   "department": "",
+   "name": "Employee Travel Booking and Payment",
+   "url": "https://www.unbc.ca/contracts-supply-chain-management/travel-bookings",
+   "prefix": "unbc.ca/contracts-supply-chain-management/travel-bookings/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Distribution Services",
+   "department": "",
+   "name": "Distribution Services",
+   "url": "https://www.unbc.ca/contracts-supply-chain-management/distribution-services",
+   "prefix": "unbc.ca/contracts-supply-chain-management/distribution-services/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "BUSINESS **",
+   "department": "",
+   "name": "BUSINESS **",
+   "url": "https://www.unbc.ca/petition-signer/business",
+   "prefix": "unbc.ca/petition-signer/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://www.unbc.ca/commerce",
+   "prefix": "unbc.ca/commerce/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Employee Travel Booking and Payment",
+   "department": "Academic calendar",
+   "name": "Academic calendar",
+   "url": "https://www.unbc.ca/calendar",
+   "prefix": "unbc.ca/calendar/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Employee Travel Booking and Payment",
+   "department": "Northern Sport Centre",
+   "name": "Northern Sport Centre",
+   "url": "https://www.unbc.ca/northern-sport-centre",
+   "prefix": "unbc.ca/northern-sport-centre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Employee Travel Booking and Payment",
+   "department": "Programs and courses",
+   "name": "Programs and courses",
+   "url": "https://www.unbc.ca/programs-courses",
+   "prefix": "unbc.ca/programs-courses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Employee Travel Booking and Payment",
+   "department": "Campus life",
+   "name": "Campus life",
+   "url": "https://www.unbc.ca/campus-life",
+   "prefix": "unbc.ca/campus-life/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Employee Travel Booking and Payment",
+   "department": "Indigenous",
+   "name": "Indigenous",
+   "url": "https://www.unbc.ca/indigenous-connections",
+   "prefix": "unbc.ca/indigenous-connections/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Employee Travel Booking and Payment",
+   "department": "Contracts and Supply Chain Management",
+   "name": "Contracts and Supply Chain Management",
+   "url": "https://www.unbc.ca/contracts-supply-chain-management",
+   "prefix": "unbc.ca/contracts-supply-chain-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Employee Travel Booking and Payment",
+   "department": "UNBC Policies and Procedures",
+   "name": "UNBC Policies and Procedures",
+   "url": "https://www.unbc.ca/policy/index.html",
+   "prefix": "unbc.ca/policy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Master of Business Administration (MBA)",
+   "name": "Master of Business Administration (MBA)",
+   "url": "https://www.unbc.ca/commerce/mba",
+   "prefix": "unbc.ca/commerce/mba/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Professional designations",
+   "name": "Professional designations",
+   "url": "https://www.unbc.ca/commerce/professional-designations",
+   "prefix": "unbc.ca/commerce/professional-designations/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Frequently-asked questions",
+   "name": "Frequently-asked questions",
+   "url": "https://www.unbc.ca/commerce/frequently-asked-questions",
+   "prefix": "unbc.ca/commerce/frequently-asked-questions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Goals, beliefs, and values",
+   "name": "Goals, beliefs, and values",
+   "url": "https://www.unbc.ca/commerce/goals-beliefs-values",
+   "prefix": "unbc.ca/commerce/goals-beliefs-values/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Become a mentor",
+   "name": "Become a mentor",
+   "url": "https://www.unbc.ca/commerce/mentor-school-business",
+   "prefix": "unbc.ca/commerce/mentor-school-business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Videos",
+   "name": "Videos",
+   "url": "https://www.unbc.ca/commerce/videos",
+   "prefix": "unbc.ca/commerce/videos/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Business and Economics",
+   "department": "",
+   "name": "Faculty of Business and Economics",
+   "url": "https://www.unbc.ca/faculty-business-and-economics",
+   "prefix": "unbc.ca/faculty-business-and-economics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Economics",
+   "name": "Economics",
+   "url": "https://www.unbc.ca/economics",
+   "prefix": "unbc.ca/economics/"
+  }
+ ],
+ "scannedUnits": 18,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

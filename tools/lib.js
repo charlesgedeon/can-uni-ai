@@ -214,6 +214,11 @@ async function politePool(items, keyOf, n, gapMs, fn) {
   return out;
 }
 
+/* ---------- what counts as an AI page (discover.js and discover-units.js) ----------
+   Tested against URL paths and link text. Tune here if recall is low. */
+const AI_TERM = /(^|[^a-z])(ai|ia|iag|genai|gen-ai|llms?|chatgpt|copilot|gpt)([^a-z]|$)|artificial[-_ ]?intelligence|intelligence[-_ ]?artificielle|generative|g[eé]n[eé]rati(ve|f)|machine[-_ ]?learning/i;
+const EXCLUDE = /news|nouvelles|actualit|events?\b|[eé]v[eé]nement|\/20\d\d\/\d\d\/|stories|press|media-release|communiqu|careers?|jobs|emploi|\/people\/|\/profiles?\/|\/directory\/|alumni|dipl[oô]m[eé]s|magazine|podcast|\/tag\/|\/category\/|\/author\/|\/research\/(labs?|groups?)\/|\.(jpe?g|png|gif|svg|webp|mp4|mp3|zip|docx?|pptx?|xlsx?)$/i;
+
 /* ---------- robots.txt ---------- */
 /* Reads the group for our agent ("canuniai") or "*", and applies the
    longest matching Allow/Disallow rule. A robots.txt we can't read allows. */
@@ -312,6 +317,6 @@ function arg(name, def) {
   return v === undefined || v.startsWith("--") ? true : v;
 }
 
-module.exports = { ROOT, UA, parseCsv, toCsv, readCsv, fold, slug, decode, htmlTitle, htmlToText, links, hash,
+module.exports = { AI_TERM, EXCLUDE, ROOT, UA, parseCsv, toCsv, readCsv, fold, slug, decode, htmlTitle, htmlToText, links, hash,
   normUrl, rootDomain, sleep, get, maybeGunzip, fetchPage, pool, politePool, robotsAllows, parseRobots,
   comparable, lineDiff, arg };

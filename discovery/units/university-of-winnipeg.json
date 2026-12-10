@@ -1,0 +1,13 @@
+{
+ "institution": "University of Winnipeg",
+ "province": "Manitoba",
+ "base": "https://www.uwinnipeg.ca/",
+ "requests": 32,
+ "directoryPages": [
+  "https://www.uwinnipeg.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

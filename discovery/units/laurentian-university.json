@@ -1,0 +1,186 @@
+{
+ "institution": "Laurentian University",
+ "province": "Ontario",
+ "base": "https://laurentian.ca/",
+ "requests": 43,
+ "directoryPages": [
+  "https://laurentian.ca/",
+  "https://laurentian.ca/about/faculty-staff",
+  "https://laurentian.ca/academics/faculties",
+  "https://laurentian.ca/academics/faculty-directory",
+  "https://laurentian.ca/about/careers/faculty-vacancies",
+  "https://laurentian.ca/academics/schools/sports-administration",
+  "https://laurentian.ca/academics/schools/speech-language-pathology",
+  "https://laurentian.ca/academics/schools/social-work",
+  "https://laurentian.ca/academics/schools/social-sciences",
+  "https://laurentian.ca/academics/schools/nursing",
+  "https://laurentian.ca/academics/schools/natural-sciences",
+  "https://laurentian.ca/academics/schools/liberal-arts",
+  "https://laurentian.ca/academics/schools/kinesiology-and-health-sciences"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://laurentian.ca/academics/faculties/arts",
+   "prefix": "laurentian.ca/academics/faculties/arts/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://laurentian.ca/academics/faculties/graduate-studies",
+   "prefix": "laurentian.ca/academics/faculties/graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education and Health",
+   "department": "",
+   "name": "Faculty of Education and Health",
+   "url": "https://laurentian.ca/academics/faculties/education-and-health",
+   "prefix": "laurentian.ca/academics/faculties/education-and-health/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Management",
+   "department": "",
+   "name": "Faculty of Management",
+   "url": "https://laurentian.ca/academics/faculties/management",
+   "prefix": "laurentian.ca/academics/faculties/management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science, Engineering and Architecture",
+   "department": "",
+   "name": "Faculty of Science, Engineering and Architecture",
+   "url": "https://laurentian.ca/academics/faculties/science-engineering-architecture",
+   "prefix": "laurentian.ca/academics/faculties/science-engineering-architecture/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Engineering and Computer Science",
+   "department": "",
+   "name": "School of Engineering and Computer Science",
+   "url": "https://laurentian.ca/academics/schools/engineering-and-computer-science",
+   "prefix": "laurentian.ca/academics/schools/engineering-and-computer-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business Administration",
+   "department": "",
+   "name": "School of Business Administration",
+   "url": "https://laurentian.ca/academics/schools/business-administration",
+   "prefix": "laurentian.ca/academics/schools/business-administration/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Education",
+   "department": "",
+   "name": "School of Education",
+   "url": "https://laurentian.ca/academics/schools/education",
+   "prefix": "laurentian.ca/academics/schools/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Indigenous Relations",
+   "department": "",
+   "name": "School of Indigenous Relations",
+   "url": "https://laurentian.ca/academics/schools/indigenous-relations",
+   "prefix": "laurentian.ca/academics/schools/indigenous-relations/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Kinesiology and Health Sciences",
+   "department": "",
+   "name": "School of Kinesiology and Health Sciences",
+   "url": "https://laurentian.ca/academics/schools/kinesiology-and-health-sciences",
+   "prefix": "laurentian.ca/academics/schools/kinesiology-and-health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Liberal Arts",
+   "department": "",
+   "name": "School of Liberal Arts",
+   "url": "https://laurentian.ca/academics/schools/liberal-arts",
+   "prefix": "laurentian.ca/academics/schools/liberal-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Natural Sciences",
+   "department": "",
+   "name": "School of Natural Sciences",
+   "url": "https://laurentian.ca/academics/schools/natural-sciences",
+   "prefix": "laurentian.ca/academics/schools/natural-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing",
+   "department": "",
+   "name": "School of Nursing",
+   "url": "https://laurentian.ca/academics/schools/nursing",
+   "prefix": "laurentian.ca/academics/schools/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Social Sciences",
+   "department": "",
+   "name": "School of Social Sciences",
+   "url": "https://laurentian.ca/academics/schools/social-sciences",
+   "prefix": "laurentian.ca/academics/schools/social-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Social Work",
+   "department": "",
+   "name": "School of Social Work",
+   "url": "https://laurentian.ca/academics/schools/social-work",
+   "prefix": "laurentian.ca/academics/schools/social-work/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Speech-Language Pathology",
+   "department": "",
+   "name": "School of Speech-Language Pathology",
+   "url": "https://laurentian.ca/academics/schools/speech-language-pathology",
+   "prefix": "laurentian.ca/academics/schools/speech-language-pathology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Sports Administration",
+   "department": "",
+   "name": "School of Sports Administration",
+   "url": "https://laurentian.ca/academics/schools/sports-administration",
+   "prefix": "laurentian.ca/academics/schools/sports-administration/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Laurentian Email",
+   "name": "Laurentian Email",
+   "url": "https://lumail.laurentian.ca/",
+   "prefix": "lumail.laurentian.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Management",
+   "department": "Harquail School of Earth Sciences",
+   "name": "Harquail School of Earth Sciences",
+   "url": "https://hes.laurentian.ca/",
+   "prefix": "hes.laurentian.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business Administration",
+   "department": "",
+   "name": "School of Business Administration",
+   "url": "https://laurentian.ca/academics/faculties/schools/business-administration",
+   "prefix": "laurentian.ca/academics/faculties/schools/business-administration/"
+  }
+ ],
+ "scannedUnits": 4,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

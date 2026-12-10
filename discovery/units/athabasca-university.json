@@ -1,0 +1,46 @@
+{
+ "institution": "Athabasca University",
+ "province": "Alberta",
+ "base": "https://www.athabascau.ca/",
+ "requests": 73,
+ "directoryPages": [
+  "https://www.athabascau.ca/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Home",
+   "department": "",
+   "name": "Home",
+   "url": "https://www.athabascau.ca/business/index.html",
+   "prefix": "athabascau.ca/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Home",
+   "department": "Programs and courses",
+   "name": "Programs and courses",
+   "url": "https://www.athabascau.ca/business/programs/index.html",
+   "prefix": "athabascau.ca/business/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Home",
+   "department": "Tools and resources",
+   "name": "Tools and resources",
+   "url": "https://www.athabascau.ca/business/tools-and-resources.html",
+   "prefix": "athabascau.ca/business/tools-and-resources/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Home",
+   "department": "Our people",
+   "name": "Our people",
+   "url": "https://www.athabascau.ca/business/our-people/index.html",
+   "prefix": "athabascau.ca/business/our-people/"
+  }
+ ],
+ "scannedUnits": 4,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

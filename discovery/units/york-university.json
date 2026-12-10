@@ -1,0 +1,73 @@
+{
+ "institution": "York University",
+ "province": "Ontario",
+ "base": "https://www.yorku.ca/",
+ "requests": 92,
+ "directoryPages": [
+  "https://www.yorku.ca/",
+  "https://www.yorku.ca/about/our-faculties/",
+  "https://www.yorku.ca/about/faculty-staff/",
+  "https://www.yorku.ca/unit/faculty-relations/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of the Arts, Media, Performance & Design",
+   "department": "",
+   "name": "School of the Arts, Media, Performance & Design",
+   "url": "http://ampd.yorku.ca/",
+   "prefix": "ampd.yorku.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.yorku.ca/edu/",
+   "prefix": "yorku.ca/edu/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Environmental & Urban Change",
+   "department": "",
+   "name": "Faculty of Environmental & Urban Change",
+   "url": "https://www.yorku.ca/euc/",
+   "prefix": "yorku.ca/euc/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://www.yorku.ca/grads/",
+   "prefix": "yorku.ca/grads/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health",
+   "department": "",
+   "name": "Faculty of Health",
+   "url": "http://www.yorku.ca/health/",
+   "prefix": "yorku.ca/health/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Liberal Arts & Professional Studies",
+   "department": "",
+   "name": "Faculty of Liberal Arts & Professional Studies",
+   "url": "https://www.yorku.ca/laps/",
+   "prefix": "yorku.ca/laps/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.yorku.ca/science/",
+   "prefix": "yorku.ca/science/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

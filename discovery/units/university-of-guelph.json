@@ -1,0 +1,632 @@
+{
+ "institution": "University of Guelph",
+ "province": "Ontario",
+ "base": "https://www.uoguelph.ca/",
+ "requests": 125,
+ "directoryPages": [
+  "https://www.uoguelph.ca/",
+  "https://www.uoguelph.ca/academics/",
+  "https://www.uoguelph.ca/academics/colleges"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Arts",
+   "department": "",
+   "name": "College of Arts",
+   "url": "https://www.uoguelph.ca/arts",
+   "prefix": "uoguelph.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Biological Science",
+   "department": "",
+   "name": "College of Biological Science",
+   "url": "https://www.uoguelph.ca/cbs/",
+   "prefix": "uoguelph.ca/cbs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Physical & Engineering Science",
+   "department": "",
+   "name": "College of Physical & Engineering Science",
+   "url": "https://www.uoguelph.ca/ceps/",
+   "prefix": "uoguelph.ca/ceps/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Social & Applied Human Sciences",
+   "department": "",
+   "name": "College of Social & Applied Human Sciences",
+   "url": "https://csahs.uoguelph.ca/",
+   "prefix": "csahs.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of History",
+   "name": "Department of History",
+   "url": "https://www.uoguelph.ca/history",
+   "prefix": "uoguelph.ca/history/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Philosophy",
+   "name": "Department of Philosophy",
+   "url": "https://www.uoguelph.ca/philosophy",
+   "prefix": "uoguelph.ca/philosophy/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Theatre, English, and Creative Writing",
+   "department": "",
+   "name": "School of Theatre, English, and Creative Writing",
+   "url": "https://www.uoguelph.ca/sets/",
+   "prefix": "uoguelph.ca/sets/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Fine Art and Music",
+   "department": "",
+   "name": "School of Fine Art and Music",
+   "url": "https://www.uoguelph.ca/sofam",
+   "prefix": "uoguelph.ca/sofam/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Languages and Literatures",
+   "department": "",
+   "name": "School of Languages and Literatures",
+   "url": "https://www.uoguelph.ca/solal/",
+   "prefix": "uoguelph.ca/solal/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Integrative Biology",
+   "name": "Department of Integrative Biology",
+   "url": "https://www.uoguelph.ca/ib",
+   "prefix": "uoguelph.ca/ib/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Molecular and Cellular Biology",
+   "name": "Department of Molecular and Cellular Biology",
+   "url": "https://www.uoguelph.ca/mcb",
+   "prefix": "uoguelph.ca/mcb/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Human Health Sciences",
+   "name": "Department of Human Health Sciences",
+   "url": "https://www.uoguelph.ca/hbns",
+   "prefix": "uoguelph.ca/hbns/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Management",
+   "name": "Department of Management",
+   "url": "https://www.uoguelph.ca/lang/department-management",
+   "prefix": "uoguelph.ca/lang/department-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Economics and Finance",
+   "name": "Department of Economics and Finance",
+   "url": "https://www.uoguelph.ca/economics/",
+   "prefix": "uoguelph.ca/economics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Marketing and Consumer Studies",
+   "name": "Department of Marketing and Consumer Studies",
+   "url": "https://www.uoguelph.ca/mcs/",
+   "prefix": "uoguelph.ca/mcs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "",
+   "name": "School of Hospitality, Food and Tourism Management",
+   "url": "https://www.uoguelph.ca/hftm",
+   "prefix": "uoguelph.ca/hftm/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Computational, Mathematical and Physical Sciences",
+   "department": "",
+   "name": "College of Computational, Mathematical and Physical Sciences",
+   "url": "https://www.uoguelph.ca/ccmps/",
+   "prefix": "uoguelph.ca/ccmps/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Chemistry",
+   "name": "Department of Chemistry",
+   "url": "https://www.uoguelph.ca/chemistry/",
+   "prefix": "uoguelph.ca/chemistry/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Computer Science",
+   "department": "",
+   "name": "School of Computer Science",
+   "url": "https://www.uoguelph.ca/computing/",
+   "prefix": "uoguelph.ca/computing/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Mathematics and Statistics",
+   "name": "Department of Mathematics and Statistics",
+   "url": "https://www.uoguelph.ca/mathstat/",
+   "prefix": "uoguelph.ca/mathstat/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Physics",
+   "name": "Department of Physics",
+   "url": "https://www.physics.uoguelph.ca/",
+   "prefix": "physics.uoguelph.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Engineering",
+   "department": "",
+   "name": "College of Engineering",
+   "url": "https://www.uoguelph.ca/engineering/",
+   "prefix": "uoguelph.ca/engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Social and Applied Human Sciences",
+   "department": "",
+   "name": "College of Social and Applied Human Sciences",
+   "url": "https://www.uoguelph.ca/csahs",
+   "prefix": "uoguelph.ca/csahs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Criminal Justice and Public Policy",
+   "name": "Department of Criminal Justice and Public Policy",
+   "url": "https://www.cjpp.uoguelph.ca/",
+   "prefix": "cjpp.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Family Relations and Applied Nutrition",
+   "name": "Department of Family Relations and Applied Nutrition",
+   "url": "https://family.uoguelph.ca/",
+   "prefix": "family.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Geography, Environment and Geomatics",
+   "name": "Department of Geography, Environment and Geomatics",
+   "url": "https://www.uoguelph.ca/geography",
+   "prefix": "uoguelph.ca/geography/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Psychology",
+   "name": "Department of Psychology",
+   "url": "https://www.uoguelph.ca/psychology",
+   "prefix": "uoguelph.ca/psychology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Political Science",
+   "name": "Department of Political Science",
+   "url": "https://www.uoguelph.ca/polisci",
+   "prefix": "uoguelph.ca/polisci/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Sociology and Anthropology",
+   "name": "Department of Sociology and Anthropology",
+   "url": "https://www.uoguelph.ca/socioanthro",
+   "prefix": "uoguelph.ca/socioanthro/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Food, Agricultural and Resource Economics",
+   "name": "Department of Food, Agricultural and Resource Economics",
+   "url": "https://fare.uoguelph.ca/",
+   "prefix": "fare.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Animal Biosciences",
+   "name": "Department of Animal Biosciences",
+   "url": "https://animalbiosciences.uoguelph.ca/",
+   "prefix": "animalbiosciences.uoguelph.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Environmental Sciences",
+   "department": "",
+   "name": "School of Environmental Sciences",
+   "url": "https://www.uoguelph.ca/ses/",
+   "prefix": "uoguelph.ca/ses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Food Science",
+   "name": "Department of Food Science",
+   "url": "https://www.uoguelph.ca/foodscience/",
+   "prefix": "uoguelph.ca/foodscience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Plant Agriculture",
+   "name": "Department of Plant Agriculture",
+   "url": "https://www.plant.uoguelph.ca/",
+   "prefix": "plant.uoguelph.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Environmental Design and Rural Development",
+   "department": "",
+   "name": "School of Environmental Design and Rural Development",
+   "url": "https://www.uoguelph.ca/sedrd/",
+   "prefix": "uoguelph.ca/sedrd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Biomedical Sciences",
+   "name": "Department of Biomedical Sciences",
+   "url": "https://ovc.uoguelph.ca/biomedical-sciences/",
+   "prefix": "ovc.uoguelph.ca/biomedical-sciences/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Clinical Studies",
+   "name": "Department of Clinical Studies",
+   "url": "https://ovc.uoguelph.ca/clinical-studies/",
+   "prefix": "ovc.uoguelph.ca/clinical-studies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Pathobiology",
+   "name": "Department of Pathobiology",
+   "url": "https://ovc.uoguelph.ca/pathobiology/",
+   "prefix": "ovc.uoguelph.ca/pathobiology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Population Medicine",
+   "name": "Department of Population Medicine",
+   "url": "https://ovc.uoguelph.ca/population-medicine/",
+   "prefix": "ovc.uoguelph.ca/population-medicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Gordon S. Lang School of Business and Economics",
+   "department": "",
+   "name": "Gordon S. Lang School of Business and Economics",
+   "url": "https://www.uoguelph.ca/business",
+   "prefix": "uoguelph.ca/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "CourseLink",
+   "name": "CourseLink",
+   "url": "https://courselink.uoguelph.ca/",
+   "prefix": "courselink.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Gryphlife",
+   "name": "Gryphlife",
+   "url": "https://gryphlife.uoguelph.ca/",
+   "prefix": "gryphlife.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "WebAdvisor",
+   "name": "WebAdvisor",
+   "url": "https://webadvisor.uoguelph.ca/",
+   "prefix": "webadvisor.uoguelph.ca/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "",
+   "name": "Graduate Studies",
+   "url": "https://www.uoguelph.ca/graduatestudies/",
+   "prefix": "uoguelph.ca/graduatestudies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Academic Calendars",
+   "name": "Academic Calendars",
+   "url": "https://www.uoguelph.ca/academiccalendars/",
+   "prefix": "uoguelph.ca/academiccalendars/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Gordon S. Lang School of Business & Economics",
+   "name": "Gordon S. Lang School of Business & Economics",
+   "url": "https://www.uoguelph.ca/lang/",
+   "prefix": "uoguelph.ca/lang/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Ontario Agricultural College",
+   "name": "Ontario Agricultural College",
+   "url": "https://www.uoguelph.ca/oac/",
+   "prefix": "uoguelph.ca/oac/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Open Learning and Educational Support",
+   "name": "Open Learning and Educational Support",
+   "url": "http://opened.uoguelph.ca/",
+   "prefix": "opened.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Arboretum",
+   "name": "Arboretum",
+   "url": "https://www.uoguelph.ca/arboretum/",
+   "prefix": "uoguelph.ca/arboretum/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Campus Safety Office",
+   "name": "Campus Safety Office",
+   "url": "https://cso.uoguelph.ca/",
+   "prefix": "cso.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Communications & Public Affairs",
+   "name": "Communications & Public Affairs",
+   "url": "https://www.uoguelph.ca/cpa",
+   "prefix": "uoguelph.ca/cpa/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Government Relations & Community Engagement",
+   "name": "Government Relations & Community Engagement",
+   "url": "https://www.uoguelph.ca/grce",
+   "prefix": "uoguelph.ca/grce/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Computing & Communications Services",
+   "name": "Computing & Communications Services",
+   "url": "https://www.uoguelph.ca/ccs",
+   "prefix": "uoguelph.ca/ccs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Hospitality Services",
+   "name": "Hospitality Services",
+   "url": "https://hospitality.uoguelph.ca/",
+   "prefix": "hospitality.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Student Affairs",
+   "name": "Student Affairs",
+   "url": "https://www.uoguelph.ca/studentaffairs",
+   "prefix": "uoguelph.ca/studentaffairs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Student Housing Services",
+   "name": "Student Housing Services",
+   "url": "https://housing.uoguelph.ca/",
+   "prefix": "housing.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Our Programs",
+   "name": "Our Programs",
+   "url": "https://www.uoguelph.ca/hftm/future-students",
+   "prefix": "uoguelph.ca/hftm/future-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Hospitality Leadership Certificate",
+   "name": "Hospitality Leadership Certificate",
+   "url": "https://www.uoguelph.ca/hftm/hospitality-leadership-certificate",
+   "prefix": "uoguelph.ca/hftm/hospitality-leadership-certificate/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Wine, Spirits & Beer Education",
+   "name": "Wine, Spirits & Beer Education",
+   "url": "https://www.uoguelph.ca/hftm/wine-spirits-beer",
+   "prefix": "uoguelph.ca/hftm/wine-spirits-beer/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Undergraduate Resources",
+   "name": "Undergraduate Resources",
+   "url": "https://www.uoguelph.ca/hftm/current-students",
+   "prefix": "uoguelph.ca/hftm/current-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "About HFTM",
+   "name": "About HFTM",
+   "url": "https://www.uoguelph.ca/hftm/welcome-director",
+   "prefix": "uoguelph.ca/hftm/welcome-director/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "PJ's Restaurant in the Atrium",
+   "name": "PJ's Restaurant in the Atrium",
+   "url": "https://www.uoguelph.ca/pjs/",
+   "prefix": "uoguelph.ca/pjs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Anita Stewart Memorial Food Laboratory",
+   "name": "Anita Stewart Memorial Food Laboratory",
+   "url": "https://www.uoguelph.ca/hftm/anita-stewart-lab",
+   "prefix": "uoguelph.ca/hftm/anita-stewart-lab/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Job Expo",
+   "name": "Job Expo",
+   "url": "https://www.uoguelph.ca/hftm/job-expo",
+   "prefix": "uoguelph.ca/hftm/job-expo/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Discover our programs",
+   "name": "Discover our programs",
+   "url": "https://www.uoguelph.ca/hftm/our-programs",
+   "prefix": "uoguelph.ca/hftm/our-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Learn more about the BComm Program",
+   "name": "Learn more about the BComm Program",
+   "url": "https://www.uoguelph.ca/hftm/our-programs/future-undergraduate-students",
+   "prefix": "uoguelph.ca/hftm/our-programs/future-undergraduate-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Graduate Career Paths",
+   "name": "Graduate Career Paths",
+   "url": "https://www.uoguelph.ca/hftm/pathway-success",
+   "prefix": "uoguelph.ca/hftm/pathway-success/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Learn more about our program",
+   "name": "Learn more about our program",
+   "url": "https://www.uoguelph.ca/hftm/experiential-opportunities",
+   "prefix": "uoguelph.ca/hftm/experiential-opportunities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Hospitality & Tourism Management Student Association",
+   "name": "Hospitality & Tourism Management Student Association",
+   "url": "https://www.uoguelph.ca/hftm/htmsa",
+   "prefix": "uoguelph.ca/hftm/htmsa/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Scholarships",
+   "name": "Scholarships",
+   "url": "https://www.uoguelph.ca/hftm/awards-scholarships",
+   "prefix": "uoguelph.ca/hftm/awards-scholarships/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "University of Guelph Sustainable Restaurant Project (UGSRP)",
+   "name": "University of Guelph Sustainable Restaurant Project (UGSRP)",
+   "url": "https://www.uoguelph.ca/hftm/ugsrp",
+   "prefix": "uoguelph.ca/hftm/ugsrp/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Department of Management",
+   "name": "Department of Management",
+   "url": "https://www.uoguelph.ca/management",
+   "prefix": "uoguelph.ca/management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Executive Programs (MBA / MA Leadership)",
+   "name": "Executive Programs (MBA / MA Leadership)",
+   "url": "http://executiveprograms.uoguelph.ca/",
+   "prefix": "executiveprograms.uoguelph.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "John F. Wood Centre for Business & Student Enterprise",
+   "name": "John F. Wood Centre for Business & Student Enterprise",
+   "url": "https://www.uoguelph.ca/entrepreneurship",
+   "prefix": "uoguelph.ca/entrepreneurship/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Accessibility at University of Guelph",
+   "name": "Accessibility at University of Guelph",
+   "url": "https://www.uoguelph.ca/accessibility/",
+   "prefix": "uoguelph.ca/accessibility/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Hospitality, Food and Tourism Management",
+   "department": "Site Map for University of Guelph",
+   "name": "Site Map for University of Guelph",
+   "url": "https://www.uoguelph.ca/sitemap/",
+   "prefix": "uoguelph.ca/sitemap/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gordon S. Lang School of Business and Economics",
+   "department": "John F. Wood Centre",
+   "name": "John F. Wood Centre",
+   "url": "https://www.uoguelph.ca/wood-centre/",
+   "prefix": "uoguelph.ca/wood-centre/"
+  }
+ ],
+ "scannedUnits": 39,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

@@ -1,0 +1,105 @@
+{
+ "institution": "St. Thomas University",
+ "province": "New Brunswick",
+ "base": "https://www.stu.ca/",
+ "requests": 53,
+ "directoryPages": [
+  "https://www.stu.ca/",
+  "https://www.stu.ca/bachelorofarts/",
+  "https://www.stu.ca/about/faculty--staff/",
+  "https://www.stu.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Business",
+   "department": "",
+   "name": "Business",
+   "url": "https://www.stu.ca/business/",
+   "prefix": "stu.ca/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "MySTU Intranet",
+   "name": "MySTU Intranet",
+   "url": "https://www.stu.ca/intranet/",
+   "prefix": "stu.ca/intranet/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Student Life",
+   "name": "Student Life",
+   "url": "https://www.stu.ca/studentlife/",
+   "prefix": "stu.ca/studentlife/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "LEARN MORE ABOUT ROGER'S EXPERIENCE AT STU",
+   "name": "LEARN MORE ABOUT ROGER'S EXPERIENCE AT STU",
+   "url": "https://stu.ca/rogermiranda/",
+   "prefix": "stu.ca/rogermiranda/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Academic Departments",
+   "name": "Academic Departments",
+   "url": "https://www.stu.ca/bachelorofarts/",
+   "prefix": "stu.ca/bachelorofarts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Student ID (UCard)",
+   "name": "Student ID (UCard)",
+   "url": "https://www.stu.ca/student-id-ucard/",
+   "prefix": "stu.ca/student-id-ucard/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Branding",
+   "name": "Branding",
+   "url": "https://www.stu.ca/brand/",
+   "prefix": "stu.ca/brand/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Moodle",
+   "name": "Moodle",
+   "url": "https://moodle.stu.ca/",
+   "prefix": "moodle.stu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Dates and Deadlines",
+   "name": "Dates and Deadlines",
+   "url": "https://www.stu.ca/dates_deadlines/",
+   "prefix": "stu.ca/dates_deadlines/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Employment",
+   "name": "Employment",
+   "url": "https://www.stu.ca/employment/",
+   "prefix": "stu.ca/employment/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Site Map",
+   "name": "Site Map",
+   "url": "https://www.stu.ca/sitemap.html",
+   "prefix": "stu.ca/sitemap/"
+  }
+ ],
+ "scannedUnits": 11,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

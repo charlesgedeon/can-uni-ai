@@ -1,0 +1,136 @@
+{
+ "institution": "University of Alberta",
+ "province": "Alberta",
+ "base": "https://www.ualberta.ca/",
+ "requests": 116,
+ "directoryPages": [
+  "https://www.ualberta.ca/en/index.html",
+  "https://www.ualberta.ca/en/faculties/index.html",
+  "https://www.ualberta.ca/en/education/programs/english-language-school/index.html"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Health Sciences",
+   "department": "",
+   "name": "College of Health Sciences",
+   "url": "https://www.ualberta.ca/en/health-sciences/index.html",
+   "prefix": "ualberta.ca/en/health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Natural + Applied Sciences",
+   "department": "",
+   "name": "College of Natural + Applied Sciences",
+   "url": "https://www.ualberta.ca/en/natural-applied-sciences/index.html",
+   "prefix": "ualberta.ca/en/natural-applied-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Social Sciences + Humanities",
+   "department": "",
+   "name": "College of Social Sciences + Humanities",
+   "url": "https://www.ualberta.ca/en/social-sciences-humanities/index.html",
+   "prefix": "ualberta.ca/en/social-sciences-humanities/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Health",
+   "department": "",
+   "name": "School of Public Health",
+   "url": "https://www.ualberta.ca/en/public-health/index.html",
+   "prefix": "ualberta.ca/en/public-health/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.ualberta.ca/en/education/index.html",
+   "prefix": "ualberta.ca/en/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Social Sciences and Humanities",
+   "department": "",
+   "name": "College of Social Sciences and Humanities",
+   "url": "https://www.ualberta.ca/social-sciences-humanities/index.html",
+   "prefix": "ualberta.ca/social-sciences-humanities/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Alberta School of Business",
+   "department": "",
+   "name": "Alberta School of Business",
+   "url": "https://www.ualberta.ca/en/business/index.html?utm_source=redir&utm_medium=redir&utm_campaign=redir&utm_content=redir-business.ualberta.ca",
+   "prefix": "ualberta.ca/en/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Email + Apps",
+   "name": "Email + Apps",
+   "url": "https://apps.ualberta.ca/",
+   "prefix": "apps.ualberta.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Canvas",
+   "name": "Canvas",
+   "url": "https://canvas.ualberta.ca/",
+   "prefix": "canvas.ualberta.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Directors Education Program",
+   "name": "Directors Education Program",
+   "url": "https://www.ualberta.ca/en/business/programs/professional-development/directors-education.html",
+   "prefix": "ualberta.ca/en/business/programs/professional-development/directors-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Municipal Management and Leadership Program",
+   "name": "Municipal Management and Leadership Program",
+   "url": "https://www.ualberta.ca/en/business/programs/professional-development/executive-certificate-in-municipal-leadership/index.html",
+   "prefix": "ualberta.ca/en/business/programs/professional-development/executive-certificate-in-municipal-leadership/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "PRIME PROGRAM",
+   "name": "PRIME PROGRAM",
+   "url": "https://www.ualberta.ca/en/business/student-services/prime/index.html",
+   "prefix": "ualberta.ca/en/business/student-services/prime/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Doctor of Philosophy in Business program",
+   "name": "Doctor of Philosophy in Business program",
+   "url": "https://www.ualberta.ca/en/business/programs/phd/index.html",
+   "prefix": "ualberta.ca/en/business/programs/phd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "Bookstore",
+   "name": "Bookstore",
+   "url": "https://bookstore.ualberta.ca/",
+   "prefix": "bookstore.ualberta.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Alberta School of Business",
+   "department": "ProdStage",
+   "name": "ProdStage",
+   "url": "https://www.ualberta.ca/ProdStage",
+   "prefix": "ualberta.ca/prodstage/"
+  }
+ ],
+ "scannedUnits": 9,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

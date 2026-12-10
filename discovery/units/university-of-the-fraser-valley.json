@@ -1,0 +1,330 @@
+{
+ "institution": "University of the Fraser Valley",
+ "province": "British Columbia",
+ "base": "https://www.ufv.ca/",
+ "requests": 88,
+ "directoryPages": [
+  "https://www.ufv.ca/",
+  "https://www.ufv.ca/faculties",
+  "https://www.ufv.ca/faculties-and-schools",
+  "https://www.ufv.ca/academics",
+  "https://www.ufv.ca/academics/faculties",
+  "https://www.ufv.ca/academics/faculties-schools",
+  "https://www.ufv.ca/academics/departments",
+  "https://www.ufv.ca/departments",
+  "https://www.ufv.ca/academic-units",
+  "https://www.ufv.ca/schools",
+  "https://www.ufv.ca/en/faculties",
+  "https://www.ufv.ca/en/academics",
+  "https://www.ufv.ca/facultes"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://www.ufv.ca/business/",
+   "prefix": "ufv.ca/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404",
+   "department": "",
+   "name": "404",
+   "url": "https://www.ufv.ca/commerce",
+   "prefix": "ufv.ca/commerce/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404",
+   "department": "",
+   "name": "404",
+   "url": "https://www.ufv.ca/school-of-business",
+   "prefix": "ufv.ca/school-of-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404",
+   "department": "",
+   "name": "404",
+   "url": "https://www.ufv.ca/faculty-of-business",
+   "prefix": "ufv.ca/faculty-of-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404",
+   "department": "",
+   "name": "404",
+   "url": "https://www.ufv.ca/business-school",
+   "prefix": "ufv.ca/business-school/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404",
+   "department": "",
+   "name": "404",
+   "url": "https://www.ufv.ca/gestion",
+   "prefix": "ufv.ca/gestion/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404",
+   "department": "",
+   "name": "404",
+   "url": "https://www.ufv.ca/en/business",
+   "prefix": "ufv.ca/en/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "International",
+   "name": "International",
+   "url": "https://international.ufv.ca/",
+   "prefix": "international.ufv.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Upgrading",
+   "name": "Upgrading",
+   "url": "https://www.ufv.ca/upgrading/",
+   "prefix": "ufv.ca/upgrading/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "See an advisor",
+   "name": "See an advisor",
+   "url": "https://www.ufv.ca/business/book-an-appointment/",
+   "prefix": "ufv.ca/business/book-an-appointment/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Find your program",
+   "name": "Find your program",
+   "url": "https://www.ufv.ca/business/programs/",
+   "prefix": "ufv.ca/business/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "New student info",
+   "name": "New student info",
+   "url": "https://www.ufv.ca/business/new-students/",
+   "prefix": "ufv.ca/business/new-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Field School & Study Abroad",
+   "name": "Field School & Study Abroad",
+   "url": "https://www.ufv.ca/business/field-school-and-study-abroad/",
+   "prefix": "ufv.ca/business/field-school-and-study-abroad/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "View your professors",
+   "name": "View your professors",
+   "url": "https://www.ufv.ca/business/faculty-and-staff/",
+   "prefix": "ufv.ca/business/faculty-and-staff/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Land Acknowledgment",
+   "name": "Land Acknowledgment",
+   "url": "https://www.ufv.ca/business/land-acknowledgment/",
+   "prefix": "ufv.ca/business/land-acknowledgment/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Program updates",
+   "name": "Program updates",
+   "url": "https://www.ufv.ca/business/program-updates/",
+   "prefix": "ufv.ca/business/program-updates/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Student resources",
+   "name": "Student resources",
+   "url": "https://www.ufv.ca/business/student-resources/",
+   "prefix": "ufv.ca/business/student-resources/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Future course offerings",
+   "name": "Future course offerings",
+   "url": "https://www.ufv.ca/business/future-course-offerings/",
+   "prefix": "ufv.ca/business/future-course-offerings/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Co-operative education",
+   "name": "Co-operative education",
+   "url": "https://www.ufv.ca/business/cooperative-education/",
+   "prefix": "ufv.ca/business/cooperative-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Enactus UFV",
+   "name": "Enactus UFV",
+   "url": "https://www.ufv.ca/business/enactus-ufv/",
+   "prefix": "ufv.ca/business/enactus-ufv/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Sales Breakfast",
+   "name": "Sales Breakfast",
+   "url": "https://www.ufv.ca/business/sales-breakfast/",
+   "prefix": "ufv.ca/business/sales-breakfast/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "UFV Sustainability Case Competition",
+   "name": "UFV Sustainability Case Competition",
+   "url": "https://www.ufv.ca/business/essay-competition/",
+   "prefix": "ufv.ca/business/essay-competition/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Accreditation and Memberships",
+   "name": "Accreditation and Memberships",
+   "url": "https://www.ufv.ca/business/accreditation-and-memberships/",
+   "prefix": "ufv.ca/business/accreditation-and-memberships/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Professional Designations",
+   "name": "Professional Designations",
+   "url": "https://www.ufv.ca/business/professional-designations/",
+   "prefix": "ufv.ca/business/professional-designations/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Frequently asked questions",
+   "name": "Frequently asked questions",
+   "url": "https://www.ufv.ca/business/frequently-asked-questions/",
+   "prefix": "ufv.ca/business/frequently-asked-questions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Find your program",
+   "name": "Find your program",
+   "url": "https://www.ufv.ca/programs/",
+   "prefix": "ufv.ca/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "FAQs",
+   "name": "FAQs",
+   "url": "https://www.ufv.ca/faq/",
+   "prefix": "ufv.ca/faq/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Reset your password",
+   "name": "Reset your password",
+   "url": "https://password.ufv.ca/",
+   "prefix": "password.ufv.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Safety & Security",
+   "name": "Safety & Security",
+   "url": "https://www.ufv.ca/safety-and-security/",
+   "prefix": "ufv.ca/safety-and-security/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Academic Advising Centre",
+   "name": "Academic Advising Centre",
+   "url": "https://www.ufv.ca/advising/",
+   "prefix": "ufv.ca/advising/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Bookstore",
+   "name": "Bookstore",
+   "url": "https://www.ufv.ca/bookstore/",
+   "prefix": "ufv.ca/bookstore/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Safe Student Community",
+   "name": "Safe Student Community",
+   "url": "https://www.ufv.ca/safe-student-community/",
+   "prefix": "ufv.ca/safe-student-community/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Student services",
+   "name": "Student services",
+   "url": "https://www.ufv.ca/studentservices/",
+   "prefix": "ufv.ca/studentservices/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Accessible UFV",
+   "name": "Accessible UFV",
+   "url": "https://www.ufv.ca/accessible-ufv/",
+   "prefix": "ufv.ca/accessible-ufv/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "EDI & Human Rights Office",
+   "name": "EDI & Human Rights Office",
+   "url": "https://www.ufv.ca/edi-human-rights/",
+   "prefix": "ufv.ca/edi-human-rights/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Open Education",
+   "name": "Open Education",
+   "url": "https://www.ufv.ca/open-education/",
+   "prefix": "ufv.ca/open-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "404",
+   "department": "Website Sitemap",
+   "name": "Website Sitemap",
+   "url": "https://www.ufv.ca/sitemap/",
+   "prefix": "ufv.ca/sitemap/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "404",
+   "department": "UFV Changemaking",
+   "name": "UFV Changemaking",
+   "url": "https://www.ufv.ca/changemaking/",
+   "prefix": "ufv.ca/changemaking/"
+  }
+ ],
+ "scannedUnits": 38,
+ "aiUrlsInUnits": 1,
+ "candidates": []
+}

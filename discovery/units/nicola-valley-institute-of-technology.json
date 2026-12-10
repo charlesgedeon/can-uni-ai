@@ -1,0 +1,126 @@
+{
+ "institution": "Nicola Valley Institute of Technology",
+ "province": "British Columbia",
+ "base": "https://www.nvit.ca/",
+ "requests": 57,
+ "directoryPages": [
+  "https://www.nvit.ca/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Business",
+   "department": "",
+   "name": "Business",
+   "url": "https://www.nvit.ca/programs/business/",
+   "prefix": "nvit.ca/programs/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Moodle",
+   "name": "Moodle",
+   "url": "https://moodle.nvit.ca/",
+   "prefix": "moodle.nvit.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Community Education",
+   "name": "Community Education",
+   "url": "https://www.nvit.ca/communityeducation/",
+   "prefix": "nvit.ca/communityeducation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "VIEW PROGRAM",
+   "name": "VIEW PROGRAM",
+   "url": "https://www.nvit.ca/programs/trades/culinary-arts-professional-cook-1-and-2/",
+   "prefix": "nvit.ca/programs/trades/culinary-arts-professional-cook-1-and-2/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Current Course Offerings",
+   "name": "Current Course Offerings",
+   "url": "https://www.nvit.ca/currentcourseofferings",
+   "prefix": "nvit.ca/currentcourseofferings/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "What is Community Education?",
+   "name": "What is Community Education?",
+   "url": "https://www.nvit.ca/community-education/",
+   "prefix": "nvit.ca/community-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Community-Based Assessment",
+   "name": "Community-Based Assessment",
+   "url": "https://www.nvit.ca/community-based-assessment/",
+   "prefix": "nvit.ca/community-based-assessment/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Student Orientation",
+   "name": "Student Orientation",
+   "url": "https://www.nvit.ca/studentorientation",
+   "prefix": "nvit.ca/studentorientation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Elders Advising",
+   "name": "Elders Advising",
+   "url": "https://www.nvit.ca/elders-council/",
+   "prefix": "nvit.ca/elders-council/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Immediate Entry Bursary",
+   "name": "Immediate Entry Bursary",
+   "url": "https://www.nvit.ca/ieb/",
+   "prefix": "nvit.ca/ieb/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Contact NVIT",
+   "name": "Contact NVIT",
+   "url": "https://www.nvit.ca/contact-us/",
+   "prefix": "nvit.ca/contact-us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Christmas Craft Fair",
+   "name": "Christmas Craft Fair",
+   "url": "https://www.nvit.ca/christmascraftfair/",
+   "prefix": "nvit.ca/christmascraftfair/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "FAQs",
+   "name": "FAQs",
+   "url": "https://www.nvit.ca/faqs/",
+   "prefix": "nvit.ca/faqs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Support NVIT",
+   "name": "Support NVIT",
+   "url": "https://www.nvit.ca/support-nvit/",
+   "prefix": "nvit.ca/support-nvit/"
+  }
+ ],
+ "scannedUnits": 14,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

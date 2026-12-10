@@ -1,0 +1,218 @@
+{
+ "institution": "Canadian Mennonite University",
+ "province": "Manitoba",
+ "base": "https://www.cmu.ca/",
+ "requests": 67,
+ "directoryPages": [
+  "https://www.cmu.ca/",
+  "https://www.cmu.ca/csma/",
+  "https://login.microsoftonline.com/82ed8bd3-0c15-4e6d-9c8a-f394ccb4df84/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQU5zaE9qV3ptT1NCeTgwZmVLeGpIbUVIWEI0SHdzZitlUlBSRXY4ZXJmRmdwT2FTbkk4VEtJTVdvT1ZaZHFzS241c3FGak9iT25yR2RMZjg4MmMzb0FKc2tnMHk2WHAzV3BFUTBVL3VjeHJtQlg5d0UyYkhDQytONFlnNW50U28yQUFBQUJnSldrclNzL0pycmRRWnNteHkvdnVlMlo2YXYwWkVENTg9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1Oc2hPald6bU9TQnk4MGZlS3hqSG1FSFhCNEh3c2YrZVJQUkV2OGVyZkZncE9hU25JOFRLSU1Xb09WWmRxc0tudz09IiwieSI6IkFBQUFNSnNxRmpPYk9uckdkTGY4ODJjM29BSnNrZzB5NlhwM1dwRVEwVS91Y3hybUJYOXdFMmJIQ0MrTjRZZzVudFNvMkE9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=57EBADC7C5DA74CBB6EF71A4EE30820796565E74F581D588%2D834286589E3A7A019CC940880A7B5ED6D7B09E717D76E0C53F52EF10FE8B6482&redirect%5Furi=https%3A%2F%2Fstudentcmu%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFFNElBUklTQ1glMkYlMkZKbTJ5RUlGQkVaQ05sZU9yWjlXaUdoUklKczN6S0R0YmpUckdGTUNFWkJHcHVhY011Q0lnOEZvOFJnRGJ3WWUzdiUyQkdzT29kYyUyQnBJY1YlMkJMQW8zRk1oSWZCM2c0ckxBSTNqJTJGb0hZcHZmVm5CSGNrZ3h4RzRnSWtjQWpSSlZ4MEVoT3llb0hldzZub3AxNjhFVDA2RWpEcUd4OW91YUd5eW9hRGJOdVpwZGNYMWRhZ2N1QUZtemZ4azVnOGZvaTZLTXd0T0t6MTFOM0ozT3FCU0l0TEN3TU9ZOEhQamZYZnlaOXluS016MnFwJTJCeTd3QmZYUFYxb0xHMGJkalg0dFNrSkpPVDVObnpmYSUyQlZ2d0VESVhOJTJCUGpJMXM4QUgwQk5HQ3ZGMDlkT0twTGNZNkhhMmx4eFlzUjlXWHFaUHloUHNSQng2SzlRb1llOTVXJTJGdU41bWdtOUt1YjlsMFY5aWtIb3JRWDJ3enBCUmx2dkRzcFp3TFNRVGxYMDNpUFQ5cnVCVkJiVUZNUmZMQ2VINktKMnhPbzZ5NFREN0ZLa2pWa1htUWpLU0ElM0QlM0Q&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=c32857a2%2Da0d3%2Df000%2D86ba%2Db12f00fa20e1",
+  "https://www.cmu.ca/about/faculty-staff",
+  "https://www.cmu.ca/graduate-studies/gstm",
+  "https://www.cmu.ca/admissions/counsellors",
+  "https://www.cmu.ca/faculties",
+  "https://www.cmu.ca/faculties-and-schools",
+  "https://www.cmu.ca/programs/",
+  "https://www.cmu.ca/programs/faculties",
+  "https://www.cmu.ca/programs/faculties-schools",
+  "https://www.cmu.ca/programs/departments",
+  "https://www.cmu.ca/departments"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "",
+   "name": "Redekop School of Business in Winnipeg, Manitoba",
+   "url": "https://www.cmu.ca/programs/business",
+   "prefix": "cmu.ca/programs/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404 Error: Page Not Found",
+   "department": "",
+   "name": "404 Error: Page Not Found",
+   "url": "https://www.cmu.ca/commerce",
+   "prefix": "cmu.ca/commerce/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404 Error: Page Not Found",
+   "department": "",
+   "name": "404 Error: Page Not Found",
+   "url": "https://www.cmu.ca/management",
+   "prefix": "cmu.ca/management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404 Error: Page Not Found",
+   "department": "",
+   "name": "404 Error: Page Not Found",
+   "url": "https://www.cmu.ca/school-of-business",
+   "prefix": "cmu.ca/school-of-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404 Error: Page Not Found",
+   "department": "",
+   "name": "404 Error: Page Not Found",
+   "url": "https://www.cmu.ca/faculty-of-business",
+   "prefix": "cmu.ca/faculty-of-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404 Error: Page Not Found",
+   "department": "",
+   "name": "404 Error: Page Not Found",
+   "url": "https://www.cmu.ca/business-school",
+   "prefix": "cmu.ca/business-school/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404 Error: Page Not Found",
+   "department": "",
+   "name": "404 Error: Page Not Found",
+   "url": "https://www.cmu.ca/gestion",
+   "prefix": "cmu.ca/gestion/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "404 Error: Page Not Found",
+   "department": "",
+   "name": "404 Error: Page Not Found",
+   "url": "https://www.cmu.ca/en/business",
+   "prefix": "cmu.ca/en/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "Student Hub",
+   "name": "Student Hub",
+   "url": "https://studenthub.cmu.ca/",
+   "prefix": "studenthub.cmu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "Community",
+   "name": "Community",
+   "url": "https://www.cmu.ca/community",
+   "prefix": "cmu.ca/community/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "Facility Rentals",
+   "name": "Facility Rentals",
+   "url": "https://www.cmu.ca/facility-rentals",
+   "prefix": "cmu.ca/facility-rentals/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "CSMA",
+   "name": "CSMA",
+   "url": "https://www.cmu.ca/csma",
+   "prefix": "cmu.ca/csma/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "CMU Financial Aid",
+   "name": "CMU Financial Aid",
+   "url": "https://www.cmu.ca/financial",
+   "prefix": "cmu.ca/financial/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "Research Office",
+   "name": "Research Office",
+   "url": "https://www.cmu.ca/research-office",
+   "prefix": "cmu.ca/research-office/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "Student Life at CMU",
+   "name": "Student Life at CMU",
+   "url": "https://www.cmu.ca/student-life",
+   "prefix": "cmu.ca/student-life/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "Blazers Athletics",
+   "name": "Blazers Athletics",
+   "url": "https://blazers.cmu.ca/",
+   "prefix": "blazers.cmu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "CMU Media",
+   "name": "CMU Media",
+   "url": "https://media.cmu.ca/",
+   "prefix": "media.cmu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Redekop School of Business in Winnipeg, Manitoba",
+   "department": "MHC Gallery",
+   "name": "MHC Gallery",
+   "url": "https://www.cmu.ca/gallery",
+   "prefix": "cmu.ca/gallery/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "404 Error: Page Not Found",
+   "department": "Print This Page",
+   "name": "Print This Page",
+   "url": "https://www.cmu.ca/commerce/print/",
+   "prefix": "cmu.ca/commerce/print/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "404 Error: Page Not Found",
+   "department": "Print This Page",
+   "name": "Print This Page",
+   "url": "https://www.cmu.ca/management/print/",
+   "prefix": "cmu.ca/management/print/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "404 Error: Page Not Found",
+   "department": "Print This Page",
+   "name": "Print This Page",
+   "url": "https://www.cmu.ca/school-of-business/print/",
+   "prefix": "cmu.ca/school-of-business/print/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "404 Error: Page Not Found",
+   "department": "Print This Page",
+   "name": "Print This Page",
+   "url": "https://www.cmu.ca/faculty-of-business/print/",
+   "prefix": "cmu.ca/faculty-of-business/print/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "404 Error: Page Not Found",
+   "department": "Print This Page",
+   "name": "Print This Page",
+   "url": "https://www.cmu.ca/business-school/print/",
+   "prefix": "cmu.ca/business-school/print/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "404 Error: Page Not Found",
+   "department": "Print This Page",
+   "name": "Print This Page",
+   "url": "https://www.cmu.ca/gestion/print/",
+   "prefix": "cmu.ca/gestion/print/"
+  }
+ ],
+ "scannedUnits": 24,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

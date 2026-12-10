@@ -1,0 +1,66 @@
+{
+ "institution": "MacEwan University",
+ "province": "Alberta",
+ "base": "https://www.macewan.ca/",
+ "requests": 45,
+ "directoryPages": [
+  "https://www.macewan.ca/home/",
+  "https://www.macewan.ca/academics/index.html",
+  "https://www.macewan.ca/academics/",
+  "https://www.macewan.ca/academics/faculties-schools/",
+  "https://www.macewan.ca/academics/academic-departments/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Bachelor of Commerce",
+   "department": "",
+   "name": "Bachelor of Commerce",
+   "url": "https://www.macewan.ca/academics/programs/bachelor-of-commerce/",
+   "prefix": "macewan.ca/academics/programs/bachelor-of-commerce/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Management",
+   "department": "",
+   "name": "Business Management",
+   "url": "https://www.macewan.ca/academics/programs/business-management/",
+   "prefix": "macewan.ca/academics/programs/business-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Bachelor of Commerce",
+   "department": "Safe at MacEwan",
+   "name": "Safe at MacEwan",
+   "url": "https://www.macewan.ca/safe-at-macewan/index.html",
+   "prefix": "macewan.ca/safe-at-macewan/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Bachelor of Commerce",
+   "department": "Campus Life",
+   "name": "Campus Life",
+   "url": "https://www.macewan.ca/campus-life/index.html",
+   "prefix": "macewan.ca/campus-life/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Bachelor of Commerce",
+   "department": "Feedback",
+   "name": "Feedback",
+   "url": "https://www.macewan.ca/feedback/index.html",
+   "prefix": "macewan.ca/feedback/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Bachelor of Commerce",
+   "department": "MacEwan.ca/ContactUs",
+   "name": "MacEwan.ca/ContactUs",
+   "url": "https://www.macewan.ca/contact-us/index.html",
+   "prefix": "macewan.ca/contact-us/"
+  }
+ ],
+ "scannedUnits": 6,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

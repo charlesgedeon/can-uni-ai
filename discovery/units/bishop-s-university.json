@@ -1,0 +1,266 @@
+{
+ "institution": "Bishop’s University",
+ "province": "Quebec",
+ "base": "https://www.ubishops.ca/",
+ "requests": 83,
+ "directoryPages": [
+  "https://www.ubishops.ca/",
+  "https://www.ubishops.ca/faculty-staff/",
+  "https://www.ubishops.ca/academics/faculties-and-schools/",
+  "https://www.ubishops.ca/academics/",
+  "https://www.ubishops.ca/fr/etudes/facultes-et-ecoles/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Humanities",
+   "department": "",
+   "name": "Faculty of Humanities",
+   "url": "https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-humanities/",
+   "prefix": "ubishops.ca/academics/faculties-and-schools/faculty-of-humanities/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Sciences",
+   "department": "",
+   "name": "Faculty of Social Sciences",
+   "url": "https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-social-sciences/",
+   "prefix": "ubishops.ca/academics/faculties-and-schools/faculty-of-social-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Natural Sciences and Mathematics",
+   "department": "",
+   "name": "Faculty of Natural Sciences and Mathematics",
+   "url": "https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-natural-sciences-and-mathematics/",
+   "prefix": "ubishops.ca/academics/faculties-and-schools/faculty-of-natural-sciences-and-mathematics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Education",
+   "department": "",
+   "name": "School of Education",
+   "url": "https://www.ubishops.ca/academics/faculties-and-schools/school-of-education/",
+   "prefix": "ubishops.ca/academics/faculties-and-schools/school-of-education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des lettres et sciences humaines",
+   "department": "",
+   "name": "Faculté des lettres et sciences humaines",
+   "url": "https://www.ubishops.ca/fr/faculte-des-lettres-et-sciences-humaines/",
+   "prefix": "ubishops.ca/fr/faculte-des-lettres-et-sciences-humaines/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences sociales",
+   "department": "",
+   "name": "Faculté des sciences sociales",
+   "url": "https://www.ubishops.ca/fr/faculty-of-social-sciences/",
+   "prefix": "ubishops.ca/fr/faculty-of-social-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences naturelles et mathématiques",
+   "department": "",
+   "name": "Faculté des sciences naturelles et mathématiques",
+   "url": "https://www.ubishops.ca/fr/faculty-of-natural-sciences-and-mathematics/",
+   "prefix": "ubishops.ca/fr/faculty-of-natural-sciences-and-mathematics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des Sciences de l’Éducation",
+   "department": "",
+   "name": "École des Sciences de l’Éducation",
+   "url": "https://www.ubishops.ca/fr/school-of-education/",
+   "prefix": "ubishops.ca/fr/school-of-education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de gestion Williams",
+   "department": "",
+   "name": "École de gestion Williams",
+   "url": "https://www.ubishops.ca/fr/ecole-gestion-williams/",
+   "prefix": "ubishops.ca/fr/ecole-gestion-williams/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de gestion Williams",
+   "department": "",
+   "name": "École de gestion Williams",
+   "url": "https://www.ubishops.ca/fr/etudes/facultes-et-ecoles/ecole-gestion-williams/",
+   "prefix": "ubishops.ca/fr/etudes/facultes-et-ecoles/ecole-gestion-williams/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des Sciences de l’Éducation",
+   "department": "",
+   "name": "École des Sciences de l’Éducation",
+   "url": "https://www.ubishops.ca/fr/etudes/facultes-et-ecoles/school-of-education/",
+   "prefix": "ubishops.ca/fr/etudes/facultes-et-ecoles/school-of-education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des lettres et sciences humaines",
+   "department": "",
+   "name": "Faculté des lettres et sciences humaines",
+   "url": "https://www.ubishops.ca/fr/etudes/facultes-et-ecoles/faculte-des-lettres-et-sciences-humaines/",
+   "prefix": "ubishops.ca/fr/etudes/facultes-et-ecoles/faculte-des-lettres-et-sciences-humaines/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences naturelles et mathématiques",
+   "department": "",
+   "name": "Faculté des sciences naturelles et mathématiques",
+   "url": "https://www.ubishops.ca/fr/etudes/facultes-et-ecoles/faculty-of-natural-sciences-and-mathematics/",
+   "prefix": "ubishops.ca/fr/etudes/facultes-et-ecoles/faculty-of-natural-sciences-and-mathematics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences sociales",
+   "department": "",
+   "name": "Faculté des sciences sociales",
+   "url": "https://www.ubishops.ca/fr/etudes/facultes-et-ecoles/faculty-of-social-sciences/",
+   "prefix": "ubishops.ca/fr/etudes/facultes-et-ecoles/faculty-of-social-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Management",
+   "department": "",
+   "name": "Management",
+   "url": "https://www.ubishops.ca/program/management/",
+   "prefix": "ubishops.ca/program/management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Moodle",
+   "name": "Moodle",
+   "url": "https://moodle.ubishops.ca/",
+   "prefix": "moodle.ubishops.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Octopus",
+   "name": "Octopus",
+   "url": "https://octopus.ubishops.ca/",
+   "prefix": "octopus.ubishops.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Recherche Déplier",
+   "name": "Recherche Déplier",
+   "url": "https://www.ubishops.ca/research-excellence/",
+   "prefix": "ubishops.ca/research-excellence/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Professeurs et employés",
+   "name": "Professeurs et employés",
+   "url": "https://www.ubishops.ca/faculty-staff/",
+   "prefix": "ubishops.ca/faculty-staff/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Services TI",
+   "name": "Services TI",
+   "url": "https://www.ubishops.ca/information-technology-services/",
+   "prefix": "ubishops.ca/information-technology-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Services de courrier et d’imprimerie",
+   "name": "Services de courrier et d’imprimerie",
+   "url": "https://www.ubishops.ca/maps/",
+   "prefix": "ubishops.ca/maps/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Parents et conseillers",
+   "name": "Parents et conseillers",
+   "url": "https://www.ubishops.ca/resources-for-guidance-counsellors/",
+   "prefix": "ubishops.ca/resources-for-guidance-counsellors/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Ressources pour les parents",
+   "name": "Ressources pour les parents",
+   "url": "https://www.ubishops.ca/resources-for-parents-of-students/",
+   "prefix": "ubishops.ca/resources-for-parents-of-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Foreman Art Gallery",
+   "name": "Foreman Art Gallery",
+   "url": "https://foreman.ubishops.ca/",
+   "prefix": "foreman.ubishops.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Williams",
+   "department": "Série de conférences Donald",
+   "name": "Série de conférences Donald",
+   "url": "https://www.ubishops.ca/donald-lecture-series/",
+   "prefix": "ubishops.ca/donald-lecture-series/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Student Experience Expand",
+   "name": "Student Experience Expand",
+   "url": "https://www.ubishops.ca/student-experience/",
+   "prefix": "ubishops.ca/student-experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Residence",
+   "name": "Residence",
+   "url": "https://www.ubishops.ca/living-on-campus/",
+   "prefix": "ubishops.ca/living-on-campus/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Discover Bishop's Expand",
+   "name": "Discover Bishop's Expand",
+   "url": "https://www.ubishops.ca/discover-bishops/",
+   "prefix": "ubishops.ca/discover-bishops/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Let’s Connect",
+   "name": "Let’s Connect",
+   "url": "https://www.ubishops.ca/contact-us/",
+   "prefix": "ubishops.ca/contact-us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "About Bishop’s",
+   "name": "About Bishop’s",
+   "url": "https://www.ubishops.ca/about-bu/",
+   "prefix": "ubishops.ca/about-bu/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Disclaimer",
+   "name": "Disclaimer",
+   "url": "https://www.ubishops.ca/disclaimer/",
+   "prefix": "ubishops.ca/disclaimer/"
+  }
+ ],
+ "scannedUnits": 19,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

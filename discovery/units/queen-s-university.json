@@ -1,0 +1,110 @@
+{
+ "institution": "Queen’s University",
+ "province": "Ontario",
+ "base": "https://www.queensu.ca/",
+ "requests": 41,
+ "directoryPages": [
+  "https://www.queensu.ca/",
+  "https://www.queensu.ca/academics/programs",
+  "https://law.queensu.ca/",
+  "https://healthsci.queensu.ca/",
+  "https://www.queensu.ca/grad-postdoc/",
+  "https://educ.queensu.ca/",
+  "https://www.queensu.ca/artsci/",
+  "https://www.queensu.ca/faculty-staff",
+  "https://www.queensu.ca/academics"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts and Science",
+   "department": "",
+   "name": "Faculty of Arts and Science",
+   "url": "https://www.queensu.ca/artsci/",
+   "prefix": "queensu.ca/artsci/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://educ.queensu.ca/",
+   "prefix": "educ.queensu.ca/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies and Postdoctoral Affairs",
+   "url": "https://www.queensu.ca/grad-postdoc/",
+   "prefix": "queensu.ca/grad-postdoc/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Sciences",
+   "department": "",
+   "name": "Faculty of Health Sciences",
+   "url": "https://healthsci.queensu.ca/",
+   "prefix": "healthsci.queensu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Law",
+   "department": "",
+   "name": "Faculty of Law",
+   "url": "https://law.queensu.ca/",
+   "prefix": "law.queensu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Medicine Programs",
+   "department": "",
+   "name": "School of Medicine Programs",
+   "url": "https://meds.queensu.ca/academics",
+   "prefix": "meds.queensu.ca/academics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Learn more about our Commerce Department",
+   "name": "Learn more about our Commerce Department",
+   "url": "https://smith.queensu.ca/academic_programs/undergraduate.php",
+   "prefix": "smith.queensu.ca/academic_programs/undergraduate/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of English",
+   "department": "",
+   "name": "School of English",
+   "url": "https://qsoe.educ.queensu.ca/",
+   "prefix": "qsoe.educ.queensu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Medicine",
+   "department": "",
+   "name": "School of Medicine",
+   "url": "https://meds.queensu.ca/",
+   "prefix": "meds.queensu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing",
+   "department": "",
+   "name": "School of Nursing",
+   "url": "https://nursing.queensu.ca/",
+   "prefix": "nursing.queensu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Rehabilitation Therapy",
+   "department": "",
+   "name": "School of Rehabilitation Therapy",
+   "url": "https://rehab.queensu.ca/",
+   "prefix": "rehab.queensu.ca/"
+  }
+ ],
+ "scannedUnits": 1,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

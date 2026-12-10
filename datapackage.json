@@ -218,18 +218,27 @@
             }
           },
           {
-            "name": "Scope",
+            "name": "Level",
             "type": "string",
-            "description": "",
+            "description": "Which part of the institution the document governs or speaks for. Institution: the whole institution, including central offices (teaching centre, library, provost, senate) and a graduate school whose rules cover every graduate program. Faculty or School: one faculty, school or college inside the institution. Department or Program: one department, program or division inside a faculty. Judge by whose courses or students it covers, not by which website hosts it.",
             "constraints": {
+              "required": true,
               "enum": [
-                "University-wide",
-                "Faculty/School",
-                "Program",
-                "Graduate only",
-                ""
+                "Institution",
+                "Faculty or School",
+                "Department or Program"
               ]
             }
+          },
+          {
+            "name": "Faculty or School",
+            "type": "string",
+            "description": "For Faculty or School and Department or Program rows: the faculty's or school's own name as the institution writes it, e.g. \"Faculty of Medicine\". Blank for Institution rows, and blank for a department when the page does not say which faculty it belongs to."
+          },
+          {
+            "name": "Department or Program",
+            "type": "string",
+            "description": "For Department or Program rows: the department's or program's own name, e.g. \"Department of History and Classics\". Blank otherwise."
           },
           {
             "name": "Stance",

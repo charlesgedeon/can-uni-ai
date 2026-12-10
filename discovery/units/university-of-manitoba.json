@@ -1,0 +1,336 @@
+{
+ "institution": "University of Manitoba",
+ "province": "Manitoba",
+ "base": "https://umanitoba.ca/",
+ "requests": 93,
+ "directoryPages": [
+  "https://umanitoba.ca/",
+  "https://umanitoba.ca/faculty-and-staff",
+  "https://umanitoba.ca/academics"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "",
+   "name": "Business, I. H. Asper School of",
+   "url": "https://umanitoba.ca/asper/",
+   "prefix": "umanitoba.ca/asper/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Kinesiology and Recreation Management, Faculty of",
+   "department": "",
+   "name": "Kinesiology and Recreation Management, Faculty of",
+   "url": "https://umanitoba.ca/kinesiology-recreation-management/",
+   "prefix": "umanitoba.ca/kinesiology-recreation-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Email",
+   "name": "Email",
+   "url": "https://umanitoba.ca/email",
+   "prefix": "umanitoba.ca/email/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Programs of study",
+   "name": "Programs of study",
+   "url": "https://umanitoba.ca/asper/programs-of-study",
+   "prefix": "umanitoba.ca/asper/programs-of-study/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Student experience",
+   "name": "Student experience",
+   "url": "https://umanitoba.ca/asper/student-experience",
+   "prefix": "umanitoba.ca/asper/student-experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Community and partners",
+   "name": "Community and partners",
+   "url": "https://umanitoba.ca/asper/community-and-partners",
+   "prefix": "umanitoba.ca/asper/community-and-partners/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Financial Aid and Awards",
+   "name": "Financial Aid and Awards",
+   "url": "https://umanitoba.ca/financial-aid-and-awards",
+   "prefix": "umanitoba.ca/financial-aid-and-awards/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Libraries",
+   "name": "Libraries",
+   "url": "https://umanitoba.ca/libraries/",
+   "prefix": "umanitoba.ca/libraries/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Partnerships and Innovation",
+   "name": "Partnerships and Innovation",
+   "url": "https://umanitoba.ca/partnerships-and-innovation",
+   "prefix": "umanitoba.ca/partnerships-and-innovation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Student supports",
+   "name": "Student supports",
+   "url": "https://umanitoba.ca/student-supports",
+   "prefix": "umanitoba.ca/student-supports/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Community",
+   "name": "Community",
+   "url": "https://umanitoba.ca/community",
+   "prefix": "umanitoba.ca/community/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Indigenous community",
+   "name": "Indigenous community",
+   "url": "https://umanitoba.ca/indigenous/",
+   "prefix": "umanitoba.ca/indigenous/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "About UM",
+   "name": "About UM",
+   "url": "https://umanitoba.ca/about-um",
+   "prefix": "umanitoba.ca/about-um/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Strategic Plan",
+   "name": "Strategic Plan",
+   "url": "https://umanitoba.ca/strategic-plan/",
+   "prefix": "umanitoba.ca/strategic-plan/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Emergency Information",
+   "name": "Emergency Information",
+   "url": "https://umanitoba.ca/security",
+   "prefix": "umanitoba.ca/security/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Media",
+   "name": "Media",
+   "url": "https://umanitoba.ca/media-relations",
+   "prefix": "umanitoba.ca/media-relations/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "People search",
+   "name": "People search",
+   "url": "https://umanitoba.ca/search",
+   "prefix": "umanitoba.ca/search/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Website feedback",
+   "name": "Website feedback",
+   "url": "https://umanitoba.ca/website-feedback",
+   "prefix": "umanitoba.ca/website-feedback/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "All social",
+   "name": "All social",
+   "url": "https://umanitoba.ca/social-media-directory",
+   "prefix": "umanitoba.ca/social-media-directory/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Executive education",
+   "name": "Executive education",
+   "url": "https://umanitoba.ca/asper/executive-education",
+   "prefix": "umanitoba.ca/asper/executive-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Accreditations",
+   "name": "Accreditations",
+   "url": "https://umanitoba.ca/asper/accreditations-and-recognitions",
+   "prefix": "umanitoba.ca/asper/accreditations-and-recognitions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Stu Clark Centre for Entrepreneurship",
+   "name": "Stu Clark Centre for Entrepreneurship",
+   "url": "https://umanitoba.ca/asper/stu-clark-centre-for-entrepreneurship",
+   "prefix": "umanitoba.ca/asper/stu-clark-centre-for-entrepreneurship/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Research centres and institutes",
+   "name": "Research centres and institutes",
+   "url": "https://www.umanitoba.ca/asper/research",
+   "prefix": "umanitoba.ca/asper/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Department of Accounting and Finance",
+   "name": "Department of Accounting and Finance",
+   "url": "https://umanitoba.ca/asper/department-accounting-and-finance",
+   "prefix": "umanitoba.ca/asper/department-accounting-and-finance/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Department of Business Administration",
+   "name": "Department of Business Administration",
+   "url": "https://umanitoba.ca/asper/department-business-administration",
+   "prefix": "umanitoba.ca/asper/department-business-administration/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Marketing Department",
+   "name": "Marketing Department",
+   "url": "https://umanitoba.ca/asper/marketing-department",
+   "prefix": "umanitoba.ca/asper/marketing-department/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Department of Supply Chain Management",
+   "name": "Department of Supply Chain Management",
+   "url": "https://umanitoba.ca/asper/department-supply-chain-management",
+   "prefix": "umanitoba.ca/asper/department-supply-chain-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Warren Centre for Actuarial Studies and Research",
+   "name": "Warren Centre for Actuarial Studies and Research",
+   "url": "https://umanitoba.ca/asper/warren-centre-actuarial-studies-and-research",
+   "prefix": "umanitoba.ca/asper/warren-centre-actuarial-studies-and-research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Chiu Centre for Business Serving Society",
+   "name": "Chiu Centre for Business Serving Society",
+   "url": "https://umanitoba.ca/asper/serving-community",
+   "prefix": "umanitoba.ca/asper/serving-community/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "James W. Burns Leadership Institute",
+   "name": "James W. Burns Leadership Institute",
+   "url": "https://umanitoba.ca/asper/james-w-burns-leadership-institute",
+   "prefix": "umanitoba.ca/asper/james-w-burns-leadership-institute/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "President's Student Leadership Program",
+   "name": "President's Student Leadership Program",
+   "url": "https://umanitoba.ca/asper/programs-of-study/presidents-student-leadership-program",
+   "prefix": "umanitoba.ca/asper/programs-of-study/presidents-student-leadership-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business, I. H. Asper School of",
+   "department": "Women Entrepreneurship Knowledge Hub",
+   "name": "Women Entrepreneurship Knowledge Hub",
+   "url": "https://umanitoba.ca/asper/wekh-manitoba",
+   "prefix": "umanitoba.ca/asper/wekh-manitoba/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Kinesiology and Recreation Management, Faculty of",
+   "department": "Programs of study",
+   "name": "Programs of study",
+   "url": "https://umanitoba.ca/kinesiology-recreation-management/programs-study",
+   "prefix": "umanitoba.ca/kinesiology-recreation-management/programs-study/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Kinesiology and Recreation Management, Faculty of",
+   "department": "Student experience",
+   "name": "Student experience",
+   "url": "https://umanitoba.ca/kinesiology-recreation-management/student-experience",
+   "prefix": "umanitoba.ca/kinesiology-recreation-management/student-experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Kinesiology and Recreation Management, Faculty of",
+   "department": "Community and partners",
+   "name": "Community and partners",
+   "url": "https://umanitoba.ca/kinesiology-recreation-management/community-partners",
+   "prefix": "umanitoba.ca/kinesiology-recreation-management/community-partners/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Kinesiology and Recreation Management, Faculty of",
+   "department": "Research themes",
+   "name": "Research themes",
+   "url": "https://umanitoba.ca/kinesiology-recreation-management/research",
+   "prefix": "umanitoba.ca/kinesiology-recreation-management/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Kinesiology and Recreation Management, Faculty of",
+   "department": "Our commitment to Indigenous engagement",
+   "name": "Our commitment to Indigenous engagement",
+   "url": "https://umanitoba.ca/kinesiology-recreation-management/community-and-partners",
+   "prefix": "umanitoba.ca/kinesiology-recreation-management/community-and-partners/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Kinesiology and Recreation Management, Faculty of",
+   "department": "Junior Bisons",
+   "name": "Junior Bisons",
+   "url": "https://umanitoba.ca/junior-bisons",
+   "prefix": "umanitoba.ca/junior-bisons/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Kinesiology and Recreation Management, Faculty of",
+   "department": "Mini U",
+   "name": "Mini U",
+   "url": "http://umanitoba.ca/mini-u",
+   "prefix": "umanitoba.ca/mini-u/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Kinesiology and Recreation Management, Faculty of",
+   "department": "Dean's office",
+   "name": "Dean's office",
+   "url": "http://umanitoba.ca/kinesiology-recreation-management/faculty-staff",
+   "prefix": "umanitoba.ca/kinesiology-recreation-management/faculty-staff/"
+  }
+ ],
+ "scannedUnits": 40,
+ "aiUrlsInUnits": 1,
+ "candidates": []
+}

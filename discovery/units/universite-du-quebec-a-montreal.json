@@ -1,0 +1,113 @@
+{
+ "institution": "Université du Québec à Montréal",
+ "province": "Quebec",
+ "base": "https://uqam.ca/",
+ "requests": 70,
+ "directoryPages": [
+  "https://uqam.ca/",
+  "https://uqam.ca/facultes/",
+  "https://uqam.ca/en/faculties/",
+  "https://uqam.ca/facultes-page/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Management",
+   "department": "",
+   "name": "Management",
+   "url": "https://management.esg.uqam.ca/",
+   "prefix": "management.esg.uqam.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "ressources-medias.uqam.ca/media/uploads/20241218120928/gestion.png/",
+   "department": "",
+   "name": "ressources-medias.uqam.ca/media/uploads/20241218120928/gestion.png/",
+   "url": "https://ressources-medias.uqam.ca/media/uploads/20241218120928/gestion.png",
+   "prefix": "ressources-medias.uqam.ca/media/uploads/20241218120928/gestion.png/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des sciences de la gestion",
+   "department": "",
+   "name": "École des sciences de la gestion",
+   "url": "http://www.esg.uqam.ca/",
+   "prefix": "esg.uqam.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Chargé.e.s de cours",
+   "name": "Chargé.e.s de cours",
+   "url": "https://bottin.uqam.ca/",
+   "prefix": "bottin.uqam.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Microprogrammes",
+   "name": "Microprogrammes",
+   "url": "https://management.esg.uqam.ca/microprogrammes/",
+   "prefix": "management.esg.uqam.ca/microprogrammes/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Recherche",
+   "name": "Recherche",
+   "url": "https://management.esg.uqam.ca/section-recherche/",
+   "prefix": "management.esg.uqam.ca/section-recherche/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Nous joindre",
+   "name": "Nous joindre",
+   "url": "https://management.esg.uqam.ca/nous-joindre/",
+   "prefix": "management.esg.uqam.ca/nous-joindre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Recherche",
+   "name": "Recherche",
+   "url": "http://recherche.esg.uqam.ca/",
+   "prefix": "recherche.esg.uqam.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Vie étudiante",
+   "name": "Vie étudiante",
+   "url": "https://management.esg.uqam.ca/vie-etudiante/",
+   "prefix": "management.esg.uqam.ca/vie-etudiante/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Certifications",
+   "name": "Certifications",
+   "url": "https://management.esg.uqam.ca/certifications/",
+   "prefix": "management.esg.uqam.ca/certifications/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Carte",
+   "name": "Carte",
+   "url": "http://carte.uqam.ca/",
+   "prefix": "carte.uqam.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Accessibilité Web",
+   "name": "Accessibilité Web",
+   "url": "https://uqam.ca/accessibilite",
+   "prefix": "uqam.ca/accessibilite/"
+  }
+ ],
+ "scannedUnits": 11,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

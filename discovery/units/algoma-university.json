@@ -1,0 +1,255 @@
+{
+ "institution": "Algoma University",
+ "province": "Ontario",
+ "base": "https://algomau.ca/",
+ "requests": 82,
+ "directoryPages": [
+  "https://algomau.ca/",
+  "https://algomau.ca/faculty-resources/",
+  "https://algomau.ca/research/shingwauk-residential-schools-centre/",
+  "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/",
+  "https://algomau.ca/academics/programs/biology/",
+  "https://algomau.ca/academics/programs/psychology/",
+  "https://algomau.ca/academics/faculty-computer-science-technology/",
+  "https://algomau.ca/academics/school-of-social-work/",
+  "https://algomau.ca/academics/faculty-of-business-professional-studies/",
+  "https://algomau.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "",
+   "name": "Faculty of Business and Professional Studies",
+   "url": "https://algomau.ca/academics/faculty-of-business-professional-studies/",
+   "prefix": "algomau.ca/academics/faculty-of-business-professional-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Social Work",
+   "department": "",
+   "name": "School of Social Work",
+   "url": "https://algomau.ca/academics/school-of-social-work/",
+   "prefix": "algomau.ca/academics/school-of-social-work/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Computer Science & Technology",
+   "department": "",
+   "name": "Faculty of Computer Science & Technology",
+   "url": "https://algomau.ca/academics/faculty-computer-science-technology/",
+   "prefix": "algomau.ca/academics/faculty-computer-science-technology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Psychology",
+   "department": "",
+   "name": "School of Psychology",
+   "url": "https://algomau.ca/academics/programs/psychology/",
+   "prefix": "algomau.ca/academics/programs/psychology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Biology",
+   "name": "Department of Biology",
+   "url": "https://algomau.ca/academics/programs/biology/",
+   "prefix": "algomau.ca/academics/programs/biology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Administration",
+   "department": "",
+   "name": "Business Administration",
+   "url": "https://algomau.ca/academics/programs/business-administration/",
+   "prefix": "algomau.ca/academics/programs/business-administration/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Special Mission",
+   "name": "Special Mission",
+   "url": "https://algomau.ca/special-mission/",
+   "prefix": "algomau.ca/special-mission/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Anti-hate/Anti-racism",
+   "name": "Anti-hate/Anti-racism",
+   "url": "https://algomau.ca/anti-racism-anti-hate/",
+   "prefix": "algomau.ca/anti-racism-anti-hate/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Health and Safety",
+   "name": "Health and Safety",
+   "url": "https://algomau.ca/health-safety/",
+   "prefix": "algomau.ca/health-safety/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Gallery",
+   "name": "Gallery",
+   "url": "https://gallery.algomau.ca/",
+   "prefix": "gallery.algomau.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Cost Calculator",
+   "name": "Cost Calculator",
+   "url": "https://algomau.ca/cost-calculator/",
+   "prefix": "algomau.ca/cost-calculator/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "People and Culture",
+   "name": "People and Culture",
+   "url": "https://algomau.ca/people-culture/",
+   "prefix": "algomau.ca/people-culture/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Wellness",
+   "name": "Wellness",
+   "url": "https://algomau.ca/wellness/",
+   "prefix": "algomau.ca/wellness/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Finance and Planning",
+   "name": "Finance and Planning",
+   "url": "https://algomau.ca/financial-services/",
+   "prefix": "algomau.ca/financial-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "IT Services",
+   "name": "IT Services",
+   "url": "https://algomau.ca/it-services/",
+   "prefix": "algomau.ca/it-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Marketing & Communications",
+   "name": "Marketing & Communications",
+   "url": "https://algomau.ca/marketing-communications/",
+   "prefix": "algomau.ca/marketing-communications/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Privacy at Algoma U",
+   "name": "Privacy at Algoma U",
+   "url": "https://algomau.ca/privacy/",
+   "prefix": "algomau.ca/privacy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Physical Plant Services",
+   "name": "Physical Plant Services",
+   "url": "https://algomau.ca/physical-plant-services/",
+   "prefix": "algomau.ca/physical-plant-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Policies and Procedures",
+   "name": "Policies and Procedures",
+   "url": "https://algomau.ca/policies-and-procedures/",
+   "prefix": "algomau.ca/policies-and-procedures/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Public Disclosure Documents",
+   "name": "Public Disclosure Documents",
+   "url": "https://algomau.ca/public-disclosure-documents/",
+   "prefix": "algomau.ca/public-disclosure-documents/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Course Schedules",
+   "name": "Course Schedules",
+   "url": "https://algomau.ca/course-schedules/",
+   "prefix": "algomau.ca/course-schedules/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Student Volunteer Program",
+   "name": "Student Volunteer Program",
+   "url": "https://algomau.ca/students/clubs-associations/student-volunteer-program/",
+   "prefix": "algomau.ca/students/clubs-associations/student-volunteer-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "English Program",
+   "name": "English Program",
+   "url": "https://algomau.ca/academics/programs/english/",
+   "prefix": "algomau.ca/academics/programs/english/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "History Program",
+   "name": "History Program",
+   "url": "https://algomau.ca/academics/programs/history/",
+   "prefix": "algomau.ca/academics/programs/history/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Anishinaabemowin Program",
+   "name": "Anishinaabemowin Program",
+   "url": "https://algomau.ca/academics/programs/anishinaabemowin/",
+   "prefix": "algomau.ca/academics/programs/anishinaabemowin/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Algoma University Access Program",
+   "name": "Algoma University Access Program",
+   "url": "https://algomau.ca/admissions/admissions-requirements/algoma-university-access-program/",
+   "prefix": "algomau.ca/admissions/admissions-requirements/algoma-university-access-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and Professional Studies",
+   "department": "Early Access Program",
+   "name": "Early Access Program",
+   "url": "https://algomau.ca/admissions/early-access-program/",
+   "prefix": "algomau.ca/admissions/early-access-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "Download our Viewbook",
+   "name": "Download our Viewbook",
+   "url": "https://algomau.ca/au-viewbook/",
+   "prefix": "algomau.ca/au-viewbook/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "View Academic Calendar",
+   "name": "View Academic Calendar",
+   "url": "https://algomau.ca/academic-calendar-au/",
+   "prefix": "algomau.ca/academic-calendar-au/"
+  }
+ ],
+ "scannedUnits": 25,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

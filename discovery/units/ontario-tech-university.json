@@ -1,0 +1,170 @@
+{
+ "institution": "Ontario Tech University",
+ "province": "Ontario",
+ "base": "https://ontariotechu.ca/",
+ "requests": 67,
+ "directoryPages": [
+  "https://ontariotechu.ca/",
+  "https://gradstudies.ontariotechu.ca/",
+  "https://schoolofai.ontariotechu.ca/",
+  "https://education.ontariotechu.ca/",
+  "https://socialscienceandhumanities.ontariotechu.ca/",
+  "https://science.ontariotechu.ca/",
+  "https://healthsciences.ontariotechu.ca/",
+  "https://engineering.ontariotechu.ca/",
+  "https://businessandit.ontariotechu.ca/",
+  "https://ontariotechu.ca/academics/faculties/index.php",
+  "https://ontariotechu.ca/academics/index.php",
+  "https://ontariotechu.ca/directory/",
+  "https://ontariotechu.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Business and IT",
+   "department": "",
+   "name": "Faculty of Business and IT",
+   "url": "https://businessandit.ontariotechu.ca/",
+   "prefix": "businessandit.ontariotechu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering and Applied Science",
+   "department": "",
+   "name": "Faculty of Engineering and Applied Science",
+   "url": "https://engineering.ontariotechu.ca/",
+   "prefix": "engineering.ontariotechu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Sciences",
+   "department": "",
+   "name": "Faculty of Health Sciences",
+   "url": "https://healthsciences.ontariotechu.ca/",
+   "prefix": "healthsciences.ontariotechu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://science.ontariotechu.ca/",
+   "prefix": "science.ontariotechu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Science and Humanities",
+   "department": "",
+   "name": "Faculty of Social Science and Humanities",
+   "url": "https://socialscienceandhumanities.ontariotechu.ca/",
+   "prefix": "socialscienceandhumanities.ontariotechu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Artificial Intelligence",
+   "department": "",
+   "name": "School of Artificial Intelligence",
+   "url": "https://schoolofai.ontariotechu.ca/",
+   "prefix": "schoolofai.ontariotechu.ca/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate and Postdoctoral Studies",
+   "url": "https://gradstudies.ontariotechu.ca/",
+   "prefix": "gradstudies.ontariotechu.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science Colloquium Series",
+   "department": "",
+   "name": "Faculty of Science Colloquium Series",
+   "url": "https://science.ontariotechu.ca/research/research-seminars/colloquium-series/index.php",
+   "prefix": "science.ontariotechu.ca/research/research-seminars/colloquium-series/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Bachelor of Commerce",
+   "department": "",
+   "name": "Bachelor of Commerce",
+   "url": "https://businessandit.ontariotechu.ca/undergraduate/bachelor-of-commerce/index.php?utm_medium=short-url&utm_source=mixed&utm_campaign=business",
+   "prefix": "businessandit.ontariotechu.ca/undergraduate/bachelor-of-commerce/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Commerce",
+   "department": "",
+   "name": "Commerce",
+   "url": "https://ontariotechu.ca/programs/undergraduate/business/commerce/?utm_medium=short-url&utm_source=mixed&utm_campaign=commerce",
+   "prefix": "ontariotechu.ca/programs/undergraduate/business/commerce/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and IT",
+   "department": "Information Technology Pathways program",
+   "name": "Information Technology Pathways program",
+   "url": "https://businessandit.ontariotechu.ca/undergraduate/bachelor-of-information-technology/information-technology-pathways-program/index.php",
+   "prefix": "businessandit.ontariotechu.ca/undergraduate/bachelor-of-information-technology/information-technology-pathways-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and IT",
+   "department": "Capstone program",
+   "name": "Capstone program",
+   "url": "https://businessandit.ontariotechu.ca/experiential-learning/capstone-program/index.php",
+   "prefix": "businessandit.ontariotechu.ca/experiential-learning/capstone-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and IT",
+   "department": "Campus services",
+   "name": "Campus services",
+   "url": "https://campusservices.ontariotechu.ca/",
+   "prefix": "campusservices.ontariotechu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and IT",
+   "department": "Crisis Centre",
+   "name": "Crisis Centre",
+   "url": "https://ontariotechu.ca/crisis-centre/",
+   "prefix": "ontariotechu.ca/crisis-centre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and IT",
+   "department": "Directory and departments",
+   "name": "Directory and departments",
+   "url": "https://ontariotechu.ca/directory",
+   "prefix": "ontariotechu.ca/directory/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and IT",
+   "department": "Partners",
+   "name": "Partners",
+   "url": "https://partners.ontariotechu.ca/",
+   "prefix": "partners.ontariotechu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business and IT",
+   "department": "Campus map",
+   "name": "Campus map",
+   "url": "https://ontariotechu.ca/map",
+   "prefix": "ontariotechu.ca/map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Bachelor of Commerce",
+   "department": "Pathways Program",
+   "name": "Pathways Program",
+   "url": "https://businessandit.ontariotechu.ca/undergraduate/bachelor-of-commerce/commerce-pathways-program-direct-entry-and-bridge/index.php",
+   "prefix": "businessandit.ontariotechu.ca/undergraduate/bachelor-of-commerce/commerce-pathways-program-direct-entry-and-bridge/"
+  }
+ ],
+ "scannedUnits": 11,
+ "aiUrlsInUnits": 10,
+ "candidates": []
+}
