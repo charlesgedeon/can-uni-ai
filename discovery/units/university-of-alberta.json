@@ -2,7 +2,7 @@
  "institution": "University of Alberta",
  "province": "Alberta",
  "base": "https://www.ualberta.ca/",
- "requests": 116,
+ "requests": 137,
  "directoryPages": [
   "https://www.ualberta.ca/en/index.html",
   "https://www.ualberta.ca/en/faculties/index.html",
@@ -58,16 +58,8 @@
    "prefix": "ualberta.ca/social-sciences-humanities/"
   },
   {
-   "level": "Faculty or School",
-   "faculty": "Alberta School of Business",
-   "department": "",
-   "name": "Alberta School of Business",
-   "url": "https://www.ualberta.ca/en/business/index.html?utm_source=redir&utm_medium=redir&utm_campaign=redir&utm_content=redir-business.ualberta.ca",
-   "prefix": "ualberta.ca/en/business/"
-  },
-  {
    "level": "Department or Program",
-   "faculty": "Alberta School of Business",
+   "faculty": "College of Health Sciences",
    "department": "Email + Apps",
    "name": "Email + Apps",
    "url": "https://apps.ualberta.ca/",
@@ -75,7 +67,7 @@
   },
   {
    "level": "Department or Program",
-   "faculty": "Alberta School of Business",
+   "faculty": "College of Health Sciences",
    "department": "Canvas",
    "name": "Canvas",
    "url": "https://canvas.ualberta.ca/",
@@ -83,39 +75,55 @@
   },
   {
    "level": "Department or Program",
-   "faculty": "Alberta School of Business",
-   "department": "Directors Education Program",
-   "name": "Directors Education Program",
-   "url": "https://www.ualberta.ca/en/business/programs/professional-development/directors-education.html",
-   "prefix": "ualberta.ca/en/business/programs/professional-development/directors-education/"
+   "faculty": "College of Health Sciences",
+   "department": "Rehabilitation Medicine",
+   "name": "Rehabilitation Medicine",
+   "url": "https://www.ualberta.ca/rehabilitation/index.html",
+   "prefix": "ualberta.ca/rehabilitation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Health",
+   "department": "",
+   "name": "School of Public Health",
+   "url": "https://www.ualberta.ca/public-health/index.html",
+   "prefix": "ualberta.ca/public-health/"
   },
   {
    "level": "Department or Program",
-   "faculty": "Alberta School of Business",
-   "department": "Municipal Management and Leadership Program",
-   "name": "Municipal Management and Leadership Program",
-   "url": "https://www.ualberta.ca/en/business/programs/professional-development/executive-certificate-in-municipal-leadership/index.html",
-   "prefix": "ualberta.ca/en/business/programs/professional-development/executive-certificate-in-municipal-leadership/"
+   "faculty": "College of Health Sciences",
+   "department": "Pharmacy + Pharmaceutical Sciences",
+   "name": "Pharmacy + Pharmaceutical Sciences",
+   "url": "https://www.ualberta.ca/pharmacy/index.html",
+   "prefix": "ualberta.ca/pharmacy/"
   },
   {
    "level": "Department or Program",
-   "faculty": "Alberta School of Business",
-   "department": "PRIME PROGRAM",
-   "name": "PRIME PROGRAM",
-   "url": "https://www.ualberta.ca/en/business/student-services/prime/index.html",
-   "prefix": "ualberta.ca/en/business/student-services/prime/"
+   "faculty": "College of Health Sciences",
+   "department": "Nursing",
+   "name": "Nursing",
+   "url": "https://www.ualberta.ca/nursing/index.html",
+   "prefix": "ualberta.ca/nursing/"
   },
   {
    "level": "Department or Program",
-   "faculty": "Alberta School of Business",
-   "department": "Doctor of Philosophy in Business program",
-   "name": "Doctor of Philosophy in Business program",
-   "url": "https://www.ualberta.ca/en/business/programs/phd/index.html",
-   "prefix": "ualberta.ca/en/business/programs/phd/"
+   "faculty": "College of Health Sciences",
+   "department": "Kinesiology, Sport, + Recreation",
+   "name": "Kinesiology, Sport, + Recreation",
+   "url": "https://www.ualberta.ca/kinesiology-sport-recreation/index.html",
+   "prefix": "ualberta.ca/kinesiology-sport-recreation/"
   },
   {
    "level": "Department or Program",
-   "faculty": "Alberta School of Business",
+   "faculty": "College of Health Sciences",
+   "department": "Medicine + Dentistry",
+   "name": "Medicine + Dentistry",
+   "url": "https://www.ualberta.ca/medicine/index.html",
+   "prefix": "ualberta.ca/medicine/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "College of Health Sciences",
    "department": "Bookstore",
    "name": "Bookstore",
    "url": "https://bookstore.ualberta.ca/",
@@ -123,14 +131,94 @@
   },
   {
    "level": "Department or Program",
-   "faculty": "Alberta School of Business",
+   "faculty": "College of Health Sciences",
    "department": "ProdStage",
    "name": "ProdStage",
    "url": "https://www.ualberta.ca/ProdStage",
    "prefix": "ualberta.ca/prodstage/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "College of Natural + Applied Sciences",
+   "department": "Agricultural, Life & Environmental Sciences",
+   "name": "Agricultural, Life & Environmental Sciences",
+   "url": "https://www.ualberta.ca/agriculture-life-environment-sciences/index.html",
+   "prefix": "ualberta.ca/agriculture-life-environment-sciences/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "College of Natural + Applied Sciences",
+   "department": "Engineering",
+   "name": "Engineering",
+   "url": "https://www.ualberta.ca/engineering/index.html",
+   "prefix": "ualberta.ca/engineering/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "College of Natural + Applied Sciences",
+   "department": "Science",
+   "name": "Science",
+   "url": "https://www.ualberta.ca/science/index.html",
+   "prefix": "ualberta.ca/science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "College of Social Sciences + Humanities",
+   "department": "Alberta School of Business",
+   "name": "Alberta School of Business",
+   "url": "https://www.ualberta.ca/business/index.html",
+   "prefix": "ualberta.ca/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "College of Social Sciences + Humanities",
+   "department": "Arts",
+   "name": "Arts",
+   "url": "https://www.ualberta.ca/arts/index.html",
+   "prefix": "ualberta.ca/arts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "College of Social Sciences + Humanities",
+   "department": "Education",
+   "name": "Education",
+   "url": "https://www.ualberta.ca/education/index.html",
+   "prefix": "ualberta.ca/education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Public Health",
+   "department": "MPH in General Public Health Program",
+   "name": "MPH in General Public Health Program",
+   "url": "https://www.ualberta.ca/en/public-health/programs/mph-programs/index.html",
+   "prefix": "ualberta.ca/en/public-health/programs/mph-programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Health Students' Association",
+   "department": "",
+   "name": "School of Public Health Students' Association",
+   "url": "https://www.ualberta.ca/en/public-health/student-resources/school-of-public-health-students-association.html",
+   "prefix": "ualberta.ca/en/public-health/student-resources/school-of-public-health-students-association/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Education",
+   "department": "Aboriginal Teacher Education Program",
+   "name": "Aboriginal Teacher Education Program",
+   "url": "https://www.ualberta.ca/en/aboriginal-teacher-education-program/index.html",
+   "prefix": "ualberta.ca/en/aboriginal-teacher-education-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Education",
+   "department": "I-STEAM Pathways",
+   "name": "I-STEAM Pathways",
+   "url": "https://isteam-pathways.ualberta.ca/",
+   "prefix": "isteam-pathways.ualberta.ca/"
   }
  ],
- "scannedUnits": 9,
- "aiUrlsInUnits": 0,
+ "scannedUnits": 24,
+ "aiUrlsInUnits": 3,
  "candidates": []
 }
