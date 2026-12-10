@@ -70,6 +70,9 @@ const DEPT = /^(the )?(department|dept\.?|division|d[eé]partement) (of|de|des|d
 // as likely to be a "Grocery Shuttle Program".
 const PROGRAM = /^(the )?(program|programme) (of|in|en|de|d['’])\b|^[A-Z][\w'’,.&-]*( [\w'’,.&-]+){0,5} (program|programme)$/i;
 const NOT_UNIT = /high school|school board|summer school|school year|continuing|extended (learning|education)|faculty (and|&) staff|faculty (resources|members|directory|positions|association|development|handbook|affairs|relations|careers|council|of record)|for faculty|staff|alumni|news|events|give|donat|apply|admission|careers|minutes|committee|(co-?op|exchange|shuttle|waiver|employment|award|scholarship|mentorship|ambassador|bursary|internship|wellness) program|program(s|mes)? (finder|search|list|a-z)|all programs|graduate programs?$|undergraduate programs?$|^programs?$|^departments?$|^schools?$|^faculties$|^programmes?$|^facultés$|^départements$|\((ba|bsc|bba|ma|msc|med|bed|phd|bm|bcd|mcd|basc|bscn|bkin|mak)\b/i;
+/* Central offices that faculty pages link to, which are not departments. */
+const CENTRAL_SEG = /^(ctl|tlc|cte|it|its|ist|research|research-innovation|recherche|recherche-innovation|notre-universite|our-university|about|about-us|a-propos|students?|etudiants?|current-students|future-students|library|biblio|bibliotheque|registrar|registraire|admissions?|news|nouvelles|events|evenements|alumni|careers|carrieres|hr|human-resources|ressources-humaines|finance|services|student-services|campus|international|provost|president|secretariat|governance|gouvernance|policies|politiques|graduate-studies|grad|en|fr|give|giving|donate|contact|jobs|emplois|media|communications)$/i;
+const CENTRAL_HOST = /^(www\d*|teaching|learning|ctl|tlc|cte|taylorinstitute|library|lib|biblio|research|grad|graduate|it|its|news|events|apply|give|alumni|careers|my|portal|login|sso|mail|webmail|calendar|maps?|shop|store|milieux|students?|studentservices|registrar)\./i;
 /* On a faculty's homepage, a short title-case link to its own top-level folder or
    subdomain is usually a department ("English, Drama & Creative Writing" → /english/). */
 const GENERIC = /^(home|about|about us|contact|contact us|news|events|apply|programs?|students?|current students|future students|research|people|faculty|staff|directory|give|giving|alumni|careers|jobs|calendar|library|search|menu|login|log in|sign in|maps?|visit|resources|undergraduate|graduate|admissions|explore|learn more|read more|more|welcome|overview|français|english|accessibility|privacy|copyright|sitemap|emergency)$/i;
@@ -197,7 +200,8 @@ async function scan(inst) {
     const under = segs.length === pseg.length + 1 && pseg.every((x, k) => segs[k] === x);
     if (host === phost && !mainHosts.has(host)) return under;
     // english.example.ca, linked from the faculty
-    if (!mainHosts.has(host)) return segs.length === 0 && !/^(www\d*|library|lib|news|events|apply|give|alumni|careers|my|portal|login|sso|mail|webmail|calendar|maps?|shop|store)\./.test(u.hostname);
+    if (!mainHosts.has(host)) return segs.length === 0 && !CENTRAL_HOST.test(u.hostname);
+    if (segs.length && CENTRAL_SEG.test(segs[0])) return false;
     // /english/ next to /arts/
     return segs.length === 1 || (host === phost && under);
   };
@@ -293,7 +297,10 @@ async function scan(inst) {
       read.push({ ...c, status: p.status || p.error, finalUrl: p.finalUrl, kind: p.kind, title: p.title,
         textLength: p.text.length, aiMentions, policyWords, text: p.text.slice(0, EXCERPT) });
     }
-    list = read.filter(c => c.status === 200 && c.aiMentions >= 3 && c.policyWords >= 1 && (c.textLength >= 300 || c.kind === "pdf"));
+    // A page with a policy-like address needs one rule word; anything else needs three.
+    list = read.filter(c => c.status === 200 && c.aiMentions >= 3 && c.policyWords >= (POLICY_PATH.test(pathOf(c.url)) ? 1 : 3)
+      && !(RESEARCHY.test(pathOf(c.url)) && !POLICY_PATH.test(pathOf(c.url)) && c.policyWords < 6)
+      && (c.textLength >= 300 || c.kind === "pdf"));
   }
   const unitRow = u => ({ level: u.level, faculty: u.level === "Faculty or School" ? u.name : u.faculty,
     department: u.level === "Department or Program" ? u.name : "", name: u.name, url: u.url, prefix: u.prefix });
