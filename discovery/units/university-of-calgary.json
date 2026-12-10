@@ -1,0 +1,492 @@
+{
+ "institution": "University of Calgary",
+ "province": "Alberta",
+ "base": "https://www.ucalgary.ca/",
+ "requests": 152,
+ "directoryPages": [
+  "https://www.ucalgary.ca/",
+  "https://ucalgary.ca/about-ucalgary/our-organization/faculties",
+  "https://ucalgary.ca/faculty-staff",
+  "https://www.ucalgary.ca/current-students/academics",
+  "https://socialwork.ucalgary.ca/future-students/professional-development?utm_source=pd&utm_medium=redirect&utm_campaign=redirect",
+  "https://haskayne.ucalgary.ca/future-students/professional-programs/epd",
+  "https://www.ucalgary.ca/future-students/open-studies/high-school-students",
+  "https://www.ucalgary.ca/future-students/undergraduate/information/high-school-counsellors",
+  "https://werklund.ucalgary.ca/",
+  "https://schulich.ucalgary.ca/",
+  "https://spp.ucalgary.ca/",
+  "https://sapl.ucalgary.ca/",
+  "https://haskayne.ucalgary.ca/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://arts.ucalgary.ca/",
+   "prefix": "arts.ucalgary.ca/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://grad.ucalgary.ca/",
+   "prefix": "grad.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Kinesiology",
+   "department": "",
+   "name": "Faculty of Kinesiology",
+   "url": "https://kinesiology.ucalgary.ca/",
+   "prefix": "kinesiology.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Law",
+   "department": "",
+   "name": "Faculty of Law",
+   "url": "https://law.ucalgary.ca/",
+   "prefix": "law.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing",
+   "department": "",
+   "name": "Faculty of Nursing",
+   "url": "https://nursing.ucalgary.ca/",
+   "prefix": "nursing.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://science.ucalgary.ca/",
+   "prefix": "science.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Work",
+   "department": "",
+   "name": "Faculty of Social Work",
+   "url": "https://socialwork.ucalgary.ca/",
+   "prefix": "socialwork.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Veterinary Medicine",
+   "department": "",
+   "name": "Faculty of Veterinary Medicine",
+   "url": "https://vet.ucalgary.ca/",
+   "prefix": "vet.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Architecture, Planning and Landscape",
+   "department": "",
+   "name": "School of Architecture, Planning and Landscape",
+   "url": "https://sapl.ucalgary.ca/",
+   "prefix": "sapl.ucalgary.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Policy",
+   "department": "",
+   "name": "School of Public Policy",
+   "url": "https://spp.ucalgary.ca/",
+   "prefix": "spp.ucalgary.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "University Entrance Program",
+   "name": "University Entrance Program",
+   "url": "https://ucalgary.ca/future-students/open-studies/university-entrance-program",
+   "prefix": "ucalgary.ca/future-students/open-studies/university-entrance-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Faculty of Social Work - Professional Development Program",
+   "name": "Faculty of Social Work - Professional Development Program",
+   "url": "https://www.ucalgary.ca/pd/",
+   "prefix": "ucalgary.ca/pd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Managing my program",
+   "name": "Managing my program",
+   "url": "https://grad.ucalgary.ca/current/managing-my-program",
+   "prefix": "grad.ucalgary.ca/current/managing-my-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Social Work",
+   "department": "Faculty of Social Work - Professional Development Program",
+   "name": "Faculty of Social Work - Professional Development Program",
+   "url": "https://socialwork.ucalgary.ca/pd",
+   "prefix": "socialwork.ucalgary.ca/pd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Academic Turnaround Program",
+   "name": "Academic Turnaround Program",
+   "url": "https://haskayne.ucalgary.ca/current-students/undergraduate/academic-information/academic-turnaround",
+   "prefix": "haskayne.ucalgary.ca/current-students/undergraduate/academic-information/academic-turnaround/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "BComm Honours Program",
+   "name": "BComm Honours Program",
+   "url": "https://haskayne.ucalgary.ca/current-students/undergraduate/academic-information/bcomm-honours",
+   "prefix": "haskayne.ucalgary.ca/current-students/undergraduate/academic-information/bcomm-honours/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Haskayne Indigenous Pathway Program",
+   "name": "Haskayne Indigenous Pathway Program",
+   "url": "https://haskayne.ucalgary.ca/current-students/undergraduate/academic-information/haskayne-indigenous-pathway-program",
+   "prefix": "haskayne.ucalgary.ca/current-students/undergraduate/academic-information/haskayne-indigenous-pathway-program/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "View the Faculty of Arts Viewbook (pdf)",
+   "department": "",
+   "name": "View the Faculty of Arts Viewbook (pdf)",
+   "url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-arts.pdf",
+   "prefix": "ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-arts.pdf/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "View the Faculty of Kinesiology Viewbook (PDF)",
+   "department": "",
+   "name": "View the Faculty of Kinesiology Viewbook (PDF)",
+   "url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-kinesiology.pdf",
+   "prefix": "ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-kinesiology.pdf/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "View the Faculty of Science Viewbook (PDF)",
+   "department": "",
+   "name": "View the Faculty of Science Viewbook (PDF)",
+   "url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-science.pdf",
+   "prefix": "ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-science.pdf/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "View the Faculty of Social Work Viewbook (PDF)",
+   "department": "",
+   "name": "View the Faculty of Social Work Viewbook (PDF)",
+   "url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-social-work.pdf",
+   "prefix": "ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-social-work.pdf/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Privacy Management Program",
+   "name": "Privacy Management Program",
+   "url": "https://www.ucalgary.ca/legal-services/access-information-privacy/privacy-management-program",
+   "prefix": "ucalgary.ca/legal-services/access-information-privacy/privacy-management-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Indigenous Pathways Program",
+   "name": "Indigenous Pathways Program",
+   "url": "https://schulich.ucalgary.ca/future-students/undergraduate/admissions/indigenous-pathways-program",
+   "prefix": "schulich.ucalgary.ca/future-students/undergraduate/admissions/indigenous-pathways-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "How to choose your major/program",
+   "name": "How to choose your major/program",
+   "url": "https://schulich.ucalgary.ca/current-students/undergraduate/first-year-students/how-choose-your-major",
+   "prefix": "schulich.ucalgary.ca/current-students/undergraduate/first-year-students/how-choose-your-major/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Public Policy",
+   "department": "Fellowship Program",
+   "name": "Fellowship Program",
+   "url": "https://spp.ucalgary.ca/home/fellow-program",
+   "prefix": "spp.ucalgary.ca/home/fellow-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Architecture, Planning and Landscape",
+   "department": "Indigenous Pathways Program",
+   "name": "Indigenous Pathways Program",
+   "url": "https://sapl.ucalgary.ca/future-students/undergraduate/bachelor-design-city-innovation/indigenous-pathways-program",
+   "prefix": "sapl.ucalgary.ca/future-students/undergraduate/bachelor-design-city-innovation/indigenous-pathways-program/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Get to know our faculty & their research",
+   "department": "",
+   "name": "Get to know our faculty & their research",
+   "url": "https://sapl.ucalgary.ca/research",
+   "prefix": "sapl.ucalgary.ca/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Indigenous Pathway Program",
+   "name": "Indigenous Pathway Program",
+   "url": "https://arts.ucalgary.ca/future-students/undergraduate-experience/explore-programs/indigenous-pathway-program",
+   "prefix": "arts.ucalgary.ca/future-students/undergraduate-experience/explore-programs/indigenous-pathway-program/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Financing grad school",
+   "url": "https://www.ucalgary.ca/future-students/graduate/finance",
+   "prefix": "ucalgary.ca/future-students/graduate/finance/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Arts Co-operative Education Program",
+   "name": "Arts Co-operative Education Program",
+   "url": "https://arts.ucalgary.ca/current-students/undergraduate/arts-co-operative-education-program",
+   "prefix": "arts.ucalgary.ca/current-students/undergraduate/arts-co-operative-education-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Calgary Distinguished Writers' Program",
+   "name": "Calgary Distinguished Writers' Program",
+   "url": "https://arts.ucalgary.ca/about/community/calgary-distinguished-writers-program",
+   "prefix": "arts.ucalgary.ca/about/community/calgary-distinguished-writers-program/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Why join the Faculty of Arts?",
+   "department": "",
+   "name": "Why join the Faculty of Arts?",
+   "url": "https://arts.ucalgary.ca/future-students/undergraduate-experience/why-arts",
+   "prefix": "arts.ucalgary.ca/future-students/undergraduate-experience/why-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Why join the Faculty of Arts?",
+   "department": "",
+   "name": "Why join the Faculty of Arts?",
+   "url": "https://arts.ucalgary.ca/future-students/graduate-experience/why-arts",
+   "prefix": "arts.ucalgary.ca/future-students/graduate-experience/why-arts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Kinesiology",
+   "department": "Honours Program",
+   "name": "Honours Program",
+   "url": "https://kinesiology.ucalgary.ca/current-students/undergraduates/degree-requirements/honours-program",
+   "prefix": "kinesiology.ucalgary.ca/current-students/undergraduates/degree-requirements/honours-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law",
+   "department": "The JD Program",
+   "name": "The JD Program",
+   "url": "https://law.ucalgary.ca/future-students/our-jd-programs/jd",
+   "prefix": "law.ucalgary.ca/future-students/our-jd-programs/jd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law",
+   "department": "Indigenous Summer LSAT Prep Program",
+   "name": "Indigenous Summer LSAT Prep Program",
+   "url": "https://law.ucalgary.ca/future-students/how-apply-jd-programs/Indigenous-LSAT-Prep-Program",
+   "prefix": "law.ucalgary.ca/future-students/how-apply-jd-programs/indigenous-lsat-prep-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law",
+   "department": "Foreign Trained Lawyers Program",
+   "name": "Foreign Trained Lawyers Program",
+   "url": "https://law.ucalgary.ca/future-students/post-jdllb-certificate-programs/foreign-trained-lawyers-program",
+   "prefix": "law.ucalgary.ca/future-students/post-jdllb-certificate-programs/foreign-trained-lawyers-program/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Find someone at the law school",
+   "department": "",
+   "name": "Find someone at the law school",
+   "url": "https://law.ucalgary.ca/contacts",
+   "prefix": "law.ucalgary.ca/contacts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Nursing",
+   "department": "Change of Program",
+   "name": "Change of Program",
+   "url": "https://nursing.ucalgary.ca/future-students/undergraduate/routes/change-program",
+   "prefix": "nursing.ucalgary.ca/future-students/undergraduate/routes/change-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Nursing",
+   "department": "Managing my program",
+   "name": "Managing my program",
+   "url": "https://nursing.ucalgary.ca/current-students/undergraduate/managing-my-program",
+   "prefix": "nursing.ucalgary.ca/current-students/undergraduate/managing-my-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Nursing",
+   "department": "Managing my program",
+   "name": "Managing my program",
+   "url": "https://nursing.ucalgary.ca/current-students/graduate",
+   "prefix": "nursing.ucalgary.ca/current-students/graduate/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing",
+   "department": "",
+   "name": "Faculty of Nursing",
+   "url": "https://nursing.ucalgary.ca/innovation-and-research",
+   "prefix": "nursing.ucalgary.ca/innovation-and-research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Indigenous Pathway Program",
+   "name": "Indigenous Pathway Program",
+   "url": "https://science.ucalgary.ca/future-students/undergraduate/indigenous-pathway-program",
+   "prefix": "science.ucalgary.ca/future-students/undergraduate/indigenous-pathway-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Kennedy Scholars Program",
+   "name": "Kennedy Scholars Program",
+   "url": "https://science.ucalgary.ca/future-students/undergraduate/kennedy-scholars-program",
+   "prefix": "science.ucalgary.ca/future-students/undergraduate/kennedy-scholars-program/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty Office",
+   "department": "",
+   "name": "Faculty Office",
+   "url": "https://science.ucalgary.ca/about/faculty-office",
+   "prefix": "science.ucalgary.ca/about/faculty-office/"
+  }
+ ],
+ "scannedUnits": 40,
+ "aiUrlsInUnits": 16,
+ "candidates": [
+  {
+   "url": "https://grad.ucalgary.ca/future-students/explore-programs/law-llm-thesis",
+   "unit": {
+    "level": "Institution",
+    "faculty": "",
+    "department": "",
+    "name": "Faculty of Graduate Studies",
+    "url": "https://grad.ucalgary.ca/",
+    "prefix": "grad.ucalgary.ca/"
+   },
+   "how": "unit page",
+   "anchor": "Thesis-based LLM (Master of Laws)",
+   "status": 200,
+   "finalUrl": "https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/law-llm-thesis",
+   "kind": "html",
+   "title": "Law - LLM - Thesis | Faculty of Graduate Studies | University of Calgary",
+   "textLength": 8241,
+   "aiMentions": 10,
+   "policyWords": 2,
+   "text": "Law\nMaster of Laws (LLM)\nThesis-based program\nStart your application\nProgram overview\nWe offer an LLM (general) and an LLM with a specialization in Natural Resources, Energy and Environmental Law (NREEL).\nWe accept students who have demonstrated strong potential for advanced legal research and writing. Most students in our thesis-based LLM program come from common-law legal systems. You will work with a supervising faculty member to produce a substantial piece of original legal scholarship.\nThe Faculty of Law has a wide range of research expertise. We have long been leaders in natural resources, energy and environmental law. Other areas of particular research strength include business and tax law, private law, administrative law and regulation, criminal law, Indigenous people and law, international law, human rights law, legal history and theory, and the law pertaining to privacy, security and technology. The Faculty of Law is a home of the Journal of Environmental Law and Practice and for our acclaimed law blog, ABlawg (ablawg.ca).\nOur LLM program was included in the LLM Guide's top 10 energy law programs worldwide (2019). Our program earns this recognition for strengths in examining the relationship between society and the environment, in defining the interests we claim in the world around us, and in shaping the consequences of using those resources. The faculty has endowed chairs in natural resources law, in business law, and in business regulation. Our substantial law library complemented by the internationally-renowned Canadian Institute of Resources Law, which hosts symposia and publishes research on natural resources and energy law.\nAdmission to this program is highly competitive: meeting the minimum requirements does not guarantee admission. This program is not usually especially helpful for students seeking to satisfy the National Committee of Accreditation’s requirements for legal practice in Canada.\nCompleting this program\nCore Courses: Graduate Seminar in Legal Research and Methodology and Graduate Seminar in Legal Theory.\nThesis: Students will complete a substantial research thesis, approximately 100 to 125 pages, prepared under the supervision of a faculty member or other suitable person appointed by the Graduate Program Director.\nAdditional Courses: Students are required to take two additional courses. Students in the NREEL specialization must take courses in the NREEL area.\nResidence: Two terms in residence, normally consecutive from September to April.\nSpecializations\nNatural Resources, Energy and Environmental Law\nEnergy and Environmental Systems (Interdisciplinary)\nOutcomes\nThe thesis-based program is for students passionate about research and writing in a focused area of law, and who may be interested in an academic or research career, although graduates also become in-house counsel and become employed in government, regulatory bodies and non-governmental organizations.\nAttaining an LLM without a Canadian LLB or JD will not qualify graduates to practice law in Canada.\nThesis-based program\nStudents are required to prepare a thesis and successfully defend in an open oral defense.\nCourses\nTwo core courses and two electives\nLearn more about program requirements in the Academic Calendar\nClassroom delivery\nTime commitment\nThree years maximum\nSupervisor\nA supervisor is required; potential supervisors must be listed when applying to the program\nFees and funding\nSee the Graduate Calendar for information on fees and fee regulations, including program-specific fees and fees for JD courses , and for information on awards and financial assistance .\nSupervisors\nLearn about faculty available to supervise this degree.\nPlease note: additional supervisors may be available. Contact the program for more information.\nLyndsay Campbell\nAccepting Inquiries\nGideon Christian\nAccepting Inquiries\nLaw and technology; artificial intelligence and law; environmental impact of new and emerging technologies\nGreg Hagen\nAccepting Inquiries\nTechnology and Intellectual Property Law; Legal Theory & Philosophy\nLorian Hardcastle\nAccepting Inquiries\nHealth law and policy, tort law\nHoward Kislowicz\nAccepting Inquiries\nEmily Laidlaw\nAccepting Inquiries\nTechnology and the law\nSharon Mascher\nUnavailable\nClimate Change Law\nMichael Nesbitt\nAccepting Inquiries\nCriminal law, national security law\nEvaristus Oshionebo\nAccepting Inquiries\nNatural resources law and regulation\nBryce Tingle\nAccepting Inquiries\nCorporate Governance, Entrepreneurial Law, Corporate Finance\nItems per page\n10\nAll\nAdmission requirements\nGPA\nA minimum of 3.0 GPA on a 4.0 point system, over the past two years of full-time study (a minimum of 10 full-course equivalents or 60 units) of the Law degree. Or part-time enrolment with permission from the Graduate Program Director. To be competitive, applicants will generally have GPAs considerably above the minimum.\nInternational applicants should visit this website to determine whether or not their GPAs meet program minima.\nMinimum education\nOrdinarily, a JD, LLB or equivalent degree in law.\nWork samples\nNone\nDocuments\nA C.V.\nWriting Sample: Should be approximately 10-30 pages long. It must be your own original writing. It should be reasoned scholarly or professional work that serves to demonstrate to a committee of professors that you have a well-developed capacity for writing, analysis and research. It may be published or unpublished. Do not submit writing that you co-authored with someone else: application files relying on co-authored work will be treated as incomplete. Be prepared to explain in your application the circumstances under which you wrote it. Do not submit any material that is confidential or to which others might have claims of privilege, e.g. confidential or privileged memoranda prepared for clients or employers.\nYou will be asked to identify two referees. Ensure that the contact information you provide is accurate. At least one, and preferably both, of your references should be provide"
+  },
+  {
+   "url": "https://grad.ucalgary.ca/future-students/explore-programs/law-llm-course",
+   "unit": {
+    "level": "Institution",
+    "faculty": "",
+    "department": "",
+    "name": "Faculty of Graduate Studies",
+    "url": "https://grad.ucalgary.ca/",
+    "prefix": "grad.ucalgary.ca/"
+   },
+   "how": "unit page",
+   "anchor": "Course-based LLM (Master of Laws)",
+   "status": 200,
+   "finalUrl": "https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/law-llm-course",
+   "kind": "html",
+   "title": "Law - LLM - Course | Faculty of Graduate Studies | University of Calgary",
+   "textLength": 6341,
+   "aiMentions": 6,
+   "policyWords": 1,
+   "text": "Law\nMaster of Laws (LLM)\nCourse-based program\nStart your application\nProgram overview\nThe course-based LLM program is designed for those seeking to deepen their knowledge of a particular area of law, whether for professional or academic reasons. Students take courses and complete a major research paper on a topic of their choice. The course-based LLM will also appeal to internationally-trained lawyers who seek an introduction to the Canadian legal system, although it is not usually especially helpful for students seeking to satisfy the National Committee of Accreditation’s requirements for legal practice in Canada . The program can be completed on either a full-time or a part-time basis. Full-time students should expect to complete their programs in 12-16 months. A specialization in Natural Resources, Energy and Environmental Law (NREEL) is available. Admission to this program is highly competitive: meeting the minimum requirements does not guarantee admission.\nThe Faculty of Law has a wide range of research expertise. We have long been leaders in natural resources, energy and environmental law. Other areas of particular research strength include business and tax law, private law, administrative law and regulation, criminal law, Indigenous people and law, international law, human rights law, legal history and theory, and the law pertaining to privacy, security and technology. The Faculty of Law is a home of the Journal of Environmental Law and Practice and for our acclaimed law blog, ABlawg.\nOur LLM program was included in the LLM Guide's top 10 energy law programs worldwide (2019). Our program earns this recognition for strengths in examining the relationship between society and the environment, in defining the interests we claim in the world around us, and in shaping the consequences of using those resources. The faculty has endowed chairs in natural resources law, in business law, and in business regulation. Our substantial law library complemented by the internationally-renowned Canadian Institute of Resources Law, which hosts symposia and publishes research on natural resources and energy law.\nCompleting this program\nCore Courses: Graduate Seminar in Legal Research and Methodology and Law 707 & 708, in which you complete your Major Research paper .\nAdditional Courses: Five additional courses are required. Students completing a specialization in Natural Resources, Energy and Environmental Law must complete these courses in this area.\nSpecializations\nNatural Resources, Energy and Environmental Law\nOutcomes\nPrivate practice, in-house counsel, government, regulatory bodies and non-governmental organizations in the specialty area. This program is also an efficient springboard to doctoral programs in Law. For more information, email lawgrad@ucalgary.ca\nCourse-based program\nThree core courses and five electives\nLearn more about program requirements in the Academic Calendar\nClassroom delivery\nTime commitment\nExpected completion time of 16 months for full-time students. Five years maximum\nSupervisor\nNo supervisor is required\nFees and funding\nSee the Graduate Calendar for information on fees and fee regulations, including program-specific fees and fees for JD courses , and for information on awards and financial assistance .\nAdmission requirements\nGPA\nA minimum of 3.0 GPA on a 4.0 point system, over the past two years of full-time study (a minimum of 10 full-course equivalents or 60 units) of the Law degree. To be competitive, applicants will generally have GPAs considerably above the minimum.\nInternational applicants should visit this website to determine whether or not their GPAs meet program minima.\nMinimum education\nOrdinarily, a JD, LLB or equivalent degree in law.\nWork samples\nNone\nDocuments\nA C.V.\nWriting Sample: Should be approximately 10-30 pages long. It must be your own original writing. It should be reasoned scholarly or professional work that serves to demonstrate to a committee of professors that you have a well-developed capacity for writing, analysis and research. It may be published or unpublished. Do not submit writing that you co-authored with someone else: application files relying on co-authored work will be treated as incomplete. Be prepared to explain in your application the circumstances under which you wrote it. Do not submit any material that is confidential or to which others might have claims of privilege, e.g. confidential or privileged memoranda prepared for clients or employers.\nTranscripts from all post-secondary institutions that you have attended, including any that you may currently be attending. Information about transcripts is available HERE\nReference letters\nTwo\nTest scores\nNone\nEnglish language proficiency (ELP)\nAn applicant whose primary language is not English may fulfill the English language proficiency requirement in different ways. For accepted criteria, please refer to the program “Admissions” tab in the Academic Calendar .\n*Please contact your program of interest if you have any questions about ELP requirements.\nDates and Deadlines\nFor admission September 1:\nApplication portal (below) opens September 1.\nApplication deadline: December 1.\nDeadline for submission of supporting documents and reference letters: December 15.\nIf you're not a Canadian or permanent resident, or if you have international credentials, make sure to learn about\ninternational requirements\nAre you ready to apply?\nApplication process\nLearn more about this program\nThe Faculty of Law\nLaw Graduate Programs\nMFH 2380, 2500 University Drive NW\nCalgary, ABT2N 1N4\n403.210.8718\nContact the Graduate Program Administrator\nVisit their website\nRelated programs\nIf you're interested in this program, you might want to explore other UCalgary programs.\nLaw\nThesis-based LLM\nCourse-based graduate certificate in Natural Resources, Energy and Environmental Law\nPhD\nManagement\nThesis-based DBA\nCourse-based EMBA\nCourse-based GEMBA\nThesis-based MBA\nCourse-based MBA\nCourse-based MMgmt\nPhD\nPolitical Science"
+  },
+  {
+   "url": "https://vet.ucalgary.ca/research/research-groups/reproduction-regenerative-medicine",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Veterinary Medicine",
+    "department": "",
+    "name": "Faculty of Veterinary Medicine",
+    "url": "https://vet.ucalgary.ca/",
+    "prefix": "vet.ucalgary.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://researchdirectory.ucalgary.ca/reproduction-regenerative-medicine",
+   "kind": "html",
+   "title": "Reproduction and Regenerative Medicine Research Group | Research directory | University of Calgary",
+   "textLength": 3260,
+   "aiMentions": 5,
+   "policyWords": 1,
+   "text": "Reproduction and Regenerative Medicine Research Group\nThe Reproduction and Regenerative Medicine (RRM) Research Group is a multidisciplinary research group dedicated to elucidating fundamental mechanisms of tissue regeneration, stem cell biology, and reproductive physiology — and translating these findings into clinically relevant therapeutic strategies for human and veterinary medicine.\nOur research group draws expertise from stem cell biology, reproductive biology, developmental biology, bioengineering, and comparative medicine to address complex biological questions with direct translational relevance. Research priorities include restoring tissue homeostasis following injury and disease, advancing pluripotent and adult stem cell technologies, and improving reproductive outcomes with broad implications for human fertility, animal welfare, and food security.\nThe group maintains a highly enriched interdisciplinary training environment, supporting graduate students, postdoctoral fellows, and early-career investigators across all stages of academic and scientific development.\nResearch Focus Areas\nRegenerative Biology\nInvestigating the cellular and molecular mechanisms governing the fibrotic versus regenerative healing response, with emphasis on identifying therapeutic targets that promote functional tissue restoration following acute injury or chronic disease.\nReproductive Biology\nExamining the molecular and physiological regulation of reproduction, including maternal-fetal interactions, the impact of nutrition on fetal programming, cryopreservation of gametes and reproductive tissues, germline stem cell biology, epigenetic gene regulation, and the mechanisms underlying normal and pathological pregnancy.\nStem Cell Biology\nUtilizing pluripotent stem cell platforms — including embryonic stem cells and induced pluripotent stem cells (iPSCs) — to model developmental and disease processes, advance cellular reprogramming methodologies, and develop scalable stem cell bioprocessing strategies for therapeutic application.\nNews\nUCalgary research shows pig and human genes have closer relationship than previously thought\nFindings have implications for regenerative medicine and veterinary science\nHighly specialized UCalgary lab brings new understanding of skin cancer linked to burn scars\nStudy provides insights that could help in the diagnosis and treatment of invasive skin cancers that grow on chronic burn wounds\nUCalgary research into reindeer antlers could help unlock secret of human limb regeneration\nStudy is one of six UCalgary projects receiving New Frontiers in Research Fund grants\nUniversity of Calgary researchers lead comprehensive review on effective itch relief treatments for burn survivors\nReview uncovers a range of promising strategies and opportunities to develop new products\nTo mask or not to mask? We now have an answer to that question\nUCalgary researchers collaborate on comprehensive international review which confirms mask effectiveness against respiratory infections, urges better design and policy support\nFive UCalgary faculty members named 2024 Killam Annual Professors\nScholars internationally recognized for research excellence, community engagement and mentorship across disciplines\nMore RRM News"
+  },
+  {
+   "url": "https://vet.ucalgary.ca/simpsoncentre/research/other-projects/regenerative-agriculture",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Veterinary Medicine",
+    "department": "",
+    "name": "Faculty of Veterinary Medicine",
+    "url": "https://vet.ucalgary.ca/",
+    "prefix": "vet.ucalgary.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://vet.ucalgary.ca/simpsoncentre/research/other-projects/regenerative-agriculture",
+   "kind": "html",
+   "title": "Regenerative Agriculture | The Simpson Centre for Food and Agricultural Policy | Faculty of Veterinary Medicine (UCVM) | University of Calgary",
+   "textLength": 36859,
+   "aiMentions": 76,
+   "policyWords": 21,
+   "text": "Regenerative Agriculture.\nUnderstanding and Defining Regenerative Agriculture Practices in Alberta.\nFrom Production to Policy: Defining Regenerative Agriculture\nThe objective of this project was to understand and define regenerative agriculture (RA) practices in Alberta – from production to policy.\nThe Simpson Centre aimed to address the following questions:\nWhat do producers and agri-food professionals mean by \"regenerative farming\"?\nWhat RA practices are currently being used?\nWhat business models are RA farmers using?\nWhat are the barriers and constraints to the expansion of RA farming practices?\nWhere are the gaps and opportunities for enabling policy design and implementation?\nProject Publications\nThe Current State of Regenerative Agriculture.\nThe Context.\nAgriculture in Canada tends to rely on inputs and production practices that degrade soil and wider ecosystems. Policies incentivize farmers to increase yield and revenue while unintentionally neglecting longer term risk mitigation.\nThe Vision.\nInterest in regenerative agriculture is growing. RA seeks to improve soil quality, reduce reliance on synthetic inputs, nurture on-farm relationships, reduce off-farm impacts, bolster climate resilience, and enhance crop quality.\nThe Issue.\nAt issue is a clear definition of regenerative farming, which is currently an unofficial and voluntary designation with little policy support from governments to promote uptake and viability.\nOur Research Process & Outcomes\nOUR PROCESS.\nOver 18 months, The Simpson Centre explored a detailed and actionable understanding of regenerative agriculture through an in-depth review of existing literature, online surveys among diverse agricultural stakeholders, and in-person events with producers, industry commodity groups, and policymakers.\nTHE OUTCOMES.\nOur findings:\nProvide evidence of RA methods in use\nBenefit farmers with insights on business models & regenerative practices\nInform businesses on the products & services producers require\nGenerate a policy-friendly definition of RA\nSupport company decision-making in favour of sustainable sourcing\nThe Outputs\nFrom interactive PDF to comprehensive briefing papers and reports, the project published a range of resources to understand and define regenerative agriculture practices in Alberta.\nProducers, policymakers, investors, and everyday consumers alike can find resources tailored to them which directly address the project's objectives to understand and define regenerative agriculture.\nExplore the publications below.\nA Spectrum of Perspectives on Regenerative Agriculture.\nExplore the interactive, clickable document below to discover the diverse perspectives, key actors, and guiding values shaping both current understanding and the future of regenerative agriculture.\nClick & Explore.\nA Critical Review of RA in Western Canada\nThis critical review examines the concept of regenerative agriculture in Western Canada, exploring its potential as a nature-based solution to environmental challenges in the agricultural sector. Through an analysis of the economic, societal, and environmental factors, we can further understand the factors influencing farmer adoption of regenerative agriculture practices, drawing insights from Canadian case studies.\nResearch shows that while regenerative agriculture lacks a unified definition, it consistently emphasizes the importance of sustainability and soil health. It represents an opportunity for Canadian farmers to implement practices that enhance ecosystem resilience and mitigate environmental risks. However, the adoption of regenerative agriculture faces significant barriers, including initial investment costs, cultural resistance, and the absence of immediate financial returns.\nRead the Report.\nCan the Financial Sector Support the Transition to RA?\nThe global food system faces mounting challenges from climate change, biodiversity loss, and soil degradation. Regenerative agriculture (RA) has emerged as a promising approach that goes beyond sustainability to restore ecosystem function, build soil health, enhance biodiversity, and increase climate resilience. Despite its potential, widespread adoption remains constrained by entrenched financial, institutional, and policy barriers.\nThis report examines how well current financial products and institutional frameworks support farmers transitioning to RA, focusing on the Alberta context. It draws on an extensive literature review, environmental scans across the agriculture, finance, and policy sectors, and qualitative insights from stakeholder focus groups and a multi-sector roundtable.\nExplore the Findings & Recommendations.\nBridging Public Opinion & Policy: Climate & Ag Policies\nThis study analyzes Canadian public preferences for climate and agricultural policies. While Canadians broadly support federal responsibility for food security (87.6% agreement) and climate action, stark regional and demographic divides shape attitudes toward policy instruments.\nSupport for sustainability measures, such as carbon pricing and farm-level emission mandates, is highest in Quebec (64.7%) and among highly educated groups, while skepticism prevails in the Prairies (23.8% agreement with carbon tax efficacy) and less-educated populations.\nThese findings underscore the need for regionally tailored policies that balance economic stability with environmental goals in Canada’s federalist system.\nRead the Complete Policy Brief.\nBridging the Financing Gap in Regenerative Agriculture\nThe transition to regenerative agriculture (RA) presents significant opportunities for sustainability and resilience but is hindered by financial and structural barriers.\nBy aligning sustainable finance with regenerative agriculture, stakeholders can unlock its full potential , fostering a resilient agricultural sector that balances economic viability with environmental and social benefits.\nRead the Review.\nJournal Publications on Regenerative Agriculture\nThe Simpson Centre has published "
+  },
+  {
+   "url": "https://grad.ucalgary.ca/current-students/important-resources-and-supports/graduate-ai-guidelines",
+   "unit": {
+    "level": "Institution",
+    "faculty": "",
+    "department": "",
+    "name": "Faculty of Graduate Studies",
+    "url": "https://grad.ucalgary.ca/",
+    "prefix": "grad.ucalgary.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://grad.ucalgary.ca/current-students/important-resources-and-supports/graduate-ai-guidelines",
+   "kind": "html",
+   "title": "Graduate AI Guidelines | Faculty of Graduate Studies | University of Calgary",
+   "textLength": 15772,
+   "aiMentions": 89,
+   "policyWords": 46,
+   "text": "Generative AI Use in Graduate Studies\nGuidelines for ethical and effective use of GenAI tools in graduate studies.\nLast modified: April 2025\nView the AI Graduate Guidelines\nGenerative artificial intelligence (GenAI) tools 1 are rapidly gaining adoption and recognition in academic settings due to their ability to streamline and enhance various research processes, thereby increasing academic productivity. When used properly, these tools offer immense potential in various aspects of graduate studies, such as strengthening the search for novel ideas, helping in conducting literature reviews, aiding in study design, generating illustrations, supporting complex data analysis, and crafting and refining academic texts. Furthermore, the future job market – be it academia, industry or the public sphere – will expect our graduates to have the skills for effective and ethical use of GenAI tools.\n[1] Generative artificial intelligence (GenAI) is a subset of Artificial intelligence (AI) technologies aimed at creating new content, ideas, or data that were not explicitly programmed into the system. It involves AI algorithms capable of generating outputs such as text, images, sound and video by learning from a set of data inputs.\nUCalgary Resources\nCentre for Artificial Intelligence Ethics, Literacy and Integrity\nAI Research Guide Library and Cultural Services\nGenerative AI in Teaching and Learning\nCopyright Laws and Info\nExploring AI and Assessments - Resource for Instructors\nStudent Academic Integrity: A Handbook for Academic Staff and Teaching Assistants\nBalancing GenAI and human creativity in graduate studies\nIn graduate studies, GenAI technology should be used to enhance rather than replace human creativity and judgement. When approving graduate students’ use of GenAI technologies, instructors and supervisory committees are expected to ensure that students can develop critical research and professional skills, augmented rather than substituted by the effective use of GenAI tools. For example, overreliance on GenAI in crafting texts might inhibit the development of students’ graduate writing skills, which are essential for developing critical reasoning ability. Similarly, the overreliance on GenAI tools for conducting literature reviews creates the risk of superficial engagement with key studies in the student’s research domain, inhibiting individual expertise development. In addition, GenAI tools can create non-trivial risks of providing inaccurate information, introducing biases in research, and violating the intellectual property and privacy rights of third parties.\nConsidering the potential benefits of the proper and ethical use of GenAI in research activities, banning such technologies in graduate studies today is impractical, largely unenforceable, and is not recommended. At the same time, establishing a comprehensive policy on GenAI use is challenging given the rapidly changing environment of developing technology and evolving academic consensus.\nHowever, it is crucial to provide guidance on the ethical and effective use of GenAI to the University graduate community. Since the results of graduate studies (e.g., theses and academic publications) are perpetually available public documents, it is imperative to establish clear principles for allowing students, supervisors, instructors, and graduate program officers to make decisions with respect to upholding academic integrity, avoiding misconduct, respecting privacy and intellectual property rights, and avoiding biases.\nImportant\nThese guidelines supplement the University of Calgary’s Student Academic Misconduct Policy , the Research Integrity Policy and the principles of academic integrity outlined in the UCalgary Academic Integrity Handbook . In cases of conflicts, the listed above policy documents take precedence over the current guidelines.\nNavigating GenAI in graduate coursework and research\nThe following guidelines for the use of GenAI in graduate studies, including graduate coursework, candidacy components, and academic writing (including theses), have been developed by the Faculty of Graduate Studies (FGS) to support students and faculty in making GenAI-related decisions and to encourage the graduate community to learn and experiment with this advancing technology.\nAdditionally, the current guidelines are a living document and will evolve with the development of the technology, academic consensus on the use of GenAI in research and graduate studies, and the establishment of general university-level strategies and policies.\nGraduate programs may develop additional guidelines regarding the use of GenAI in research and coursework in their specific disciplines, including:\nImposing restrictions on the use of such tools (up to the full prohibition when appropriate)\nCreating lists of GenAI tools that are approved for use without declaring (e.g., spell-checkers), approved for use with declaring and authorization, and prohibited\nWhen available, the graduate program guidelines supersede the current FGS guidelines. The program-specific guidelines for GenAI use in graduate studies must be consistent with the current FGS guidelines. Graduate students should ensure that they are familiar with the requirements of their programs.\nGuiding Principles\nThe following guiding principles are implementing the general framework recommended in the Working Group Report “Generative AI and Graduate and Postdoctoral Research and Supervision,” published by the Western Canadian Deans of Graduate Studies on November 24, 2023.\nAuthorized Use\nUnauthorized use of GenAI tools in graduate studies may be considered a violation of the University of Calgary’s Student Academic Misconduct Policy .\nThese discussions are essential for understanding the educational and research benefits and risks, potential to advance knowledge and produce a novel contribution, ethical implications, and academic integrity considerations associated with the use of GenAI technologies.\nAuthorization req"
+  }
+ ]
+}

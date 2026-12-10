@@ -1,0 +1,14 @@
+{
+ "institution": "University of Waterloo",
+ "province": "Ontario",
+ "base": "https://uwaterloo.ca/",
+ "requests": 21,
+ "directoryPages": [
+  "https://uwaterloo.ca/",
+  "https://uwaterloo.ca/faculties-academics"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

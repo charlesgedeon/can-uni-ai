@@ -1,0 +1,110 @@
+{
+ "institution": "University of Saskatchewan",
+ "province": "Saskatchewan",
+ "base": "https://www.usask.ca/",
+ "requests": 47,
+ "directoryPages": [
+  "https://www.usask.ca/",
+  "https://www.usask.ca/colleges.php",
+  "https://www.usask.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Environment and Sustainability",
+   "department": "",
+   "name": "School of Environment and Sustainability",
+   "url": "https://sens.usask.ca/",
+   "prefix": "sens.usask.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Rehabilitation Science",
+   "department": "",
+   "name": "School of Rehabilitation Science",
+   "url": "https://rehabscience.usask.ca/",
+   "prefix": "rehabscience.usask.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Health",
+   "department": "",
+   "name": "School of Public Health",
+   "url": "https://sph.usask.ca/",
+   "prefix": "sph.usask.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Environment and Sustainability",
+   "department": "Explore SENS's PhD Program",
+   "name": "Explore SENS's PhD Program",
+   "url": "https://sens.usask.ca/programs1/phd.php",
+   "prefix": "sens.usask.ca/programs1/phd/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Medicine",
+   "department": "",
+   "name": "College of Medicine",
+   "url": "https://medicine.usask.ca/",
+   "prefix": "medicine.usask.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Rehabilitation Science",
+   "department": "Master of Physical Therapy Program",
+   "name": "Master of Physical Therapy Program",
+   "url": "https://rehabscience.usask.ca/clinical-ed/clinical-ed-mpt-program.php",
+   "prefix": "rehabscience.usask.ca/clinical-ed/clinical-ed-mpt-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Rehabilitation Science",
+   "department": "Master of Occupational Therapy Program",
+   "name": "Master of Occupational Therapy Program",
+   "url": "https://rehabscience.usask.ca/clinical-ed/clinical-ed-mot-program.php",
+   "prefix": "rehabscience.usask.ca/clinical-ed/clinical-ed-mot-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Rehabilitation Science",
+   "department": "Master of Speech-Language Pathology Program",
+   "name": "Master of Speech-Language Pathology Program",
+   "url": "https://rehabscience.usask.ca/clinical-ed/clinical-ed-mslp-program.php",
+   "prefix": "rehabscience.usask.ca/clinical-ed/clinical-ed-mslp-program/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "About the School",
+   "department": "",
+   "name": "About the School",
+   "url": "https://sph.usask.ca/about-the-school.php",
+   "prefix": "sph.usask.ca/about-the-school/"
+  }
+ ],
+ "scannedUnits": 7,
+ "aiUrlsInUnits": 1,
+ "candidates": [
+  {
+   "url": "https://rehabscience.usask.ca/about/policies/artificial-intelligence-use-students-clinical-placement.php",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "School of Rehabilitation Science",
+    "department": "",
+    "name": "School of Rehabilitation Science",
+    "url": "https://rehabscience.usask.ca/",
+    "prefix": "rehabscience.usask.ca/"
+   },
+   "how": "unit page",
+   "anchor": "Artificial Intelligence (AI) use by students on clinical placement",
+   "status": 200,
+   "finalUrl": "https://rehabscience.usask.ca/about/policies/artificial-intelligence-use-students-clinical-placement.php",
+   "kind": "html",
+   "title": "Artificial Intelligence (AI) Use by Students on Clinical Placement - School of Rehabilitation Science - College of Medicine | University of Saskatchewan",
+   "textLength": 3982,
+   "aiMentions": 37,
+   "policyWords": 8,
+   "text": "Artificial Intelligence (AI) Use by Students on Clinical Placement - School of Rehabilitation Science - College of Medicine | University of Saskatchewan\nOn this page\nPurpose\nGuiding Principles\nAI Use in Patient Documentation/Charting\nStudent Responsibilities\nReview and Revision\nTop\nPurpose\nThis document outlines the guidelines necessary to ensure students in the School of Rehabilitation Science (SRS) comply with established expectations for the responsible, ethical, effective, and safe use of Artificial Intelligence (AI) technologies during clinical placements. While AI may be used to enhance learning, it must be used in a way that protects patient privacy and complies with ethics of the relevant health profession. Importantly, the goal of clinical placements is to develop clinical reasoning, problem solving, and decision-making skills and not rely on AI for this function. AI must never replace student clinical reasoning.\nGuiding Principles\nPatient-Centered Care: AI technologies should only be used to enhance care quality, respecting patient well-being, preferences, and values\nEthical Standards: Use of AI must adhere to professional ethics, including autonomy, beneficence, nonmaleficence, justice, and consent\nAccountability: Students are expected to communicate with and be accountable to their Clinical Preceptor(s) for all AI use\nData Privacy and Security: No patient identifiers or confidential data should be entered into AI tools. Students must comply with privacy laws and review the AI tool’s terms of use\nBias and Fairness: Students must critically evaluate AI outputs for bias, inaccuracies, and lack of transparency\nClinical Oversight: AI should support , not replace, clinical judgment. All AI-generated content must be reviewed and validated by the student before using it\nConsent: If AI is used in any way that involves patient-related information, explicit consent must be obtained and documented\nAI tools may be used for idea generation or writing assistance , provided outputs are critically reviewed and comply with professional standards.\nAI Use in Patient Documentation/Charting\nAI scribe technology may be used for charting only if approved by the Clinical Preceptor, and the student verifies accuracy before submission to the permanent medical record.\nStudent Responsibilities\nEnsure compliance with SRS and clinical site policies and/or guidelines, professional standards, and privacy legislation\nEnsure no confidential patient information is entered into AI tools\nCritically evaluate AI-generated content for accuracy, bias, and appropriateness\nObtain patient consent when applicable\nRemain accountable to the Clinical Preceptor for all AI use\nMaintain transparency and integrity in all academic and clinical work\nReview and Revision\nThis policy will be reviewed annually and updated as needed to reflect advancements in AI technology and clinical practice standards.\nDefinitions\nArtificial Intelligence (AI): Technology designed to simulate human-like intelligence and decision-making (e.g., ChatGPT, Gemini, Claude, Microsoft Copilot)\nArtificial General Intelligence (AGI): AI capable of learning and applying knowledge across diverse tasks, similar to human cognition\nReferences\nPrinciples - Artificial Intelligence at USask | University of Saskatchewan\nStudent Guidelines for AI Use - Artificial Intelligence at USask | University of Saskatchewan\nAI at USask - Artificial Intelligence at USask | University of Saskatchewan\nAI Literacy Framework - Artificial Intelligence at USask | University of Saskatchewan\nGenAI - Academic Integrity | University of Saskatchewan\nHealth Information Protection Act (HIPA)\nWas this page helpful?\nYes\nNo\nWhat could make this page better?\nThank you for helping us make the university website better. Your comment will be forwarded to the editor of this page. Please note that this form is not intended to provide customer service. If you need assistance, please contact us directly.\nSend feedback\nDismiss"
+  }
+ ]
+}

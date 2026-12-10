@@ -1,0 +1,23 @@
+{
+ "institution": "University of Toronto",
+ "province": "Ontario",
+ "base": "https://www.utoronto.ca/",
+ "requests": 28,
+ "directoryPages": [
+  "https://www.utoronto.ca/",
+  "https://directory.utoronto.ca/"
+ ],
+ "units": [
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Work study program",
+   "name": "Work study program",
+   "url": "https://www.studentlife.utoronto.ca/work-study-program/",
+   "prefix": "studentlife.utoronto.ca/work-study-program/"
+  }
+ ],
+ "scannedUnits": 1,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

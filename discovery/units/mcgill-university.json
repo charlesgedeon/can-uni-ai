@@ -1,0 +1,304 @@
+{
+ "institution": "McGill University",
+ "province": "Quebec",
+ "base": "https://www.mcgill.ca/",
+ "requests": 113,
+ "directoryPages": [
+  "https://www.mcgill.ca/",
+  "https://www.mcgill.ca/faculties/",
+  "https://www.mcgill.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Desautels Faculty of Management",
+   "department": "",
+   "name": "Desautels Faculty of Management",
+   "url": "https://www.mcgill.ca/faculties/desautels-faculty-management",
+   "prefix": "mcgill.ca/faculties/desautels-faculty-management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Dental Medicine and Oral Health Sciences",
+   "department": "",
+   "name": "Faculty of Dental Medicine and Oral Health Sciences",
+   "url": "https://www.mcgill.ca/faculties/faculty-dental-medicine-and-oral-health-sciences",
+   "prefix": "mcgill.ca/faculties/faculty-dental-medicine-and-oral-health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.mcgill.ca/faculties/faculty-education",
+   "prefix": "mcgill.ca/faculties/faculty-education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering",
+   "department": "",
+   "name": "Faculty of Engineering",
+   "url": "https://www.mcgill.ca/faculties/faculty-engineering",
+   "prefix": "mcgill.ca/faculties/faculty-engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Law",
+   "department": "",
+   "name": "Faculty of Law",
+   "url": "https://www.mcgill.ca/faculties/faculty-law",
+   "prefix": "mcgill.ca/faculties/faculty-law/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "",
+   "name": "Faculty of Medicine and Health Sciences",
+   "url": "https://www.mcgill.ca/faculties/faculty-medicine-and-health-sciences",
+   "prefix": "mcgill.ca/faculties/faculty-medicine-and-health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.mcgill.ca/faculties/faculty-science",
+   "prefix": "mcgill.ca/faculties/faculty-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des arts",
+   "department": "",
+   "name": "Faculté des arts",
+   "url": "https://www.mcgill.ca/faculties/faculte-des-arts",
+   "prefix": "mcgill.ca/faculties/faculte-des-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "",
+   "name": "Faculté des sciences de l'agriculture et de l'environnement",
+   "url": "https://www.mcgill.ca/faculties/faculte-des-sciences-de-lagriculture-et-de-lenvironnement",
+   "prefix": "mcgill.ca/faculties/faculte-des-sciences-de-lagriculture-et-de-lenvironnement/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Sustainable Growth Initiative (SGI) | Desautels Faculty of Management - McGill University",
+   "department": "",
+   "name": "Sustainable Growth Initiative (SGI) | Desautels Faculty of Management - McGill University",
+   "url": "https://www.mcgill.ca/desautels/initiatives-institutes/sustainable-growth-initiative-sgi",
+   "prefix": "mcgill.ca/desautels/initiatives-institutes/sustainable-growth-initiative-sgi/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Education",
+   "department": "Department of Integrated Studies in Education (DISE)",
+   "name": "Department of Integrated Studies in Education (DISE)",
+   "url": "https://www.mcgill.ca/education/about-us/department-integrated-studies-education-dise",
+   "prefix": "mcgill.ca/education/about-us/department-integrated-studies-education-dise/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Education",
+   "department": "Department of Educational and Counselling Psychology (ECP)",
+   "name": "Department of Educational and Counselling Psychology (ECP)",
+   "url": "https://www.mcgill.ca/education/about-us/ecp",
+   "prefix": "mcgill.ca/education/about-us/ecp/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Education",
+   "department": "Department of Kinesiology and Physical Education (KPE)",
+   "name": "Department of Kinesiology and Physical Education (KPE)",
+   "url": "https://www.mcgill.ca/education/about-us/kinesiology-physical-education-kpe",
+   "prefix": "mcgill.ca/education/about-us/kinesiology-physical-education-kpe/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Minors within the Faculty of Education",
+   "department": "",
+   "name": "Minors within the Faculty of Education",
+   "url": "https://www.mcgill.ca/education/programs/bachelors-minors/education-minors",
+   "prefix": "mcgill.ca/education/programs/bachelors-minors/education-minors/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Urban Planning",
+   "department": "",
+   "name": "School of Urban Planning",
+   "url": "https://www.mcgill.ca/urbanplanning/",
+   "prefix": "mcgill.ca/urbanplanning/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Communication Sciences & Disorders",
+   "department": "",
+   "name": "School of Communication Sciences & Disorders",
+   "url": "https://www.mcgill.ca/scsd/",
+   "prefix": "mcgill.ca/scsd/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Biomedical Sciences",
+   "department": "",
+   "name": "School of Biomedical Sciences",
+   "url": "https://www.mcgill.ca/sbms/",
+   "prefix": "mcgill.ca/sbms/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Medicine",
+   "department": "",
+   "name": "School of Medicine",
+   "url": "https://www.mcgill.ca/schoolofmedicine/",
+   "prefix": "mcgill.ca/schoolofmedicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Physical & Occupational Therapy",
+   "department": "",
+   "name": "School of Physical & Occupational Therapy",
+   "url": "https://www.mcgill.ca/spot/",
+   "prefix": "mcgill.ca/spot/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Population and Global Health",
+   "department": "",
+   "name": "School of Population and Global Health",
+   "url": "https://www.mcgill.ca/spgh/",
+   "prefix": "mcgill.ca/spgh/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Division of Cardiothoracic Surgery",
+   "name": "Division of Cardiothoracic Surgery",
+   "url": "https://www.mcgill.ca/cardiacsurgery/",
+   "prefix": "mcgill.ca/cardiacsurgery/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Division of Gastroenterology",
+   "name": "Division of Gastroenterology",
+   "url": "https://www.mcgill.ca/gastroenterology/",
+   "prefix": "mcgill.ca/gastroenterology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Division of General Internal Medicine",
+   "name": "Division of General Internal Medicine",
+   "url": "https://www.mcgill.ca/internalmed/",
+   "prefix": "mcgill.ca/internalmed/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Division of General Surgery",
+   "name": "Division of General Surgery",
+   "url": "https://www.mcgill.ca/generalsurgery/",
+   "prefix": "mcgill.ca/generalsurgery/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Division of Orthopaedic Surgery",
+   "name": "Division of Orthopaedic Surgery",
+   "url": "https://www.mcgill.ca/orthopaedics/",
+   "prefix": "mcgill.ca/orthopaedics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Division of Plastic and Reconstructive Surgery",
+   "name": "Division of Plastic and Reconstructive Surgery",
+   "url": "https://www.mcgill.ca/plasticsurgery/",
+   "prefix": "mcgill.ca/plasticsurgery/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Division of Social and Transcultural Psychiatry",
+   "name": "Division of Social and Transcultural Psychiatry",
+   "url": "https://www.mcgill.ca/tcpsych/",
+   "prefix": "mcgill.ca/tcpsych/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Division of Surgical Research",
+   "name": "Division of Surgical Research",
+   "url": "https://www.mcgill.ca/surgery/research-mscphd",
+   "prefix": "mcgill.ca/surgery/research-mscphd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Division of Urology",
+   "name": "Division of Urology",
+   "url": "https://www.mcgill.ca/urology/",
+   "prefix": "mcgill.ca/urology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Computer Science",
+   "department": "",
+   "name": "School of Computer Science",
+   "url": "https://www.cs.mcgill.ca/",
+   "prefix": "cs.mcgill.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Social Work",
+   "department": "",
+   "name": "School of Social Work",
+   "url": "https://www.mcgill.ca/socialwork/",
+   "prefix": "mcgill.ca/socialwork/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Information Studies (SIS)",
+   "department": "",
+   "name": "School of Information Studies (SIS)",
+   "url": "https://www.mcgill.ca/sis/",
+   "prefix": "mcgill.ca/sis/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Religious Studies",
+   "department": "",
+   "name": "School of Religious Studies",
+   "url": "https://www.mcgill.ca/religiousstudies/",
+   "prefix": "mcgill.ca/religiousstudies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Human Nutrition",
+   "department": "",
+   "name": "School of Human Nutrition",
+   "url": "https://www.mcgill.ca/nutrition/",
+   "prefix": "mcgill.ca/nutrition/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Farm Management and Technology Program",
+   "name": "Farm Management and Technology Program",
+   "url": "https://www.mcgill.ca/fmt/",
+   "prefix": "mcgill.ca/fmt/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Faculty of Agricultural and Environmental Sciences Foundation Year Program",
+   "name": "Faculty of Agricultural and Environmental Sciences Foundation Year Program",
+   "url": "https://www.mcgill.ca/macdonald/undergraduates/new-students/foundation-year",
+   "prefix": "mcgill.ca/macdonald/undergraduates/new-students/foundation-year/"
+  }
+ ],
+ "scannedUnits": 23,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

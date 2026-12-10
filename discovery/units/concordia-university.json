@@ -1,0 +1,263 @@
+{
+ "institution": "Concordia University",
+ "province": "Quebec",
+ "base": "https://www.concordia.ca/",
+ "requests": 90,
+ "directoryPages": [
+  "https://www.concordia.ca/",
+  "https://www.concordia.ca/academics/units.html",
+  "https://www.concordia.ca/schoolofhealth.html",
+  "https://www.concordia.ca/gradstudies.html",
+  "https://www.concordia.ca/jmsb.html",
+  "https://www.concordia.ca/ginacody.html",
+  "https://www.concordia.ca/finearts.html",
+  "https://www.concordia.ca/artsci.html",
+  "https://www.concordia.ca/gradstudies/future-students/programs.html",
+  "https://www.concordia.ca/jmsb/programs.html",
+  "https://www.concordia.ca/finearts/academics/future-students.html",
+  "https://www.concordia.ca/ginacody/programs.html",
+  "https://www.concordia.ca/artsci/programs.html"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts and Science",
+   "department": "",
+   "name": "Faculty of Arts and Science",
+   "url": "https://www.concordia.ca/artsci.html",
+   "prefix": "concordia.ca/artsci/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Fine Arts",
+   "department": "",
+   "name": "Faculty of Fine Arts",
+   "url": "https://www.concordia.ca/finearts.html",
+   "prefix": "concordia.ca/finearts/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies",
+   "url": "https://www.concordia.ca/gradstudies.html",
+   "prefix": "concordia.ca/gradstudies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health",
+   "department": "",
+   "name": "School of Health",
+   "url": "https://www.concordia.ca/schoolofhealth.html",
+   "prefix": "concordia.ca/schoolofhealth/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts and Science",
+   "department": "",
+   "name": "Faculty of Arts and Science",
+   "url": "https://www.concordia.ca/artsci/programs.html",
+   "prefix": "concordia.ca/artsci/programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Fine Arts",
+   "department": "",
+   "name": "Faculty of Fine Arts",
+   "url": "https://www.concordia.ca/finearts/academics/future-students.html",
+   "prefix": "concordia.ca/finearts/academics/future-students/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies",
+   "url": "https://www.concordia.ca/gradstudies/future-students/programs.html",
+   "prefix": "concordia.ca/gradstudies/future-students/programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Irish Studies",
+   "department": "",
+   "name": "School of Irish Studies",
+   "url": "https://www.concordia.ca/artsci/irish-studies.html",
+   "prefix": "concordia.ca/artsci/irish-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Community and Public Affairs",
+   "department": "",
+   "name": "School of Community and Public Affairs",
+   "url": "https://www.concordia.ca/artsci/scpa.html",
+   "prefix": "concordia.ca/artsci/scpa/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Why grad school",
+   "url": "https://www.concordia.ca/gradstudies/future-students/why-grad-school.html",
+   "prefix": "concordia.ca/gradstudies/future-students/why-grad-school/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Discover the individualized program",
+   "name": "Discover the individualized program",
+   "url": "https://www.concordia.ca/gradstudies/future-students/programs/individualized.html",
+   "prefix": "concordia.ca/gradstudies/future-students/programs/individualized/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "About the School",
+   "department": "Bachelor program",
+   "name": "Bachelor program",
+   "url": "https://www.concordia.ca/jmsb/programs/undergraduate/bachelor.html",
+   "prefix": "concordia.ca/jmsb/programs/undergraduate/bachelor/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "About the School",
+   "department": "",
+   "name": "About the School",
+   "url": "https://www.concordia.ca/jmsb/about.html",
+   "prefix": "concordia.ca/jmsb/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "More on research at the Gina Cody School",
+   "department": "",
+   "name": "More on research at the Gina Cody School",
+   "url": "https://www.concordia.ca/ginacody/research.html",
+   "prefix": "concordia.ca/ginacody/research/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "About the School",
+   "department": "",
+   "name": "About the School",
+   "url": "https://www.concordia.ca/ginacody/about.html",
+   "prefix": "concordia.ca/ginacody/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Fine Arts",
+   "department": "Travel Grants to Undergraduate Students Program",
+   "name": "Travel Grants to Undergraduate Students Program",
+   "url": "https://www.concordia.ca/finearts/funding-awards/travel-grants-for-undergraduate-students.html",
+   "prefix": "concordia.ca/finearts/funding-awards/travel-grants-for-undergraduate-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "About the School",
+   "department": "Department of Cybersecurity and Intelligent Systems Engineering (CISE)",
+   "name": "Department of Cybersecurity and Intelligent Systems Engineering (CISE)",
+   "url": "https://www.concordia.ca/ginacody/cybersecurity-intelligent-systems-eng/programs.html",
+   "prefix": "concordia.ca/ginacody/cybersecurity-intelligent-systems-eng/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Concordia Student Exchange program",
+   "name": "Concordia Student Exchange program",
+   "url": "https://www.concordia.ca/students/exchanges/csep.html",
+   "prefix": "concordia.ca/students/exchanges/csep/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Find faculty by research interest",
+   "department": "",
+   "name": "Find faculty by research interest",
+   "url": "https://www.concordia.ca/ginacody/research/expertise.html",
+   "prefix": "concordia.ca/ginacody/research/expertise/"
+  }
+ ],
+ "scannedUnits": 18,
+ "aiUrlsInUnits": 10,
+ "candidates": [
+  {
+   "url": "https://www.concordia.ca/ginacody/research/spnet/themes/ai.html",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "More on research at the Gina Cody School",
+    "department": "",
+    "name": "More on research at the Gina Cody School",
+    "url": "https://www.concordia.ca/ginacody/research.html",
+    "prefix": "concordia.ca/ginacody/research/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.concordia.ca/ginacody/research/spnet/themes/ai.html",
+   "kind": "html",
+   "title": "The role of Artificial Intelligence (AI) | Security-Policy Nexus of Emerging Technology - Concordia University",
+   "textLength": 1962,
+   "aiMentions": 12,
+   "policyWords": 3,
+   "text": "The role of Artificial Intelligence (AI)\nVulnerabilities emerge as critical infrastructure — for example, the smart grid — and transportation systems, next generation air transportation systems (NextGen), and autonomous networked vehicles become increasingly reliant on AI, machine learning and data analytics.\n‘How do we guarantee the safety and reliability of autonomous networked vehicles and cyberspace systems?\nWhat are the key pillars of effective policies to address the challenges related to transparency, predictability, assurance, and accountability of the autonomous (including unmanned aerial vehicles [UAVs]), AI, and cyberspace systems?’\nAI shows promising results to empower Internet of Things (IoT) functionalities to achieve autonomy. The fusion of AI and IoT leading to the concept of “AI of Things” (AIoT) introduces advantages; however, this comes with very significant and inevitable drawbacks such as security and unexplainability.\nSPNET research explores the role of AI\nSPNET researchers are:\ninvestigating barriers to transparency, privacy, security, ethics, and fairness for current and future developed AIoT systems when integrated into existing civilian and military systems and products.\nestablishing appropriate legal and ethical considerations for informing the public and the AI community in terms of disclosure priorities for discovered and identified vulnerabilities of affected systems and parties.\ndetermining and formulating means and protocols among NATO military allies in order to share, communicate and analyze critical information and data on threats, as well as mechanisms to overcome them.\ndeveloping best practices and protocols for identifying and specifying the requirements for safety, assurance, reliability, security, and trust for the above technologies that are developed based on both AI and machine learning approaches.\ninvestigating optimal policy frameworks to operationalize the above goals and objectives."
+  },
+  {
+   "url": "https://www.concordia.ca/jmsb/perspectives/topics/artificial-intelligence.html",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "About the School",
+    "department": "",
+    "name": "About the School",
+    "url": "https://www.concordia.ca/jmsb/about.html",
+    "prefix": "concordia.ca/jmsb/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.concordia.ca/jmsb/perspectives/topics/artificial-intelligence.html",
+   "kind": "html",
+   "title": "Topic: Artificial intelligence | John Molson Perspectives - Concordia University",
+   "textLength": 593,
+   "aiMentions": 5,
+   "policyWords": 1,
+   "text": "Topic: Artificial intelligence\nThe more organizations rely on AI, the harder it may become to spot mistakes, Concordia research shows\nNovember 18, 2026\nSame tools, different builders: Why digital transformation diverges\nAugust 11, 2026\nNew study finds progress possible even in resource-constrained environments\nJune 25, 2026\nWhen it comes to AI, is honesty the best policy?\nMay 19, 2026\nNegotiating with AI: The future of customer interactions online\nDecember 1, 2025\nAI chatbots are still far from replacing human therapists\nMarch 13, 2023\nWhy mental health matters at work\nFebruary 23, 2023"
+  },
+  {
+   "url": "https://www.concordia.ca/finearts/academics/summer/ai-creativity-intensive.html",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Fine Arts",
+    "department": "",
+    "name": "Faculty of Fine Arts",
+    "url": "https://www.concordia.ca/finearts.html",
+    "prefix": "concordia.ca/finearts/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.concordia.ca/finearts/academics/summer/ai-creativity-intensive.html",
+   "kind": "html",
+   "title": "AI and Creativity Summer Intensive | Faculty of Fine Arts - Concordia University",
+   "textLength": 4969,
+   "aiMentions": 28,
+   "policyWords": 1,
+   "text": "AI and Creativity Summer Intensive\nA studio-based course exploring generative AI as a collaborative creative tool—guided by human intent, authorship, and ethics.\nAbout the program\nWho is it for\nInstructor\nCourse dates and info\nRegistration\nAI-generated image (ChatGPT), curated by UCS/Web Communications.\nAbout the program\nThis project-based studio course prepares students to integrate generative AI into professional creative workflows as a collaborative tool, not a substitute for authorship. Moving beyond simple prompting, students will learn to use AI to explore divergent directions, generate raw material, and accelerate iteration, while maintaining rigorous professional standards. Students will develop a strong understanding of how to think through bias mitigation, provenance and copyright, and develop an ethical framework for their AI augmented creative practice.\nThe curriculum operationalizes a Human → AI → Human workflow. Students will conduct structured experimentation using AI to produce unexpected ideas, variations, and cross disciplinary concepts, then apply disciplined curation, editing, and refinement to ensure that human intent, taste, and decision making remain the driving force of the work.\nProjects are tailored to each student’s discipline (film, design, media arts, scenography, dramaturgy, music composition, etc.), with an emphasis on repeatable methods that can be applied in real production environments.\nThis studio course is part of CTRL + AI – Human Creativity and Agency in the Age of AI , a Faculty of Fine Arts initiative supported by the Tom Berry Fund for AI and Creativity . The initiative brings leading artists and cultural practitioners working with AI directly into the classroom and into public dialogue, foregrounding artistic agency, experimentation, and critical engagement.\nWho is it for?\nThis course is designed for any undergraduate students in Concordia’s Faculty of Fine Arts who have an active creative practice and are interested in critically integrating generative AI into their work.\nIt is suitable for students working in disciplines such as :\nFilm and moving image\nDesign (graphic, spatial, interaction)\nMedia arts\nScenography\nDramaturgy and writing\nMusic composition and sound\nCourse focus includes:\nAI-augmented creative workflows\nProcess design and iteration\nAesthetic literacy and model bias\nApplied ethics (copyright, provenance, attribution)\nDiscipline-specific project development\nThe course is delivered as a studio, combining hands-on experimentation, critique, readings, and discussion.\nNo advanced technical or programming experience is required. Students will be accepted on a first-come, first-served basis until capacity is reached (maximum 20 students).\nInstructor / Expert-in-Residence\nThe course is led by an AI expert-in-residence — an artist or cultural-industry professional actively working with AI in their creative practice.\nThe inaugural expert is Christian Beltrami, BFA ’96 , whose practice spans film, visual effects, and emerging technologies. Beltrami brings more than 25 years of experience working at the intersection of artistic experimentation, storytelling, and technological innovation, with collaborations ranging from high-end cinematography to global cultural projects involving figures such as Lewis Hamilton and Lang Lang . He has also been featured as one of the Visionaries in Human-AI Creativity (AI Creatives, theaisanctuary.org ) and as one of the most talented AI artists and filmmakers from around the world by Curious Refuge.\nThis initiative is about converting the daily noise around AI into critical agency—creating a space where AI meets your expertise and craft.\nChristian Beltrami, BFA, 96 and expert in residence\nCourse dates and info\nCourse : FAFS 398/1 - AI and Creativity Summer Intensive\nLocation : Concordia University, Montreal\nCredits : 3 credits\nLevel : Undergraduate\nProgram dates : May 11 – June 1, 2026\nRegistration opens March 10, 2026\nEstimated costs\nTuition fees\nParticipants will pay tuition fees for one 3-credit studio course, based on the tuition rates normally paid within their program at Concordia University.\nMaterials\nStudents are responsible for providing any materials required for their individual projects. Some projects may involve subscription-based AI tools; students will be guided toward free or institutionally supported options whenever possible.\nRegistration\nStudents register for this course ( FAFS 398 First Summer Term, Section GD: AI and Creativity ) through Concordia University’s regular course registration system, in accordance with Faculty of Fine Arts guidelines.\nNo advanced technical or programming experience is required. Students will be accepted on a first-come, first-served basis until capacity is reached (maximum 20 students).\nRegistration opens March 10, 2026.\nRegister for this course\nHave a question?\nFor questions about the program, contact Christian Beltrami: info@christianbeltrami.com ."
+  },
+  {
+   "url": "https://www.concordia.ca/artsci/history/student-life/undergraduate-advising/ai-and-the-study-of-history.html",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Arts and Science",
+    "department": "",
+    "name": "Faculty of Arts and Science",
+    "url": "https://www.concordia.ca/artsci.html",
+    "prefix": "concordia.ca/artsci/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.concordia.ca/artsci/history/student-life/undergraduate-advising/ai-and-the-study-of-history.html",
+   "kind": "html",
+   "title": "AI and the Study of History | Department of History - Concordia University",
+   "textLength": 5006,
+   "aiMentions": 32,
+   "policyWords": 15,
+   "text": "AI and the Study of History\nUrging caution: department guidelines on using generative AI in the study of History.\nThe Dangers of “Cognitive Offloading”\nThe Ethics of GenAI\nInaccuracy and Built-In Biases\nAcknowledgement of AI Use\nSummary\nInstructors in History courses may, in accordance with university regulations, each set their own usage policy for AI products (ChatGPT, etc.). These policies may range from acknowledged use with appropriate referencing, as with any source (see below), to prohibition of any use of AI in course assignments. Students who fail to adhere to the course policy on AI will be held to have committed an academic offence and those offences will be pursued through the university’s disciplinary proceedings.\nIndividual instructors may find it useful to allow or even require students to use GenAI in assignments for various purposes. In general, however, the History Department recommends that students take a cautious approach to the use of GenAI because of the negative impact of its use on skills acquisition and professional development for students in the field of History and for reasons of ethics and accuracy.\nFor further detail, consult the longer version of the History Department report on the use of AI: Urging Caution: The Use of Generative AI in the Study of History .\nThese guidelines reflect the current recommendations on the use of GenAI of the Department of History. They are subject to change.\nThe dangers of “cognitive offloading” in the study of History\nThough GenAI may be helpful in particular instances (such as in the transcription and translation of primary sources), for undergraduate students in particular, the detriments of its use far outweigh the benefits. Frequent use of GenAI results in “cognitive offloading,” a tendency to rely on GenAI tools to solve problems, which in turn reduces students’ capacity for critical thinking. The key pedagogical problem with GenAI is that its widespread adoption replaces the very skills and aptitudes students develop in our discipline, including the practice of brainstorming ideas, developing good research questions, learning how to locate appropriate primary and secondary source materials, evaluating evidence, generating strong arguments, organizing essays, and revising poor writing. Students who use GenAI to complete assignments may be able to fulfill course requirements and graduate with a history degree, but they will have done so while exempting themselves from the acquisition of both the knowledge of historical content and the research, analysis and writing skills central to the practice of history.\nThe ethics of GenAI: environmental destruction and labour exploitation\nThe massive data centres used in GenAI require enormous quantities of water, air conditioning, and energy. The shocking environmental cost of this technology runs counter to Concordia University’s commitment to sustainability. In addition, GenAI companies rely heavily on exploitative labour practices, using poorly paid human “trainers” in the “global south” while promoting their product as a replacement for fairly compensated human labour everywhere. Moreover, GenAI has run roughshod over the intellectual and artistic rights of the producers of the material in the text and image libraries upon which it depends. Finally, the intrusion of GenAI bots and gadgets into basic software makes its users unwitting labourers and content-providers for the big AI companies.\nInaccuracy and built-in biases\nThe inaccuracies and built-in biases of GenAI mean its productions are deeply flawed. Its errors include “hallucinations” of invented facts, quotations, and sources, and these are often undetectable to users without expertise in a given subject. The source bases upon which GenAI depends mean that it often operates as a cultural echo chamber, reiterating the racial, gendered, and political biases of the sources upon which it draws and from the training parameters established at its creation. Thirdly, GenAI analysis flattens the interpretative landscape of the subjects it treats, often converging in the generation of bland, median conclusions rather than producing critical evaluations based on either the preponderance of reliable evidence or on the obvious inaccuracies of weak evidence.\nAcknowledgement of AI use\nShould History students choose to use GenAI in courses that permit it despite all the counter-indications discussed here, the History Department requires students to acknowledge their use of it, just as they would any other consulted source, by adopting the following (Chicago-style) citation format for notes:\n1 Text generated by ChatGPT-3.5, OpenAI, December 9 2023,\nhttps://chat.openai.com/share/90b8137d-ff1c-4c0c-b123-2868623c4ae2 .\nConsult the Concordia library website for further citation guidelines .\nYou can also find helpful information at the Centre for Teaching and Learning (CTL) .\nIn case of uncertainty or confusion about citation, students should consult their instructors."
+  }
+ ]
+}

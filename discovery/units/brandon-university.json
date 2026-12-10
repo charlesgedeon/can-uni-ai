@@ -1,0 +1,92 @@
+{
+ "institution": "Brandon University",
+ "province": "Manitoba",
+ "base": "https://www.brandonu.ca/",
+ "requests": 50,
+ "directoryPages": [
+  "https://www.brandonu.ca/",
+  "https://www.brandonu.ca/music/",
+  "https://www.brandonu.ca/health-studies/",
+  "https://www.brandonu.ca/science/",
+  "https://www.brandonu.ca/graduate-studies/",
+  "https://www.brandonu.ca/education/",
+  "https://www.brandonu.ca/arts/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.brandonu.ca/arts/",
+   "prefix": "brandonu.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.brandonu.ca/education/",
+   "prefix": "brandonu.ca/education/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://www.brandonu.ca/graduate-studies/",
+   "prefix": "brandonu.ca/graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.brandonu.ca/science/",
+   "prefix": "brandonu.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Studies",
+   "department": "",
+   "name": "Faculty of Health Studies",
+   "url": "https://www.brandonu.ca/health-studies/",
+   "prefix": "brandonu.ca/health-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Music",
+   "department": "",
+   "name": "School of Music",
+   "url": "https://www.brandonu.ca/music/",
+   "prefix": "brandonu.ca/music/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Studies Equity, Diversity, and Inclusion",
+   "department": "",
+   "name": "Faculty of Health Studies Equity, Diversity, and Inclusion",
+   "url": "https://www.brandonu.ca/health-studies/fhs-equity-diversity-and-inclusion-committee/",
+   "prefix": "brandonu.ca/health-studies/fhs-equity-diversity-and-inclusion-committee/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Gender and Women’s Studies Program",
+   "name": "Gender and Women’s Studies Program",
+   "url": "https://www.brandonu.ca/gender-women-studies/",
+   "prefix": "brandonu.ca/gender-women-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Arts Faculty Council Minutes",
+   "department": "",
+   "name": "Arts Faculty Council Minutes",
+   "url": "https://www.brandonu.ca/arts/dean/arts-faculty-council-minutes/",
+   "prefix": "brandonu.ca/arts/dean/arts-faculty-council-minutes/"
+  }
+ ],
+ "scannedUnits": 9,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

@@ -1,0 +1,115 @@
+{
+ "institution": "University of British Columbia",
+ "province": "British Columbia",
+ "base": "https://www.ubc.ca/",
+ "requests": 74,
+ "directoryPages": [
+  "https://www.ubc.ca/",
+  "https://www.ubc.ca/faculty-staff/",
+  "https://www.ubc.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Tec de Monterrey — UBC Joint Academic Program",
+   "name": "Tec de Monterrey — UBC Joint Academic Program",
+   "url": "http://www.tec.ubc.ca/",
+   "prefix": "tec.ubc.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "UBC-Ritsumeikan Exchange Program",
+   "name": "UBC-Ritsumeikan Exchange Program",
+   "url": "http://www.rits.ubc.ca/",
+   "prefix": "rits.ubc.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Arts Co-op Program",
+   "name": "Arts Co-op Program",
+   "url": "https://artscoop.ubc.ca/",
+   "prefix": "artscoop.ubc.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Forestry Co-op Program",
+   "name": "Forestry Co-op Program",
+   "url": "http://www.forestry.ubc.ca/co-op/",
+   "prefix": "forestry.ubc.ca/co-op/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Science Co-op Program",
+   "name": "Science Co-op Program",
+   "url": "http://www.sciencecoop.ubc.ca/",
+   "prefix": "sciencecoop.ubc.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Community Leadership Program",
+   "name": "Community Leadership Program",
+   "url": "http://clp.ubc.ca/",
+   "prefix": "clp.ubc.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Master of Educational Technology Program",
+   "name": "Master of Educational Technology Program",
+   "url": "http://met.ubc.ca/",
+   "prefix": "met.ubc.ca/"
+  }
+ ],
+ "scannedUnits": 7,
+ "aiUrlsInUnits": 2,
+ "candidates": [
+  {
+   "url": "https://met.ubc.ca/ai-in-teaching-n-learning/",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "",
+    "department": "Master of Educational Technology Program",
+    "name": "Master of Educational Technology Program",
+    "url": "http://met.ubc.ca/",
+    "prefix": "met.ubc.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://met.ubc.ca/ai-in-teaching-n-learning/",
+   "kind": "html",
+   "title": "Ethical, Critical, and Professional Use of Generative AI in Teaching and Learning | UBC Master of Educational Technology (MET)",
+   "textLength": 4400,
+   "aiMentions": 25,
+   "policyWords": 2,
+   "text": "Ethical, Critical, and Professional Use of Generative AI in Teaching and Learning | UBC Master of Educational Technology (MET)\nSearch\nMaster of Educational Technology\nAbout\nAbout\nWelcome\nPeople\nPeople\nFaculty Spotlights\nGraduate Profiles\nMET Governance, Leadership & Administration\nMET Instructor & TA Postings\nAward for Indigenous Students\nPrograms\nPrograms\nMaster of Educational Technology\nGraduate Certificate\nProspective Students\nProspective Students\nAdmission Requirements\nTuition & Fees\nInformation Session\nApply Now\nHow to Apply: Master of Educational Technology Degree\nHow to Apply: Graduate Certificate Program\nFAQs\nCurrent Students\nLog in to Your Canvas Courses\nManaging Your UBC Accounts\nGraduation\nTuition & Fees\nMET Degree Student Travel Fund\nFAQs\nHelpful Resources\nAcademic Advising\nAcademic Concessions, Leaves, and Deferments\nAccessibility\nAssessment, Grading and Academic Progress\nIntellectual Property, Scholarly Integrity, & Digital Archiving\nHelpMe Chatbot\nWriting Resources\nTechnical & Library Help\nCourses\nCourse Calendar\nHow to Register for Courses\nTextbooks/Materials for Courses\nMET Summer Institutes\nNews & Events\nNews & Events\nSpeaker Series\nMET 20 Years\n20 Years in 20 Weeks Spotlight\nHow to Apply\nEthical, Critical, and Professional Use of Generative AI in Teaching and Learning\nDates: Asynchronous online: July 2-20, 2026 | In-person: July 20-24, 2026 (9AM – 4PM)\nInstructors: Dr. Sam McCready , Dr. Jen Jenson\nLocation: Virtual and in-person on the UBC Vancouver campus\nIntelligence has always been an artificial construct, and no more so than when being used to refer to what is now broadly defined and organized as “artificial intelligence” (AI). First coined by John McCarthy in the 1950s, AI refers to a machine or algorithm that simulates human intelligence. Machines can, sort of, mimic human intelligence, but not without a whole lot of human input (think meta and training data). In fact, so much human input is used in these “artificially intelligent” systems that Kate Crawford convincingly argues such systems are “neither artificial nor intelligent,” and comments extensively on wider social structures and systems of power that are in flux as AI encroaches upon and disrupts existing political, economic, social, and educational frameworks (Crawford, 2021).\nIn 2026, few people in industrialized nations will not have heard of generative AI (Gen AI) and its uses for creating content (Chat GPT, Co-Pilot, Gemini, images [Dalle-E], and music [AVIA], for example). In this course, we will explore Gen AI from the form it is in as of July 2026: its application/s, uses, biases, and blind spots. Taking an exploratory approach, we will examine how GenAI is used in our everyday realities, whether at home, school, or work, with a view to understanding the affordances and limitations of GenAI for learning and teaching. GenAI is already coming to dominate information and media spaces – our task is to understand what this means now and in the near future.\nPositive visions of AI futures for education (or automation, or institutional efficiency) that are often uncritical are at this point well-rehearsed and offer little in the way of a point of entry aimed at better understanding what GenAI does, what it costs, and why it matters. In this course, we will take a critical view, examining the sustainability of AI, including the costs to power a single search, the resources it takes to maintain AI, as well as the human costs of “training” GenAI. Readings will include general and politically nuanced accounts of “AI”, as well as specific readings on its use/s in education, medicine, and business. Students will be invited to explore potential applications, challenges and ethical considerations of using Gen AI in educational contexts, as well as the wider technological, ethical, social, and political implications of Gen AI use.\nWant to learn more? Email: Samuel.McCready@ubc.ca and/or Jennifer.Jenson@ubc.ca\nRegistration\nMET Summer Institutes are 3-credit courses, and you can register for them in the same way that you register for other MET courses.\nFor the first time MET is offering spaces to Alumni in its Summer Institute. If you are a MET alum, please contact met.support@ubc.ca to find out how to register and pay for our AI Summer Institute.\nMinor course topic, activity, reading/resource, and assignment details may change from year to year."
+  },
+  {
+   "url": "https://met.ubc.ca/met-si-ai-in-teaching-and-learning/",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "",
+    "department": "Master of Educational Technology Program",
+    "name": "Master of Educational Technology Program",
+    "url": "http://met.ubc.ca/",
+    "prefix": "met.ubc.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://met.ubc.ca/met-si-ai-in-teaching-and-learning/",
+   "kind": "html",
+   "title": "MET Summer Institute on ethical and professional use of generative AI in teaching and learning | UBC Master of Educational Technology (MET)",
+   "textLength": 4140,
+   "aiMentions": 23,
+   "policyWords": 2,
+   "text": "MET Summer Institute on ethical and professional use of generative AI in teaching and learning | UBC Master of Educational Technology (MET)\nSearch\nMaster of Educational Technology\nAbout\nAbout\nWelcome\nPeople\nPeople\nFaculty Spotlights\nGraduate Profiles\nMET Governance, Leadership & Administration\nMET Instructor & TA Postings\nAward for Indigenous Students\nPrograms\nPrograms\nMaster of Educational Technology\nGraduate Certificate\nProspective Students\nProspective Students\nAdmission Requirements\nTuition & Fees\nInformation Session\nApply Now\nHow to Apply: Master of Educational Technology Degree\nHow to Apply: Graduate Certificate Program\nFAQs\nCurrent Students\nLog in to Your Canvas Courses\nManaging Your UBC Accounts\nGraduation\nTuition & Fees\nMET Degree Student Travel Fund\nFAQs\nHelpful Resources\nAcademic Advising\nAcademic Concessions, Leaves, and Deferments\nAccessibility\nAssessment, Grading and Academic Progress\nIntellectual Property, Scholarly Integrity, & Digital Archiving\nHelpMe Chatbot\nWriting Resources\nTechnical & Library Help\nCourses\nCourse Calendar\nHow to Register for Courses\nTextbooks/Materials for Courses\nMET Summer Institutes\nNews & Events\nNews & Events\nSpeaker Series\nMET 20 Years\n20 Years in 20 Weeks Spotlight\nHow to Apply\nMET Summer Institute on ethical and professional use of generative AI in teaching and learning\nDates: Asynchronous online: June 15-27, 2025 (10 hours | In-person: July 2-5 July, 2025 (approx. 29 hours: 6 hrs per day, plus 1-2 plenary sessions)\nInstructors: Dr. Teresa Dobson , Dr. Jen Jenson , Dr. Sam McCready\nLocation: Virtual (synchronous and asynchronous) and in-person on the UBC Vancouver campus\nPlease note: students must have already completed ETEC 500 to take a MET Summer Institute\nImage Credit: Selman Designs: MIT Technology Review\nIntelligence has always been an artificial construct, and no more so than when being used to refer to what is now broadly being defined and organized as “artificial intelligence” (AI). First coined by John McCarthy in the 1950s, AI refers to a machine or algorithm that mimics human intelligence. Machines can, sort of, mimic human intelligence, but not without a whole lot of human input (think meta and training data). In fact, so much human input is used in these “artificially intelligent” systems, that Kate Crawford convincingly argues such systems are “neither artificial nor intelligent,” and comments extensively on wider social structures and systems of power that are in flux as AI encroaches upon and disrupts existing political, economic, social, and educational frameworks (Crawford, 2021).\nIn 2025, few people will not have heard of generative AI (Gen AI) and its uses for creating content (Chat GPT, Co-Pilot, Gemini, images [Dalle-E], and music [AVIA], for example). In this course, we will explore Gen AI from the form it is in as of June/July 2025: its application/s, uses, biases, and blind spots. Taking an exploratory approach, we will examine how GenAI is used in our everyday realities, whether at home, school, or work, with a view to understanding the affordances and limitations of GenAI for learning and teaching. GenAI is already coming to dominate information and media spaces – our task is to understand what this means now and in the near future.\nThe deeply problematic positive vision of AI futures for education (or automation, or institutional efficiency) are at this point well-rehearsed and offer little in the way of a critical point of entry aimed at better understanding what GenAI does, what it costs, and why it matters. To address this, we will investigate the sustainability of AI, including the costs to power a single search, the resources it takes to maintain AI, as well as the costs in human suffering to “train” the data. Readings will include general and politically nuanced accounts of “AI”, as well as specific readings on its use/s in education, medicine, and business. Students will be invited to explore potential applications, challenges and ethical considerations of using Gen AI in educational contexts, as well as the wider technological, ethical, social, and political implications of Gen AI use."
+  }
+ ]
+}

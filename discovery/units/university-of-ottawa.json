@@ -1,0 +1,1265 @@
+{
+ "institution": "University of Ottawa",
+ "province": "Ontario",
+ "base": "https://www.uottawa.ca/",
+ "requests": 294,
+ "directoryPages": [
+  "https://www.uottawa.ca/en",
+  "https://www.uottawa.ca/about-us/faculties",
+  "https://www.uottawa.ca/about-us/faculty-staff",
+  "https://www.uottawa.ca/notre-universite/facultes"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.uottawa.ca/faculty-arts/",
+   "prefix": "uottawa.ca/faculty-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.uottawa.ca/faculty-education/",
+   "prefix": "uottawa.ca/faculty-education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering",
+   "department": "",
+   "name": "Faculty of Engineering",
+   "url": "https://www.uottawa.ca/faculty-engineering/",
+   "prefix": "uottawa.ca/faculty-engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Sciences",
+   "department": "",
+   "name": "Faculty of Health Sciences",
+   "url": "https://www.uottawa.ca/faculty-health-sciences/",
+   "prefix": "uottawa.ca/faculty-health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de droit - Droit civil",
+   "department": "",
+   "name": "Faculté de droit - Droit civil",
+   "url": "https://www.uottawa.ca/faculte-droit/droit-civil",
+   "prefix": "uottawa.ca/faculte-droit/droit-civil/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Law - Common Law",
+   "department": "",
+   "name": "Faculty of Law - Common Law",
+   "url": "https://www.uottawa.ca/faculty-law/common-law",
+   "prefix": "uottawa.ca/faculty-law/common-law/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Medicine",
+   "department": "",
+   "name": "Faculty of Medicine",
+   "url": "https://www.uottawa.ca/faculty-medicine/",
+   "prefix": "uottawa.ca/faculty-medicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.uottawa.ca/faculty-science/",
+   "prefix": "uottawa.ca/faculty-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Sciences",
+   "department": "",
+   "name": "Faculty of Social Sciences",
+   "url": "https://www.uottawa.ca/faculty-social-sciences/",
+   "prefix": "uottawa.ca/faculty-social-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des arts",
+   "department": "",
+   "name": "Faculté des arts",
+   "url": "https://www.uottawa.ca/faculte-arts/",
+   "prefix": "uottawa.ca/faculte-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de génie",
+   "department": "",
+   "name": "Faculté de génie",
+   "url": "https://www.uottawa.ca/faculte-genie/",
+   "prefix": "uottawa.ca/faculte-genie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences de la santé",
+   "department": "",
+   "name": "Faculté des sciences de la santé",
+   "url": "https://www.uottawa.ca/faculte-sciences-sante/",
+   "prefix": "uottawa.ca/faculte-sciences-sante/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de droit - Common Law",
+   "department": "",
+   "name": "Faculté de droit - Common Law",
+   "url": "https://www.uottawa.ca/faculte-droit/common-law",
+   "prefix": "uottawa.ca/faculte-droit/common-law/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de médecine",
+   "department": "",
+   "name": "Faculté de médecine",
+   "url": "https://www.uottawa.ca/faculte-medecine/",
+   "prefix": "uottawa.ca/faculte-medecine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences",
+   "department": "",
+   "name": "Faculté des sciences",
+   "url": "https://www.uottawa.ca/faculte-sciences/",
+   "prefix": "uottawa.ca/faculte-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences sociales",
+   "department": "",
+   "name": "Faculté des sciences sociales",
+   "url": "https://www.uottawa.ca/faculte-sciences-sociales/",
+   "prefix": "uottawa.ca/faculte-sciences-sociales/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de gestion Telfer",
+   "department": "",
+   "name": "École de gestion Telfer",
+   "url": "https://telfer.uottawa.ca/fr/",
+   "prefix": "telfer.uottawa.ca/fr/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of Classics and Religious Studies",
+   "name": "Department of Classics and Religious Studies",
+   "url": "https://www.uottawa.ca/faculty-arts/classics-religious-studies",
+   "prefix": "uottawa.ca/faculty-arts/classics-religious-studies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of Communication",
+   "name": "Department of Communication",
+   "url": "https://www.uottawa.ca/faculty-arts/communication",
+   "prefix": "uottawa.ca/faculty-arts/communication/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of English",
+   "name": "Department of English",
+   "url": "https://www.uottawa.ca/faculty-arts/english",
+   "prefix": "uottawa.ca/faculty-arts/english/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of Geography, Environment and Geomatics",
+   "name": "Department of Geography, Environment and Geomatics",
+   "url": "https://www.uottawa.ca/faculty-arts/geography-environment-geomatics",
+   "prefix": "uottawa.ca/faculty-arts/geography-environment-geomatics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Département de français",
+   "name": "Département de français",
+   "url": "https://www.uottawa.ca/faculty-arts/francais",
+   "prefix": "uottawa.ca/faculty-arts/francais/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of History",
+   "name": "Department of History",
+   "url": "https://www.uottawa.ca/faculty-arts/history",
+   "prefix": "uottawa.ca/faculty-arts/history/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of Linguistics",
+   "name": "Department of Linguistics",
+   "url": "https://www.uottawa.ca/faculty-arts/linguistics",
+   "prefix": "uottawa.ca/faculty-arts/linguistics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of Modern Languages and Literatures",
+   "name": "Department of Modern Languages and Literatures",
+   "url": "https://www.uottawa.ca/faculty-arts/modern-languages-literatures",
+   "prefix": "uottawa.ca/faculty-arts/modern-languages-literatures/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Music",
+   "department": "",
+   "name": "School of Music",
+   "url": "https://www.uottawa.ca/faculty-arts/music",
+   "prefix": "uottawa.ca/faculty-arts/music/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of Philosophy",
+   "name": "Department of Philosophy",
+   "url": "https://www.uottawa.ca/faculty-arts/philosophy",
+   "prefix": "uottawa.ca/faculty-arts/philosophy/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Information Studies",
+   "department": "",
+   "name": "School of Information Studies",
+   "url": "https://www.uottawa.ca/faculty-arts/information-studies",
+   "prefix": "uottawa.ca/faculty-arts/information-studies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of Theatre",
+   "name": "Department of Theatre",
+   "url": "https://www.uottawa.ca/faculty-arts/theatre",
+   "prefix": "uottawa.ca/faculty-arts/theatre/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Translation and Interpretation",
+   "department": "",
+   "name": "School of Translation and Interpretation",
+   "url": "https://www.uottawa.ca/faculty-arts/translation-interpretation",
+   "prefix": "uottawa.ca/faculty-arts/translation-interpretation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Arts",
+   "department": "Department of Visual Arts",
+   "name": "Department of Visual Arts",
+   "url": "https://www.uottawa.ca/faculty-arts/visual-arts",
+   "prefix": "uottawa.ca/faculty-arts/visual-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Governance and Faculty regulations",
+   "department": "",
+   "name": "Governance and Faculty regulations",
+   "url": "https://www.uottawa.ca/faculty-education/about/governance",
+   "prefix": "uottawa.ca/faculty-education/about/governance/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education Resource Centre",
+   "department": "",
+   "name": "Faculty of Education Resource Centre",
+   "url": "https://www.uottawa.ca/faculty-education/faculty-education-resource-centre-2024",
+   "prefix": "uottawa.ca/faculty-education/faculty-education-resource-centre-2024/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Engineering Design and Teaching Innovation",
+   "department": "",
+   "name": "School of Engineering Design and Teaching Innovation",
+   "url": "https://www.uottawa.ca/faculty-engineering/school-engineering-design-teaching-innovation",
+   "prefix": "uottawa.ca/faculty-engineering/school-engineering-design-teaching-innovation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Electrical Engineering and Computer Science",
+   "department": "",
+   "name": "School of Electrical Engineering and Computer Science",
+   "url": "https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science",
+   "prefix": "uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Engineering Sales School",
+   "department": "",
+   "name": "Engineering Sales School",
+   "url": "https://www.uottawa.ca/faculty-engineering/graduate-studies/programs/sales-school",
+   "prefix": "uottawa.ca/faculty-engineering/graduate-studies/programs/sales-school/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering Secondary School",
+   "department": "",
+   "name": "Faculty of Engineering Secondary School",
+   "url": "https://www.uottawa.ca/faculty-engineering/outreach/faculty-engineering-secondary-school",
+   "prefix": "uottawa.ca/faculty-engineering/outreach/faculty-engineering-secondary-school/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Simon Nehme Summer Entrepreneurship School",
+   "department": "",
+   "name": "Simon Nehme Summer Entrepreneurship School",
+   "url": "https://www.uottawa.ca/faculty-engineering/centre-entrepreneurship-engineering-design/simon-nehme-summer-entrepreneurship-school",
+   "prefix": "uottawa.ca/faculty-engineering/centre-entrepreneurship-engineering-design/simon-nehme-summer-entrepreneurship-school/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Department of Chemical and Biological Engineering",
+   "name": "Department of Chemical and Biological Engineering",
+   "url": "https://www.uottawa.ca/faculty-engineering/department-chemical-biological-engineering",
+   "prefix": "uottawa.ca/faculty-engineering/department-chemical-biological-engineering/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Department of Civil Engineering",
+   "name": "Department of Civil Engineering",
+   "url": "https://www.uottawa.ca/faculty-engineering/department-civil-engineering",
+   "prefix": "uottawa.ca/faculty-engineering/department-civil-engineering/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Department of Mechanical Engineering",
+   "name": "Department of Mechanical Engineering",
+   "url": "https://www.uottawa.ca/faculty-engineering/department-mechanical-engineering",
+   "prefix": "uottawa.ca/faculty-engineering/department-mechanical-engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Human Kinetics",
+   "department": "",
+   "name": "School of Human Kinetics",
+   "url": "https://www.uottawa.ca/faculty-health-sciences/human-kinetics",
+   "prefix": "uottawa.ca/faculty-health-sciences/human-kinetics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing",
+   "department": "",
+   "name": "School of Nursing",
+   "url": "https://www.uottawa.ca/faculty-health-sciences/nursing",
+   "prefix": "uottawa.ca/faculty-health-sciences/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nutrition Sciences",
+   "department": "",
+   "name": "School of Nutrition Sciences",
+   "url": "https://www.uottawa.ca/faculty-health-sciences/nutrition",
+   "prefix": "uottawa.ca/faculty-health-sciences/nutrition/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Rehabilitation Sciences",
+   "department": "",
+   "name": "School of Rehabilitation Sciences",
+   "url": "https://www.uottawa.ca/faculty-health-sciences/rehabilitation",
+   "prefix": "uottawa.ca/faculty-health-sciences/rehabilitation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de droit - Droit civil",
+   "department": "Programme de chercheuses et chercheurs invités",
+   "name": "Programme de chercheuses et chercheurs invités",
+   "url": "https://www.uottawa.ca/faculte-droit/droit-civil/recherche/programme-chercheurs-invites",
+   "prefix": "uottawa.ca/faculte-droit/droit-civil/recherche/programme-chercheurs-invites/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de droit - Droit civil",
+   "department": "Programme de droit canadien",
+   "name": "Programme de droit canadien",
+   "url": "https://www.uottawa.ca/faculte-droit/common-law/programmes/programmes-combines/programme-droit-canadien",
+   "prefix": "uottawa.ca/faculte-droit/common-law/programmes/programmes-combines/programme-droit-canadien/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "home Faculty of Law",
+   "department": "",
+   "name": "home Faculty of Law",
+   "url": "https://www.uottawa.ca/faculty-law/",
+   "prefix": "uottawa.ca/faculty-law/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law - Common Law",
+   "department": "Programme de droit canadien",
+   "name": "Programme de droit canadien",
+   "url": "https://www.uottawa.ca/faculty-law/common-law/programs/combined-programs/programme-droit-canadien",
+   "prefix": "uottawa.ca/faculty-law/common-law/programs/combined-programs/programme-droit-canadien/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law - Common Law",
+   "department": "JD National Program",
+   "name": "JD National Program",
+   "url": "https://www.uottawa.ca/faculty-law/common-law/programs/jd-national-program",
+   "prefix": "uottawa.ca/faculty-law/common-law/programs/jd-national-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law - Common Law",
+   "department": "Law Practice Program",
+   "name": "Law Practice Program",
+   "url": "https://www.uottawa.ca/faculty-law/common-law/lpp",
+   "prefix": "uottawa.ca/faculty-law/common-law/lpp/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law - Common Law",
+   "department": "International Exchange Program",
+   "name": "International Exchange Program",
+   "url": "https://www.uottawa.ca/faculty-law/common-law/student-centre/international-exchange-program",
+   "prefix": "uottawa.ca/faculty-law/common-law/student-centre/international-exchange-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law - Common Law",
+   "department": "Entrepreneurship & Innovation Program",
+   "name": "Entrepreneurship & Innovation Program",
+   "url": "https://www.uottawa.ca/faculty-law/common-law/entrepreneurship-innovation-program",
+   "prefix": "uottawa.ca/faculty-law/common-law/entrepreneurship-innovation-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law - Common Law",
+   "department": "Visiting Scholars Program",
+   "name": "Visiting Scholars Program",
+   "url": "https://www.uottawa.ca/faculty-law/common-law/research/visiting-scholars-program-Greenberg-international-bursary",
+   "prefix": "uottawa.ca/faculty-law/common-law/research/visiting-scholars-program-greenberg-international-bursary/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "Faculty of Medicine",
+   "department": "",
+   "name": "MD-Graduate Studies Combined Program",
+   "url": "https://www.uottawa.ca/faculty-medicine/md-phd",
+   "prefix": "uottawa.ca/faculty-medicine/md-phd/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Epidemiology and Public Health",
+   "department": "",
+   "name": "School of Epidemiology and Public Health",
+   "url": "https://www.uottawa.ca/faculty-medicine/epidemiology",
+   "prefix": "uottawa.ca/faculty-medicine/epidemiology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Pharmaceutical Sciences",
+   "department": "",
+   "name": "School of Pharmaceutical Sciences",
+   "url": "https://www.uottawa.ca/faculty-medicine/school-pharmaceutical-sciences",
+   "prefix": "uottawa.ca/faculty-medicine/school-pharmaceutical-sciences/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine",
+   "department": "Department of Biochemistry Microbiology, Immunology",
+   "name": "Department of Biochemistry Microbiology, Immunology",
+   "url": "https://www.uottawa.ca/faculty-medicine/biochemistry-microbiology-immunology",
+   "prefix": "uottawa.ca/faculty-medicine/biochemistry-microbiology-immunology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine",
+   "department": "Department of Cellular Molecular Medicine",
+   "name": "Department of Cellular Molecular Medicine",
+   "url": "https://www.uottawa.ca/faculty-medicine/cellular-molecular",
+   "prefix": "uottawa.ca/faculty-medicine/cellular-molecular/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine",
+   "department": "Department of Innovation in Medical Education",
+   "name": "Department of Innovation in Medical Education",
+   "url": "https://www.uottawa.ca/faculty-medicine/department-innovation",
+   "prefix": "uottawa.ca/faculty-medicine/department-innovation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Support faculty initiatives",
+   "department": "",
+   "name": "Support faculty initiatives",
+   "url": "https://give.uottawa.ca/page/162065/donate/1?_gl=1*1jmbz5y*_gcl_au*ODc3NDE4MDEzLjE3NDg5NzMwNzkuMTExNTc0MDQ1OS4xNzUzMjgwNzExLjE3NTMyODA3MTM.*_ga*MTUwNTcyNDc4OC4xNzQ4OTczMDc5*_ga_GKVJ53FL3H*czE3NTM4Nzc1OTYkbzEwMCRnMSR0MTc1Mzg3ODUyNSRqNjAkbDAkaDEzNjIzNjEyMg..*_ga_JLV9VPE7GX*czE3NTM4Nzc1OTckbzg0JGcxJHQxNzUzODc4NTIzJGoxJGwwJGgxNTM3NjYxOTky",
+   "prefix": "give.uottawa.ca/page/162065/donate/1/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Department of Biology",
+   "name": "Department of Biology",
+   "url": "https://www.uottawa.ca/faculty-science/biology",
+   "prefix": "uottawa.ca/faculty-science/biology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Department of Chemistry and Biomolecular Sciences",
+   "name": "Department of Chemistry and Biomolecular Sciences",
+   "url": "https://www.uottawa.ca/faculty-science/chemistry-biomolecular-sciences",
+   "prefix": "uottawa.ca/faculty-science/chemistry-biomolecular-sciences/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Department of Earth and Environmental Sciences",
+   "name": "Department of Earth and Environmental Sciences",
+   "url": "https://www.uottawa.ca/faculty-science/earth-environmental-sciences",
+   "prefix": "uottawa.ca/faculty-science/earth-environmental-sciences/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Department of Mathematics and Statistics",
+   "name": "Department of Mathematics and Statistics",
+   "url": "https://www.uottawa.ca/faculty-science/mathematics-statistics",
+   "prefix": "uottawa.ca/faculty-science/mathematics-statistics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Department of Physics",
+   "name": "Department of Physics",
+   "url": "https://www.uottawa.ca/faculty-science/physics",
+   "prefix": "uottawa.ca/faculty-science/physics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Research at the Faculty of Science",
+   "department": "",
+   "name": "Research at the Faculty of Science",
+   "url": "https://www.uottawa.ca/faculty-science/research",
+   "prefix": "uottawa.ca/faculty-science/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Artist-in-Residence Program",
+   "name": "Artist-in-Residence Program",
+   "url": "https://www.uottawa.ca/faculty-science/entrepreneurship-innovation/artist-residence-program",
+   "prefix": "uottawa.ca/faculty-science/entrepreneurship-innovation/artist-residence-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département de communication",
+   "name": "Département de communication",
+   "url": "https://www.uottawa.ca/faculte-arts/communication",
+   "prefix": "uottawa.ca/faculte-arts/communication/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département d'English",
+   "name": "Département d'English",
+   "url": "https://www.uottawa.ca/faculte-arts/english",
+   "prefix": "uottawa.ca/faculte-arts/english/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département de géographie, environnement et géomatique",
+   "name": "Département de géographie, environnement et géomatique",
+   "url": "https://www.uottawa.ca/faculte-arts/geographie-environnement-geomatique",
+   "prefix": "uottawa.ca/faculte-arts/geographie-environnement-geomatique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département de français",
+   "name": "Département de français",
+   "url": "https://www.uottawa.ca/faculte-arts/francais",
+   "prefix": "uottawa.ca/faculte-arts/francais/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département d'histoire",
+   "name": "Département d'histoire",
+   "url": "https://www.uottawa.ca/faculte-arts/histoire",
+   "prefix": "uottawa.ca/faculte-arts/histoire/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département de linguistique",
+   "name": "Département de linguistique",
+   "url": "https://www.uottawa.ca/faculte-arts/linguistique",
+   "prefix": "uottawa.ca/faculte-arts/linguistique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département des langues et littératures modernes",
+   "name": "Département des langues et littératures modernes",
+   "url": "https://www.uottawa.ca/faculte-arts/langues-litteratures-modernes",
+   "prefix": "uottawa.ca/faculte-arts/langues-litteratures-modernes/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de musique",
+   "department": "",
+   "name": "École de musique",
+   "url": "https://www.uottawa.ca/faculte-arts/musique",
+   "prefix": "uottawa.ca/faculte-arts/musique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département de philosophie",
+   "name": "Département de philosophie",
+   "url": "https://www.uottawa.ca/faculte-arts/philosophie",
+   "prefix": "uottawa.ca/faculte-arts/philosophie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des sciences de l'information",
+   "department": "",
+   "name": "École des sciences de l'information",
+   "url": "https://www.uottawa.ca/faculte-arts/sciences-information",
+   "prefix": "uottawa.ca/faculte-arts/sciences-information/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département de théâtre",
+   "name": "Département de théâtre",
+   "url": "https://www.uottawa.ca/faculte-arts/theatre",
+   "prefix": "uottawa.ca/faculte-arts/theatre/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de traduction et d'interprétation",
+   "department": "",
+   "name": "École de traduction et d'interprétation",
+   "url": "https://www.uottawa.ca/faculte-arts/traduction-interpretation",
+   "prefix": "uottawa.ca/faculte-arts/traduction-interpretation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Département d'arts visuels",
+   "name": "Département d'arts visuels",
+   "url": "https://www.uottawa.ca/faculte-arts/arts-visuels",
+   "prefix": "uottawa.ca/faculte-arts/arts-visuels/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de conception et d'innovation pédagogique en génie",
+   "department": "",
+   "name": "École de conception et d'innovation pédagogique en génie",
+   "url": "https://www.uottawa.ca/faculte-genie/ecole-conception-innovation-pedagogique-genie",
+   "prefix": "uottawa.ca/faculte-genie/ecole-conception-innovation-pedagogique-genie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de science informatique et de génie électrique",
+   "department": "",
+   "name": "École de science informatique et de génie électrique",
+   "url": "https://www.uottawa.ca/faculte-genie/ecole-science-informatique-genie-electrique",
+   "prefix": "uottawa.ca/faculte-genie/ecole-science-informatique-genie-electrique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de génie",
+   "department": "Programme en ligne",
+   "name": "Programme en ligne",
+   "url": "https://www.uottawa.ca/faculte-genie/programmes-en-ligne",
+   "prefix": "uottawa.ca/faculte-genie/programmes-en-ligne/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de vente en génie",
+   "department": "",
+   "name": "École de vente en génie",
+   "url": "https://www.uottawa.ca/faculte-genie/etudes-superieures/programmes/ecole-vente",
+   "prefix": "uottawa.ca/faculte-genie/etudes-superieures/programmes/ecole-vente/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École d’entrepreneuriat Simon-Nehme",
+   "department": "",
+   "name": "École d’entrepreneuriat Simon-Nehme",
+   "url": "https://www.uottawa.ca/faculte-genie/centre-genie-entrepreneurial-conception/ecole-ete-entrepreneuriat-simon-nehme",
+   "prefix": "uottawa.ca/faculte-genie/centre-genie-entrepreneurial-conception/ecole-ete-entrepreneuriat-simon-nehme/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de génie",
+   "department": "Département de génie chimique et biologique",
+   "name": "Département de génie chimique et biologique",
+   "url": "https://www.uottawa.ca/faculte-genie/departement-genie-chimique-biologique",
+   "prefix": "uottawa.ca/faculte-genie/departement-genie-chimique-biologique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de génie",
+   "department": "Département de génie civil",
+   "name": "Département de génie civil",
+   "url": "https://www.uottawa.ca/faculte-genie/departement-genie-civil",
+   "prefix": "uottawa.ca/faculte-genie/departement-genie-civil/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de génie",
+   "department": "Département de génie mécanique",
+   "name": "Département de génie mécanique",
+   "url": "https://www.uottawa.ca/faculte-genie/departement-genie-mecanique",
+   "prefix": "uottawa.ca/faculte-genie/departement-genie-mecanique/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des sciences de l'activité physique",
+   "department": "",
+   "name": "École des sciences de l'activité physique",
+   "url": "https://www.uottawa.ca/faculte-sciences-sante/activite-physique",
+   "prefix": "uottawa.ca/faculte-sciences-sante/activite-physique/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des sciences infirmières",
+   "department": "",
+   "name": "École des sciences infirmières",
+   "url": "https://www.uottawa.ca/faculte-sciences-sante/sciences-infirmieres",
+   "prefix": "uottawa.ca/faculte-sciences-sante/sciences-infirmieres/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des sciences de la nutrition",
+   "department": "",
+   "name": "École des sciences de la nutrition",
+   "url": "https://www.uottawa.ca/faculte-sciences-sante/nutrition",
+   "prefix": "uottawa.ca/faculte-sciences-sante/nutrition/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des sciences de la réadaptation",
+   "department": "",
+   "name": "École des sciences de la réadaptation",
+   "url": "https://www.uottawa.ca/faculte-sciences-sante/readaptation",
+   "prefix": "uottawa.ca/faculte-sciences-sante/readaptation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de droit - Common Law",
+   "department": "Programme de pratique du droit",
+   "name": "Programme de pratique du droit",
+   "url": "https://www.uottawa.ca/faculte-droit/common-law/ppd",
+   "prefix": "uottawa.ca/faculte-droit/common-law/ppd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de droit - Common Law",
+   "department": "Programme d’entrepreneuriat et d’innovation",
+   "name": "Programme d’entrepreneuriat et d’innovation",
+   "url": "https://www.uottawa.ca/faculte-droit/common-law/entrepreneurship-innovation-program",
+   "prefix": "uottawa.ca/faculte-droit/common-law/entrepreneurship-innovation-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de droit - Common Law",
+   "department": "Programme de chercheur(e)s invité(e)s",
+   "name": "Programme de chercheur(e)s invité(e)s",
+   "url": "https://www.uottawa.ca/faculte-droit/common-law/recherche/programme-chercheuses-chercheurs-invites-bourse-internationale-Greenberg",
+   "prefix": "uottawa.ca/faculte-droit/common-law/recherche/programme-chercheuses-chercheurs-invites-bourse-internationale-greenberg/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École des sciences pharmaceutiques",
+   "department": "",
+   "name": "École des sciences pharmaceutiques",
+   "url": "https://www.uottawa.ca/faculte-medecine/ecole-sciences-pharmaceutiques",
+   "prefix": "uottawa.ca/faculte-medecine/ecole-sciences-pharmaceutiques/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de médecine",
+   "department": "Département de biochimie, microbiologie et immunologie",
+   "name": "Département de biochimie, microbiologie et immunologie",
+   "url": "https://www.uottawa.ca/faculte-medecine/biochimie-microbiologie-immunologie",
+   "prefix": "uottawa.ca/faculte-medecine/biochimie-microbiologie-immunologie/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de médecine",
+   "department": "Département de médecine cellulaire et moléculaire",
+   "name": "Département de médecine cellulaire et moléculaire",
+   "url": "https://www.uottawa.ca/faculte-medecine/cellulaire-moleculaire",
+   "prefix": "uottawa.ca/faculte-medecine/cellulaire-moleculaire/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté de médecine",
+   "department": "Département d'innovation en éducation médicale",
+   "name": "Département d'innovation en éducation médicale",
+   "url": "https://www.uottawa.ca/faculte-medecine/departement-innovation",
+   "prefix": "uottawa.ca/faculte-medecine/departement-innovation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences",
+   "department": "Département de biologie",
+   "name": "Département de biologie",
+   "url": "https://www.uottawa.ca/faculte-sciences/biologie",
+   "prefix": "uottawa.ca/faculte-sciences/biologie/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences",
+   "department": "Département de chimie et sciences biomoléculaires",
+   "name": "Département de chimie et sciences biomoléculaires",
+   "url": "https://www.uottawa.ca/faculte-sciences/chimie-sciences-biomoleculaires",
+   "prefix": "uottawa.ca/faculte-sciences/chimie-sciences-biomoleculaires/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences",
+   "department": "Département des sciences de la Terre et de l'environnement",
+   "name": "Département des sciences de la Terre et de l'environnement",
+   "url": "https://www.uottawa.ca/faculte-sciences/sciences-terre-environnement",
+   "prefix": "uottawa.ca/faculte-sciences/sciences-terre-environnement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences",
+   "department": "Département de mathématiques et statistique",
+   "name": "Département de mathématiques et statistique",
+   "url": "https://www.uottawa.ca/faculte-sciences/mathematiques-statistique",
+   "prefix": "uottawa.ca/faculte-sciences/mathematiques-statistique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences",
+   "department": "Département de physique",
+   "name": "Département de physique",
+   "url": "https://www.uottawa.ca/faculte-sciences/physique",
+   "prefix": "uottawa.ca/faculte-sciences/physique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences",
+   "department": "Programme de résidence artistique",
+   "name": "Programme de résidence artistique",
+   "url": "https://www.uottawa.ca/faculte-sciences/entrepreneuriat-innovation/programme-residence-artistique",
+   "prefix": "uottawa.ca/faculte-sciences/entrepreneuriat-innovation/programme-residence-artistique/"
+  }
+ ],
+ "scannedUnits": 75,
+ "aiUrlsInUnits": 49,
+ "candidates": [
+  {
+   "url": "https://www.uottawa.ca/faculte-genie/recherche/centre-intelligence-artificielle-appliquee",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculté de génie",
+    "department": "",
+    "name": "Faculté de génie",
+    "url": "https://www.uottawa.ca/faculte-genie/",
+    "prefix": "uottawa.ca/faculte-genie/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculte-genie/recherche/centre-intelligence-artificielle-appliquee",
+   "kind": "html",
+   "title": "Centre d’intelligence artificielle appliquée | Faculté de génie",
+   "textLength": 25099,
+   "aiMentions": 78,
+   "policyWords": 2,
+   "text": "home Faculté de génie\nRecherche\nCentre d’intelligence artificielle appliquée\nIntégrez une intelligence artificielle fiable, éthique et durable à vos pratiques organisationnelles.\nLe Centre d’intelligence artificielle appliquée est un carrefour de collaboration entre des chercheuses et chercheurs de pointe de l’Université d’Ottawa et des partenaires des secteurs privé, public et universitaire souhaitant recourir à l’IA dans le cadre de leurs activités et initiatives.\nÀ propos du Centre d’IA appliquée\nLes applications de l’intelligence artificielle connaissent une expansion rapide. L’IA s’impose désormais dans de nombreux secteurs, dont les télécommunications, la santé, la robotique, les finances, les assurances, les systèmes autonomes, la fabrication et la sécurité nationale.\nLe Centre d’IA appliquée (CIAA) met en relation des chercheuses et chercheurs de pointe avec des partenaires des secteurs privé et public qui cherchent à innover grâce à l’IA dans leurs activités et le développement de leurs produits. Véritable carrefour d’échanges, il favorise la collaboration directe, la mise en commun des connaissances, l’accès à une expertise appliquée et la réalisation conjointe de projets novateurs axés sur des solutions concrètes.\nPourquoi les solutions d’IA nécessitent une expertise approfondie du domaine\nL’application de l’IA pour résoudre des défis d'entreprise, sociétaux ou techniques nécessite une expertise approfondie du domaine. L’IA est un puissant levier, mais elle est rarement une solution intégrale à elle seule. Un déploiement efficace de l’IA dépend également de la gestion des risques, notamment en matière de sûreté, d’éthique, de conformité réglementaire et de sécurité. Sans ces considérations, les solutions d’IA ont peu de chances d’atteindre leur plein potentiel.\nLe développement d’une IA digne de confiance repose sur une recherche scientifique et une ingénierie rigoureuses . Cela implique notamment de concevoir et d’évaluer des applications d’IA novatrices tout en relevant des défis tels que les performances, la sûreté, la fiabilité et le déploiement. Composée de 50 spécialistes émanant de nombreux domaines d’application, notre équipe multidisciplinaire aide les organisations à concevoir des solutions d’IA novatrices et prêtes à être déployées.\nÉvénement à venir sur le développement logiciel agentique\nSi vous travaillez dans les domaines du génie logiciel, du développement logiciel et de la recherche, ou faites partie d'organisations qui s’intéressent à l’incidence des agents d’IA sur le développement logiciel et sur les pratiques de génie logiciel, assistez à notre prochain événement. Nous explorerons les occasions, les défis et les questions encore en suspens liés au développement logiciel agentique.\nAssistez au prochain événement\nDomaines d'application\nLe déploiement de l’IA exige à la fois des compétences en intelligence artificielle et une expertise sectorielle. Dans de nombreux contextes, la mise au point de solutions fiables fondées sur l’IA demeure complexe. Ce centre regroupe une cinquantaine d'expertes et experts répartis dans 13 domaines.\nIntelligence artificielle fiable\narrow_drop_down\nComme les systèmes d’IA sont déployés dans des environnements où les enjeux sont importants – comme les soins de santé, le développement logiciel, les télécommunications, la fabrication et le processus décisionnel dans les secteurs public et privé –, il faut préserver la fiabilité de ces systèmes. Pour y arriver, des chercheuses et chercheurs de la Faculté de génie de l’Université d’Ottawa, travaillent à rapprocher les fondements de l’apprentissage machine et les applications concrètes en ingénierie, ce qui leur permet notamment de développer des outils utiles pour l’industrie.\nLeurs travaux couvrent l’ensemble du cycle de vie de l’IA – de la conservation des données à l’entraînement des modèles en passant par l’évaluation et le déploiement – et portent sur des enjeux majeurs comme la transparence, la robustesse et l’alignement. Ils permettent ainsi d’évaluer le degré de fiabilité des systèmes et les publics concernés.\nPrincipaux domaines :\nQualité des données, biais, protection de la vie privée et gouvernance\nInterprétabilité des modèles et analyse des représentations apprises\nDétection des modes de défaillances et des lacunes en matière de mémorisation et de robustesse\nCadres d’évaluation de l’équité, de la sécurité et de l’alignement\nChercheuses et chercheurs\nBissessar, David\nBriand, Lionel\nChen, Boqi\nEl Saddik, Abdulmotaleb\nFattahi, Javad\nHamou-Lhadj, Abdel\nLu, Yiwei\nMao, Yongyi\nMillar, Jason\nRahgozar, Arya\nShirmohammad, Shervin\nSun, Bo\nYao, Jianping\nSystèmes énergétiques intelligents\narrow_drop_down\nLes systèmes énergétiques intelligents utilisent l’IA et des technologies de l’information et de la communication (TIC) avancées pour intégrer les sources d’énergie renouvelable, les technologies de stockage et les infrastructures de réseaux intelligents.\nIls s’appuient sur des échanges continus et bidirectionnels d’énergie et de données entre des réseaux électriques, gaziers et thermiques interconnectés. Les modèles prédictifs fondés sur l’IA et les stratégies de contrôle adaptatif assurent un ajustement dynamique entre l’offre et la demande.\nCes systèmes aident les partenaires de l’industrie à améliorer l’efficacité de leurs activités, à réduire leurs coûts et à renforcer leur résilience énergétique tout en soutenant leurs objectifs de décarbonation.\nPrincipales capacités :\nOptimisation en temps réel de la production, de la distribution et de la consommation d’énergie\nIntégration à grande échelle de sources d’énergie renouvelable variables\nGestion de la demande et déplacement des pics de consommation\nExploitation résiliente de réseaux sécurisés sur le plan de la cybersécurité\nChercheuses et chercheurs\nChen, Nan\nFattahi, Javad\nHabash, Riadh\nSun, Bo\nÉthique de l'IA\narrow_drop_down\nL’intelligence artificielle transforme les processus décisionnels dans plusieurs domaines clés et place l"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-medicine/research-and-innovation/medical-ai-education-training",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Medicine",
+    "department": "",
+    "name": "Faculty of Medicine",
+    "url": "https://www.uottawa.ca/faculty-medicine/",
+    "prefix": "uottawa.ca/faculty-medicine/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-medicine/research-and-innovation/medical-ai-education-training",
+   "kind": "html",
+   "title": "Medical AI Education and Training - OMARI | Faculty of Medicine",
+   "textLength": 23892,
+   "aiMentions": 106,
+   "policyWords": 2,
+   "text": "home Faculty of Medicine\nResearch and Innovation - RO\nMedical AI Education and Training\nAbout Us\nStrategic Research Priorities\nResearch Office Staff & Goals\nDepartments & Partners\nFunding Opportunities\nInternal Funding Opportunities\nExternal Funding Opportunities\nRMS Funding Opportunities Database\nMedical Student Summer Research Training Program (MSSRTP)\nChairs, Awards & Prizes\nResearch Chairs\nAwards & Prizes\nCores, Platforms & Centres\nCore Facilities\nCentres and Shared Resources\nResearch Development Support\nApplication Development\nIDEAS\nInternational Collaboration\nResources\nEngagement and Knowledge Mobilization\nResearch Spotlights\nMetabolic Disease Research\nCancer Research\nInfectious Diseases Research\nBrain and Mind Research\nCardiovascular Disease Research\nMedical AI Research\nPopulation Health Research\nOttawa Medical AI Research Institute\nOMARI Overview\nMedical AI Education and Training\nMedical AI Databases and Resources\nOMARI News and Blog\nMedical AI Events\nNews\nThe Ottawa Medical AI Research Institute (OMARI) supports the next generation of medical AI leaders. Whether you’re a graduate student at uOttawa or a clinician-scientist looking to sharpen your skills, you’ll find a curated list of courses here covering AI tools, techniques, ethics and more.\nCourses\nCourses at uOttawa\nFurther Learning\nPodcasts\nCourses in this section provide information on AI-related courses that are offered by the University of Ottawa and are open to its graduate students.\nEPI 6101: An Introduction to Machine Learning\nAn introduction to machine learning techniques and their applications on different types of health datasets. The focus is applied, emphasizing practical methods and heuristics for rigorous analysis and interpretable results. Topics include coding, training, tuning, evaluating, and interpreting decision trees, bagging, boosting, and artificial neural networks. Involves lectures and programming.\nUnits: 3\nInstructors: Khaled El Emam, Douglas Manuel\nPrerequisite: EPI 5424\nLanguage: English\nFormat: In-person\nAuditors: Permitted\nEPI 5101: Applied Biostatistics Lab\nIn this course, students will apply the concepts learned in PBH 5107. Students will be introduced to statistical programming and they analyze data sets. This course covers some aspects of AI/ML.\nUnits: 1.5\nInstructor: Timothy Ramsay\nPrerequisite: PBH 5107\nLanguage: English\nFormat: In-person\nAuditors: Permitted\nEPI 5242: Biostatistics I\nBuilding on the students' prior background in statistics, this course explores the use of mathematical models in statistical data analysis. Topics include analysis of categorical data, choice of linear vs non-linear models, estimation of parameters, testing of hypotheses by parametric and non-parametric methods, analysis of variance, linear and logistic regression models, introduction to survival analysis. This course covers some aspects of AI/ML.\nUnits: 3\nInstructor: Marie-Hélène Roy-Gagnon\nLanguage: English\nFormat: In-person\nAuditors: N/A\nEPI 7105: Biostatistics II\nAdvanced methods in biostatistics and probability modeling. Sample topics include: Bayesian parameter estimation; construction and use of likelihoods; hypothesis testing; comparison of inference methods using jackknife, bootstrap and normal approximations. This course covers some aspects of AI/ML.\nUnits: 3\nInstructor: Chris Gravel\nPrerequisites: EPI 5241, ((EPI 6276 or MAT5375) or (6 units from: EPI 5344, EPI 5345, EPI 5346))\nLanguage: English\nFormat: In-person\nAuditors: N/A\nEPI 5143: Epidemiological Research Using Large Databases\nA practical approach to using administrative and other large databases for epidemiological research. Basic and advanced data science and statistical approaches to manipulate, link, and explore relational databases; coding systems, data warehouses; disease, drug, and health intervention coding systems; data quality and sources of bias in health administrative databases; concepts of open science, reproductible research, transparent reporting, and the importance of validation.; Extensive use of SAS and R as the primary analytical packages, but with an emphasis on generally applicable concepts and algorithms.\nUnits: 3\nInstructor: Steven Hawken\nPrerequisites: EPI 5240 (EPI 5242 or MAT 5375)\nLanguage: English\nFormat: In-person\nAuditors: N/A\nVisit the Epidemiology and Applied Health Research (EPI) full course list and more details, such as term, location, dates and meeting times.\nFor practising clinicians and researchers, OMARI has gathered a selection of medical AI courses offered by leading institutions. This evolving list reflects suggestions and contributions from across the community and is designed to help you expand your understanding of AI tools in practice.\nT-CAIREM AI Learning Hub\narrow_drop_down\nT-CAIREM's AI Learning Hub has been curated specially for AI in Medicine learners. Experts in the field have selected some of the most important and helpful books, research papers, tutorials, videos, and podcasts for learners at all levels. Short modules cover topics such as AI and healthcare, statistics and machine learning, NLP, ethics, bias, and the legal landscape of AI in healthcare.\nOrganization: Temerty Centre for Artificial Intelligence Research and Education in Medicine (T-CAIREM), University of Toronto\nInstructor(s): Various experts; curated by T-CAIREM faculty and collaborators\nPlatform: T-CAIREM AI Learning Hub (online portal)\nSchedule: On demand, self-paced\nTime commitment: Self-paced; varies by learner\nCourses/modules: 10 core modules plus a curated resource library\nTopic: AI/ML in medicine\nHealthcare focus: Yes\nPrerequisite: No formal prerequisites\nLanguage: English\nFee to register: Free access to the Hub; some external linked materials may require purchase or institutional access\nVisit the T-CAIREM AI Learning Hub.\nMachine Learning Specialization\narrow_drop_down\nThe Machine Learning Specialization is a foundational online program created in collaboration between DeepLearning.AI and Stanford Online. It provides"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-medicine/research-and-innovation/medical-ai-databases-resources",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Medicine",
+    "department": "",
+    "name": "Faculty of Medicine",
+    "url": "https://www.uottawa.ca/faculty-medicine/",
+    "prefix": "uottawa.ca/faculty-medicine/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-medicine/research-and-innovation/medical-ai-databases-resources",
+   "kind": "html",
+   "title": "Medical AI Databases and Resources - OMARI | Faculty of Medicine",
+   "textLength": 7702,
+   "aiMentions": 14,
+   "policyWords": 1,
+   "text": "home Faculty of Medicine\nResearch and Innovation - RO\nMedical AI Databases and Resources\nAbout Us\nStrategic Research Priorities\nResearch Office Staff & Goals\nDepartments & Partners\nFunding Opportunities\nInternal Funding Opportunities\nExternal Funding Opportunities\nRMS Funding Opportunities Database\nMedical Student Summer Research Training Program (MSSRTP)\nChairs, Awards & Prizes\nResearch Chairs\nAwards & Prizes\nCores, Platforms & Centres\nCore Facilities\nCentres and Shared Resources\nResearch Development Support\nApplication Development\nIDEAS\nInternational Collaboration\nResources\nEngagement and Knowledge Mobilization\nResearch Spotlights\nMetabolic Disease Research\nCancer Research\nInfectious Diseases Research\nBrain and Mind Research\nCardiovascular Disease Research\nMedical AI Research\nPopulation Health Research\nOttawa Medical AI Research Institute\nOMARI Overview\nMedical AI Education and Training\nMedical AI Databases and Resources\nOMARI News and Blog\nMedical AI Events\nNews\nThe Ottawa Medical AI Research Institute (OMARI) supports medical AI innovation by sharing curated datasets and practical tools. This section includes data sources, platforms, compute services and other resources to help researchers build, test and apply AI in health.\nDatabases and Resources\nCompute Resources, Tools and Services\nDatabases and Datasets\nThe Ottawa Medical AI Research Institute (OMARI) has compiled a list of platforms, tools and compute resources that support medical AI projects and help researchers manage, store and process data. We have included information about the resources, how to access them and any prerequisites.\nARCHIMEDES Platform – University of Ottawa Heart Institute\nARCHIMEDES (Advanced Research Collaboration for Health Integration, Medical Exploration, and Data Synthesis) is a health data platform that provides centralized access to curated, multi-modal brain-heart datasets, advanced analytics tools and high-performance computing. The platform supports secure, collaborative health research, and can help research groups manage their own datasets through a data governance platform that supports compliance with Tri-Council data sharing requirements.\nTo learn more or request access, contact [email protected] or visit the Archimedes platform website .\nInternational Data Access Tools Repository – ADR UK\nThe International Data Access Tools Repository is a publicly accessible repository of tools and resources that support the discovery and access of administrative and population-level data across multiple countries. Hosted by Administrative Data Research UK (ADR UK), it brings together data catalogues, metadata tools, algorithm inventories and guidance on good practices for accessing and using administrative data, including health-related data. The repository does not host datasets itself. Instead, it helps researchers identify relevant data sources and understand access pathways, governance requirements and conditions for use, which vary by dataset and data holder. Access is open. Requirements for data access depend on the linked dataset and may include registration, applications or data-sharing agreements with the original data custodian.\nTo learn more, visit the International Data Access Tools Repository website .\nThe Ottawa Medical AI Research Institute (OMARI) provides access to databases and datasets that support the development, evaluation, and application of artificial intelligence in health. This section brings together data sources identified by experts and contributors in the field, along with information on dataset type, access conditions, prerequisites, and links to documentation or contacts.\nDescription No. sources Longitudinal Accessibility\nStatistics Canada Research Data Centre (RDC) Microdata Catalogue : The RDC program provides secure access to Statistics Canada’s individual-level microdata for health and social research. The catalogue can be filtered by keywords like “health.”\nData type: Survey, administrative, population health, social determinants\nFunding source: Government of Canada\nData source: Statistics Canada\nMultiple Yes Apply for access\nGoogle Research : Google shares datasets that may be useful to researchers across various fields, including health. Use the keyword “health” to help narrow your search.\nData type: EHR, genomic, medical imaging, insurance, community, survey\nFunding source: Google\nData source: Various\nMultiple No Open\nUK Biobank : UK Biobank is a biomedical database with genetic and health data from 500,000 UK participants, available to approved researchers studying major diseases.\nData type: EHR, genomic, medical imaging, sensors, labs\nFunding source: National Health Service (NHS)\nData source: Collaborative (data linkage and harmonization)\nMultiple Yes Apply for access\nProject Data Sphere : Open access to patient-level oncology datasets from completed clinical trials, enabling researchers to explore and analyze cancer data to advance scientific discovery.\nData type : Clinical trials, oncology, patient-level\nFunding source : CEO Roundtable on Cancer Consortium\nData source : Project Data Sphere, LLC\nMultiple No Open after registration/agreement\nSurveillance, Epidemiology, and End Results (SEER) Program : SEER provides information on cancer statistics in an effort to reduce the cancer burden among the U.S. population.\nData type : Registry, oncology, patient-level\nFunding source : unknown\nData source : Surveillance Research Program (SRP) in NCI's Division of Cancer Control and Population Sciences (DCCPS)\nMultiple No Open after registration with a valid institutional email, completed application form, data user agreement and acknowledgement of data limitations\nOpenML datasets : Datasets provide training data for machine learning models\nData type : Biomedicine and imaging, text and NLP, sensor and signal, network traffic and security, finance and economics, social sciences and surveys\nFunding source : open source / community\nData source : OpenML.org\nMultiple No Open\nGEMI"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculte-medecine/recherche-et-innovation/bases-donnees-ressources-ia-medicale",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculté de médecine",
+    "department": "",
+    "name": "Faculté de médecine",
+    "url": "https://www.uottawa.ca/faculte-medecine/",
+    "prefix": "uottawa.ca/faculte-medecine/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculte-medecine/recherche-et-innovation/bases-donnees-ressources-ia-medicale",
+   "kind": "html",
+   "title": "Bases de données et ressources en IA médicale - OMARI | Faculté de médecine",
+   "textLength": 10858,
+   "aiMentions": 13,
+   "policyWords": 1,
+   "text": "home Faculté de médecine\nRecherche et innovation - RO\nBases de données et ressources en IA médicale\nÀ propos de nous\nPriorités stratégiques de recherche\nPersonnel et objectifs du bureau de la recherche\nNos départements et partenaires\nInitiatives de recherche\nPossibilités de financement interne\nPossibilités de financement externe\nBase de données des possibilités de financement du SGR\nProgramme de formation à la recherche d'été pour les étudiants en médecine\nChaires, Distinctions et Prix\nChaires de recherche\nDistinctions et Prix\nRessources partagées, plateformes et centres\nPlateformes technologiques\nCentres et ressources partagées\nSoutien au développement de la recherche\nDéveloppement de demandes\nIDEAS\nCollaborations internationales\nRessources\nEngagement et mobilisation des connaissances\nÀ la une de la recherche\nRecherche sur les maladies métaboliques\nRecherche sur le cancer\nRecherche sur les maladies infectieuses\nRecherche sur le cerveau\nRecherche sur les maladies cardiovasculaires\nRecherche sur l’IA médicale\nRecherche en santé des populations\nInstitut de recherche en IA médicale d'Ottawa\nAperçu de l'IRIAMO\nFormation et développement en IA médicale\nBases de données et ressources en IA médicale\nInfolettre et blogue de l'IRIAMO\nÉvénements en IA médicale\nNouvelles\nL'Institut de recherche en IA médicale d’Ottawa (IRIAMO) soutient l’innovation en IA médicale en partageant des ensembles de données et des ressources pratiques. Cette section comprend des sources de données, des plateformes, des services de calcul et d’autres outils pour aider les chercheurs à concevoir, tester et appliquer l’IA en santé.\nBases de données et ressources\nRessources de calcul, outils et services\nBases et ensembles de données\nL'Institut de recherche en IA médicale d’Ottawa (IRIAMO) a compilé une liste de plateformes, d’outils et de ressources de calcul qui soutiennent les projets en IA médicale et aident les chercheurs à gérer, stocker et traiter des données. Nous avons inclus des renseignements sur les ressources, la façon d’y accéder et les exigences préalables.\nPlateforme ARCHIMEDES – Institut de cardiologie de l’Université d’Ottawa\nARCHIMEDES (Advanced Research Collaboration for Health Integration, Medical Exploration, and Data Synthesis) est une plateforme de données en santé qui offre un accès centralisé à des ensembles de données cérébro‑cardiaques sélectionnés et multi‑modaux, à des outils d’analyse avancés ainsi qu’à des ressources informatiques haute performance. La plateforme appuie une recherche en santé sécurisée et collaborative. Elle peut aussi aider les groupes de recherche à gérer leurs propres ensembles de données grâce à un outil de gouvernance qui facilite la conformité aux exigences de partage des données des trois organismes fédéraux (Tri-Council).\nPour en savoir plus ou faire une demande d'accès, écrivez à [email protected] ou consulter le site de la plateforme Archimedes .\nRépertoire international des outils d’accès aux données – ADR UK\nLe Répertoire international des outils d’accès aux données est un répertoire public de plateformes et de ressources qui soutiennent la découverte et l’accès à des données administratives et populationnelles dans plusieurs pays. Hébergé par Administrative Data Research UK (ADR UK), il regroupe des catalogues de données, des outils de métadonnées, des inventaires d’algorithmes ainsi que des ressources sur les bonnes pratiques liées à l’accès et à l’utilisation des données administratives, y compris des données liées à la santé.\nLe répertoire n’héberge pas de jeux de données. Il aide plutôt les chercheuses et chercheurs à repérer des sources de données pertinentes et à comprendre les parcours d’accès, les exigences de gouvernance et les conditions d’utilisation, lesquelles varient selon les ensembles de données et les organismes responsables.\nL’accès au répertoire est libre. Les modalités d’accès aux données référencées dépendent de chaque source et peuvent inclure une inscription, une demande d’accès ou la conclusion d’ententes de partage de données avec le dépositaire concerné.\nPour en savoir plus, consultez le site Web du Répertoire international des outils d’accès aux données (en anglais) .\nL’Institut de recherche en IA médicale d’Ottawa (IRIAMO) met à disposition des bases et ensembles de données utiles au développement, à l’évaluation et à l’application de l’intelligence artificielle en santé. Cette section regroupe des sources de données signalées par des spécialistes et des membres de la communauté, accompagnées de renseignements sur le type de données, les conditions d’accès, les exigences préalables, ainsi que des liens vers la documentation ou les personnes-ressources.\nDescription Nombre de sources Longitudinales Accessibilité\nStatistique Canada – Catalogue de microdonnées du Centre de données de recherche (CDR) :\nLe programme des CDR donne un accès sécurisé aux microdonnées individuelles de Statistique Canada pour la recherche en santé et en sciences sociales.\nLe catalogue peut être filtré à l’aide de mots-clés comme « santé ».\nType de données : Enquête, données administratives, santé de la population, déterminants sociaux\nSource de financement : Gouvernement du Canada\nSource des données : Statistique Canada\nMultiples Oui Faire une demande d'accès\nRecherche Google (en anglais seulement) : Google partage des ensembles de données pouvant être utiles aux chercheurs dans divers domaines, y compris la santé.\nUtilisez le mot-clé « health » pour affiner votre recherche.\nType de données : DSE, génomique, imagerie médicale, assurance, communauté, enquête\nSource de financement : Google\nSource des données : Diverses\nMultiples Non Accès libre\nBiobanque du Royaume-Uni (en anglais seulement) : La biobaque du Royaume-Uni est une base de données biomédicales contenant des données génétiques et de santé de 500 000 participants du Royaume-Uni, accessibles aux chercheurs autorisés qui étudient les grandes maladies.\nType de données : DSE, génomique, imagerie médicale, capt"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-medicine/research-and-innovation/research-spotlights/medical-ai-research",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Medicine",
+    "department": "",
+    "name": "Faculty of Medicine",
+    "url": "https://www.uottawa.ca/faculty-medicine/",
+    "prefix": "uottawa.ca/faculty-medicine/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-medicine/research-and-innovation/research-spotlights/medical-ai-research",
+   "kind": "html",
+   "title": "Medical AI Research - RO | Faculty of Medicine",
+   "textLength": 12643,
+   "aiMentions": 27,
+   "policyWords": 1,
+   "text": "home Faculty of Medicine\nResearch and Innovation - RO\nResearch Spotlights - RO\nMedical AI Research\nAbout Us\nStrategic Research Priorities\nResearch Office Staff & Goals\nDepartments & Partners\nFunding Opportunities\nInternal Funding Opportunities\nExternal Funding Opportunities\nRMS Funding Opportunities Database\nMedical Student Summer Research Training Program (MSSRTP)\nChairs, Awards & Prizes\nResearch Chairs\nAwards & Prizes\nCores, Platforms & Centres\nCore Facilities\nCentres and Shared Resources\nResearch Development Support\nApplication Development\nIDEAS\nInternational Collaboration\nResources\nEngagement and Knowledge Mobilization\nResearch Spotlights\nMetabolic Disease Research\nCancer Research\nInfectious Diseases Research\nBrain and Mind Research\nCardiovascular Disease Research\nMedical AI Research\nPopulation Health Research\nOttawa Medical AI Research Institute\nOMARI Overview\nMedical AI Education and Training\nMedical AI Databases and Resources\nOMARI News and Blog\nMedical AI Events\nNews\nIn this edition, we explore the evolving world of medical artificial intelligence—where our scientists are developing advanced algorithms, predictive models, and privacy-preserving tools to transform health care. From improving diagnostic accuracy to supporting clinical decision-making and optimizing system performance, their work is redefining how data can be translated into safer, more precise, and more equitable care.\nDr. Rebecca Thornhill\nDr. Venkatesh Thiruganasambandamoorthy\nDr. Khaled El Emam\nDr. Rebecca Thornhill on uncovering hidden insights in medical imaging\nMedical images hold a wealth of information, much of it invisible to the naked eye. Dr. Rebecca Thornhill (Medicine/OHRI), a medical imaging physicist, collaborates with radiologists and cardiologists to deliver safe, high-quality cardiac MRI while pushing the boundaries of what these images can reveal. Her research focuses on radiomics—quantitative features extracted from images—and how these features can feed AI models to detect disease or tissue states. As models grow increasingly powerful, her team is developing explainable AI tools to make complex decisions interpretable for clinicians and patients alike, ensuring that cutting-edge technology can be trusted and effectively integrated into clinical care.\nAn unconventional path to imaging physics\nDr. Thornhill’s route into imaging physics was far from typical. With an undergraduate degree in biomedical sciences, she never imagined her love of mathematics could be applied to medicine—until her honours project at Guelph, analyzing heart-rate variability in horses. That first encounter with Fourier theory and digital signal processing sparked a fascination that led her to graduate studies in medical biophysics and cardiac MRI. Over nearly three decades, her focus shifted from producing beautiful images of the beating heart to extracting meaningful diagnostic information, inspiring work in radiomics and explainable AI—a space where she draws on insights from psychology, management studies, and human factors. She says she remains perpetually humbled by how much there is still to learn and how much collaboration shapes discovery.\nDr. Rebecca Thornhill with her team\nMentorship that shaped her journey\nDr. Thornhill credits many mentors for shaping her career and approach. Her 4th-year supervisor, Dr. Peter Physick-Sheard, pushed her from “stamp collecting” to real critical thinking, while Dr. Barb Lehman brought set theory to life through stories behind the theorems. Graduate advisors Dr. Frank Prato and Dr. Maria Drangova provided honest, lasting guidance long after her PhD, helping her navigate complex research challenges with clarity and integrity. Outside science, her childhood drama teacher, Yo Mustafa, taught her to project confidently and not take herself too seriously—a skill she finds invaluable in teaching, conferences, and collaborative research projects.\nAdvice for the next generation\nHer guidance to emerging researchers is practical and human: write freely and often, even if the draft feels messy. AI can refine writing, she notes, but it cannot replace the initial connections your mind makes on the page. Foster interpersonal respect across disciplines, intentionally include all members in labs and workshops, and bring your full humanity to your work. Most importantly, choose to help when in doubt—you’ll rarely regret it.\nGoats, giggles, and cosmic jokes\nFor those who know her, Dr. Thornhill’s love of animals is unmistakable—especially goats. She delights in sharing “goat news,” whether it’s their role in reducing California wildfire risk or their hilariously mischievous antics. Their impudent charm, she says, feels like they’re in on a cosmic joke, a reminder that life is often ridiculous. “Find your people—or animals—and make time to laugh about it together,” she advises.\nDr. Venkatesh Thiruganasambandamoorthy on using medical AI to bring clarity to cardiovascular emergencies\nIn emergency medicine, uncertainty can be dangerous. Dr. Thiruganasambandamoorthy ’s (Emergency Med/OHRI) research focuses on reducing that uncertainty for patients with cardiovascular emergencies—particularly syncope, presyncope, and chest pain—by improving risk assessment and decision-making. Central to this work is medical artificial intelligence, using data-driven tools to support faster, safer, and more consistent clinical decisions while complementing the expertise of frontline clinicians.\nHis program aims to reduce morbidity and mortality through robust risk stratification in the ED and beyond. By combining clinical expertise, large-scale datasets, and emerging AI methods, his work replaces variability in care with evidence-informed precision.\nFrom clinical intuition to algorithm-informed care\nA cornerstone of his work is the Canadian Syncope Risk Score (CSRS), developed with input from patients, emergency physicians, cardiologists, paramedics, and health administrators. While grounded in traditional clinical predi"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-health-sciences/academic-office/academic-integrity/artificial-intelligence",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Health Sciences",
+    "department": "",
+    "name": "Faculty of Health Sciences",
+    "url": "https://www.uottawa.ca/faculty-health-sciences/",
+    "prefix": "uottawa.ca/faculty-health-sciences/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-health-sciences/academic-office/academic-integrity/artificial-intelligence",
+   "kind": "html",
+   "title": "Artificial Intelligence | Faculty of Health Sciences",
+   "textLength": 3584,
+   "aiMentions": 19,
+   "policyWords": 19,
+   "text": "home Faculty of Health Sciences\nAcademic Office\nAcademic integrity\nArtificial Intelligence\nArtificial intelligence (AI) can both facilitate and interfere with learning. As explained in the University of Ottawa Library AI guide, using AI with academic integrity requires paying careful attention to how you use it, what you use it for and how you acknowledge its use.\nIntroduction\nIf considering using AI in your work, reflect, ask yourself questions and confirm your own understanding of the rules with your course professor or thesis supervisor.\nSome useful questions to guide you include:\nWhat is this specific learning activity asking me to do?\nWhat am I meant to be learning with this activity?\nWill use of AI in this case enhance or undermine the learning experience I’m meant to be having?\nView the University of Ottawa Library AI guide .\nAcceptable use\narrow_drop_down\nAt the Faculty of Health Sciences, you can only use AI with academic integrity by respecting the principle of acceptable use . Some course professors or thesis supervisors will want you to actively engage with AI. Others will have good reason to prohibit it entirely.\nIn all course activities and evaluations, the course professordetermines what specific practices (if any) constitute acceptable use of AI.\nCourse professors and thesis supervisors are encouraged to be upfront with students about whether and how use of AI is permitted in specific learning activities. They can describe acceptable use in the course outline, individual and class discussions, materials posted on Brightspace and assignment instructions.\nWhat the Academic Regulations say\narrow_drop_down\nIn the absence of explicit guidelines by your course professor or thesis supervisor, Academic Regulation A-4 Academic Integrity and Academic Misconduct applies.\nIt’s always your responsibility to ask about using AI in your work.\nUsing AI without explicit permission, or in a way that doesn’t respect guidelines for acceptable use, can lead to a failing grade from the course professor and/or an allegation of academic misconduct .\nAcademic misconduct is “Any act by a student that may resultin a distorted academic assessmentfor that student or another student.” It includes but is not limited to “failure to identify content generated by any technological means, including artificial intelligence.”\nFor more, see the uOttawa Library guidance on citing AI in academic work .\nEnsure your work is your own\narrow_drop_down\nThe University Academic Integrity website states: “Your work must represent your own knowledge, abilities, learning and ideas.”\nAlways carefully review your work so you can accept responsibility for what you submit. Inadvertently submitting work that contains plagiarized text, inaccurate content, fabricated references and/or content that misrepresents a referenced source, for example, because of an AI “hallucination,” is academic misconduct.\nConclusion\nIf you’re using AI, make sure it doesn’t hinder your creativity, original thinking and critical reflection. And, especially at higher levels of learning, protect your own intellectual property from platforms that recycle user content you share.\nOpen conversations between you and your professor or thesis supervisor to promote mutual understanding about what’s at stake within the specific learning context (e.g., an assignment, course or thesis project), and what constitutes acceptable use (or not) within that context, are important. They will help ensure that we continue to work with integrity even with the technological changes taking place regarding AI."
+  },
+  {
+   "url": "https://www.uottawa.ca/faculte-sciences-sante/bureau-etudes/integrite-academique/intelligence-artificielle",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculté des sciences de la santé",
+    "department": "",
+    "name": "Faculté des sciences de la santé",
+    "url": "https://www.uottawa.ca/faculte-sciences-sante/",
+    "prefix": "uottawa.ca/faculte-sciences-sante/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculte-sciences-sante/bureau-etudes/integrite-academique/intelligence-artificielle",
+   "kind": "html",
+   "title": "Intelligence artificielle | Faculté des sciences de la santé",
+   "textLength": 4444,
+   "aiMentions": 20,
+   "policyWords": 10,
+   "text": "home Faculté des sciences de la santé\nBureau des études\nIntégrité académique\nIntelligence artificielle\nL’intelligence artificielle (IA) peut faciliter l’apprentissage, mais aussi l’entraver. Comme il est expliqué dans le guide sur l’IA de la Bibliothèque de l’Université d’Ottawa, pour employer l’IA en faisant preuve d’intégrité académique, vous devez porter une attention particulière à la manière dont vous l’utilisez, aux raisons de son utilisation et à votre façon de la citer en tant que source.\nIntroduction\nSi vous songez à employer l’IA dans vos travaux, réfléchissez, posez-vous des questions et vérifiez auprès de votre professeure ou professeur ou directrice ou directeur de thèse que vous comprenez bien les règles.\nVoici des questions qui vous aideront à trancher :\nQue dois-je faire dans cette activité d’apprentissage précise?\nQu’est-ce que cette activité est censée m’apprendre?\nEst-ce que l’utilisation de l’IA aidera mon expérience d’apprentissage ou lui nuira?\nConsultez le guide sur l’IA de la Bibliothèque de l’Université d’Ottawa .\nUtilisation acceptable\narrow_drop_down\nÀ la Faculté des sciences de la santé, vous pouvez employer l’IA en faisant preuve d’intégrité académique si vous respectez le principe d’ utilisation acceptable .Certains membres du corps professoral et certains directrices et directeurs de thèse vous encourageront à employer activement l’IA; d’autres auront de bonnes raisons de vous l’interdire.\nDans chaque activité et évaluation de cours, la professeure ou le professeur définit les pratiques (le cas échéant) qui constituent une utilisation acceptable de l’IA.\nLes membres du corps professoral et les directrices et directeurs de thèse sont encouragé(e)s à indiquer clairement si l’IA peut être utilisée dans le cadre d’activités d’apprentissage précises, et comment. L’utilisation acceptable de l’IA peut être mentionnée dans le plan de cours, en discussion individuelle ou en classe, dans les documents publiés sur Brightspace et dans les consignes pour les travaux.\nCe que précisent les règlements académiques\narrow_drop_down\nEn l’absence de directives de votre professeure ou professeur ou directrice ou directeur de thèse, le Règlement académique A-4 – Intégrité académique et inconduite académique s’applique.\nVous avez la responsabilité de vous informer sur l’emploi de l’IA dans vos travaux.\nUne utilisation de l’IA qui n’a pas été clairement autorisée ou qui ne respecte pas les lignes directrices sur l’utilisation acceptable peut entraîner un échec ou le dépôt d’une allégation d’inconduite académique .\nL’inconduite académique est considérée comme « tout acte commis par une étudiante ou un étudiant qui peut avoir pour résultat la falsification de son évaluation académique ou de celle d’une autre étudiante ou d’un autre étudiant ». Cela inclut, par exemple, « le défaut d’identifier le contenu généré par tous les moyens technologiques, y compris l’intelligence artificielle. »\nPour en savoir plus, consultez le guide sur la citation de l’IA dans les travaux universitaires de la Bibliothèque de l’Université d’Ottawa .\nVotre travail doit être... le vôtre\narrow_drop_down\nComme on peut le lire sur le site Web de l’intégrité académique de l’Université , « votre travail doit être le fruit de vos propres connaissances, aptitudes, apprentissages et idées ».\nRévisez toujours votre travail avec attention afin d’assumer la responsabilité de ce que vous soumettez. Si vous remettez par inadvertance un travail qui contient du texte plagié, des éléments inexacts, des références fabriquées ou des sources utilisées de façon trompeuse en raison d’hallucinations de l’IA, par exemple, vous commettez une inconduite académique.\nConclusion\nSi vous employez l’IA, assurez-vous qu’elle ne fait pas obstacle à vos idées créatives et à votre réflexion critique. De plus, surtout à des niveaux d’apprentissage supérieurs, songez à protéger votre propre propriété intellectuelle, car des plateformes recyclent le contenu que vous lui transmettez.\nLes conversations ouvertes entre les étudiantes et étudiants et le corps professoral, dont les directrices et directeurs de thèse, visant à éclaircir les implications de l’emploi de l’IA dans un contexte précis (p. ex., travail, cours ou projet de thèse), et ce qui constitue une utilisation acceptable (ou non) sont importantes. Elles nous aident à continuer à travailler avec intégrité, malgré les changements technologiques qui se produisent."
+  },
+  {
+   "url": "https://www.uottawa.ca/faculte-medecine/recherche-et-innovation/a-la-une-la-recherche/recherche-IA-medicale",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculté de médecine",
+    "department": "",
+    "name": "Faculté de médecine",
+    "url": "https://www.uottawa.ca/faculte-medecine/",
+    "prefix": "uottawa.ca/faculte-medecine/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculte-medecine/recherche-et-innovation/a-la-une-la-recherche/recherche-IA-medicale",
+   "kind": "html",
+   "title": "Recherche sur l’IA médicale - RO | Faculté de médecine",
+   "textLength": 16141,
+   "aiMentions": 22,
+   "policyWords": 2,
+   "text": "home Faculté de médecine\nRecherche et innovation - RO\nÀ la une de la recherche - RO\nRecherche sur l’IA médicale\nÀ propos de nous\nPriorités stratégiques de recherche\nPersonnel et objectifs du bureau de la recherche\nNos départements et partenaires\nInitiatives de recherche\nPossibilités de financement interne\nPossibilités de financement externe\nBase de données des possibilités de financement du SGR\nProgramme de formation à la recherche d'été pour les étudiants en médecine\nChaires, Distinctions et Prix\nChaires de recherche\nDistinctions et Prix\nRessources partagées, plateformes et centres\nPlateformes technologiques\nCentres et ressources partagées\nSoutien au développement de la recherche\nDéveloppement de demandes\nIDEAS\nCollaborations internationales\nRessources\nEngagement et mobilisation des connaissances\nÀ la une de la recherche\nRecherche sur les maladies métaboliques\nRecherche sur le cancer\nRecherche sur les maladies infectieuses\nRecherche sur le cerveau\nRecherche sur les maladies cardiovasculaires\nRecherche sur l’IA médicale\nRecherche en santé des populations\nInstitut de recherche en IA médicale d'Ottawa\nAperçu de l'IRIAMO\nFormation et développement en IA médicale\nBases de données et ressources en IA médicale\nInfolettre et blogue de l'IRIAMO\nÉvénements en IA médicale\nNouvelles\nDans cette édition, nous explorons le domaine en pleine évolution de l’intelligence artificielle en santé — où nos scientifiques développent des algorithmes avancés, des modèles prédictifs et des outils de protection de la vie privée pour transformer les soins de santé. De l’amélioration de la précision diagnostique au soutien de la prise de décision clinique et à l’optimisation des systèmes, leurs travaux redéfinissent la manière dont les données peuvent être mises à profit pour offrir des soins plus sûrs, plus précis et plus équitables.\nDre Rebecca Thornhill\nDr Venkatesh Thiruganasambandamoorthy\nDr Khaled El Emam\nLa Dre Rebecca Thornhill sur la découverte d’informations cachées en imagerie médicale\nLes images médicales recèlent une mine d’informations, dont beaucoup restent invisibles à l’œil nu. La Dre Rebecca Thornhill (Médecine / IRHO), physicienne spécialisée en imagerie médicale, collabore avec des radiologues et des cardiologues pour offrir des IRM cardiaques sûres et de haute qualité, tout en repoussant les limites de ce que ces images peuvent révéler. Ses recherches portent sur la radiomique—l’extraction de caractéristiques quantitatives à partir d’images—et sur la manière dont ces caractéristiques peuvent alimenter des modèles d’intelligence artificielle pour détecter maladies ou états tissulaires. À mesure que ces modèles gagnent en puissance, son équipe développe des outils d’IA explicable pour rendre les décisions complexes interprétables par les cliniciens et les patients, garantissant ainsi que la technologie de pointe soit fiable et intégrée efficacement aux soins cliniques.\nUn parcours atypique vers la physique de l’imagerie\nLe chemin de la Dre Thornhill vers la physique de l’imagerie fut loin d’être traditionnel. Titulaire d’un baccalauréat en sciences biomédicales, elle n’aurait jamais imaginé que sa passion pour les mathématiques pourrait s’appliquer à la médecine—jusqu’à son projet de fin d’études à Guelph, portant sur l’analyse de la variabilité du rythme cardiaque chez les chevaux. Cette première rencontre avec la théorie de Fourier et le traitement numérique du signal a suscité une fascination qui l’a conduite aux études supérieures en biophysique médicale et en IRM cardiaque.\nAu fil de près de trois décennies, son intérêt s’est déplacé de la production de belles images du cœur battant à l’extraction d’informations diagnostiques significatives, inspirant ses travaux en radiomique et en IA explicable—un domaine où elle puise des connaissances en psychologie, en management et en facteurs humains. Elle confie rester perpétuellement humble face à tout ce qu’il reste à apprendre et reconnaît à quel point la collaboration façonne la découverte.\nDre Rebecca Thornhill avec son équipe\nUn mentorat qui a façonné son parcours\nLa Dre Thornhill attribue à de nombreux mentors le façonnement de sa carrière et de sa façon d’aborder la recherche. Son superviseur de 4e année, le Dr Peter Physick-Sheard, l’a poussée à passer de la simple « collection de tampons » à une véritable pensée critique, tandis que la Dre Barb Lehman a donné vie à la théorie des ensembles à travers les histoires derrière les théorèmes. Ses directeurs de recherche aux cycles supérieurs, les Drs Frank Prato et Maria Drangova, lui ont offert des conseils honnêtes et durables bien après son doctorat, l’aidant à naviguer dans des défis de recherche complexes avec clarté et intégrité. Hors du monde scientifique, son professeur de théâtre d’enfance, Yo Mustafa, lui a appris à projeter sa voix avec assurance et à ne pas se prendre trop au sérieux—une compétence qu’elle juge inestimable pour l’enseignement, les conférences et les projets de recherche collaboratifs.\nDes conseils pour la prochaine génération\nSes recommandations pour les chercheuses et chercheurs émergents sont à la fois pratiques et humaines : écrire librement et souvent, même si le brouillon paraît désordonné. L’IA peut affiner l’écriture, note-t-elle, mais ne peut remplacer les premières connexions que votre esprit établit sur la page. Favorisez le respect interpersonnel entre disciplines, incluez intentionnellement tous les membres lors des laboratoires et ateliers, et apportez toute votre humanité à votre travail. Surtout, choisissez d’aider quand le doute s’installe—vous le regretterez rarement.\nChèvres, rires et blagues cosmiques\nPour ceux qui la connaissent, l’amour de la Dre Thornhill pour les animaux est indéniable—particulièrement pour les chèvres. Elle prend plaisir à partager des « nouvelles de chèvres », qu’il s’agisse de leur rôle dans la réduction des risques d’incendie en Californie ou de leurs pitreries hilarantes et espiègles. Leur charme insolent, dit-elle, donne l’"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-medicine/research-and-innovation/ottawa-medical-ai-research-institute-overview",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Medicine",
+    "department": "",
+    "name": "Faculty of Medicine",
+    "url": "https://www.uottawa.ca/faculty-medicine/",
+    "prefix": "uottawa.ca/faculty-medicine/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-medicine/research-and-innovation/ottawa-medical-ai-research-institute-overview",
+   "kind": "html",
+   "title": "Ottawa Medical AI Research Institute Overview - OMARI | Faculty of Medicine",
+   "textLength": 7782,
+   "aiMentions": 29,
+   "policyWords": 1,
+   "text": "home Faculty of Medicine\nResearch and Innovation - RO\nOttawa Medical AI Research Institute Overview\nAbout Us\nStrategic Research Priorities\nResearch Office Staff & Goals\nDepartments & Partners\nFunding Opportunities\nInternal Funding Opportunities\nExternal Funding Opportunities\nRMS Funding Opportunities Database\nMedical Student Summer Research Training Program (MSSRTP)\nChairs, Awards & Prizes\nResearch Chairs\nAwards & Prizes\nCores, Platforms & Centres\nCore Facilities\nCentres and Shared Resources\nResearch Development Support\nApplication Development\nIDEAS\nInternational Collaboration\nResources\nEngagement and Knowledge Mobilization\nResearch Spotlights\nMetabolic Disease Research\nCancer Research\nInfectious Diseases Research\nBrain and Mind Research\nCardiovascular Disease Research\nMedical AI Research\nPopulation Health Research\nOttawa Medical AI Research Institute\nOMARI Overview\nMedical AI Education and Training\nMedical AI Databases and Resources\nOMARI News and Blog\nMedical AI Events\nNews\nThe mission of the Ottawa Medical Artificial Intelligence Research Institute (OMARI) is to enable education and training, and to empower research, innovation and collaboration, in the rapidly evolving and transformative field of medical AI, to strengthen our health systems and improve patient care in Canada and beyond.\nAbout OMARI\nThe Ottawa Medical Artificial Intelligence Research Institute (OMARI) is a uOttawa hub for those interested in enabling responsible use of artificial intelligence (AI) solutions to help solve real-world challenges, improve outcomes and strengthen our healthcare systems. Established in 2025 and housed within the University of Ottawa’s Faculty of Medicine, OMARI fosters collaboration with the university's six affiliated hospitals and brings together information, tools, opportunities and people to support responsible medical AI research, innovation deployment, in addition to education and training. Our vision is to:\nEnhance AI education and ongoing training and development\nEmpower and enable medical AI research, collaboration across uOttawa and affiliated hospitals/institutes, and innovation deployment\nGrow, leverage and attract new funding for medical AI at uOttawa\nWe are focusing on four pillars which represent the short-term objectives to address the most pressing challenges and questions: data, infrastructure, regulations and commercialization.\nVisit this site regularly and join our mailing list for updates on our work and its impact, as well as upcoming events and opportunities to expand knowledge, build connections and engage with the medical AI community.\nTeam\nOMARI Advisory Committee\nOMARI is led by its Director, Dr. Khaled El Emam, Canada Research Chair (Tier 1) in Medical AI, Professor at the School of Epidemiology and Public Health at the University of Ottawa, and Senior Scientist at the CHEO Research Institute . Visit the Electronic Health Information Laboratory website .\nOther team members include:\n• Operations, Lisa Pilgram\n• Communications, Anne-Marie Hayden\nA special Advisory Committee has been established to help guide OMARI’s growth and support coordination across institutes and the University of Ottawa. The members of OMARI’s Advisory Committee are as follows:\nDr. Sharon Johnston , MD, LLM, FCFP — Scientific Director and Associate Vice-President, Research, Institut du Savoir Montfort; Clinician Investigator; Associate Professor, Department of Family Medicine, University of Ottawa; Tier 2 Clinical Research Chair (Primary Care Learning Health Systems)\nDr. Douglas Manuel , MD, MSc, FRCPC — Senior Scientist, Ottawa Hospital Research Institute (OHRI); Senior Core Scientist, Institute for Clinical Evaluative Sciences (ICES); Distinguished Professor at the University of Ottawa\nDr. Jennifer Phillips , PhD — Scientific Director and Scientist, University of Ottawa Institute of Mental Health Research at The Royal Assistant Professor, Department of Psychiatry and Department of Biochemistry, Microbiology and Immunology, University of Ottawa, Adjunct Professor, Department of Neuroscience, Carleton University\nDr. Katey Rayner , PhD — Chief Scientific Officer and Vice-President, Research, University of Ottawa Heart Institute (UOHI); Director, Vascular Inflammation and Metabolism Laboratory at UOHI; Professor with the University of Ottawa’s Faculty of Medicine\nMari Teitelbaum — Vice-President of Strategy, Quality and Family Partnerships and Chief Information Officer (CIO) at CHEO\nDr. Venkatesh Thiruganasambandamoorthy , CCFP-EM, MSc — Chief Research Information Officer and Senior Scientist, Ottawa Hospital Research Institute (OHRI); Professor, Department of Emergency Medicine and School of Epidemiology and Public Health, University of Ottawa; Tier 1 Clinical Research Chair (Cardiovascular Emergencies)\nDr. Mark Walker , MD, FRCSC, MSc, MHCM — Senior Scientist, Clinical Epidemiology Program, Ottawa Hospital Research Institute (OHRI); Vice Dean, Internationalization and Global Health, University of Ottawa; Maternal-Fetal Medicine specialist at The Ottawa Hospital\nDr. Kumanan Wilson , MD, MSc, FRCPC — Vice-President, Research and Academic Affairs, Bruyère; President and CEO, and Chief Scientific Officer, Bruyère Research Institute; Senior Scientist, Clinical Epidemiology Program, Ottawa Hospital Research Institute (OHRI); Scientist, Institute for Clinical Evaluative Sciences (ICES)\nFunding opportunities and competitions\nThe Ottawa Medical AI Research Institute (OMARI) connects researchers, clinicians and learners with funding and grant opportunities that support AI-related health education, research and innovation. We feature select calls for funding, competitions and internal or external grants. Each entry includes key details and links to learn more or apply. Check back regularly for new opportunities.\n2026 Artificial Intelligence (AI) Seed Funding Program\narrow_drop_down\nThe Faculty of Medicine Research Office is pleased to announce the Call for Proposals for the 2026 Artificial Intelligence"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculte-genie/programmes-en-ligne/maitrise-interdisciplinaire-intelligence-artificielle/cursus",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Faculté de génie",
+    "department": "Programme en ligne",
+    "name": "Programme en ligne",
+    "url": "https://www.uottawa.ca/faculte-genie/programmes-en-ligne",
+    "prefix": "uottawa.ca/faculte-genie/programmes-en-ligne/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculte-genie/programmes-en-ligne/maitrise-interdisciplinaire-intelligence-artificielle/cursus",
+   "kind": "html",
+   "title": "Cursus - Maîtrise interdisciplinaire en intelligence artificielle |",
+   "textLength": 23197,
+   "aiMentions": 49,
+   "policyWords": 1,
+   "text": "home Faculté de génie\nProgrammes en ligne\nMaîtrise interdisciplinaire en intelligence artificielle (en ligne)\nCursus du programme\nMaîtrise interdisciplinaire en intelligence artificielle (en ligne)\nNavigation\nÀ propos du programme\nCours du tronc commun\nCours au choix\nObtenir de l'aide\nUn programme de maîtrise en ligne\nConçue pour les gens d’expérience en ingénierie, en STIM, en affaires et dans des domaines connexes qui visent à explorer l’intégration de l’intelligence artificielle (IA) dans divers secteurs, la maîtrise interdisciplinaire en intelligence artificielle en ligne est une expérience de formation de pointe axée sur l’industrie.\nGrâce à des projets concrets, vous acquerrez les compétences nécessaires pour effectuer des analyses, apporter des améliorations et réussir dans des environnements complexes.\nPrésenter une demande\nExpérience en ligne\nSoutien à la population étudiante\nDébutez avec les quatre cours obligatoires qui composent le tronc commun\nÀ propos du tronc commun\nCours du tronc commun\nLes quatre cours obligatoires de la maîtrise interdisciplinaire en intelligence artificielle en ligne vous doteront de connaissances et de compétences diversifiées pour vous préparer aux réalités d’un secteur en constante évolution. En moins d’un an, vous acquerrez :\nUne expertise technique  : Vous apprendrez à maîtriser les algorithmes d’IA, les techniques d’apprentissage automatique et l’architecture d’apprentissage profond, des compétences essentielles à la mise en œuvre de projets d’IA. Vous serez en mesure d’établir, d’appliquer, d’optimiser et de déployer des solutions d’IA qui répondent à des enjeux réels.\nDes connaissances interdisciplinaires  : L’IA s’intègre à de multiples secteurs. Vous aurez l’occasion d’en apprendre plus sur son application à divers domaines connexes.\nDes compétences analytiques  : En touchant aux méthodes statistiques, aux modèles d’apprentissage automatique et aux outils d’intelligence artificielle, vous saurez faire face aux complexités de l’analyse de données.\nUne sensibilité à l’éthique  : Le développement responsable, la confiance, l’acceptation, la conformité et la pérennité à l’égard de l’intelligence artificielle reposent essentiellement sur la pleine prise de conscience des enjeux éthiques et sociaux qui y sont liés. Vous apprendrez donc à concevoir et à mettre en œuvre des solutions de manière responsable et éthique.\nPour le bon déroulement de votre parcours au sein du programme, nous vous recommandons de commencer par ces cours. Vous déciderez ensuite de vos cours au choix en fonction de vos objectifs et de l’offre disponible.\nMIA 5100 – Foundations and Applications of Machine Learning\nEntrez dans le monde passionnant de l’apprentissage automatique. Explorez les possibilités et les limites de cette technologie et apprenez les techniques de formulation de problèmes. Maîtrisez les algorithmes essentiels d’apprentissage supervisé et non supervisé. Apprenez à déployer, à surveiller et à évaluer vos modèles d’apprentissage automatique pour s’assurer qu’ils ont un impact réel. Découvrez aussi l’art de communiquer des renseignements complexes par un « récit » de vos résultats. Au-delà de la théorie, voyez concrètement comment l’apprentissage automatique s’intègre à divers secteurs, du monde des affaires au domaine juridique en passant par les arts et les sciences sociales. Il est préférable de posséder des compétences analytiques préalables. Il n’y a aucun prérequis en matière de formation en programmation, mais vous devez tout de même être à l’aise avec les technologies informatiques.\nMIA 5126 – Essential Concepts in Data Science\nCe cours vous présentera les principes de base de la science des données au moyen d’études de cas. Vous étudierez le processus complet de traitement des données, notamment les principaux types de tâches, la sélection de modèles, les techniques de manipulation des données et l’analyse exploratoire. Vous apprendrez à synthétiser et à visualiser les données dans le but de dégager des renseignements, en plus de vous familiariser avec les techniques de modélisation prédictive et descriptive. Ce cours traite également des stratégies de communication des renseignements et de déploiement, pour que vous soyez en mesure de présenter vos conclusions et de mettre à profit vos compétences en science des données.\nMIA 5130 – System Optimization and Management\nApprenez à analyser les exigences des utilisateurs et utilisatrices et à les transformer en systèmes efficaces. Découvrez des techniques d’exploration des données pour extraire de précieux renseignements et faites l’expérience de logiciels d’optimisation pour un rendement accru. Ce cours aborde aussi la pensée systémique et ses utilités dans les systèmes économiques et hiérarchiques. Grâce à des simulations et des techniques de modélisation et d’optimisation, apprenez à gérer et à optimiser des systèmes complexes dans divers contextes économiques.\nDTO 5310 – Ethics for Design, AI and Robotics\nL’intelligence artificielle et la robotique faisant de plus en plus partie de nos vies, il est primordial de se pencher sur l’aspect éthique de leur développement. Ce cours porte sur les considérations éthiques entourant l’application de ces technologies, par exemple dans les secteurs des voitures autonomes, des soins de santé et de la justice pénale. Vous explorerez notamment les enjeux de subjectivité, de transparence et de responsabilité au moyen de la philosophie contemporaine et d’études de cas. Vous obtiendrez aussi des cadres pratiques et des outils de réflexion conceptuelle qui vous permettront de prévoir et de surmonter les défis éthiques, pour assurer l’avenir responsable de la technologie.\nComplétez votre programme avec six cours au choix\nSélectionnez six cours au choix parmi nos concentrations ou dans notre série consacrée aux thèmes émergents.\nLes cours au choix peuvent provenir de différentes concentrations ou de notre série de cours thématiques en intelligence artificielle.\nPersonnalis"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-engineering/online-programs/master-interdisciplinary-artificial-intelligence/curriculum",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Engineering",
+    "department": "",
+    "name": "Faculty of Engineering",
+    "url": "https://www.uottawa.ca/faculty-engineering/",
+    "prefix": "uottawa.ca/faculty-engineering/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-engineering/online-programs/master-interdisciplinary-artificial-intelligence/curriculum",
+   "kind": "html",
+   "title": "Curriculum - Master of Interdisciplinary Artificial Intelligence |",
+   "textLength": 19025,
+   "aiMentions": 61,
+   "policyWords": 2,
+   "text": "home Faculty of Engineering\nOnline programs\nMaster of Interdisciplinary Artificial Intelligence (online)\nProgram curriculum\nMaster of Interdisciplinary Artificial Intelligence (online)\nNavigation\nAbout the program\nCore courses\nElectives\nGet help\nA fully online master's program\nTailored for seasoned professionals in engineering, STEM, business and related fields seeking to explore the intersection of artificial intelligence (AI) and diverse fields, the online Master of Interdisciplinary AI program offers a cutting-edge, industry-driven educational journey.\nEmphasizing hands-on projects, the master’s gives you the skills you need to analyze, improve and succeed in complex environments.\nHow to apply\nOnline experience\nStudent support\nStart with four compulsory core courses\nWhat are the core courses\nCore courses list\nTo receive the Master of Interdisciplinary AI, you first complete four core courses (12 units) to gain a diverse set of skills, knowledge and competencies, preparing you for various roles in the rapidly evolving field of AI. In less than a year, you’ll gain:\nTechnical expertise : Mastering AI algorithms, machine learning techniques and deep learning architectures is crucial to successfully completing AI projects. You’ll be ready to develop, implement, optimize and deploy AI solutions to address real-world challenges.\nInterdisciplinary knowledge : AI intersects with diverse fields. You’ll broaden your knowledge of how AI technologies can be applied across various fields.\nAnalytical skills : Through exposure to statistical methods, machine learning models and AI tools, you’ll be able to navigate the complexities of modern data analysis.\nEthical awareness : Acute awareness of the ethical considerations and societal implications associated with AI technologies is crucial for responsible development, trust, acceptance, compliance and long-term sustainability concerning AI. You’ll learn to design and deploy AI solutions responsibly and ethically.\nTo ensure a smooth journey through the program, you should complete these courses first. You can then choose your electives based on your goals and course availability.\nMIA 5100 – Foundations and Applications of Machine Learning\nExplore the exciting world of machine learning (ML). Understand both the potential and limitations of ML and delve into problem formulation techniques. Master essential supervised and unsupervised learning algorithms. Learn to deploy, monitor and evaluate your ML models to ensure real-world impact. Explore, as well, the art of communicating complex insights through “storytelling” with your results. This course goes beyond theory, examining cutting-edge ML application across diverse fields — from business and law to the arts and social sciences. Analytics skills are recommended. Although no specific programming background is required, you should be comfortable with computing technologies.\nMIA 5126 – Essential Concepts in Data Science\nThis course takes a case-study approach to introduce you to the core principles of data science. Explore the data science process from start to finish, covering key task types, model selection, data manipulation techniques and exploratory analysis. Learn to summarize and visualize data to gain insights and delve into both predictive and descriptive modelling techniques. The course also covers reporting and deployment strategies, empowering you to share your findings and put your data science skills into action.\nMIA 5130 – System Optimization and Management\nLearn to analyze user requirements and translate them into effective system models. Explore data mining techniques to extract valuable insights and use optimization software for peak performance. We’ll delve into systems thinking, examining its application in economic and hierarchical systems. Through simulations, modelling and optimization techniques, you’ll gain the skills to manage and optimize complex systems in various economic settings.\nDTO 5310 – Ethics for Design, AI and Robotics\nAs AI and robotics become increasingly integrated into our lives, ensuring their ethical development is critical. This course delves into the ethical considerations surrounding these technologies, exploring real-world applications from self-driving cars to health care and criminal justice. Through the lens of contemporary philosophy and practical case studies, you’ll examine issues like bias, transparency and accountability. The course equips you with practical frameworks and design thinking tools to anticipate and address ethical challenges, empowering you to shape the future of technology responsibly.\nFinish with six elective courses\nChoose your six (6) electives from our concentration areas or from cutting-edge topics series.\nYou can freely combine electives from multiple concentration streams with standalone AI topics electives.\nPersonalize your pathway through the program to align with your own professional objectives.\nIn total, you must take six elective courses to fulfil your program requirements.\nElective streams\nHow elective streams work\nElectives course list\nWe offer 18 elective courses across six concentration areas. To follow a stream, you should take all the available electives from that area by the end of your program. You can complete up to two full streams. You can also choose to mix and match your courses from among different concentration areas; you are not required to complete a concentration.\nTechnology Project Management\narrow_drop_down\nMEM 6100 – Initiation and Design of Complex Projects and Programs\nMEM 6100 is a pre-requisite for MEM 5119 and MEM 6285.\nThis course outlines the unique characteristics of complex projects and programs. Students will learn about methodologies and techniques to characterize the complexity of projects and programs, advanced stakeholder engagement, strategic analysis for complex projects and programs, adaptive planning techniques and organizational governance models for benefits realization, and the leade"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-science/using-artificial-intelligence-understand-how-brain-interacts-external-environment",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Science",
+    "department": "",
+    "name": "Faculty of Science",
+    "url": "https://www.uottawa.ca/faculty-science/",
+    "prefix": "uottawa.ca/faculty-science/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-science/using-artificial-intelligence-understand-how-brain-interacts-external-environment",
+   "kind": "html",
+   "title": "Using Artificial Intelligence to understand how the brain interacts with the external environment | Faculty of Science",
+   "textLength": 3713,
+   "aiMentions": 7,
+   "policyWords": 1,
+   "text": "home Faculty of Science\nUsing Artificial Intelligence to understand how the brain interacts with the external environment\nMarch 5, 2021\nAmong the most common illnesses are mental or neurological disorders, which currently affect approximately 450 million people worldwide, and are increasingly known to impact physical health as well.\nFortunately, as mental health awareness grows, more energy and money is invested into research to enable more personalized treatment of psychiatric disorders.\nA mathematician and computer scientist from the Department of Mathematics and Statistics, Professor Maia Fraser is part of a multidisciplinary research team that uses Artificial Intelligence to study the brain and its interactions with the external environment. She helped assemble this group together with Dr. Georg Northoff of The Royal’s Institute of Mental Health Research, a leading neuroscientist and clinician whose research highlights the role of brain-world alignment in mental health. The aim of their joint work is to eventually create not only novel diagnostic and therapeutic tools for mental health professionals, but progress in AI as well. Together, Profs Fraser (co-PI) and Northoff (PI) represent the Canadian segment of this collaborative endeavour led jointly between Canada and the United Kingdom. This international team was awarded more than $1.5 M over three years through the Canada-United Kingdom Artificial Intelligence Initiative.\nProfessor Fraser is a key force on the mathematical and computational side of the project. Her work in hierarchical learning focuses on ways biological and machine systems make use of hierarchy to enable learning. In particular, the methodology of the current project was precipitated by bringing the Free Energy principle of Lead PI Karl Friston (University College, London) to bear on the brain-world alignment paradigm of Northoff and the ongoing questions studied by Fraser and Prakash Panangaden at McGill/MILA in hierarchical reinforcement learning. Together with John Griffiths (UToronto), who specializes in advanced math tools in computational neuroscience, this team is developing novel Math-AI methods to capture patterns and structure within the complex activity of the brain.\nSignificant impact is expected to be created through this project. First, economic impacts will be generated through links to various AI companies, offering a direct pathway for commercialization of the novel mathematical-computational model being created. Clinical impacts are expected in the area of mental health, through improved diagnostic and therapeutic tools for use by mental health professionals. An example would be better diagnostic classification of psychiatric disorders such as schizophrenia and depression, as well as AI-guided personalized therapy to shift brain activity away from problematic patterns. The Canadian team will implement the new model in clinics in Ottawa (Royal Ottawa Mental Health Centre) and Toronto (UToronto/CAMH). Finally, the ethics portion of the project will lead to social impacts, such as guidelines and criteria for the human self in its encounter with the artificial self; i.e., what it means to be humans.\nRelated articles\nCOVID TEST\nCOVID TEST\nRapid response CIHR funding to develop effective and low-cost COVID-19 diagnost…\nProfessor Berezovski and his team are designing a diagnostic tool that would provide a positive or negative test result in under 10 minutes with an accuracy rate of 90 percen…\nRESEARCH\nRESEARCH\nUnconventional combinations of disciplines to tackle high-risk/high-reward rese…\nFour professors from the Faculty of Science are part of successful teams who received NFRF-Exploration funding in 2019/20."
+  },
+  {
+   "url": "https://www.uottawa.ca/faculte-sciences/utiliser-intelligence-artificielle-pour-comprendre-comment-cerveau-interagit-avec-monde",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculté des sciences",
+    "department": "",
+    "name": "Faculté des sciences",
+    "url": "https://www.uottawa.ca/faculte-sciences/",
+    "prefix": "uottawa.ca/faculte-sciences/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculte-sciences/utiliser-intelligence-artificielle-pour-comprendre-comment-cerveau-interagit-avec-monde",
+   "kind": "html",
+   "title": "Utiliser l’intelligence artificielle pour comprendre comment le cerveau interagit avec le monde extérieur | Faculté des sciences",
+   "textLength": 4218,
+   "aiMentions": 8,
+   "policyWords": 2,
+   "text": "home Faculté des sciences\nUtiliser l’intelligence artificielle pour comprendre comment le cerveau interagit avec le monde extérieur\n5 mars 2021\nLes troubles mentaux ou neurologiques, qui toucheraient actuellement environ 450 millions de personnes dans le monde, figurent parmi les maladies les plus courantes.\nLeur incidence sur la santé physique est de plus en plus reconnue, et heureusement, comme la sensibilisation en santé mentale gagne du terrain, on investit de plus en plus d’argent et d’énergie dans la recherche afin d’arriver à mieux personnaliser le traitement des troubles psychiatriques.\nMathématicienne et informaticienne au Département de mathématiques et de statistique, la professeure Maia Fraser a mis sur pied une équipe de recherche multidisciplinaire qui utilise l’intelligence artificielle pour étudier le cerveau et ses interactions avec l’environnement en partenariat avec Georg Northoff (Institut de recherche en santé mentale du Royal), un éminent neuroscientifique et clinicien dont les travaux portent sur le rôle de l’interaction cerveau-environnement dans la santé mentale. La visée de cette collaboration : créer de nouveaux outils diagnostiques et thérapeutiques pour les professionnels de la santé mentale tout en faisant progresser l’intelligence artificielle (IA). Ensemble, les professeurs Fraser (cochercheuse principale) et Northoff (chercheur principal) représentent notre pays dans ce partenariat Canada–Royaume-Uni, qui s’est vu octroyer plus de 1,5 million de dollars sur trois ans par l’Initiative Canada–Royaume-Uni sur l’intelligence artificielle.\nLa professeure Fraser, qui s’intéresse à l’apprentissage hiérarchique et aux manières dont les systèmes biologiques et les machines exploitent la hiérarchie pour susciter l’apprentissage, constitue un atout précieux pour le volet mathématique et informatique du projet, qui a vu sa démarche accélérée grâce au principe de l’énergie libre du chercheur principal Karl Friston (University College, London). Ce principe a été mis en lien avec le paradigme de l’alignement cerveau-environnement de prof. Northoff et les questions courantes étudiées par les professeurs Fraser et Prakash Panangaden (Université McGill/Mila) sur l’apprentissage par renforcement hiérarchique. Avec le prof. John Griffiths (Université de Toronto), qui a pour spécialité les outils mathématiques avancés en neurosciences computationnelles, l’équipe est en train d’élaborer de nouvelles méthodes mathématiques d’IA pour repérer des tendances et des structures dans l’activité complexe du cerveau.\nPlusieurs retombées sont attendues. Des retombées économiques, d’abord, grâce aux liens tissés avec diverses entreprises d’IA, ce qui ouvre une voie directe vers la commercialisation du nouveau modèle mathématique et informatique en gestation. Mais aussi des retombées cliniques, dans le domaine de la santé mentale, grâce aux meilleurs outils diagnostiques et thérapeutiques dont profiteront les professionnels de la santé mentale (par exemple, une meilleure classification diagnostique des troubles psychiatriques comme la schizophrénie et la dépression, ainsi qu’une thérapie personnalisée guidée par l’IA pour détourner l’activité cérébrale de ses mauvais réflexes). L’équipe canadienne instaurera d’ailleurs le nouveau modèle dans les cliniques d’Ottawa, au Centre de santé mentale Royal Ottawa, et de Toronto, au Centre de toxicomanie et de santé mentale de l’Université de Toronto. Enfin, des retombées sociales, puisque le volet éthique du projet permettra d’établir des critères et des lignes directrices pour encadrer la relation entre l’humain et la machine, afin de mieux définir le concept d’humanité.\nArticles liés\nTest COVID\nTest COVID\nSubvention d’intervention rapide des IRSC : Appui à la création d’un test de dé…\nLes trois organismes subventionnaires (CRSNG, IRSC et CRSH) financent la recherche de pointe au Canada dans de multiples domaines et disciplines.\nRecherche\nRecherche\nS’attaquer à des questions de recherche à haut risque mais à haut rendement par…\nOn reconnaît de plus en plus la recherche interdisciplinaire comme une solution aux problèmes complexes. Cela dit, il est généralement plus difficile d’obtenir du financement…"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-arts/programs/undergraduate/research-in-practice/research-projects/linguistic-investigation-generative-ai-writing",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Arts",
+    "department": "",
+    "name": "Faculty of Arts",
+    "url": "https://www.uottawa.ca/faculty-arts/",
+    "prefix": "uottawa.ca/faculty-arts/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-arts/programs/undergraduate/research-in-practice/research-projects/linguistic-investigation-generative-ai-writing",
+   "kind": "html",
+   "title": "AI or human? A linguistic investigation of generative AI writing | Faculty of Arts",
+   "textLength": 3947,
+   "aiMentions": 17,
+   "policyWords": 1,
+   "text": "home Faculty of Arts\nUndergraduate programs\nResearch in Practice (AHL 3900)\nResearch in Practice Projects\nAI or human? A linguistic investigation of generative AI writing (Capacity reached)\nAHL3900 project description\nResearch project description and objectives\nGenerative artificial intelligence (gen AI) tools such as ChatGPT, Microsoft Copilot, and Google Gemini are changing how we write. More and more students are using gen AI to plan, structure and edit their work. But a significant question remains: can recognizable hallmarks of gen AI be identified in these texts?\nThis project endeavors to tackle this question through linguistic investigation. Using similar texts produced with and without gen AI assistance, students will observe and analyze how the act of writing is being transformed.\nStudents will learn to identify concrete markers, such as:\ngeneral or stereotypical formulations;\nsyntactic or lexical repetitions;\nunusually homogenous structures;\nfluid style, but impersonal tone or lack of authorial voice.\nStudents will act as true “language detectives,” systematically analyzing texts to better understand what gen AI changes—or doesn’t change—about writing practices.\nThe objectives are to give students the opportunity to:\nunderstand how gen AI can transform the act of writing;\nlearn to identify and describe linguistic and discursive markers;\ncontribute to the development of a simple analysis grid;\nbecome familiar with the main steps of performing humanities research.\nNo prior research experience is required. Key qualities for this project include curiosity, observation and the development of a critical eye to texts, including their own. This project is part of a wider research initiative on how the act of writing is changing under gen AI. This exploratory step aims to test analysis tools and identify preliminary trends.\nResearch approach and methods\nThe project takes a qualitative, exploratory approach in applied linguistics and discursive analysis. Students will work with a variety of educational documents composed with and without gen AI assistance, compiled based on the project’s needs. Based on real texts, these documents will offer students a controlled way to observe the different phenomena associated with assisted writing.\nA brief guided comparative analysis of scientific and popular texts (2–3 documents) will kick off the project to position students’ analysis within a wider context and to familiarize them with certain issues in gen AI and university writing. This activity, guided by specific questions, is intended to enable students to critically grasp the main ideas rather than to provide an exhaustive analysis.\nA structured, accessible analysis grid will be provided to encourage students to focus on:\nstyle (formulations, repetitions, tone);\norganization of the text (structure, progression of information);\nobjectivity markers and erasure of voice;\nmarkers of the author’s position.\nThe course will have five components:\nInitial orientation: presentation of key concepts and familiarization with tools;\nGuided critical analysis: reading short texts and answering targeted questions;\nGuided textual analysis: using the grid to identify phenomena;\nData organization: compiling observations;\nAnalysis and interpretation: identifying trends.\nSkills students will acquire\nDuring this project, students will:\ndevelop linguistic and discursive textual analysis skills;\nobserve, categorize and interpret linguistic and textual phenomena;\nbuild a foundation in reading scientific and popular texts critically;\nbetter understand university writing norms;\ntake a critical view to the use of artificial intelligence;\nexperience their first foray into humanities research.\nBreakdown (100 hrs\nThis outline may be modified during the term. Tasks\nHours\n1. Meetings and supervision\n10 hrs\n2. Guided critical analysis\n20 hrs\n3. Textual analysis and annotation\n50 hrs\n4. Analysis and synthesis\n20 hrs"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-arts/programs/undergraduate/research-in-practice/research-projects/anticipating-risks-promoting-quality-ai-health",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Arts",
+    "department": "",
+    "name": "Faculty of Arts",
+    "url": "https://www.uottawa.ca/faculty-arts/",
+    "prefix": "uottawa.ca/faculty-arts/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-arts/programs/undergraduate/research-in-practice/research-projects/anticipating-risks-promoting-quality-ai-health",
+   "kind": "html",
+   "title": "Anticipating risks and promoting quality in AI for health: A participatory workshop | Faculty of Arts",
+   "textLength": 2628,
+   "aiMentions": 8,
+   "policyWords": 1,
+   "text": "home Faculty of Arts\nUndergraduate programs\nResearch in Practice (AHL 3900)\nResearch in Practice Projects\nAnticipating risks and promoting quality in AI for health: A participatory workshop\nAHL3900 project description\nDescription of the project and its objectives\nThe PD-TIPS.AI project aims to co-design a bilingual conversational recommendation system that provides people living with Parkinson’s disease with personalized self-care advice and resources. Phase 1 mapped out the needs and user profiles, as well as the initial design principles for the system.\nLooking ahead to Phase 2, the project must anticipate the potential ethical, social, clinical and organizational risks associated with the use of AI and develop a quality control and risk management framework.\nThe objective of the proposed project is to design and facilitate a participatory workshop to:\ncollectively identify the risks associated with a conversational recommendation system in health;\nexamine the system’s quality control, validation and governance mechanisms; and\nproduce a key deliverable (a risk and quality control framework) to serve as the basis for Phase 2 of the project and for future simulations.\nResearch approaches and methods\nThe project is grounded in a participatory, sociotechnical approach that combines:\na targeted review of the literature on the risks of AI in health, responsible AI and the governance of algorithmic systems;\nco-design and critical foresight methods (e.g. risk mapping);\nthe design of a structured workshop (objectives, activities and materials); and\na qualitative analysis of workshop discussions to identify operational principles and recommendations.\nStudents will be involved in preparing the methodology and structuring the analysis of the results.\nSkills students will develop\nThis project will enable students to develop:\na critical understanding of the ethical and social issues raised by AI in health;\nrisk-analysis skills;\nskills in facilitating and designing participatory workshops;\nthe ability to translate collective discussions into analytical frameworks; an\nskills in writing strategic and scientific deliverables.\nBreakdown of the 90 hours of work\nActivity Number of hours\nTargeted literature review (responsible AI, risks, quality): 20 hours\nAnalysis of materials from Phase 1 of the PD-TIPS.AI project: 15 hours\nPreparation, organization and facilitation of the participatory workshop: 15 hours\nDevelopment of tools (materials, matrices, scenarios): 15 hours\nAnalysis of the workshop results and development of the framework: 15 hours\nMeetings with the research team: 10 hours\nTotal: 90 hours"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-arts/programs/undergraduate/research-in-practice/research-projects/ai-literacy-fsl-teachers-scholarly-evidence-practitioner-landscape",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Arts",
+    "department": "",
+    "name": "Faculty of Arts",
+    "url": "https://www.uottawa.ca/faculty-arts/",
+    "prefix": "uottawa.ca/faculty-arts/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-arts/programs/undergraduate/research-in-practice/research-projects/ai-literacy-fsl-teachers-scholarly-evidence-practitioner-landscape",
+   "kind": "html",
+   "title": "AI Literacy for FSL Teachers: Scholarly Evidence and Practitioner Landscape (Year 1) | Faculty of Arts",
+   "textLength": 6307,
+   "aiMentions": 23,
+   "policyWords": 5,
+   "text": "home Faculty of Arts\nUndergraduate programs\nResearch in Practice (AHL 3900)\nResearch in Practice Projects\nAI Literacy for FSL Teachers: Scholarly Evidence and Practitioner Landscape (Year 1)\nAHL3900 project description\nDescription of Project\nThe rapid expansion of publicly available artificial intelligence tools has prompted urgent calls to ensure educators are equipped with the knowledge, skills, and ethical awareness needed to integrate AI responsibly and e ectively into their practice (Kohnke et al., 2025; Sperling et al., 2024). French as a Second Language teachers in Canadian schools occupy a particularly underserved position within this landscape: the professional development and AI literacy resources that do exist are rarely designed with their specific linguistic, curricular, and bilingual context in mind. This five-year SSHRC-funded project addresses that gap directly by co-designing AI literacy professional development modules with Ontario and Québec FSL teachers, grounded in sociocultural theories of learning (Lantolf, 2015; Vygotsky, 1986), Design-Based Implementation Research (DBIR) methodology (Fishman et al., 2013), and the UNESCO AI Competency Framework for Teachers (Miao & Cukurova, 2024). Throughout the project, AI literacy is understood in line with Long and Magerko (2020) as the set of competencies that enables individuals to critically evaluate AI technologies, communicate and collaborate e ectively with AI, and use AI as a tool in educational and professional contexts.\nYear 1 of the project requires two distinct lines of documentary inquiry to address the following questions: What does the research literature say about AI literacy for language teachers? Which AI literacy competency frameworks appear to best translate to the FSL context? What survey instruments exist which can be used to assess FSL teachers' AI literacy needs? And what AI literacy resources and professional networks already exist for Ontario FSL teachers?\nStudent Positions Overview Option 1\nTitle Scholarly Literature Review\nFocus Academic evidence base, competency frameworks, survey instruments, AI literacy resources\nPrimary output Annotated Zotero database + synthesis + Excel database + framework comparison + f inal report\nResearch hours 70 h\nSupervision + program 30 h\nTotal 100 h\nThe tasks will involve a systematic review of literature on AI literacy in language education contexts, focusing on FSL teachers in Canada and drawing on databases identified with the supervisor (ex. ERIC, PsycINFO, Google Scholar, CAIRN) covering publications from 2018 to 2026 published in both English and French. Students will produce an annotated Zotero database (minimum 60 sources) + 1,500–2,000-word written synthesis associated with specific assigned research questions. They will also identify and compare major AI literacy competency frameworks for teachers — UNESCO (Miao & Cukurova, 2024), Long and Magerko (2020), Ng et al. (2022), Sperling et al. (2024) — using structured criteria provided at orientation (FSL applicability, ethical components, classroompractice grounding, progression staging, bilingual context). This work will result in a structured comparison table + 500–800-word synthesis note with preliminary recommendations.\nSupervision for each position consists of a 90-minute orientation, weekly check-ins, and one 60minute mid-point review tied to first drafts of deliverables. At orientation, the supervisor will provide search parameters, deliverable templates, and evaluation criteria for tasks. Mandatory training and showcase preparation are managed by the AHL 3900 program.\nStudent Benefits and Research Training\nStudents participating in this project will contribute to an ongoing, SSHRC-funded national research initiative at its most formative stage and will be formally acknowledged in relevant project outputs and publications. The positions develop valuable research skills including experience helping to review the literature and build the documentary database for a research project, o ering direct preparation for graduate work in applied linguistics, language education, or education policy.\nSkills developed\nSystematic literature review and advanced reference management (Zotero)\nComparative analysis of conceptual and policy frameworks\nBilingual academic reading and synthesis ⁃Environmental and landscape scanning\nStakeholder mapping and partnership analysis\nAnnotated resource inventory development\nResearch Contribution\nStudents participating in this project will contribute to the Year 1 deliverables of a SSHRC-funded project and will be acknowledged in project publications and conference presentations. Consistent with the cumulative design of the DBIR methodology, the evidence base and practitioner insights assembled in Year 1 will inform subsequent co-design cycles. As such, students participating in this project will help shape the frameworks, the workshop content, the recruitment strategy, and the development of future AI literacy professional development modules for Ontario FSL teachers.\nReferences\nFishman, B., Penuel, W., Allen, A., Cheng, B., & Sabelli, N. (2013). Design-based implementation research: An emerging model for transforming the relationship of research and practice. National Society for the Study of Education, 112(2), 136–156.\nLe Bouthillier, J., Gérin-Lajoie, D., & Cormier, M. (2024). Bilingualism, language policy, and FSL education in Canada: Current challenges and future directions. Canadian Heritage / Patrimoine canadien.\nLong, D., & Magerko, B. (2020). What is AI literacy? Competencies and design considerations. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–16. https://doi.org/10.1145/3313831.3376727\nMiao, F., & Cukurova, M. (2024). AI competency framework for teachers. UNESCO. https://doi.org/10.54675/ZKPD3800\nNg, D. T. K., Leung, J. K. L., Chu, S. K. W., & Qiao, M. S. (2022). Defining AI literacy: An exploratory review of existing definitions and disc"
+  },
+  {
+   "url": "https://www.uottawa.ca/faculte-arts/programmes/premier-cycle/recherche-appliquee/projets-recherche/outils-ia-generative-apprentissage-bilingue-pratique-eleves-implications-pedagogiques",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculté des arts",
+    "department": "",
+    "name": "Faculté des arts",
+    "url": "https://www.uottawa.ca/faculte-arts/",
+    "prefix": "uottawa.ca/faculte-arts/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculte-arts/programmes/premier-cycle/recherche-appliquee/projets-recherche/outils-ia-generative-apprentissage-bilingue-pratique-eleves-implications-pedagogiques",
+   "kind": "html",
+   "title": "Outils d’IA générative et apprentissage bilingue : pratiques des élèves et implications pédagogiques | Faculté des arts",
+   "textLength": 6088,
+   "aiMentions": 25,
+   "policyWords": 2,
+   "text": "home Faculté des arts\nProgrammes de premier cycle\nRecherche appliquée (AHL 3900)\nProjets de recherche appliquée\nOutils d’IA générative et apprentissage bilingue : pratiques des élèves et implications pédagogiques (Capacité atteinte)\nAHL 3900 – Proposition de projet de recherche\nDescription du projet et objectifs\nLe projet porte sur la manière dont les étudiantes et étudiants de premier cycle d’une université bilingue utilisent les outils d’intelligence artificielle (IA) générative comme ChatGPT, Gemini, Claude ou Copilot pour réaliser leurs travaux universitaires en langue seconde. À l’Université d’Ottawa, l’enseignement et la prestation des services se déroulent en anglais et en français. C’est un milieu idéal pour les personnes qui souhaitent étudier comment l’IA est utilisée dans des contextes multilingues.\nDans le débat actuel sur l’emploi de l’IA générative en enseignement, on met souvent l’accent sur les risques (recours excessif à l’IA, atteinte à l’intégrité universitaire, etc.). Peu de données empiriques ont été recueillies jusqu’ici sur la manière dont les étudiantes et étudiants emploient couramment les outils en jeu. Notre projet vise à combler cette lacune en examinant de près les pratiques étudiantes et leurs effets sur l’apprentissage des langues.\nNous nous sommes fixé trois grands objectifs :\nPréciser comment les étudiantes et étudiants se servent des outils d’IA générative dans le cadre de tâches en langue seconde (rédaction, révision et lecture);\nDéterminer comment cette utilisation influe sur la qualité des éléments de langage produits, notamment sur le plan du vocabulaire, de la grammaire et de la clarté;\nCerner les cas d’utilisation efficace ou inefficace de l’IA générative, afin d’améliorer les pratiques pédagogiques en contexte d’enseignement bilingue.\nLes résultats alimenteront le débat sur l’emploi de l’IA générative dans l’enseignement supérieur et jetteront des lueurs sur l’enseignement des langues dans les établissements bilingues.\nApproches et méthodes de recherche\nLe projet s’appuiera sur une démarche méthodologique mixte et structurée, déployée en plusieurs étapes.\nLes étudiantes et étudiants procéderont d’abord à une revue de la littérature à partir d’un ensemble choisi de publications récentes portant sur l’IA générative utilisée en apprentissage des langues et en enseignement bilingue. Leurs résumés annotés contribueront à une synthèse commune des principaux constats.\nLa deuxième étape consistera à mener un sondage conçu par la professeure ou le professeur et visant à recueillir des données sur la façon dont les étudiantes et étudiants de premier cycle se servent de l’IA pour leurs travaux qui comportent une dimension linguistique (fréquence d’utilisation, types de tâches, et avantages et limitations perçus).\nAu cours de la troisième étape, les étudiantes et étudiants mèneront une étude contrôlée reposant sur des tâches. À l’aide de l’IA, les personnes participantes réaliseront de courtes tâches de rédaction et de révision, en anglais ou en français, dans un cadre défini. Les interactions avec les outils (requêtes et résultats) seront consignées et anonymisées.\nÀ la quatrième étape, les étudiantes et étudiants analyseront les données recueillies. Les résultats du sondage seront traités selon les méthodes de la statistique descriptive. Les données portant sur les tâches seront analysées après codage qualitatif; les catégories retenues seront la correction des erreurs, le paraphrasage, la production d’idées et la traduction. Les étudiantes et étudiants compareront les rédactions initiales et les versions obtenues après recours à l’IA, afin de déterminer comment la qualité a évolué sur le plan linguistique.\nPour terminer, les étudiantes et étudiants synthétiseront les résultats et les examineront à la lumière de la littérature, puis se pencheront sur les différences d’utilisation de l’anglais et du français et sur la manière dont les personnes qui utilisent l’IA passent d’une langue à l’autre.\nToutes les activités prévues sont conformes aux balises éthiques en place. Au début du projet, les personnes participantes suivront une formation en éthique de la recherche. Elles disposeront également d’un encadrement structuré, de modèles et d’une rétroaction régulière tout au long du projet.\nCompétences développées\nLes personnes qui contribueront au projet se familiariseront avec un protocole de recherche intégral (revue de la littérature, collecte des données, analyse et interprétation). Elles perfectionneront leurs aptitudes à la synthèse de sources universitaires, à l’utilisation d’ensembles de données structurés et à l’application de méthodes de codage qualitatif. Le sondage leur permettra aussi d’acquérir des aptitudes de base grâce à l’analyse quantitative des données.\nLes personnes participantes renforceront ainsi leur sens critique à l’égard des outils numériques. Elles examineront comment l’IA générative influe sur l’apprentissage et sur la production du langage, pour en déterminer les atouts comme les limites.\nLes étudiantes et étudiants amélioreront également leurs aptitudes à la communication en présentant leurs résultats oralement et sous forme écrite. Puisque l’environnement bilingue incite à utiliser aussi bien des documents en anglais que des documents en français, les personnes participantes pourront se servir des deux langues à la fois si les circonstances s’y prêtent.\nRépartition des 90 heures d’activités\nActivité\nNombre d’heures\nOrientation et formation initiales (éthique de recherche, structure du projet, outils)\n10\nRevue de la littérature et résumés annotés\n15\nMise en œuvre du sondage et recrutement des personnes participantes\n8\nCollecte de données (sondage et étude axée sur les tâches)\n18\nAnalyse qualitative et quantitative des données\n17\nRencontres hebdomadaires avec l’équipe de recherche\n12\nPréparation et présentation du rapport final\n10\nTotal\n90\nLe total comprend 78 heures consacrées aux recherches indépendantes et 12 heures de rencontres "
+  },
+  {
+   "url": "https://www.uottawa.ca/faculty-arts/programs/undergraduate/research-in-practice/research-projects/generative-ai-tools-bilingual-language-learning-student-practices-pedagogical-implications",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculty of Arts",
+    "department": "",
+    "name": "Faculty of Arts",
+    "url": "https://www.uottawa.ca/faculty-arts/",
+    "prefix": "uottawa.ca/faculty-arts/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculty-arts/programs/undergraduate/research-in-practice/research-projects/generative-ai-tools-bilingual-language-learning-student-practices-pedagogical-implications",
+   "kind": "html",
+   "title": "Generative AI Tools and Bilingual Language Learning: Student Practices and Pedagogical Implications | Faculty of Arts",
+   "textLength": 4880,
+   "aiMentions": 19,
+   "policyWords": 2,
+   "text": "home Faculty of Arts\nUndergraduate programs\nResearch in Practice (AHL 3900)\nResearch in Practice Projects\nGenerative AI Tools and Bilingual Language Learning: Student Practices and Pedagogical Implications (Capacity reached)\nAHL3900 project description\nResearch Project Description and Objectives\nThis project examines how undergraduate students use generative artificial intelligence (GenAI) tools such as ChatGPT, Gemini, Claude, and Copilot when completing academic work in a second language within a bilingual university environment. At the University of Ottawa, students study in a context where English and French coexist across programs and services. This setting offers a strong opportunity to explore how AI tools are used across languages.\nCurrent discussions about GenAI in education often emphasize risks such as overreliance or academic integrity. There is still limited empirical evidence on how students use these tools in their everyday learning. This project addresses that gap through a close examination of student practices and their effects on language development.\nThe project has three main objectives:\nDocument how students use GenAI tools when completing academic tasks in a second language, including writing, revising, and reading.\nEvaluate how this use affects the quality of student language production, with attention to vocabulary, grammatical accuracy, and clarity.\nIdentify effective and ineffective uses of GenAI in order to inform pedagogical practices in bilingual language education.\nThe results will contribute to current discussions about GenAI in higher education and will be directly relevant to language teaching in bilingual institutions.\nResearch Approaches and Methods\nThe project follows a structured mixed-methods design carried out in several stages.\nIn the first stage, students complete a targeted literature review using a curated set of recent publications on GenAI in language learning and bilingual education. They produce annotated summaries and contribute to a shared synthesis of key findings.\nIn the second stage, students administer a survey designed in advance by the instructor. The survey gathers data on how undergraduate students use AI tools for language-related academic work, including frequency of use, types of tasks, and perceived benefits and limitations.\nIn the third stage, students conduct a controlled, task-based study. Participants complete short writing and revision tasks in either English or French using AI tools under defined conditions. Interactions with the GenAI systems, including prompts and outputs, are collected and anonymized.\nIn the fourth stage, students analyze the data. Survey results are processed using descriptive statistics. Task-based data are examined through qualitative coding with predefined categories such as error correction, paraphrasing, idea generation, and translation. Students compare initial drafts with AI-assisted versions to assess changes in linguistic quality.\nIn the final stage, students synthesize their findings and relate them to the literature. The analysis focuses on differences between English and French use and on how students move between the two languages when working with GenAI tools.\nAll activities follow established ethical guidelines. Students receive training in research ethics at the beginning of the project. They also receive structured guidance, templates, and regular feedback throughout.\nSkills Students Will Acquire\nStudents gain experience with the full research process, from reviewing literature to collecting, analyzing, and interpreting data. They develop skills in synthesizing academic sources, working with structured datasets, and applying qualitative coding methods. The project also introduces basic quantitative skills through the analysis of survey data.\nThe project strengthens students’ ability to evaluate digital tools critically. Students examine how GenAI affects learning and language production and identify both strengths and limitations.\nStudents also develop communication skills through written and oral presentation of their findings. The bilingual context encourages engagement with both English and French materials, and students may use both languages where appropriate.\nBreakdown of the 90 Hours of Student Activities\nActivity\nHours\nInitial orientation and training (research ethics, project structure, tools)\n10\nLiterature review and annotated summaries\n15\nImplementation of survey and recruitment of participants\n8\nData collection (survey and task-based study)\n18\nData analysis (qualitative and quantitative)\n17\nWeekly meetings with the research team\n12\nPreparation of final report and presentation\n10\nTotal\n90\nOf the 90 hours, 78 hours are allocated to independent research activities and 12 hours to meetings with the research team. This distribution falls within the expected range for the course."
+  },
+  {
+   "url": "https://www.uottawa.ca/faculte-arts/programmes/premier-cycle/recherche-appliquee/projets-recherche/litteratie-intelligence-artificielle-enseignants-francais-seconde-langue-donnees-probantes-pratiques-emergentes",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "Faculté des arts",
+    "department": "",
+    "name": "Faculté des arts",
+    "url": "https://www.uottawa.ca/faculte-arts/",
+    "prefix": "uottawa.ca/faculte-arts/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uottawa.ca/faculte-arts/programmes/premier-cycle/recherche-appliquee/projets-recherche/litteratie-intelligence-artificielle-enseignants-francais-seconde-langue-donnees-probantes-pratiques-emergentes",
+   "kind": "html",
+   "title": "Littératie en intelligence artificielle pour les enseignants de français langue seconde : données probantes et pratiques émergentes | Faculté des arts",
+   "textLength": 7930,
+   "aiMentions": 24,
+   "policyWords": 3,
+   "text": "home Faculté des arts\nProgrammes de premier cycle\nRecherche appliquée (AHL 3900)\nProjets de recherche appliquée\nLittératie en intelligence artificielle pour les enseignants de français langue seconde : données probantes et pratiques émergentes\nAHL 3900 – Proposition de projet de recherche\nDescription du projet\nL’essor rapide d’outils d’intelligence artificielle (IA) accessibles au public exige que l’on s’empresse de doter le personnel enseignant des connaissances, des compétences et de la conscience éthique nécessaires pour que l’IA soit intégrée de façon responsable et efficace à leurs pratiques pédagogiques (L. Kohnke et coll., 2025; R. Sperling et coll., 2024). Dans les écoles canadiennes, les enseignantes et enseignants de français langue seconde (FLS) disposent de peu de ressources en matière de perfectionnement professionnel et d’IA, et celles qui existent tiennent rarement compte de leur contexte linguistique, pédagogique et bilingue. Ce projet de cinq ans financé par le Conseil de recherches en sciences humaines (CRSH) vise à combler ces lacunes en concevant conjointement, avec des enseignantes et enseignants de FLS de l’Ontario et du Québec, des modules de perfectionnement professionnel sur l’IA qui s’appuient sur les théories socioculturelles de l’apprentissage (J. Lantolf, 2015; L. Vygotsky, 1986), la méthodologie de recherche sur la mise en œuvre fondée sur la conception (B. Fishman et coll., 2013) et le Référentiel de compétences en IA pour les enseignants de l’UNESCO (F. Miao et M. Cukurova, 2024). Ce projet s’appuiera sur l’article de D. Long et de B. Magerko (2020) pour définir la littératie en IA comme un ensemble de compétences qui permettent d’évaluer les technologies d’IA de manière critique, de communiquer et de collaborer efficacement avec l’IA, et d’utiliser les outils d’IA dans des contextes pédagogiques et professionnels.\nPour la première année du projet, deux axes de recherche ont été définis pour répondre aux questions suivantes : Que nous apprend la recherche sur la littératie en IA dans le domaine de l’enseignement des langues? Quels cadres de compétences en matière de littératie en IA semblent le mieux s’adapter au contexte de l’enseignement du FLS? Quels outils de sondage peuvent être utilisés pour évaluer les besoins en matière de littératie en IA des enseignantes et enseignants de FLS? Les enseignantes et enseignants en FLS de l’Ontario disposent de quelles ressources et de quels réseaux professionnels relatifs à la littératie en IA?\nAperçu des postes ouverts aux étudiantes et étudiants – Option 1\nTitre\nRevue de publications savantes\nPriorités\nDonnées scientifiques, cadres de compétences, outils de sondage, ressources sur la littératie en IA\nPrincipaux documents à produire\nBase de données Zotero annotée, synthèse, base de données Excel, comparaison des cadres de compétences et rapport final\nRecherche\n70 heures\nSupervision et programme\n30 heures\nTotal\n100 heures\nLes travaux nécessiteront un examen systématique des publications parues entre 2018 et 2026 en anglais et en français portant sur la littératie en IA dans le contexte de l’enseignement des langues, qui sont principalement axées sur les enseignantes et enseignants de FSL au Canada. Ils s’appuieront sur les bases de données qui seront sélectionnées en collaboration avec le superviseur de recherche (p. ex., ERIC, PsycINFO, Google Scholar, CAIRN). Les étudiantes et étudiants devront créer une base de données Zotero annotée qui comporte au moins 60 sources et rédiger une synthèse de 1 500 à 2 000 mots sur les questions de recherche qui leur seront attribuées. Il leur faudra également recenser et comparer les principaux cadres de compétence du personnel enseignant pour la littératie en IA [p. ex., les articles de l’UNESCO (F. Miao et M. Cukurova, 2024), de D. Long et de B. Magerko (2020), de D. T. K. Ng et coll. (2021), et de R. Sperling et coll. (2024)] en utilisant la structure et les critères fournis lors de la séance d’orientation (applicable à l’enseignement du FSL, aspects éthiques, pratique en classe, étapes de progression, contexte bilingue). Ces travaux serviront à produire un tableau comparatif structuré ainsi qu’une synthèse de 500 à 800 mots assortie de recommandations préliminaires.\nPour chaque poste, le volet de supervision comprend une séance d’orientation de 90 minutes, des rencontres hebdomadaires et un bilan de mi-parcours de 60 minutes consacré aux premières versions des livrables. Lors de la séance d’orientation, le superviseur fournira les paramètres de recherche, les modèles de livrables et les critères d’évaluation des travaux. La formation obligatoire et la préparation aux présentations sont gérées par le programme AHL 3900.\nAvantages pour les étudiantes et étudiants et formation en recherche\nLes étudiantes et étudiants qui prendront part à ce projet de recherche contribueront au stade préparatoire d’une initiative nationale en cours financée par le CRSH. De plus, on reconnaîtra officiellement leur contribution dans les résultats et les publications issus du projet. Les titulaires de ces postes pourront acquérir de précieuses compétences en recherche, notamment en participant à l’analyse de publications savantes et à la constitution d’une base de données documentaire pour un projet de recherche, ce qui les préparera aux études supérieures en linguistique appliquée, en enseignement des langues ou en politique dans le domaine de l’éducation.\nCompétences développées\nExamen systématique des publications savantes et gestion avancée des références (Zotero)\nAnalyse comparative de cadres conceptuels et politiques\nLecture et synthèse de documents universitaires en anglais et en français\nAnalyse de l’environnement et du contexte\nCartographie des parties prenantes et analyse des partenariats\nÉlaboration d’un répertoire de ressources annoté\nContributions de recherches\nLes étudiantes et étudiants participants contribueront aux livrables de la première année d’un projet financé par le CRSH et l"
+  }
+ ]
+}

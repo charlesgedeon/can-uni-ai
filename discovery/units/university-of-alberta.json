@@ -1,0 +1,155 @@
+{
+ "institution": "University of Alberta",
+ "province": "Alberta",
+ "base": "https://www.ualberta.ca/",
+ "requests": 112,
+ "directoryPages": [
+  "https://www.ualberta.ca/en/index.html",
+  "https://www.ualberta.ca/en/faculties/index.html",
+  "https://www.ualberta.ca/en/education/programs/english-language-school/index.html"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "English Language School",
+   "department": "",
+   "name": "English Language School",
+   "url": "https://www.ualberta.ca/en/education/programs/english-language-school/index.html",
+   "prefix": "ualberta.ca/en/education/programs/english-language-school/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Health Sciences",
+   "department": "",
+   "name": "College of Health Sciences",
+   "url": "https://www.ualberta.ca/en/health-sciences/index.html",
+   "prefix": "ualberta.ca/en/health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Natural + Applied Sciences",
+   "department": "",
+   "name": "College of Natural + Applied Sciences",
+   "url": "https://www.ualberta.ca/en/natural-applied-sciences/index.html",
+   "prefix": "ualberta.ca/en/natural-applied-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Social Sciences + Humanities",
+   "department": "",
+   "name": "College of Social Sciences + Humanities",
+   "url": "https://www.ualberta.ca/en/social-sciences-humanities/index.html",
+   "prefix": "ualberta.ca/en/social-sciences-humanities/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Health",
+   "department": "",
+   "name": "School of Public Health",
+   "url": "https://www.ualberta.ca/en/public-health/index.html",
+   "prefix": "ualberta.ca/en/public-health/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.ualberta.ca/en/education/index.html",
+   "prefix": "ualberta.ca/en/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Moving Forward: Faculty of Education Restructure",
+   "department": "",
+   "name": "Moving Forward: Faculty of Education Restructure",
+   "url": "https://www.ualberta.ca/en/education/about-us/moving-forward/index.html",
+   "prefix": "ualberta.ca/en/education/about-us/moving-forward/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Aboriginal Teacher Education Program",
+   "name": "Aboriginal Teacher Education Program",
+   "url": "https://www.ualberta.ca/en/aboriginal-teacher-education-program/index.html",
+   "prefix": "ualberta.ca/en/aboriginal-teacher-education-program/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of Social Sciences and Humanities",
+   "department": "",
+   "name": "College of Social Sciences and Humanities",
+   "url": "https://www.ualberta.ca/social-sciences-humanities/index.html",
+   "prefix": "ualberta.ca/social-sciences-humanities/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Health",
+   "department": "",
+   "name": "School of Public Health",
+   "url": "https://www.ualberta.ca/public-health/index.html",
+   "prefix": "ualberta.ca/public-health/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Public Health",
+   "department": "MPH in General Public Health Program",
+   "name": "MPH in General Public Health Program",
+   "url": "https://www.ualberta.ca/en/public-health/programs/mph-programs/index.html",
+   "prefix": "ualberta.ca/en/public-health/programs/mph-programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Health Students' Association",
+   "department": "",
+   "name": "School of Public Health Students' Association",
+   "url": "https://www.ualberta.ca/en/public-health/student-resources/school-of-public-health-students-association.html",
+   "prefix": "ualberta.ca/en/public-health/student-resources/school-of-public-health-students-association/"
+  }
+ ],
+ "scannedUnits": 10,
+ "aiUrlsInUnits": 3,
+ "candidates": [
+  {
+   "url": "https://www.ualberta.ca/en/health-sciences/research/ai-and-health-hub/index.html",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "College of Health Sciences",
+    "department": "",
+    "name": "College of Health Sciences",
+    "url": "https://www.ualberta.ca/en/health-sciences/index.html",
+    "prefix": "ualberta.ca/en/health-sciences/"
+   },
+   "how": "unit page",
+   "anchor": "AI + Health Hub",
+   "status": 200,
+   "finalUrl": "https://www.ualberta.ca/en/health-sciences/research/ai-and-health-hub/index.html",
+   "kind": "html",
+   "title": "AI + Health Hub | College of Health Sciences",
+   "textLength": 9052,
+   "aiMentions": 55,
+   "policyWords": 1,
+   "text": "Home\nOffice of Research\nAI + Health Hub\nAI + Health Hub\nA diverse, interdisciplinary and collaborative community working towards a future where AI fundamentally transforms healthcare to be equitable, achieves optimal health outcomes and minimizes harm, guided by societal perspectives and fostering trust and responsibility.\nThe UA graphic draws on Womb Axis — a work by artist and Hub member Marilène Oliver that explores embodiment through CT imaging data.\nThis design reflects the AI + Health Hub’s values of community, interdisciplinarity and innovation.\nLearn more about Womb Axis and Marilène’s work\nThe AI + Health Hub is a dedicated group of faculty, staff and students with a passion for transforming how we achieve meaningful impact in areas of global excellence of health, well-being and artificial intelligence.\nThe University of Alberta is a global leader in artificial intelligence with relationships with Canada’s top AI institutions. The AI + Health Hub will serve as a space where health data will be used to improve preventative medicine, diagnostics, access to remote and underserved populations and to support innovative research through digital health and AI.\nOur purpose\nTo improve health equity and access to care and in so doing improve health outcomes for rural, remote and marginalized communities through thoughtful discovery, development and application of responsible artificial intelligence.\nOur Goal\nTo bridge the gap between academic research and clinical deployment of AI and digital tools for precision health.\nWhat we do\nBring together traditional and non-traditional academic and clinician partners in research and education.\nFoster critical dialogue about responsible and ethical AI development and application.\nSupport partnerships with industry in the AI health space.\nSeek funding for workshops and seminars.\nOffer opportunities to students and early career researchers.\nThe AI + Health Hub\nEvents\nGairdner Alberta Partnered AI + Health Research Symposium\nDiscovery to Delivery: Advancing AI in Health Research\nSept. 24-25, 2026 | Edmonton, AB\nA two-day event convening global leaders in artificial intelligence, biomedical sciences, translational medicine, and clinical innovation, the symposium will explore how AI is transforming human health and health care systems in Alberta and beyond.\nLEARN MORE\nResearch\nWe engage in the development and implementation of AI technologies using transdisciplinary approaches and catalyze collaborative research and enhancing research capacity that aligns with the key pillars and purpose of improving access to care. The AI + Health Hub works to facilitate scholarship and knowledge exchange between researchers, emerging talent, our partners, granting agencies and industry.\nThe AI + Health Hub has launched an annual seed grant competition for its members. Thanks to funding from the Henry Gusse Family Foundation, two projects will be funded each year to support research collaboration and advance health equity and access through the use of artificial intelligence and machine learning technologies.\nCongratulations to the 2026 AI + Health Hub Seed Grant Recipients:\nDr. Francois Bolduc (FoMD): Training the next generation of health professionals for precision medicine using artificial intelligence\nDr. Sophia Pin (FoMD): AI-Enabled Clinical Trial Matching to Improve Enrollment Equity for Gynecologic Oncology Patients\nInnovation and Industry\nWe will deploy clinical digital health tools to best serve our communities through innovation and AI excellence. The Hub will partner local startups and industry with researchers across the University of Alberta to develop and validate health innovations\nThe AI + Health Hub reflects the provincial priorities of strengthening the health care system and providing Albertans with access to world-class health care. The Hub will support the mandates set forth by the Alberta Ministry of Health and Ministry of Technology and Innovation to become leaders in innovation and developing government-wide digital strategies. Federal and provincial investment in building home-grown computing facilities for AI development will help support the success of the AI + Health Hub.\nEducation + Awareness\nEducation is a key pillar of the AI + Health Hub’s purpose. We are engaged in attracting top talent, educating the future workforce, developing and retaining highly qualified personnel and training the next generation of leaders.\nWe have a strong relationship with the Alberta Machine Intelligence Institute (amii) who helps support research, improve AI literacy, provide foundational training and career opportunities through their AI Career Accelerator, Talent Pipeline and internship and residency programs.\nAre you ready to become a part of our growing community?\nMembership Criteria\nTo become an AI + Health Hub Member, you:\nAre a University of Alberta faculty, support staff, trainee or student\nHave research interests in AI/ML and a health-related field.\nAgree to participate in Hub events (e.g. research days, seminars).\nConsent to receive our newsletters.\nWhy become a member?\nConnect with a vibrant community of researchers, clinicians and partners\nAccess funding opportunities and event updates\nReceive support for industry partnerships in AI and health\nNot a member of the U of A? Reach out to us to discuss partnerships and collaborations.\nHave questions? Contact AIHealthHub@ualberta.ca .\nBecome a member!\nAI + Health Hub Launch\nThe AI + Health Hub officially launched on May 20, 2025, at 4:30 p.m. Watch the event video to discover how AI is transforming health equity and improving outcomes—both in our community and globally.\nContact\nTo explore partnership opportunities or learn more about the AI + Health Hub, please contact us below:\nNewsletter\nAI Health Hub Newsletter\nSign up to receive monthly newsletters, event announcements, student and funding opportunities from the AI + Health Hub.\nSubscribe\nNews\nHealth And Wellness, Society and Culture, Science and "
+  },
+  {
+   "url": "https://www.ualberta.ca/en/health-sciences/research/regenerative-medicine-hub.html",
+   "unit": {
+    "level": "Faculty or School",
+    "faculty": "College of Health Sciences",
+    "department": "",
+    "name": "College of Health Sciences",
+    "url": "https://www.ualberta.ca/en/health-sciences/index.html",
+    "prefix": "ualberta.ca/en/health-sciences/"
+   },
+   "how": "unit page",
+   "anchor": "Regenerative Medicine Hub",
+   "status": 200,
+   "finalUrl": "https://www.ualberta.ca/en/health-sciences/research/regenerative-medicine-hub.html",
+   "kind": "html",
+   "title": "Regenerative Medicine Hub | College of Health Sciences",
+   "textLength": 2499,
+   "aiMentions": 7,
+   "policyWords": 1,
+   "text": "Home\nOffice of Research\nRegenerative Medicine Hub\nRegenerative Medicine Hub\nImage from Voronova Lab, University of Alberta\nRegenerative medicine focuses on developing groundbreaking treatments that repair the root causes of diseases, rather than alleviating symptoms. By using natural or bioengineered cells and molecules, assistive devices, and advanced engineering platforms paired with cutting-edge technology, it offers the potential to halt chronic disease progression or eliminate diseases at their source.\nGetting to the root cause of disease.\nThe Regenerative Medicine Hub is an interdisciplinary developing groundbreaking treatments that repair the root causes of diseases, rather than alleviating symptoms. Join us in our mission to halt chronic disease progression and eliminate diseases at their source.\nOur Goals\nInterdisciplinary Integration\nBridge biomedical academic and clinical research with critical broader disciplines — including health economics, rehabilitation, nursing, kinesiology, health law & ethics, commercialization and sociology — to address chronic conditions and associated disabilities.\nNetwork Development and Training\nForm an integrated network connecting researchers, educators, healthcare professionals, health system administrators, community and industry partners and policy makers. This network will support the training of Highly Qualified Personnel (HQP) and assemble interdisciplinary teams to address complex health challenges.\nTranslation and Commercial Acceleration\nServe as a centralized platform enabling University of Alberta researchers to move foundational health discoveries through Technology Readiness Levels (TRLs) toward commercialization and broad clinical adoption.\nAre you ready to become a part of our growing community?\nWhy become a member?\nConnect with a vibrant community of researchers, clinicians and partners\nAccess funding opportunities and event updates\nHub Membership Criteria\nThe Regenerative Medicine Hub membership is open to those who:\nHave research interests in an area related to Regenerative Medicine.\nUniversity of Alberta faculty member, clinician, support staff, trainee or student.\nNot a member of the U of A? Reach out to us to discuss partnerships and collaborations.\nExpress your interest here to join the hub\nContact RegenMedHub@ualberta.ca to join the Regenerative Medicine Hub!\nGiving\nYour gift can turn hope into healing, bringing better treatments and brighter futures to people living with disease.\nGive today"
+  }
+ ]
+}

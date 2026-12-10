@@ -1,0 +1,451 @@
+{
+ "institution": "Acadia University",
+ "province": "Nova Scotia",
+ "base": "https://www2.acadiau.ca/",
+ "requests": 124,
+ "directoryPages": [
+  "https://www2.acadiau.ca/home.html",
+  "https://www2.acadiau.ca/academics.html",
+  "https://www2.acadiau.ca/about-acadia/leadership/vice-president-academic-671/faculty-librarian-offerings.html",
+  "https://www2.acadiau.ca/research.html",
+  "https://www2.acadiau.ca/student-services/accessible-learning-services/faculty-support.html",
+  "https://www2.acadiau.ca/online/faculty.html"
+ ],
+ "units": [
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "TESOL Program",
+   "name": "TESOL Program",
+   "url": "https://tesol.acadiau.ca/",
+   "prefix": "tesol.acadiau.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Post-Care Tuition Waiver Program",
+   "name": "Post-Care Tuition Waiver Program",
+   "url": "https://www2.acadiau.ca/student-services/scholarships-financial-aid/future-students/postcare_waiver_program.html",
+   "prefix": "www2.acadiau.ca/student-services/scholarships-financial-aid/future-students/postcare_waiver_program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Grocery Shuttle Program",
+   "name": "Grocery Shuttle Program",
+   "url": "https://www2.acadiau.ca/international/current-students/grocery-shuttle-program.html",
+   "prefix": "www2.acadiau.ca/international/current-students/grocery-shuttle-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "International Student Employment Program",
+   "name": "International Student Employment Program",
+   "url": "https://cel.acadiau.ca/international-student-employment-program-students.html",
+   "prefix": "cel.acadiau.ca/international-student-employment-program-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Co-op program",
+   "name": "Co-op program",
+   "url": "https://co-op.acadiau.ca/",
+   "prefix": "co-op.acadiau.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Applied Bioscience (BSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Applied Bioscience (BSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/bioscience.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/bioscience/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Biology (BSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Biology (BSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/biology.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/biology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Administration (BBA) Faculty of Professional Studies",
+   "department": "",
+   "name": "Business Administration (BBA) Faculty of Professional Studies",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/business-administration.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/business-administration/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Chemistry (BASc, CAS) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Chemistry (BASc, CAS) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/chemistry.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/chemistry/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Classical Studies (BA) Faculty of Arts",
+   "department": "",
+   "name": "Classical Studies (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/classics.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/classics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Community Development (BCD) Faculty of Professional Studies",
+   "department": "",
+   "name": "Community Development (BCD) Faculty of Professional Studies",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/community-development.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/community-development/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Computer Science (BCS, BACS, BSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Computer Science (BCS, BACS, BSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/computer-science.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/computer-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Creative Arts (BA) Faculty of Arts",
+   "department": "",
+   "name": "Creative Arts (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/creative-arts.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/creative-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Economics (BA) Faculty of Arts",
+   "department": "",
+   "name": "Economics (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/economics.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/economics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Education (BEd) Faculty of Professional Studies",
+   "department": "",
+   "name": "Education (BEd) Faculty of Professional Studies",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/education.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Engineering (BASc, CAS) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Engineering (BASc, CAS) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/engineering-applied-science.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/engineering-applied-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "English (BA) Faculty of Arts",
+   "department": "",
+   "name": "English (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/english.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/english/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Environmental & Sustainability Studies (BA, BCD) Faculty of Arts",
+   "department": "",
+   "name": "Environmental & Sustainability Studies (BA, BCD) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/environmental-sustainability-studies.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/environmental-sustainability-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Environmental Geoscience (BSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Environmental Geoscience (BSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/environmental-geoscience.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/environmental-geoscience/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Environmental Science (BSc) Faculty of Pure & Applied Studies",
+   "department": "",
+   "name": "Environmental Science (BSc) Faculty of Pure & Applied Studies",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/environmental-science.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/environmental-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "French (BA) Faculty of Arts",
+   "department": "",
+   "name": "French (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/french.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/french/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Geology (BSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Geology (BSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/geology.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/geology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "History (BA) Faculty of Arts",
+   "department": "",
+   "name": "History (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/history.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/history/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Kinesiology (BKin) Faculty of Professional Studies",
+   "department": "",
+   "name": "Kinesiology (BKin) Faculty of Professional Studies",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/kinesiology.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/kinesiology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Law and Society (BA) Faculty of Arts",
+   "department": "",
+   "name": "Law and Society (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/law-and-society.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/law-and-society/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Mathematics & Statistics (BSc, BA) Faculty of Pure & Applied Science",
+   "department": "",
+   "name": "Mathematics & Statistics (BSc, BA) Faculty of Pure & Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/mathematics-and-statistics.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/mathematics-and-statistics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Mathematics Education (Integrated BSc + BEd) Faculty of Pure & Applied Science",
+   "department": "",
+   "name": "Mathematics Education (Integrated BSc + BEd) Faculty of Pure & Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/mathematics-education.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/mathematics-education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Music (BM, BAM) Faculty of Professional Studies",
+   "department": "",
+   "name": "Music (BM, BAM) Faculty of Professional Studies",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/music.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/music/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Nursing (BScN) Faculty of Professional Studies",
+   "department": "",
+   "name": "Nursing (BScN) Faculty of Professional Studies",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/nursing.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Nutrition & Dietetics (BSN) Faculty of Pure & Applied Studies",
+   "department": "",
+   "name": "Nutrition & Dietetics (BSN) Faculty of Pure & Applied Studies",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/nutrition-dietetics.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/nutrition-dietetics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Philosophy (BA) Faculty of Arts",
+   "department": "",
+   "name": "Philosophy (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/philosophy.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/philosophy/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Physics (BSc) Faculty of Pure & Applied Science",
+   "department": "",
+   "name": "Physics (BSc) Faculty of Pure & Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/physics.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/physics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Politics (BA) Faculty of Arts",
+   "department": "",
+   "name": "Politics (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/politics.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/politics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Psychology (BSc, BA) Faculty of Pure & Applied Science",
+   "department": "",
+   "name": "Psychology (BSc, BA) Faculty of Pure & Applied Science",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/psychology.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/psychology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Sociology (BA) Faculty of Arts",
+   "department": "",
+   "name": "Sociology (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/sociology.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/sociology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Women's & Gender Studies (BA) Faculty of Arts",
+   "department": "",
+   "name": "Women's & Gender Studies (BA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/undergraduate/womens-gender.html",
+   "prefix": "www2.acadiau.ca/academics/undergraduate/womens-gender/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Applied Geomatics (MSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Applied Geomatics (MSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/graduate/applied-geomatics.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/applied-geomatics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Applied Kinesiology (MAK) Faculty of Professional Studies",
+   "department": "",
+   "name": "Applied Kinesiology (MAK) Faculty of Professional Studies",
+   "url": "https://www2.acadiau.ca/academics/graduate/applied-kinesiology.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/applied-kinesiology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Biology (MSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Biology (MSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/graduate/biology.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/biology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Chemistry (MSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Chemistry (MSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/graduate/chemistry.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/chemistry/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Community Development (MCD) Faculty of Professional Studies",
+   "department": "",
+   "name": "Community Development (MCD) Faculty of Professional Studies",
+   "url": "https://www2.acadiau.ca/academics/graduate/community-development.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/community-development/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Computer Science (MSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Computer Science (MSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/graduate/computer-science.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/computer-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Education (MEd) Faculty of Professional Studies",
+   "department": "",
+   "name": "Education (MEd) Faculty of Professional Studies",
+   "url": "https://med.acadiau.ca/home.html",
+   "prefix": "med.acadiau.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "English (MA) Faculty of Arts",
+   "department": "",
+   "name": "English (MA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/graduate/english.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/english/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Environmental Science (MSc) Faculty of Pure & Applied Studies",
+   "department": "",
+   "name": "Environmental Science (MSc) Faculty of Pure & Applied Studies",
+   "url": "https://www2.acadiau.ca/academics/graduate/environmental-science.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/environmental-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Geology (MSc) Faculty of Pure and Applied Science",
+   "department": "",
+   "name": "Geology (MSc) Faculty of Pure and Applied Science",
+   "url": "https://www2.acadiau.ca/academics/graduate/geology.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/geology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Mathematics & Statistics (MSc) Faculty of Pure & Applied Science",
+   "department": "",
+   "name": "Mathematics & Statistics (MSc) Faculty of Pure & Applied Science",
+   "url": "https://www2.acadiau.ca/academics/graduate/mathematics-and-statistics.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/mathematics-and-statistics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Politics (MA) Faculty of Arts",
+   "department": "",
+   "name": "Politics (MA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/graduate/politics.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/politics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Psychology (MSc) Faculty of Pure & Applied Science",
+   "department": "",
+   "name": "Psychology (MSc) Faculty of Pure & Applied Science",
+   "url": "https://www2.acadiau.ca/academics/graduate/psychology.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/psychology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Social & Political Thought (MA) Faculty of Arts",
+   "department": "",
+   "name": "Social & Political Thought (MA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/graduate/social-political-thought.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/social-political-thought/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Sociology (MA) Faculty of Arts",
+   "department": "",
+   "name": "Sociology (MA) Faculty of Arts",
+   "url": "https://www2.acadiau.ca/academics/graduate/sociology.html",
+   "prefix": "www2.acadiau.ca/academics/graduate/sociology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Environmental Geoscience (BSc) Faculty of Pure and Applied Science",
+   "department": "Visit the Earth and Environmental Science Department",
+   "name": "Visit the Earth and Environmental Science Department",
+   "url": "https://ees.acadiau.ca/",
+   "prefix": "ees.acadiau.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Physics (BSc) Faculty of Pure & Applied Science",
+   "department": "Visit the Physics Department",
+   "name": "Visit the Physics Department",
+   "url": "https://physics.acadiau.ca/",
+   "prefix": "physics.acadiau.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Psychology (BSc, BA) Faculty of Pure & Applied Science",
+   "department": "Visit the Psychology Department",
+   "name": "Visit the Psychology Department",
+   "url": "https://psychology.acadiau.ca/",
+   "prefix": "psychology.acadiau.ca/"
+  }
+ ],
+ "scannedUnits": 38,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}
