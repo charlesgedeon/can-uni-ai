@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Canadian University AI: weekly updates</title>
+<link>https://canuniai.ca/updates.html</link>
+<atom:link href="https://canuniai.ca/updates.xml" rel="self" type="application/rss+xml"/>
+<description>What changed in Canadian universities' public guidance on generative AI, week by week.</description>
+<language>en-ca</language>
+<lastBuildDate>Wed, 09 Dec 2026 12:00:00 GMT</lastBuildDate>
+<item>
+<title>Week of December 7, 2026: 4 universities changed their AI guidance</title>
+<link>https://canuniai.ca/updates.html#week-2026-12-07</link>
+<guid isPermaLink="false">canuniai-week-2026-12-07</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<description>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;McGill University&lt;/strong&gt;: McGill&amp;#39;s teaching page now opens by saying no McGill policy or guideline requires or recommends that instructors use generative AI, and links to recommendations approved by the Academic Policy Committee. It adds examples of instructor uses and reflection questions, and drops its table of approved and unapproved tools. &lt;a href=&quot;https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning&quot;&gt;Source page&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Algoma University&lt;/strong&gt;: Algoma&amp;#39;s library AI page now links to a downloadable set of AI guidelines for researchers. &lt;a href=&quot;https://library.algomau.ca/ai-resources/&quot;&gt;Source page&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Mount Royal University&lt;/strong&gt;: Mount Royal will turn off Turnitin&amp;#39;s AI detection feature on January 1, 2027, keeps its plagiarism checking, and asks instructors not to use any AI detection tools. The page also points instructors to support for redesigning assessment and gives recommended course outline wording on Turnitin. &lt;a href=&quot;https://www.mtroyal.ca/AboutMountRoyal/TeachingLearning/AcademicDevelopmentCentre/ClassroomAndCurriculum/artificial-intelligence.htm&quot;&gt;Source page&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;McMaster University&lt;/strong&gt;: McMaster added a case study on using a course-specific AI simulation to teach financial decision-making in two undergraduate business courses. &lt;a href=&quot;https://mi.mcmaster.ca/generative-artificial-intelligence-in-teaching-and-learning/&quot;&gt;Source page&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;em&gt;Summaries are written by AI from the changed text. The exact wording is on the Updates page.&lt;/em&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>December scan: guidance found at 14 more institutions</title>
+<link>https://canuniai.ca/updates.html#found-2026-12-03</link>
+<guid isPermaLink="false">canuniai-found-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+<description>&lt;p&gt;A full scan of all 98 institutions found public guidance on generative AI at 14 that had none listed before: Acadia, Athabasca, Brandon, BCIT, Cape Breton, HEC Montréal, INRS, Laurentian, Nicola Valley Institute of Technology, SAIT, TÉLUQ, Trinity Western, Université du Québec à Rimouski and Yorkville. That brought the total to 75 institutions. The scan also found 142 more documents at institutions already listed, for 197 in all, and 6 pages that had moved to new addresses (Concordia, Laval, Montréal, Queen&amp;#39;s, Regina and Waterloo).&lt;/p&gt;&lt;p&gt;These are the dates the pages were &lt;strong&gt;found&lt;/strong&gt;, not when they were published. Many had been online for months.&lt;/p&gt;</description>
+</item>
+<item>
+<title>First scan: 98 institutions, 61 with public guidance</title>
+<link>https://canuniai.ca/updates.html#found-2026-01-08</link>
+<guid isPermaLink="false">canuniai-found-2026-01-08</guid>
+<pubDate>Thu, 08 Jan 2026 12:00:00 GMT</pubDate>
+<description>&lt;p&gt;The directory started with 98 Canadian universities and one main guidance page for each of the 61 that had one.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

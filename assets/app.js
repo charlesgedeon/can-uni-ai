@@ -1,7 +1,7 @@
 /* ==================================================================
    app.js — pages for canuniai.ca: Home, Browse all, University
-   (index.html), Resources (resources.html), Insights (insights.html)
-   and About (about.html).
+   (index.html), Resources (resources.html), Insights (insights.html),
+   Updates (updates.html) and About (about.html).
 
    Data comes from data/*.csv through loadData() in site.js:
    institutions.csv, resources.csv, insights.csv and tags.csv (one row
@@ -14,6 +14,7 @@
 let PAGE = "index";
 let INSTS = [], EV = [], INSIGHTS = [];
 let BY_NAME = {}, BY_SLUG = {}, TAGGED = new Set(), PUBLISHED = [], CHECKED = "", DOCS = [];
+let WEEKS = [], MILESTONES = [];
 
 const PROV = { "Alberta": "AB", "British Columbia": "BC", "Manitoba": "MB", "New Brunswick": "NB",
   "Newfoundland and Labrador": "NL", "Nova Scotia": "NS", "Ontario": "ON", "Prince Edward Island": "PE",
@@ -45,7 +46,43 @@ function setData(data) {
     .map(r => ({ id: slug(r.Title), key: r["Insight ID"] || "", o: Number(r.Order) || 999, title: r.Title,
       sum: r.Summary || "", body: r["Body (Markdown)"] || "" }))
     .sort((a, b) => a.o - b.o);
+  setHistory(data.history || {});
 }
+
+/* ---------- weekly change history ----------
+   history/changes.csv has one row per detected change; reviews.csv has
+   Claude's verdict on the CHANGED and FIRST_SEEN ones. A change is listed
+   only when a review called it substantive. Everything else is counted.
+   Weeks run Monday to Sunday and are named by their Monday. */
+const monday = d => { const t = new Date(d + "T12:00:00"); t.setDate(t.getDate() - (t.getDay() + 6) % 7); return t.toISOString().slice(0, 10); };
+const KIND_LABEL = { "New or changed rules": "Rules changed", "New guidance or advice": "New guidance",
+  "New resources or links": "New resource", "Content removed": "Content removed", "Reorganized or reworded": "Reworded" };
+function setHistory(h) {
+  const rev = Object.fromEntries((h.reviews || []).filter(r => r.Status === "ok").map(r => [r["Change ID"], r]));
+  const docOf = Object.fromEntries(DOCS.map(d => [d.id, d]));
+  const runs = (h.runs || []).filter(r => r["Run Date"]).sort((a, b) => a["Run Date"].localeCompare(b["Run Date"]));
+  const weeks = {};
+  const wk = d => (weeks[monday(d)] ||= { id: monday(d), items: [], minor: [], pending: [], first: [], checked: 0, last: "" });
+  runs.forEach(r => { const w = wk(r["Run Date"]); w.checked = Number(r.Checked) || w.checked; w.last = r["Run Date"]; });
+  (h.changes || []).forEach(c => {
+    if (!c.Detected) return;
+    const w = wk(c.Detected), r = rev[c["Change ID"]], inst = BY_NAME[fold(c.Institution)];
+    const x = { id: c["Change ID"], date: c.Detected, inst, name: inst ? inst.n : c.Institution, url: c.URL, diff: c["Diff File"] || "",
+      doc: docOf[c["Resource ID"]], type: r ? r["Change Type"] : "", sum: r ? r.Summary : "", model: r ? r.Model : "" };
+    if (c.Kind === "FIRST_SEEN") w.first.push(x);
+    else if (c.Kind === "MINOR_EDIT" || (r && r.Substantive !== "Yes")) w.minor.push(x);
+    else if (!r) w.pending.push(x);
+    else w.items.push(x);
+  });
+  const rank = x => { const i = Object.keys(KIND_LABEL).indexOf(x.type); return i < 0 ? 99 : i; };
+  WEEKS = Object.values(weeks).sort((a, b) => b.id.localeCompare(a.id));
+  WEEKS.forEach(w => w.items.sort((a, b) => rank(a) - rank(b)));
+  MILESTONES = (h.milestones || []).filter(m => m.Date && m.Title)
+    .map(m => ({ date: m.Date, title: m.Title, body: m["Body (Markdown)"] || "", basis: m.Basis || "" }));
+  const last = runs[runs.length - 1];
+  SITE.checked = last ? { date: last["Run Date"], n: last.Checked } : null;
+}
+const instCount = items => new Set(items.map(x => x.name)).size;
 /* A missing title, or one that is just a file name, gets a readable stand-in. */
 function docTitle(t, kind) {
   t = (t || "").trim();
@@ -130,6 +167,9 @@ function route() {
   } else if (PAGE === "insights") {
     const h = location.hash.slice(1);
     main.innerHTML = h && INSIGHTS.some(x => x.id === h) ? insight(h) : insightsList();
+  } else if (PAGE === "updates") {
+    section = "updates";
+    main.innerHTML = updates();
   } else if (PAGE === "resources") {
     section = "resources";
     params = Object.fromEntries(new URLSearchParams(location.hash.replace(/^#\??/, "")));
@@ -138,6 +178,7 @@ function route() {
   const nav = section === "university" ? "browse" : section;
   document.querySelectorAll("[data-nav]").forEach(a => a.dataset.nav === nav ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   wire(section, params);
+  if (section === "updates" && location.hash && !route.keepScroll) { document.getElementById(location.hash.slice(1))?.scrollIntoView(); route.keepScroll = false; return; }
   if (!route.keepScroll) window.scrollTo(0, 0);
   route.keepScroll = false;
 }
@@ -167,7 +208,7 @@ function home() {
   return `
   <div class="col">
     <section class="hero">
-      <p class="kicker"><a href="about.html">An experiment in using AI to understand AI policies and guidelines in education.</a></p>
+      ${pill() || `<p class="kicker"><a href="about.html">An experiment in using AI to understand AI policies and guidelines in education.</a></p>`}
       <h1>See how Canadian universities are approaching generative AI, in their own words.</h1>
       <p class="lede">Writing or revisiting your institution's guidance? Look up a university, or find who is already doing something you're considering, with a quote and a link to the source for every point.</p>
       <div class="search" style="margin-top:30px">
@@ -200,6 +241,17 @@ function home() {
     ${latest ? `<p style="margin-top:36px;color:var(--ink-2)">Featured insight: <a href="${INS(latest)}">${esc(latest.title)}</a></p>` : ""}
   </div>`;
 }
+/* A one-line link to the Updates page, shown only when the latest weekly
+   check is recent and found a change that matters. */
+function pill() {
+  const w = WEEKS[0];
+  if (!w || !w.items.length) return "";
+  const age = (Date.now() - new Date(w.id + "T12:00:00")) / 864e5;
+  if (age > 13) return "";
+  const n = instCount(w.items), when = age < 7 ? "this week" : "last week";
+  return `<a class="pill" href="updates.html#week-${w.id}"><b>New</b><span>${n === 1 ? `${esc(w.items[0].name)} changed its` : `${n} universities changed their`} AI guidance ${when}</span><span aria-hidden="true">→</span></a>`;
+}
+
 function suggest(q) {
   const fq = fold(q.trim());
   if (!fq) return null;
@@ -449,6 +501,64 @@ function insight(id) {
     <article class="prose">${markdown(x.body)}</article></div>`;
 }
 
+/* ---------- updates ---------- */
+/* A dated, permanent log: one entry per weekly check (from history/) and
+   the milestones backdated from git history (history/milestones.csv). */
+const longDate = d => { const t = new Date(d + "T12:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-CA", { month: "long", day: "numeric", year: "numeric" }); };
+const GH = "https://github.com/charlesgedeon/can-uni-ai/blob/main/";
+function changeItem(x) {
+  const k = KIND_LABEL[x.type];
+  return `<div class="chg">
+    <p class="chg__i">${k ? `<span class="chg__k">${esc(k)}</span>` : ""}${x.inst ? `<a href="index.html#${x.inst.s}">${esc(x.name)}</a>` : esc(x.name)}${x.doc ? ` <span>· ${esc(x.doc.t)}</span>` : ""}</p>
+    <p class="chg__s">${esc(x.sum)} <span class="ai" title="Written by ${esc(x.model)} from the changed text. Check the exact wording below.">AI summary</span></p>
+    ${x.diff ? `<details class="chg__d" data-diff="${esc(x.diff)}"><summary>What changed, word for word</summary><div class="diff"><p class="small">Loading…</p></div></details>` : ""}
+    <p class="chg__m"><a href="${esc(x.url)}" target="_blank" rel="noopener">Source page ↗</a></p></div>`;
+}
+const names = xs => [...new Set(xs.map(x => x.name))].join(", ");
+function weekEntry(w) {
+  const n = instCount(w.items);
+  const head = w.items.length ? `${plural(n, "university", "universities")} changed ${n === 1 ? "its" : "their"} AI guidance` : "No meaningful changes";
+  const extra = [
+    w.minor.length ? `<details class="quiet"><summary>Small edits on ${plural(new Set(w.minor.map(x => x.url)).size, "other page", "other pages")}, not listed</summary><p>News feeds, event listings, menus and dates, at ${esc(names(w.minor))}.</p></details>` : "",
+    w.pending.length ? `<p class="quiet">${plural(w.pending.length, "page", "pages")} changed and ${w.pending.length === 1 ? "is" : "are"} waiting to be read: ${esc(names(w.pending))}.</p>` : "",
+    w.first.length ? `<p class="quiet">Now also following ${plural(w.first.length, "page", "pages")} from ${esc(names(w.first))}.</p>` : "",
+  ].join("");
+  return `<section class="ent" id="week-${w.id}"><p class="ent__d">Week of ${esc(longDate(w.id))}</p>
+    <h2>${head}</h2>
+    <p class="small">${w.checked ? `${w.checked} source pages checked, most recently ${esc(longDate(w.last))}.` : ""}</p>
+    ${w.items.map(changeItem).join("")}${extra}</section>`;
+}
+function milestoneEntry(m) {
+  return `<section class="ent ent--past" id="found-${m.date}"><p class="ent__d">${esc(longDate(m.date))} · before weekly checks</p>
+    <h2>${esc(m.title)}</h2><div class="prose">${markdown(m.body)}</div>${m.basis ? `<p class="small">Worked out from: ${esc(m.basis)}</p>` : ""}</section>`;
+}
+function updates() {
+  const all = [...WEEKS.map(w => ({ d: w.id, h: weekEntry(w) })), ...MILESTONES.map(m => ({ d: m.date, h: milestoneEntry(m) }))]
+    .sort((a, b) => b.d.localeCompare(a.d));
+  return `<div class="col"><div class="page-h"><h1>Updates</h1>
+    <p class="lede" style="font-size:19px">What changed in Canadian universities' public guidance on generative AI, week by week. Every Monday a script re-reads all ${SITE.checked ? esc(SITE.checked.n) + " " : ""}source pages and notes what changed. Claude reads the changes and summarizes the ones that matter. The exact wording is always one click away.</p>
+    <p class="small" style="margin-top:12px"><a href="updates.xml">Subscribe by RSS</a> · <a href="${SITE.newsletter}" target="_blank" rel="noopener">Newsletter</a> · <a href="${GH}history/README.md" target="_blank" rel="noopener">Full change log and data</a></p></div>
+    ${all.map(x => x.h).join("") || `<p class="quiet">Nothing yet.</p>`}
+    <p class="small" style="margin-top:36px">A change's date is when the check noticed it, not when the university made it. Entries are not edited after they're posted. <a href="${SITE.contact}" target="_blank" rel="noopener">Suggest a correction</a></p></div>`;
+}
+/* Diffs load when opened: lines starting "-" were removed, "+" added. */
+function wireUpdates() {
+  document.querySelectorAll("details[data-diff]").forEach(d => d.addEventListener("toggle", async () => {
+    if (!d.open || d.dataset.loaded) return;
+    d.dataset.loaded = "1";
+    const box = d.querySelector(".diff"), path = d.dataset.diff;
+    try {
+      const res = await fetch(path, { cache: "no-cache" });
+      if (!res.ok) throw new Error(res.status);
+      const lines = (await res.text()).split("\n").filter(l => /^[-+] /.test(l));
+      const shown = lines.slice(0, 14).map(l => `<div class="${l[0] === "+" ? "add" : "rem"}">${esc(l.slice(2).length > 400 ? l.slice(2, 400) + "…" : l.slice(2))}</div>`).join("");
+      box.innerHTML = shown + `<p class="small" style="margin-top:8px">${lines.length > 14 ? `Showing 14 of ${lines.length} changed lines. ` : ""}<a href="${GH}${esc(path)}" target="_blank" rel="noopener">Full diff</a></p>`;
+    } catch (e) {
+      box.innerHTML = `<p class="small"><a href="${GH}${esc(path)}" target="_blank" rel="noopener">Open the diff on GitHub</a></p>`;
+    }
+  }));
+}
+
 /* ---------- about ---------- */
 function about() {
   return `<div class="col"><div class="page-h"><h1>About</h1>
@@ -459,7 +569,7 @@ function about() {
       <details><summary>The 16 tags and what counts as Yes</summary>${DIMS.map(d => `<p style="margin:14px 0 0;font-weight:600">${esc(d.label)}</p><p class="small" style="margin:0 0 4px">${esc(d.q)}</p>${d.tags.map(t => `<p style="font-size:15px">${esc(t.name)}: yes when a page ${esc(t.def)}.</p>`).join("")}`).join("")}</details>
       <details><summary>Frameworks the tags draw on</summary><p style="font-size:15px;margin-top:8px">Québec's 2025 ministry guide; B.C.'s draft model principles (2025); HEQCO's recommendations for Ontario universities (2025); Ho et al. (2026) on Canadian polytechnics and U15 universities; the Russell Group principles (2023); TEQSA (2024); the AI Assessment Scale (Perkins, Roe and Furze, 2024); Suchikova and Omelchuk (2026); Li et al. (2026); Chan (2023).</p></details>
     </section>
-    <section class="sec"><h2>How it stays current</h2><p>Every month, an automated scan checks every link and looks for new pages at all ${INSTS.length} institutions, including the ones with nothing published. Those gaps are part of the picture. The data is open on <a href="https://github.com/charlesgedeon/can-uni-ai/tree/main/data" target="_blank" rel="noopener">GitHub</a>.</p></section>
+    <section class="sec"><h2>How it stays current</h2><p>Every Monday, a script re-reads every source page and notes what changed. Claude summarizes the changes that matter on the <a href="updates.html">Updates</a> page. Every month, an automated scan looks for new pages at all ${INSTS.length} institutions, including the ones with nothing published. Those gaps are part of the picture. The data is open on <a href="https://github.com/charlesgedeon/can-uni-ai/tree/main/data" target="_blank" rel="noopener">GitHub</a>.</p></section>
     <section class="sec"><h2>Help keep it accurate</h2><p>A missing document, a dead link, a tag you'd read differently: all of it helps. <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">Send it to me</a> and I'll fold it in.</p></section>
     <section class="sec" style="border-bottom:1px solid var(--line)"><h2>Who's behind it</h2>
       <p>I'm Charlie Gedeon, a university instructor and instructional and UX designer. I build tools that help people learn together. I made this because I kept being asked "what is everyone else doing?" and kept not having a good answer.</p>
@@ -471,6 +581,7 @@ function about() {
 function wire(section, p) {
   if (section === "home") wireSearch($("#hq"), $("#hq-drop"));
   if (section === "resources") return wireResources(p);
+  if (section === "updates") return wireUpdates();
   if (section !== "browse") return;
   const go = next => { route.keepScroll = true; const clean = Object.fromEntries(Object.entries(next).filter(([, v]) => v)); location.hash = link(clean).replace(/^[^#]*#/, ""); };
   document.querySelectorAll("[data-dim]").forEach(b => b.onclick = () => go({ dim: p.dim === b.dataset.dim ? "" : b.dataset.dim, help: p.help }));
@@ -494,7 +605,7 @@ window.App = function (page) {
   }
   let seen = "";
   loadData(data => {
-    const sig = JSON.stringify([data.institutions, data.resources, data.insights, data.tags]);
+    const sig = JSON.stringify([data.institutions, data.resources, data.insights, data.tags, data.history]);
     if (sig === seen) return;            // the CSVs match the snapshot: nothing to redraw
     const first = !seen; seen = sig;
     setData(data);
