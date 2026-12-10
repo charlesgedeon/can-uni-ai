@@ -55,6 +55,22 @@ for (const tab of TABS) {
   console.log(`  ${tab.padEnd(13)} ${String(snapshot[tab].length).padStart(4)} rows`);
 }
 
+/* The weekly change history, for the Updates page and the homepage pill.
+   Only the columns the pages read, to keep the snapshot small. */
+const HISTORY = {
+  changes:    ["history/changes.csv",    ["Change ID", "Detected", "Resource ID", "Institution", "URL", "Kind", "Diff File"]],
+  reviews:    ["history/reviews.csv",    ["Change ID", "Model", "Status", "Substantive", "Change Type", "Summary"]],
+  milestones: ["history/milestones.csv", null],
+  runs:       ["reports/runs.csv",       ["Run Date", "Checked"]],
+};
+snapshot.history = {};
+for (const [key, [rel, keep]] of Object.entries(HISTORY)) {
+  const file = path.join(ROOT, rel);
+  const rows = fs.existsSync(file) ? parseCsv(fs.readFileSync(file, "utf8")) : [];
+  snapshot.history[key] = keep ? rows.map(r => Object.fromEntries(keep.filter(k => k in r).map(k => [k, r[k]]))) : rows;
+  console.log(`  ${key.padEnd(13)} ${String(rows.length).padStart(4)} rows`);
+}
+
 /* Sanity check the join before writing anything. */
 const fold = s => String(s ?? "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
   .replace(/[’‘]/g, "'").toLowerCase().trim();
@@ -72,7 +88,7 @@ if (orphans.length) {
 
 const banner = `/* ------------------------------------------------------------------
    data-snapshot.js  —  GENERATED FILE, DO NOT EDIT BY HAND
-   Copy of data/*.csv, taken ${snapshot.generated}.
+   Copy of data/*.csv and history/*.csv, taken ${snapshot.generated}.
    Regenerate with: node tools/build-snapshot.js
    ------------------------------------------------------------------ */
 `;
