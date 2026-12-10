@@ -51,8 +51,8 @@ const OUT = path.join(L.ROOT, "discovery");
 const { AI_TERM, EXCLUDE } = L;
 
 // Budgets per institution. A full run is roughly 100 institutions × MAX_REQUESTS at most.
-const MAX_DIR_PAGES = 12, MAX_FACULTIES = 30, MAX_DEPTS = 80, MAX_UNIT_PAGES = 3,
-      MAX_FETCH_PER_UNIT = 4, MAX_FETCH = 80, MAX_SITEMAPS = 60, MAX_REQUESTS = 450,
+const MAX_DIR_PAGES = 12, MAX_FACULTIES = 30, MAX_DEPTS = 100, MAX_UNIT_PAGES = 3,
+      MAX_FETCH_PER_UNIT = 5, MAX_FETCH = 80, MAX_SITEMAPS = 60, MAX_REQUESTS = 450,
       HOST_GAP_MS = 1500, EXCERPT = 6000;
 
 /* Directory pages: where institutions list their faculties and departments. */
@@ -62,9 +62,16 @@ const DIR_PATHS = ["/faculties", "/faculties-and-schools", "/academics", "/acade
 const DIR_LINK = /facult(y|ies)\b.*|schools?\b|departments?\b|academic (units|divisions)|academics\b|programs? (of study|a-z)|facult[eé]s|[eé]coles|d[eé]partements|unit[eé]s acad[eé]miques/i;
 
 /* Unit names, as they appear in link text. */
-const FACULTY = /^(the )?(faculty|school|college) of\b|^(faculté|ecole|école|faculte) (de|des|d['’]|du)\b|\b(faculty|school of [a-z]|business school|law school|medical school)\b|^[A-Z][\w'’.-]+( [A-Z][\w'’.-]+)* (school|faculty)$/i;
-const DEPT = /^(the )?(department|dept\.?|division|program|programme|département|departement|module) (of|de|des|d['’]|du|in|en)\b|\b(department|program|programme|département)$/i;
-const NOT_UNIT = /high school|school board|summer school|school year|continuing|extended (learning|education)|faculty (and|&) staff|faculty (resources|members|directory|positions|association|development|handbook|affairs|relations|careers|of record)|for faculty|faculty$|^faculty\b(?! of)|staff|alumni|news|events|give|donat|apply|admission|careers|program(s|mes)? (finder|search|list|a-z)|all programs|graduate programs?$|undergraduate programs?$|^programs?$|^departments?$|^schools?$|^faculties$|^programmes?$|^facultés$|^départements$/i;
+const FACULTY_START = /^(the )?(faculty|school|college) of\b|^(faculté|faculte|école|ecole) (de|des|d['’]|du)\b/i;
+const FACULTY = /^[A-Z][\w'’.&-]*( [A-Z][\w'’.&-]*){0,4} (school|faculty|college) of [A-Z]|^[A-Z][\w'’.&-]*( [A-Z][\w'’.&-]*){0,3} (business|law|medical|management) school$/;
+const DEPT = /^(the )?(department|dept\.?|division|d[eé]partement) (of|de|des|d['’]|du|in|en)\b|^[A-Z][\w'’,.&-]*( [\w'’,.&-]+){0,5} department$/i;
+// "X Program" is only a unit when a faculty lists it (Acadia's "Law and Society Program"); elsewhere it is
+// as likely to be a "Grocery Shuttle Program".
+const PROGRAM = /^(the )?(program|programme) (of|in|en|de|d['’])\b|^[A-Z][\w'’,.&-]*( [\w'’,.&-]+){0,5} (program|programme)$/i;
+const NOT_UNIT = /high school|school board|summer school|school year|continuing|extended (learning|education)|faculty (and|&) staff|faculty (resources|members|directory|positions|association|development|handbook|affairs|relations|careers|council|of record)|for faculty|staff|alumni|news|events|give|donat|apply|admission|careers|minutes|committee|(co-?op|exchange|shuttle|waiver|employment|award|scholarship|mentorship|ambassador|bursary|internship|wellness) program|program(s|mes)? (finder|search|list|a-z)|all programs|graduate programs?$|undergraduate programs?$|^programs?$|^departments?$|^schools?$|^faculties$|^programmes?$|^facultés$|^départements$|\((ba|bsc|bba|ma|msc|med|bed|phd|bm|bcd|mcd|basc|bscn|bkin|mak)\b/i;
+/* On a faculty's homepage, a short title-case link to its own top-level folder or
+   subdomain is usually a department ("English, Drama & Creative Writing" → /english/). */
+const GENERIC = /^(home|about|about us|contact|contact us|news|events|apply|programs?|students?|current students|future students|research|people|faculty|staff|directory|give|giving|alumni|careers|jobs|calendar|library|search|menu|login|log in|sign in|maps?|visit|resources|undergraduate|graduate|admissions|explore|learn more|read more|more|welcome|overview|français|english|accessibility|privacy|copyright|sitemap|emergency)$/i;
 const GRAD_SCHOOL = /graduate (and postdoctoral )?studies|grad(uate)? school|[eé]tudes sup[eé]rieures|postdoctoral/i;
 
 /* Links worth following inside a unit's site to reach its policies. */
@@ -72,6 +79,9 @@ const UNIT_FOLLOW = /student|undergrad|graduate|current|resources|polic|guidelin
 /* Words of a rule or guideline: a page needs at least one to be kept. */
 const POLICY_WORDS = /\bpolic(y|ies)\b|guideline|permitted|not permitted|prohibit|allowed|syllab|course outline|academic (integrity|misconduct|offen[cs]e)|plagiari|instructor'?s? (permission|discretion)|acknowledg|disclos|cite|use of (generative )?(ai|artificial)|politique|lignes directrices|autoris|interdit|plan de cours|int[eé]grit[eé]|plagiat/i;
 
+/* For choosing which candidate URLs to read first. */
+const POLICY_PATH = /polic|guideline|integrity|syllab|course-outline|usage|use-of|acceptable|regulation|rules|statement|student-resources|faq|politique|lignes|directive|int[eé]grit|plan-de-cours|utilisation/i;
+const RESEARCHY = /research|recherche|lab\b|labs|hub|institute|institut|centre-|center-|spotlight|project|projet|curriculum|cursus|courses?\b|master|maitrise|certificate|degree|perspectives|topics|intensive/i;
 const clean = s => L.decode(String(s || "")).replace(/\s+/g, " ").replace(/^[\s»›>|•-]+|[\s»›>|•-]+$/g, "").trim();
 const pathOf = u => { try { const x = new URL(u); return decodeURIComponent(x.pathname); } catch { return ""; } };
 
@@ -92,7 +102,8 @@ function unitKind(text, url) {
   if (!t || t.length > 90 || t.length < 6 || NOT_UNIT.test(t)) return null;
   if (EXCLUDE.test(pathOf(url))) return null;
   if (DEPT.test(t)) return "Department or Program";
-  if (FACULTY.test(t)) return "Faculty or School";
+  if (FACULTY_START.test(t) || FACULTY.test(t)) return "Faculty or School";
+  if (PROGRAM.test(t)) return "Program";
   return null;
 }
 
@@ -164,11 +175,31 @@ async function scan(inst) {
 
   // 2. units from link text
   const units = new Map(); // prefix -> unit
+  const looksLikeDept = (l, parent) => {
+    const t = clean(l.text);
+    if (t.length < 4 || t.length > 60 || GENERIC.test(t) || NOT_UNIT.test(t) || !/^[A-ZÉÈ]/.test(t) || /\d/.test(t)) return false;
+    let u; try { u = new URL(l.url); } catch { return false; }
+    if (EXCLUDE.test(u.pathname) || /\.(pdf|php|aspx?)$/i.test(u.pathname)) return false;
+    const segs = u.pathname.split("/").filter(Boolean).filter(x => !/^(index|default)\.html?$/i.test(x));
+    const host = u.hostname.replace(/^www\./, "");
+    const phost = parent.prefix.slice(0, parent.prefix.indexOf("/"));
+    const pseg = parent.prefix.slice(phost.length + 1).split("/").filter(Boolean);
+    // /arts/english/ under /arts/, or arts.example.ca/english/ under arts.example.ca
+    const under = segs.length === pseg.length + 1 && pseg.every((x, k) => segs[k] === x);
+    if (host === phost && !mainHosts.has(host)) return under;
+    // english.example.ca, linked from the faculty
+    if (!mainHosts.has(host)) return segs.length === 0 && !/^(www\d*|library|lib|news|events|apply|give|alumni|careers|my|portal|login|sso|mail|webmail|calendar|maps?|shop|store)\./.test(u.hostname);
+    // /english/ next to /arts/
+    return segs.length === 1 || (host === phost && under);
+  };
   const addUnit = (l, parent) => {
     if (!inRoot(l.url)) return;
-    const level = unitKind(l.text, l.url);
+    let level = unitKind(l.text, l.url);
+    if (level === "Program") level = parent ? "Department or Program" : null;
+    // A faculty's own links to its departments often don't say "Department".
+    if (!level && parent && looksLikeDept(l, parent)) level = "Department or Program";
     if (!level) return;
-    const name = clean(l.text);
+    const name = clean(l.text).replace(/^(visit|go to|explore) (the )?/i, "");
     let prefix; try { prefix = unitPrefix(l.url); } catch { return; }
     if (mainHosts.has(prefix.replace(/\/$/, ""))) return; // the institution's own homepage
     if (units.has(prefix)) return;
@@ -229,7 +260,7 @@ async function scan(inst) {
       if (unitOf(l.url) === u && !EXCLUDE.test(l.url) && !/\.pdf$/i.test(l.url) && (UNIT_FOLLOW.test(pathOf(l.url)) || UNIT_FOLLOW.test(clean(l.text))))
         next.push(l.url);
     }
-    for (const n of [...new Set(next)].sort((a, b) => (AI_TERM.test(b) ? 1 : 0) - (AI_TERM.test(a) ? 1 : 0)).slice(0, MAX_UNIT_PAGES)) {
+    for (const n of [...new Set(next)].sort((a, b) => (AI_TERM.test(b) ? 1 : 0) - (AI_TERM.test(a) ? 1 : 0)).slice(0, u.level === "Faculty or School" ? MAX_UNIT_PAGES : 1)) {
       const p = await fetch(n);
       if (p.html) for (const l of L.links(p.html, p.finalUrl)) addCand(l.url, "unit page", l.text);
     }
@@ -237,8 +268,9 @@ async function scan(inst) {
 
   // 4. read the best few per unit
   const perUnit = new Map();
-  let list = [...cands.values()].sort((a, b) =>
-    (AI_TERM.test(pathOf(b.url)) ? 1 : 0) - (AI_TERM.test(pathOf(a.url)) ? 1 : 0) || pathOf(a.url).length - pathOf(b.url).length)
+  const score = c => { const p = pathOf(c.url) + " " + c.anchor;
+    return (AI_TERM.test(p) ? 2 : 0) + (POLICY_PATH.test(p) ? 3 : 0) - (RESEARCHY.test(p) ? 3 : 0); };
+  let list = [...cands.values()].sort((a, b) => score(b) - score(a) || pathOf(a.url).length - pathOf(b.url).length)
     .filter(c => { const n = perUnit.get(c.unit) || 0; perUnit.set(c.unit, n + 1); return n < MAX_FETCH_PER_UNIT; })
     .slice(0, MAX_FETCH);
   if (!L.arg("no-fetch", false)) {
@@ -269,7 +301,7 @@ async function scan(inst) {
   if (limit) insts = insts.slice(0, limit);
   fs.mkdirSync(path.join(OUT, "units"), { recursive: true });
 
-  const results = await L.pool(insts, 6, async inst => {
+  const results = await L.pool(insts, 10, async inst => {
     const t0 = Date.now();
     let r;
     try { r = await scan(inst); }
