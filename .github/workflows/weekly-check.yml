@@ -130,11 +130,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          # Refresh what the site paints first and the RSS feed, since a commit
-          # made with this token doesn't start the snapshot workflow.
-          node tools/build-snapshot.js
-          node tools/build-feed.js
-          git add reports history data/source-terms.csv assets/data-snapshot.js updates.xml
+          git add reports history data/source-terms.csv
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -q -m "Weekly check $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

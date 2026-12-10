@@ -11,7 +11,6 @@ see `docs/pipeline.md` for how. Column definitions are in
 | `changes.csv` | detected change to a page | code (no LLM) |
 | `diffs/<date>/<Resource ID>.diff` | change: the lines removed (`-`) and added (`+`) | code |
 | `reviews.csv` | reviewed change: substantive or not, kind of change, page voice, summary | Claude, unverified |
-| `milestones.csv` | change found before weekly checks began, worked out by hand from git history | a person |
 | `tag-proposals.csv` | tag a changed page seems to support, with a quote | Claude; quotes checked by code; Decision by a person |
 
 ## Things to know before using it
@@ -41,13 +40,3 @@ see `docs/pipeline.md` for how. Column definitions are in
 `Resource ID` joins to `data/resources.csv`; `Institution` joins to
 `data/institutions.csv`; `Change ID` joins `changes.csv`, `reviews.csv` and
 `tag-proposals.csv`.
-
-## On the site
-
-`updates.html` shows this history week by week: changes a review called
-substantive are listed with their AI summary and the diff, small edits
-are counted, and `milestones.csv` fills in what came before 2026-12-09.
-The homepage shows a one-line link when the latest week has a listed
-change. `updates.xml` is the RSS feed, built by `tools/build-feed.js`.
-The reviews dated 2026-12-10 were written by Claude in a Claude Code
-session, before the API key was set up; their Model column says so.

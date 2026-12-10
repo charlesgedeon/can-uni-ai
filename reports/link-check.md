@@ -6,10 +6,10 @@
 - **SOFT_404**: 0
 - **REDIRECTED**: 1
 - **CHANGED**: 0
-- **INCONCLUSIVE**: 4
+- **INCONCLUSIVE**: 7
 - **BLOCKED_BY_ROBOTS**: 4
 - **MINOR_EDIT**: 1
-- **OK**: 187
+- **OK**: 184
 
 **Needs a look: 5** (dead, stub, moved or changed pages, and pages that failed two runs in a row).
 
@@ -19,10 +19,13 @@
 
 ## INCONCLUSIVE
 
-- R007 Emily Carr University of Art + Design: https://www.ecuad.ca/about/leadership-and-governance/policies/ai-guidelines (HTTP 403) **failed 7 runs in a row**
-- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403) **failed 7 runs in a row**
-- R018 University of Winnipeg: https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html (bot check (HTTP 202)) **failed 5 runs in a row**
-- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403) **failed 7 runs in a row**
+- R007 Emily Carr University of Art + Design: https://www.ecuad.ca/about/leadership-and-governance/policies/ai-guidelines (HTTP 403) **failed 6 runs in a row**
+- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403) **failed 6 runs in a row**
+- R018 University of Winnipeg: https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html (bot check (HTTP 202)) **failed 4 runs in a row**
+- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403) **failed 6 runs in a row**
+- R030 Brock University: https://brocku.ca/pedagogical-innovation/resources/guidance-on-chatgpt-and-generative-ai/ (HTTP 403)
+- R071 Brock University: https://brocku.ca/teaching-learning/wp-content/uploads/sites/30/TLPC-November-2026-principles-for-assessment-in-the-era-of-AI-Final.pdf?x59734 (HTTP 403)
+- R072 Brock University: https://brocku.ca/library/wp-content/uploads/sites/51/Final-ESWG-statement-on-AI-Copy-for-web.pdf?x27594 (HTTP 403)
 
 ## BLOCKED_BY_ROBOTS
 
@@ -33,4 +36,4 @@
 
 ## MINOR_EDIT
 
-- R158 University of Calgary: https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources (1 lines removed, 0 added (0.1% of text)) · [diff](../history/diffs/2026-12-10/R158-2.diff)
+- R158 University of Calgary: https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources (0 lines removed, 1 added (0.1% of text)) · [diff](../history/diffs/2026-12-10/R158.diff)

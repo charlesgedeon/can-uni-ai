@@ -7,6 +7,11 @@ review_changes.py — the only step that uses an LLM, and only on pages that cha
     python3 tools/review_changes.py --max 5      # review at most 5 changes
     python3 tools/review_changes.py --only R042  # one resource
 
+Without an API key (a scheduled Claude session does the judging instead):
+    python3 tools/review_changes.py --export /tmp/review   # one brief per change, plus instructions
+    python3 tools/review_changes.py --import answers.json  # check and record the session's answers
+    See tools/weekly-review-task.md.
+
 Reads
     history/changes.csv     written by tools/check-links.js (CHANGED and FIRST_SEEN rows)
     history/diffs/...       the lines removed and added
@@ -29,7 +34,7 @@ Safety
     isn't on the page is marked "No" in Quote Found On Page and never counts.
 
 Cost
-    Skips quietly when ANTHROPIC_API_KEY is not set. Stops at --max changes
+    Skips quietly when ANTHROPIC_API_KEY is not set (unless --export/--import). Stops at --max changes
     or --max-usd dollars, whichever comes first. The model is set by
     REVIEW_MODEL (default claude-opus-5-5, at low effort).
 """
@@ -171,6 +176,9 @@ def main():
     ap.add_argument("--max", type=int, default=int(os.environ.get("REVIEW_MAX", 30)))
     ap.add_argument("--max-usd", type=float, default=float(os.environ.get("REVIEW_MAX_USD", 3)))
     ap.add_argument("--only", default="")
+    ap.add_argument("--export", metavar="DIR", help="write one brief per change for a session to judge")
+    ap.add_argument("--import", dest="answers", metavar="FILE", help="record a session's answers (JSON)")
+    ap.add_argument("--reviewer", default=os.environ.get("REVIEWER", "claude (scheduled session)"))
     a = ap.parse_args()
 
     tags = load_tags()
@@ -185,19 +193,20 @@ def main():
     if not todo:
         print("Nothing to review.")
         return
-    print(f"{len(todo)} change(s) to review; reviewing at most {a.max}, up to ${a.max_usd:.2f}.")
+    print(f"{len(todo)} change(s) to review" + ("." if a.export or a.answers else
+                                                f"; reviewing at most {a.max}, up to ${a.max_usd:.2f}."))
 
+    if a.export:
+        return export(a, todo, tags, tag_names)
+    if a.answers:
+        return import_answers(a, todo, tag_names, reviews)
     if not a.dry_run and not os.environ.get("ANTHROPIC_API_KEY"):
         print("ANTHROPIC_API_KEY is not set, so the review step is skipped. The weekly check still ran.")
         return
 
     resources = {r["Resource ID"]: r for r in read_csv(os.path.join(ROOT, "data", "resources.csv"))}
-    current = {(t["Institution"], t["Tag"]) for t in read_csv(os.path.join(ROOT, "data", "tags.csv"))
-               if t["Value"] == "Yes"}
-    proposals = read_csv(PROPOSALS)
     # Don't propose the same tag twice while an earlier proposal is still open or accepted.
-    current |= {(p["Institution"], p["Tag"]) for p in proposals
-                if p["Quote Found On Page"] == "Yes" and p["Decision"].strip().lower() != "reject"}
+    current, proposals = known_tags()
     system = system_prompt(tags)
     fmt = schema(tag_names)
     today = datetime.date.today().isoformat()
@@ -217,10 +226,7 @@ def main():
         if page is None:
             new_reviews.append({**base, "Status": "skipped", "Summary": "No saved page text."})
             continue
-        diff = ""
-        if change.get("Diff File") and os.path.exists(os.path.join(ROOT, change["Diff File"])):
-            d = open(os.path.join(ROOT, change["Diff File"]), encoding="utf-8").read()
-            diff = d[d.find("\n\n") + 2:] if "\n\n" in d else d
+        diff = read_diff(change)
         msg = user_message(change, resources.get(rid, {}).get("Resource Title", ""), diff, page)
 
         if a.dry_run:
@@ -261,20 +267,7 @@ def main():
             new_reviews.append({**base, "Status": "error", "Summary": f"Unparseable answer (stop: {resp.stop_reason})"})
             continue
 
-        new_reviews.append({**base, "Status": "ok", "Substantive": "Yes" if out["substantive"] else "No",
-                            "Change Type": out["change_type"], "Page Voice": out["page_voice"],
-                            "Summary": out["summary"].strip()})
-        for t in out["tags"]:
-            if (change["Institution"], t["tag"]) in current:
-                continue  # already tagged Yes, or already proposed
-            found = quote_on_page(t["quote"], page)
-            if found:
-                current.add((change["Institution"], t["tag"]))
-            new_props.append({"Change ID": change["Change ID"], "Proposed": today, "Institution": change["Institution"],
-                              "Resource ID": rid, "URL": change["Final URL"] or change["URL"], "Tag": t["tag"],
-                              "Evidence (quote)": t["quote"].strip(), "From A Sample": "Yes" if t["from_sample"] else "",
-                              "Quote Found On Page": "Yes" if found else "No",
-                              "Model": resp.model})
+        record(out, change, page, base, current, new_reviews, new_props)
         print(f"  ok      {change['Change ID']}: {'substantive' if out['substantive'] else 'minor'}, "
               f"{len(out['tags'])} tags, ${cost:.4f}")
 
@@ -289,12 +282,129 @@ def main():
     print(f"Reviewed {len(new_reviews)}, proposed {len(new_props)} tags, spent ${spent:.2f}.")
 
 
+def known_tags():
+    current = {(t["Institution"], t["Tag"]) for t in read_csv(os.path.join(ROOT, "data", "tags.csv"))
+               if t["Value"] == "Yes"}
+    proposals = read_csv(PROPOSALS)
+    current |= {(p["Institution"], p["Tag"]) for p in proposals
+                if p["Quote Found On Page"] == "Yes" and p["Decision"].strip().lower() != "reject"}
+    return current, proposals
+
+
+def read_diff(change):
+    f = change.get("Diff File")
+    if not f or not os.path.exists(os.path.join(ROOT, f)):
+        return ""
+    d = open(os.path.join(ROOT, f), encoding="utf-8").read()
+    return d[d.find("\n\n") + 2:] if "\n\n" in d else d
+
+
+def export(a, todo, tags, tag_names):
+    """Write the same instructions and page briefs the API would get, for a session to judge."""
+    os.makedirs(a.export, exist_ok=True)
+    resources = {r["Resource ID"]: r for r in read_csv(os.path.join(ROOT, "data", "resources.csv"))}
+    sys_text = system_prompt(tags) + (
+        "\n\nWrite all your answers to one JSON file: a list with one object per brief, each with "
+        "\"change_id\" (from the brief's file name) plus the fields of this schema:\n"
+        + json.dumps(schema(tag_names), indent=1, ensure_ascii=False))
+    open(os.path.join(a.export, "INSTRUCTIONS.md"), "w", encoding="utf-8").write(sys_text + "\n")
+    n = 0
+    for change in todo[:a.max]:
+        page = saved_text(change["Resource ID"])
+        if page is None:
+            continue
+        msg = user_message(change, resources.get(change["Resource ID"], {}).get("Resource Title", ""),
+                           read_diff(change), page)
+        open(os.path.join(a.export, change["Change ID"] + ".txt"), "w", encoding="utf-8").write(msg + "\n")
+        n += 1
+    print(f"Wrote INSTRUCTIONS.md and {n} brief(s) to {a.export}. {len(todo) - n} left for next run."
+          if len(todo) > n else f"Wrote INSTRUCTIONS.md and {n} brief(s) to {a.export}.")
+
+
+def import_answers(a, todo, tag_names, reviews):
+    """Record a session's answers: same checks, same files, as the API path."""
+    answers = json.load(open(a.answers, encoding="utf-8"))
+    if isinstance(answers, dict):
+        answers = [answers]
+    by_id = {c["Change ID"]: c for c in todo}
+    current, proposals = known_tags()
+    today = datetime.date.today().isoformat()
+    new_reviews, new_props, problems = [], [], []
+    for out in answers:
+        cid = out.get("change_id", "") if isinstance(out, dict) else ""
+        change = by_id.get(cid)
+        if not change:
+            problems.append(f"{cid or '(no change_id)'}: not a change waiting for review")
+            continue
+        err = check_answer(out, tag_names)
+        if err:
+            problems.append(f"{cid}: {err}")
+            continue
+        page = saved_text(change["Resource ID"]) or ""
+        base = {"Change ID": cid, "Reviewed": today, "Resource ID": change["Resource ID"],
+                "Institution": change["Institution"], "Model": a.reviewer}
+        record(out, change, page, base, current, new_reviews, new_props)
+    for p in problems:
+        print("  rejected", p)
+    if problems:
+        sys.exit(f"{len(problems)} answer(s) rejected; nothing written. Fix them and import again.")
+    redone = {r["Change ID"] for r in new_reviews}
+    write_csv(REVIEWS, [r for r in reviews if r["Change ID"] not in redone] + new_reviews, REVIEW_COLS)
+    write_csv(PROPOSALS, proposals + new_props, PROPOSAL_COLS)
+    write_report(new_reviews, new_props, 0, len(todo))
+    bad = sum(p["Quote Found On Page"] == "No" for p in new_props)
+    print(f"Recorded {len(new_reviews)} review(s) and {len(new_props)} tag proposal(s)"
+          + (f"; {bad} quote(s) were not found on the page and won't count." if bad else "."))
+
+
+def record(out, change, page, base, current, new_reviews, new_props):
+    """Turn one answer into a review row and tag proposals, checking every quote against the page."""
+    rid = change["Resource ID"]
+    new_reviews.append({**base, "Status": "ok", "Substantive": "Yes" if out["substantive"] else "No",
+                        "Change Type": out["change_type"], "Page Voice": out["page_voice"],
+                        "Summary": out["summary"].strip()})
+    for t in out["tags"]:
+        if (change["Institution"], t["tag"]) in current:
+            continue  # already tagged Yes, or already proposed
+        found = quote_on_page(t["quote"], page)
+        if found:
+            current.add((change["Institution"], t["tag"]))
+        new_props.append({"Change ID": change["Change ID"], "Proposed": base["Reviewed"],
+                          "Institution": change["Institution"], "Resource ID": rid,
+                          "URL": change["Final URL"] or change["URL"], "Tag": t["tag"],
+                          "Evidence (quote)": t["quote"].strip(), "From A Sample": "Yes" if t["from_sample"] else "",
+                          "Quote Found On Page": "Yes" if found else "No", "Model": base["Model"]})
+
+
+def check_answer(out, tag_names):
+    """The same rules the API's JSON schema enforces, for answers written by a session."""
+    if not isinstance(out, dict):
+        return "not an object"
+    if not isinstance(out.get("substantive"), bool):
+        return "substantive must be true or false"
+    if out.get("change_type") not in CHANGE_TYPES:
+        return f"change_type must be one of {CHANGE_TYPES}"
+    if out.get("page_voice") not in PAGE_VOICES:
+        return f"page_voice must be one of {PAGE_VOICES}"
+    if not isinstance(out.get("summary"), str) or not out["summary"].strip():
+        return "summary is missing"
+    if not isinstance(out.get("tags"), list):
+        return "tags must be a list"
+    for t in out["tags"]:
+        if not isinstance(t, dict) or t.get("tag") not in tag_names:
+            return f"unknown tag {t.get('tag') if isinstance(t, dict) else t!r}"
+        if not isinstance(t.get("quote"), str) or not isinstance(t.get("from_sample"), bool):
+            return f"tag {t['tag']} needs a quote and from_sample"
+    return None
+
+
 def write_report(reviews, props, spent, waiting):
     ok = [r for r in reviews if r["Status"] == "ok"]
     subst = [r for r in ok if r["Substantive"] == "Yes"]
     md = [f"# AI review of changed pages, {datetime.date.today().isoformat()}", "",
           f"{len(reviews)} changes reviewed ({len(subst)} substantive), {len(props)} tags proposed, "
-          f"about ${spent:.2f} spent. Model: {MODEL}."]
+          + (f"about ${spent:.2f} spent. Model: {MODEL}." if spent else
+           f"Reviewed by {reviews[0]['Model'] if reviews else MODEL}.")]
     if waiting > len(reviews):
         md.append(f"\n{waiting - len(reviews)} more changes are waiting and will be reviewed next run.")
     if subst:

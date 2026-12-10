@@ -1073,50 +1073,6 @@
       "encoding": "utf-8"
     },
     {
-      "name": "milestones",
-      "path": "history/milestones.csv",
-      "title": "Backdated milestones",
-      "description": "Dated entries for changes found before the weekly check began on 2026-12-09, written by hand from the repository's git history. Shown on updates.html alongside the weekly changes.",
-      "schema": {
-        "primaryKey": [
-          "Date",
-          "Title"
-        ],
-        "fields": [
-          {
-            "name": "Date",
-            "type": "string",
-            "description": "YYYY-MM-DD the change was found (not when the institution made it).",
-            "constraints": {
-              "required": true,
-              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
-            }
-          },
-          {
-            "name": "Title",
-            "type": "string",
-            "description": "One-line headline.",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "Body (Markdown)",
-            "type": "string",
-            "description": "What was found, in plain language.",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "Basis",
-            "type": "string",
-            "description": "Which data the entry was worked out from, so it can be checked."
-          }
-        ]
-      }
-    },
-    {
       "name": "link-check",
       "path": "reports/link-check.csv",
       "title": "Latest link check",

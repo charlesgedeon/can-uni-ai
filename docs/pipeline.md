@@ -56,9 +56,24 @@ To use a cheaper model, set the repository variable `REVIEW_MODEL` to
 few weeks of Opus output before relying on it) or `claude-sonnet-5-5`.
 Settings ▸ Secrets and variables ▸ Actions ▸ Variables.
 
+### Without an API key: a scheduled Claude task
+
+The review can also run on a Claude plan instead of API credits. A
+scheduled Claude Code task runs Mondays at about 13:10 UTC, two hours after the
+check. It exports the waiting changes (`review_changes.py --export`), judges
+them with the same instructions the API model gets, records its answers
+(`review_changes.py --import`, which applies the same checks, including the
+word-for-word quote check) and opens a pull request with the results. When
+something matters it @mentions you in the Weekly check issue. The full prompt
+is in [`tools/weekly-review-task.md`](../tools/weekly-review-task.md).
+
+The difference: the Monday email arrives before the summaries do, and the
+review counts against your plan's usage limits. If you add an API key later,
+the workflow does the review itself and the task finds nothing left to do.
+
 ## Setting it up
 
-1. **API key** (for the review step only): Settings ▸ Secrets and variables ▸
+1. **API key** (optional, for the review step only; see the scheduled task above): Settings ▸ Secrets and variables ▸
    Actions ▸ New repository secret, named `ANTHROPIC_API_KEY`. Without it the
    weekly check still runs; the review step prints "skipped" and exits.
 2. **Optional variables:** `REVIEW_MODEL`, `REVIEW_MAX`, `REVIEW_MAX_USD`.
