@@ -7,6 +7,7 @@
      node tools/discover-units.js --only "Acadia"    # one (substring match)
      node tools/discover-units.js --only "Acadia|McGill"   # several
      node tools/discover-units.js --limit 10         # first 10
+     node tools/discover-units.js --focus business   # business schools only
      node tools/discover-units.js --no-fetch         # list units and URLs, don't read candidate pages
 
    discover.js starts from each institution's homepage and central
@@ -78,6 +79,14 @@ const GRAD_SCHOOL = /graduate (and postdoctoral )?studies|grad(uate)? school|[e�
 const UNIT_FOLLOW = /student|undergrad|graduate|current|resources|polic|guideline|regulation|integrity|syllab|course-outline|teaching|instructor|academic|handbook|forms|faq|[eé]tudiant|ressources|politique|r[eè]glement|int[eé]grit|enseign|(^|[^a-z])(ai|ia|genai)([^a-z]|$)|artificial|artificielle|generative/i;
 /* Words of a rule or guideline: a page needs at least one to be kept. */
 const POLICY_WORDS = /\bpolic(y|ies)\b|guideline|permitted|not permitted|prohibit|allowed|syllab|course outline|academic (integrity|misconduct|offen[cs]e)|plagiari|instructor'?s? (permission|discretion)|acknowledg|disclos|cite|use of (generative )?(ai|artificial)|politique|lignes directrices|autoris|interdit|plan de cours|int[eé]grit[eé]|plagiat/i;
+
+/* --focus business: only scan business schools (and their departments). Any other
+   value is used as a pattern on unit names and paths, e.g. --focus "nursing|health". */
+const FOCI = {
+  business: /business|management|commerce|gestion|affaires|\bhec\b|rotman|ivey|sauder|haskayne|schulich|desautels|smith school|telfer|john molson|jmsb|edwards|asper|sobey|odette|lazaridis|degroote|beedie|gustavson|goodman|ted rogers|gordon s\. lang|dhillon|levene|sprott|shannon school|faculty of administration|sciences de l'administration/i,
+};
+const FOCUS_ARG = L.arg("focus", "");
+const FOCUS = FOCUS_ARG ? FOCI[FOCUS_ARG.toLowerCase()] || new RegExp(FOCUS_ARG, "i") : null;
 
 /* For choosing which candidate URLs to read first. */
 const POLICY_PATH = /polic|guideline|integrity|syllab|course-outline|usage|use-of|acceptable|regulation|rules|statement|student-resources|faq|politique|lignes|directive|int[eé]grit|plan-de-cours|utilisation/i;
@@ -210,7 +219,8 @@ async function scan(inst) {
   for (const p of pages) for (const l of L.links(p.html, p.url)) addUnit(l, null);
 
   // Faculties' homepages, for their departments.
-  const faculties = [...units.values()].filter(u => u.level === "Faculty or School").slice(0, MAX_FACULTIES);
+  const inFocus = u => !FOCUS || FOCUS.test(u.name) || FOCUS.test(pathOf(u.url)) || FOCUS.test(u.prefix.split("/")[0].split(".")[0]);
+  const faculties = [...units.values()].filter(u => u.level === "Faculty or School" && inFocus(u)).slice(0, MAX_FACULTIES);
   for (const f of faculties) {
     const p = await fetch(f.url);
     if (p.status !== 200 || !p.html) continue;
@@ -218,7 +228,8 @@ async function scan(inst) {
     for (const l of L.links(p.html, p.finalUrl)) addUnit(l, f);
   }
   const depts = [...units.values()].filter(u => u.level === "Department or Program");
-  const kept = [...faculties, ...[...units.values()].filter(u => u.graduateSchool), ...depts.slice(0, MAX_DEPTS)];
+  const focusDepts = FOCUS ? depts.filter(d => inFocus(d) || faculties.some(f => f.name === d.faculty)) : depts;
+  const kept = [...faculties, ...(FOCUS ? [] : [...units.values()].filter(u => u.graduateSchool)), ...focusDepts.slice(0, MAX_DEPTS)];
   // A department listed under a faculty's path belongs to it even if it was found on a central page.
   for (const d of depts) if (!d.faculty) {
     const f = faculties.filter(f => d.prefix.startsWith(f.prefix) && d.prefix !== f.prefix).sort((a, b) => b.prefix.length - a.prefix.length)[0];
@@ -333,7 +344,7 @@ async function scan(inst) {
     return { ...k, found: r.candidates.some(c => L.normUrl(c.url) === n || L.normUrl(c.finalUrl || "") === n) };
   });
   const sum = (f) => results.reduce((s, r) => s + f(r), 0);
-  const md = [`# Faculty and department discovery, ${new Date().toISOString().slice(0, 10)}`, "",
+  const md = [`# Faculty and department discovery, ${new Date().toISOString().slice(0, 10)}${FOCUS_ARG ? ` (focus: ${FOCUS_ARG})` : ""}`, "",
     `Institutions scanned: ${results.length} · errors: ${results.filter(r => r.error).length} · requests: ${sum(r => r.requests || 0)}`, "",
     `- Units recognised: **${sum(r => r.units.filter(u => u.level === "Faculty or School").length)}** faculties or schools, ` +
       `**${sum(r => r.units.filter(u => u.level === "Department or Program").length)}** departments or programs`,

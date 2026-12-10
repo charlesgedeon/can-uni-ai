@@ -15,6 +15,10 @@ on:
         description: "Only scan institutions whose name contains this; separate several with | (blank = all)"
         required: false
         default: ""
+      focus:
+        description: "Only scan one kind of unit: business, or a pattern like nursing|health (blank = all units)"
+        required: false
+        default: ""
   schedule:
     - cron: "0 13 2 * *"   # 2nd of each month, 13:00 UTC
   push:
@@ -47,12 +51,15 @@ jobs:
       - name: Find faculty and department pages
         env:
           ONLY: ${{ inputs.only }}   # passed as data, never pasted into the script
+          FOCUS: ${{ inputs.focus }}
           EVENT: ${{ github.event_name }}
         run: |
-          if [ -n "$ONLY" ]; then node tools/discover-units.js --only "$ONLY"
-          elif [ "$EVENT" = "push" ]; then node tools/discover-units.js --only "$SAMPLE"
-          else node tools/discover-units.js
+          args=()
+          if [ -n "$ONLY" ]; then args+=(--only "$ONLY")
+          elif [ "$EVENT" = "push" ]; then args+=(--only "$SAMPLE")
           fi
+          if [ -n "$FOCUS" ]; then args+=(--focus "$FOCUS"); fi
+          node tools/discover-units.js "${args[@]}"
 
       - uses: actions/setup-python@v5
         with:

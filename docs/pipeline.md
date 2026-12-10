@@ -150,7 +150,9 @@ integrity links, so it mostly finds central offices. A second monthly pass,
 Budget and manners: every request checks robots.txt first, one request at a
 time per host, 1.5 seconds apart, and at most 450 requests per institution.
 A push to a `claude/` branch that touches these scripts scans a fixed sample
-of 12 institutions instead of all of them. `discovery/units.md` reports, per
+of 12 institutions instead of all of them. To scan one kind of unit, give the workflow a
+*focus*: `business` for business schools (names like Rotman, Sauder or
+John Molson are built in), or a pattern such as `nursing|health`. `discovery/units.md` reports, per
 institution, how many units were recognised and how many candidates were
 kept, and which known faculty and department rows the pass failed to find
 again. An institution with no units found usually builds its menu in
