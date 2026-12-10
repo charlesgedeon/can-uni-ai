@@ -24,6 +24,14 @@ const DATA = {
      on a local server alike. */
   base: "data/",
   tabs: ["institutions", "resources", "insights", "tags"],
+  /* The weekly check's change log (see history/README.md). These may be
+     empty, so a missing or empty file is not an error. */
+  history: {
+    changes: "history/changes.csv",
+    reviews: "history/reviews.csv",
+    milestones: "history/milestones.csv",
+    runs: "reports/runs.csv",
+  },
 };
 
 /* ------------------------------------------------------------------
@@ -71,6 +79,13 @@ function parseCsv(text) {
     .map(r => Object.fromEntries(head.map((h, i) => [h, (r[i] ?? "").trim()])));
 }
 
+/* A history file: an empty list if it's missing or has no rows yet. */
+async function fetchHistory(path) {
+  const res = await fetch(path, { cache: "no-cache" });
+  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+  return parseCsv(await res.text());
+}
+
 async function fetchTab(tab) {
   const res = await fetch(DATA.base + tab + ".csv", { cache: "no-cache" });
   if (!res.ok) throw new Error(`${tab}.csv: HTTP ${res.status}`);
@@ -88,8 +103,16 @@ async function loadData(render) {
   render(snap, { source: "cached", date: snap.generated });
 
   try {
-    const tabs = await Promise.all(DATA.tabs.map(fetchTab));
+    const keys = Object.keys(DATA.history);
+    const [tabs, hist] = await Promise.all([
+      Promise.all(DATA.tabs.map(fetchTab)),
+      Promise.all(keys.map(k => fetchHistory(DATA.history[k]))).catch(err => {
+        console.warn("[directory] Couldn't load the change history, using the snapshot's.", err);
+        return null;
+      }),
+    ]);
     const live = Object.fromEntries(DATA.tabs.map((t, i) => [t, tabs[i]]));
+    live.history = hist ? Object.fromEntries(keys.map((k, i) => [k, hist[i]])) : snap.history;
     render(live, { source: "live" });
     setSourceNote("live");
     reportJoinProblems(live);
@@ -122,8 +145,12 @@ function setSourceNote(source, date, hint) {
   const label = source === "live"
     ? "Latest data"
     : `Cached copy${date ? " from " + fmtDate(date) : ""}`;
+  /* SITE.checked is set by app.js from reports/runs.csv: when the weekly
+     check last read every source page. */
+  const c = SITE.checked;
+  const checked = c ? ` · ${esc(c.n)} source pages checked ${esc(fmtDate(c.date + "T12:00:00"))} · <a href="updates.html">Updates</a>` : "";
   el.innerHTML =
-    `<span class="src__dot src__dot--${source}"></span><span>${esc(label)}</span>`;
+    `<span class="src__dot src__dot--${source}"></span><span>${esc(label)}${checked}</span>`;
   if (hint) el.title = hint;
 }
 
