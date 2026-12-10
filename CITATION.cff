@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Canadian University AI Approaches"
+abstract: >-
+  What Canadian post-secondary institutions publish about generative AI in
+  teaching and learning: institutions, documents, 16 yes/no tags with a quote
+  and a link for every Yes, and a weekly log of how those pages change.
+authors:
+  - family-names: Gedeon
+    given-names: Charlie
+url: "https://canuniai.ca"
+repository-code: "https://github.com/charlesgedeon/can-uni-ai"
+license: CC-BY-4.0
+keywords:
+  - generative AI
+  - higher education
+  - Canada
+  - university policy
+  - academic integrity

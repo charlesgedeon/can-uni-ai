@@ -6,6 +6,20 @@ tagged against 16 yes/no questions, with a quote and a link for every Yes. The c
 files in `data/`; the site is plain HTML/CSS/JS with no build step and no
 server, so it runs on GitHub Pages as-is.
 
+## Reusing the data
+
+The data is open under **CC BY 4.0**: use it for anything, with credit.
+See [`LICENSE.md`](LICENSE.md), and use GitHub's *Cite this repository*
+button (from `CITATION.cff`) for a citation. `datapackage.json` describes
+every table and column.
+
+The institutions' own words (the quotes, and the saved page text) are not
+ours to license and stay under each institution's terms.
+[`data/source-terms.csv`](data/source-terms.csv) lists, for every source,
+the licence it states (if any), its copyright line, a link to its terms page,
+and whether its robots.txt allows automated reading. The scanner respects
+robots.txt, identifies itself, and reads each page about once a week.
+
 ---
 
 ## Editing the data
@@ -49,17 +63,24 @@ it by hand, run that command and commit `assets/data-snapshot.js`.
 
 ## Scanning for new and changed pages
 
-Two scripts in `tools/` do the legwork; a GitHub Action runs them.
+The full design, costs, security and a debugging guide are in
+[`docs/pipeline.md`](docs/pipeline.md). In short: plain code checks every
+page weekly, an LLM reads only the pages that changed, and a person decides
+what goes on the site.
 
-| Script | What it does | Output |
-|---|---|---|
-| `tools/check-links.js` | Opens every URL in `data/resources.csv` and flags dead, moved, empty or changed pages. | `reports/link-check.md`, `reports/link-check.csv` |
-| `tools/discover.js` | For each institution's `Base URL`, reads its sitemaps and crawls its teaching, library and integrity pages (English and French), keeping pages that discuss AI. It never looks at existing URLs while searching; afterwards it reports how many it found again. | `discovery/candidates.csv`, `discovery/recall.md`, `discovery/raw/` |
+| When | Script | What it does | Output |
+|---|---|---|---|
+| Mondays | `tools/check-links.js` | Opens every URL in `data/resources.csv`, flags dead, moved, empty or blocked pages, and diffs each page's text against last week's, ignoring noise like dates and footers. No LLM. | `reports/link-check.md`, `reports/link-check.csv`, `reports/runs.csv`, `history/changes.csv`, `history/diffs/` |
+| Mondays, after the check | `tools/review_changes.py` | Sends only the changed pages to Claude: does the change matter, what kind, a one-line summary, and tags the page now supports (each quote checked word for word). Skipped if no API key is set. | `history/reviews.csv`, `history/tag-proposals.csv`, `reports/review.md` |
+| 1st of the month | `tools/discover.js` | For each institution's `Base URL`, reads its sitemaps and crawls its teaching, library and integrity pages (English and French), keeping pages that discuss AI. It never looks at existing URLs while searching; afterwards it reports how many it found again. | `discovery/candidates.csv`, `discovery/recall.md`, `discovery/raw/` |
+| Every push | `tools/validate-data.js` | Checks every CSV against the codebook in `datapackage.json`. | Pass or fail, with row numbers |
 
-**Run it:** Actions ▸ *Scan university AI pages* ▸ *Run workflow*. It also runs
-on the 1st of each month. Results are committed back to the branch it ran on.
-GitHub turns off scheduled runs after 60 days without a commit, so check now
-and then that it's still running.
+**Run it:** Actions ▸ *Weekly check* (or *Scan university AI pages* for
+discovery) ▸ *Run workflow*. Results are committed back to the branch it ran
+on, and the weekly report is posted to the open *Weekly check* issue. In weeks
+with something new, a short comment @mentions you there, so GitHub emails it
+(settings in `docs/pipeline.md`). For the review step, add an
+`ANTHROPIC_API_KEY` repository secret.
 
 **Then:** the candidates are sorted by hand into a review file (for example
 `discovery/review-2026-12.csv`). `tools/verify-review.js` (or the *Verify
@@ -73,6 +94,11 @@ a web search per institution is still worth doing for the gaps.
 ---
 
 ## The data files, column by column
+
+Every table, including the page history in `history/`, is also described
+in `datapackage.json` (the [Frictionless Data](https://frictionlessdata.io/)
+format), which `node tools/validate-data.js` checks on every push and which
+data tools in R and Python can read directly.
 
 ### `institutions` — one row per institution
 
@@ -134,8 +160,12 @@ sequence. Each insight gets its own anchor, so you can link to one directly:
 
 ### `tags` — one row per institution and tag
 
-`Value` is `Yes` or `Not found`. A `Yes` row needs `URL` and `Evidence (quote)`;
-that quote is what the site shows. `Tag` must be one of the 16 names listed in
+`Value` is `Yes`, `Undecided` or `Not found`. `Undecided` is for when the
+institution says outright that it hasn't settled the question yet (Emily Carr
+on AI detectors, for example), as distinct from saying nothing; `Checked` dates
+that statement. A `Yes` or `Undecided` row needs `URL` and `Evidence (quote)`;
+that quote is what the site shows. (The site currently shows `Undecided` as
+Not found.) `Tag` must be one of the 16 names listed in
 `assets/app.js` (`DIMS`), and `Checked` is the date the pages were read.
 
 `Source` is `Sample statement` when no official statement was found and the Yes rests on sample wording offered for

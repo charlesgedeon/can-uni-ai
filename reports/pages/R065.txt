@@ -1,9 +1,11 @@
 URL: https://library.algomau.ca/ai-resources/
 Final URL: https://library.algomau.ca/ai-resources/
 Title: AI Resources – Arthur A. Wishart Library
-Fetched: 2026-12-04
+Fetched: 2026-12-10
 
+AI Resources
 A collection of AI resources for both students and faculty.
+AI Researcher Guidelines Download
 Algoma University Policies and Guidelines
 Guidelines for the Responsible Use of Generative AI by Students
 Guidelines for the Responsible Use of Generative AI in Teaching and Learning

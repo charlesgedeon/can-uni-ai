@@ -1,0 +1,1268 @@
+{
+  "name": "canuniai",
+  "title": "Canadian University AI Approaches (canuniai.ca)",
+  "description": "What Canadian post-secondary institutions publish about generative AI in teaching and learning: institutions, documents, 16 yes/no tags with quotes, and a weekly log of how the pages change. See readme.md and docs/pipeline.md. Quoted and copied institutional text is not covered by the licence; it stays under each institution's own terms (see LICENSE.md and data/source-terms.csv).",
+  "homepage": "https://canuniai.ca",
+  "profile": "tabular-data-package",
+  "resources": [
+    {
+      "name": "institutions",
+      "path": "data/institutions.csv",
+      "title": "Institutions",
+      "description": "One row per Canadian post-secondary institution in scope, including those with nothing published. Edited by hand.",
+      "schema": {
+        "primaryKey": [
+          "Institution"
+        ],
+        "fields": [
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": "Official name. The join key for every other table; must match exactly.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Base URL",
+            "type": "string",
+            "description": "Institution's main website, where the monthly discovery crawl starts.",
+            "constraints": {
+              "pattern": "^(https?://\\S+)?$"
+            }
+          },
+          {
+            "name": "Province",
+            "type": "string",
+            "description": "Province or territory.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Alberta",
+                "British Columbia",
+                "Manitoba",
+                "New Brunswick",
+                "Newfoundland and Labrador",
+                "Nova Scotia",
+                "Ontario",
+                "Prince Edward Island",
+                "Quebec",
+                "Saskatchewan",
+                "Northwest Territories",
+                "Nunavut",
+                "Yukon"
+              ]
+            }
+          },
+          {
+            "name": "City",
+            "type": "string",
+            "description": "City and province abbreviation, as shown on the site."
+          },
+          {
+            "name": "Institution Type",
+            "type": "string",
+            "description": "University, Polytechnic, College, Research Institute and so on."
+          },
+          {
+            "name": "Language of Instruction",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "English",
+                "French",
+                "Bilingual"
+              ]
+            }
+          },
+          {
+            "name": "Has Published Guidance",
+            "type": "string",
+            "description": "Reference only: the site derives this from resources.csv.",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "Not found",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Institution Notes",
+            "type": "string",
+            "description": "Free text for the maintainer."
+          },
+          {
+            "name": "Publish",
+            "type": "string",
+            "description": "No hides the row on the site. Blank means publish.",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                ""
+              ]
+            }
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "resources",
+      "path": "data/resources.csv",
+      "title": "Resources",
+      "description": "One row per published document (web page, PDF, library guide) about generative AI. Edited by hand; the weekly check reads every URL here.",
+      "schema": {
+        "primaryKey": [
+          "Resource ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "Institution"
+            ],
+            "reference": {
+              "resource": "institutions",
+              "fields": [
+                "Institution"
+              ]
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "Resource ID",
+            "type": "string",
+            "description": "Stable ID (R001...). Used as the file name of the saved page text and in tags.csv Page ID.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "^R\\d{3,}$"
+            }
+          },
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": "Must match institutions.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Resource Title",
+            "type": "string",
+            "description": "The document's own title."
+          },
+          {
+            "name": "URL",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true,
+              "pattern": "^https?://\\S+$"
+            }
+          },
+          {
+            "name": "Document Type",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "Policy",
+                "Principles",
+                "Guidelines",
+                "Guidance",
+                "Statement",
+                "Library Guide",
+                "Toolkit",
+                "Sample Statements",
+                "Resource Hub",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Issued By",
+            "type": "string",
+            "description": "Kind of unit that published it.",
+            "constraints": {
+              "enum": [
+                "Teaching & Learning Centre",
+                "Library",
+                "Provost / Academic Leadership",
+                "Academic Integrity Office",
+                "Faculty or School",
+                "IT Services",
+                "University-wide / Unattributed",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Issuing Unit (verbatim)",
+            "type": "string",
+            "description": "The unit's own name."
+          },
+          {
+            "name": "Audience",
+            "type": "string",
+            "description": "Semicolon-separated list.",
+            "constraints": {
+              "pattern": "^((Instructors|Students|Graduate students|Staff|Researchers|Everyone)(; (Instructors|Students|Graduate students|Staff|Researchers|Everyone))*)?$"
+            }
+          },
+          {
+            "name": "Scope",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "University-wide",
+                "Faculty/School",
+                "Program",
+                "Graduate only",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Stance",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "Permissive",
+                "Instructor discretion",
+                "Restrictive",
+                "Prohibited",
+                "Not stated",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Mentions Detection Tools",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                "Unclear",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Mentions Environmental Impact",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Mentions Indigenous Data Sovereignty",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Format",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "Webpage",
+                "PDF",
+                "LibGuide",
+                "Google Site",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Language",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "English",
+                "French",
+                "Bilingual",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Date Published",
+            "type": "string",
+            "description": "YYYY-MM-DD if known.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Last Reviewed",
+            "type": "string",
+            "description": "YYYY-MM-DD if known.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Link Checked",
+            "type": "string",
+            "description": "YYYY-MM-DD the URL was last confirmed by hand.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Summary",
+            "type": "string",
+            "description": "One or two sentences."
+          },
+          {
+            "name": "Publish",
+            "type": "string",
+            "description": "No hides the row.",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                ""
+              ]
+            }
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "tags",
+      "path": "data/tags.csv",
+      "title": "Tags",
+      "description": "One row per institution and tag: Yes (with a linked quote) or Not found. 'Not found' means not found on the pages read, not that the institution doesn't do it.",
+      "schema": {
+        "primaryKey": [
+          "Institution",
+          "Tag"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "Institution"
+            ],
+            "reference": {
+              "resource": "institutions",
+              "fields": [
+                "Institution"
+              ]
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": "Must match institutions.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Group",
+            "type": "string",
+            "description": "The question the tag belongs to.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Students brought in",
+                "Assessment rethought",
+                "Instructor support",
+                "Structure",
+                "Extra"
+              ]
+            }
+          },
+          {
+            "name": "Tag",
+            "type": "string",
+            "description": "One of 16 tags; definitions in assets/app.js (DIMS) and docs/pipeline.md.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Student-facing guidance",
+                "Students or community consulted",
+                "AI literacy support for students",
+                "Assessment or outcomes rethought",
+                "Disclosure of AI use",
+                "Detectors discouraged",
+                "Training or consultations",
+                "Syllabus language",
+                "Program or discipline adaptation",
+                "Backed by formal policy",
+                "Named committee",
+                "Default rule",
+                "Review cycle",
+                "Openly licensed",
+                "Environmental impact",
+                "Indigenous data sovereignty"
+              ]
+            }
+          },
+          {
+            "name": "Value",
+            "type": "string",
+            "description": "Yes: the institution's own page says so (with a quote). Undecided: the page explicitly says the question is still open, with a quote and the date it was read. Not found: not found on the pages read, which does not mean the institution doesn't do it.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Yes",
+                "Undecided",
+                "Not found"
+              ]
+            }
+          },
+          {
+            "name": "Page ID",
+            "type": "string",
+            "description": "The page the quote comes from: a Resource ID (R...) or a taxonomy page (T...).",
+            "constraints": {
+              "pattern": "^([RT]\\d{3,})?$"
+            }
+          },
+          {
+            "name": "URL",
+            "type": "string",
+            "description": "Link to the page the quote comes from.",
+            "constraints": {
+              "pattern": "^(https?://\\S+)?$"
+            }
+          },
+          {
+            "name": "Evidence (quote)",
+            "type": "string",
+            "description": "The quote the site shows. Required when Value is Yes. Quoted from the institution's page; the institution's own text, not covered by this package's licence."
+          },
+          {
+            "name": "Checked",
+            "type": "string",
+            "description": "YYYY-MM-DD the pages were read.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Source",
+            "type": "string",
+            "description": "'Sample statement' when the Yes rests only on sample wording for instructors to adapt.",
+            "constraints": {
+              "enum": [
+                "Sample statement",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Sample from",
+            "type": "string",
+            "description": "Who published the sample wording."
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "insights",
+      "path": "data/insights.csv",
+      "title": "Insights",
+      "description": "The Insights page, one row per insight.",
+      "schema": {
+        "primaryKey": [
+          "Insight ID"
+        ],
+        "fields": [
+          {
+            "name": "Insight ID",
+            "type": "string",
+            "description": "Also the page anchor.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Order",
+            "type": "integer",
+            "description": "Display order."
+          },
+          {
+            "name": "Emoji",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Summary",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Body (Markdown)",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Publish",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                ""
+              ]
+            }
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "source-terms",
+      "path": "data/source-terms.csv",
+      "title": "Source terms",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "For every resource, what the source itself says about reuse, as found on the page by the weekly check. Written by tools/check-links.js; not legal advice. A blank Licence means none was found on the page, not that the page has no terms.",
+      "schema": {
+        "primaryKey": [
+          "Resource ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "Resource ID"
+            ],
+            "reference": {
+              "resource": "resources",
+              "fields": [
+                "Resource ID"
+              ]
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "Resource ID",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "URL",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Licence",
+            "type": "string",
+            "description": "A Creative Commons licence the page states, e.g. 'CC BY-NC 4.0'. Blank if none found."
+          },
+          {
+            "name": "Licence URL",
+            "type": "string",
+            "description": "The licence link on the page, if any."
+          },
+          {
+            "name": "Copyright Notice",
+            "type": "string",
+            "description": "The page's copyright line as written, e.g. '© 2026 University of X'."
+          },
+          {
+            "name": "Terms Page",
+            "type": "string",
+            "description": "Link to the site's terms of use or legal page, if the page links to one."
+          },
+          {
+            "name": "Robots.txt",
+            "type": "string",
+            "description": "Whether the site's robots.txt lets crawlers read this URL. Disallowed pages are not fetched.",
+            "constraints": {
+              "enum": [
+                "Allowed",
+                "Disallowed",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Terms Checked",
+            "type": "string",
+            "description": "YYYY-MM-DD of the last read that updated this row.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "changes",
+      "path": "history/changes.csv",
+      "title": "Page changes",
+      "description": "Append-only log of every change the weekly check detected, one row per page per run. Written by tools/check-links.js; never edited by hand.",
+      "schema": {
+        "primaryKey": [
+          "Change ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "Institution"
+            ],
+            "reference": {
+              "resource": "institutions",
+              "fields": [
+                "Institution"
+              ]
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "Change ID",
+            "type": "string",
+            "description": "Detected date plus Resource ID (plus -2, -3 if the same page changed twice in a day).",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Detected",
+            "type": "string",
+            "description": "YYYY-MM-DD of the check that saw the change. The change happened between the previous check and this date.",
+            "constraints": {
+              "required": true,
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          },
+          {
+            "name": "Resource ID",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "URL",
+            "type": "string",
+            "description": "The URL in resources.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Final URL",
+            "type": "string",
+            "description": "Where it ended up after redirects."
+          },
+          {
+            "name": "Kind",
+            "type": "string",
+            "description": "CHANGED: worth reading. MINOR_EDIT: up to 3 lines and under 2% of the text. FIRST_SEEN: the first time the page was read.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "CHANGED",
+                "MINOR_EDIT",
+                "FIRST_SEEN"
+              ]
+            }
+          },
+          {
+            "name": "Lines Removed",
+            "type": "integer",
+            "description": "Lines in the old version, not the new, ignoring noise such as dates and footers."
+          },
+          {
+            "name": "Lines Added",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "Percent Changed",
+            "type": "number",
+            "description": "Characters in removed and added lines, as a percent of the old text."
+          },
+          {
+            "name": "Old Length",
+            "type": "integer",
+            "description": "Characters of saved text before."
+          },
+          {
+            "name": "New Length",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "Old Hash",
+            "type": "string",
+            "description": "Short SHA-256 of the noise-free text before."
+          },
+          {
+            "name": "New Hash",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Diff File",
+            "type": "string",
+            "description": "Path of the diff, relative to the repo root."
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "reviews",
+      "path": "history/reviews.csv",
+      "title": "AI reviews of changes",
+      "description": "What the model said about each change: does it matter, what kind of change, and a summary. Written by tools/review_changes.py. Model output, not verified fact.",
+      "schema": {
+        "primaryKey": [
+          "Change ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "Change ID"
+            ],
+            "reference": {
+              "resource": "changes",
+              "fields": [
+                "Change ID"
+              ]
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "Change ID",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Reviewed",
+            "type": "string",
+            "description": "YYYY-MM-DD.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Resource ID",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Model",
+            "type": "string",
+            "description": "The model that answered (after any fallback)."
+          },
+          {
+            "name": "Status",
+            "type": "string",
+            "description": "ok, refused, error (retried next run) or skipped (no saved text).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "ok",
+                "refused",
+                "error",
+                "skipped"
+              ]
+            }
+          },
+          {
+            "name": "Substantive",
+            "type": "string",
+            "description": "Does the change alter what the institution says, requires or offers?",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Change Type",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "New or changed rules",
+                "New guidance or advice",
+                "New resources or links",
+                "Content removed",
+                "Reorganized or reworded",
+                "Cosmetic or navigation",
+                "First read",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Page Voice",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "Official policy or regulation",
+                "Official guidance or principles",
+                "Sample statements or templates",
+                "Resource list or library guide",
+                "News, event or story",
+                "Other",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Summary",
+            "type": "string",
+            "description": "One or two sentences."
+          },
+          {
+            "name": "Input Tokens",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "Output Tokens",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "Cost (USD)",
+            "type": "number",
+            "description": "Estimated."
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "tag-proposals",
+      "path": "history/tag-proposals.csv",
+      "title": "Tag proposals",
+      "description": "Tags the model thinks a changed page now supports, with a quote checked word for word against the saved page. A person fills in Decision; accepted rows are copied into data/tags.csv by hand.",
+      "schema": {
+        "foreignKeys": [
+          {
+            "fields": [
+              "Change ID"
+            ],
+            "reference": {
+              "resource": "changes",
+              "fields": [
+                "Change ID"
+              ]
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "Change ID",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Proposed",
+            "type": "string",
+            "description": "YYYY-MM-DD.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Resource ID",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "URL",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Tag",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Student-facing guidance",
+                "Students or community consulted",
+                "AI literacy support for students",
+                "Assessment or outcomes rethought",
+                "Disclosure of AI use",
+                "Detectors discouraged",
+                "Training or consultations",
+                "Syllabus language",
+                "Program or discipline adaptation",
+                "Backed by formal policy",
+                "Named committee",
+                "Default rule",
+                "Review cycle",
+                "Openly licensed",
+                "Environmental impact",
+                "Indigenous data sovereignty"
+              ]
+            }
+          },
+          {
+            "name": "Evidence (quote)",
+            "type": "string",
+            "description": "Quoted from the institution's page; the institution's own text, not covered by this package's licence.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "From A Sample",
+            "type": "string",
+            "description": "Yes if the quote is sample wording for instructors to adapt.",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Quote Found On Page",
+            "type": "string",
+            "description": "Yes if the quote appears word for word on the saved page. Treat No as unreliable.",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Model",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Decision",
+            "type": "string",
+            "description": "Filled in by a person: Accept or Reject.",
+            "constraints": {
+              "enum": [
+                "Accept",
+                "Reject",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Decision Note",
+            "type": "string",
+            "description": ""
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "link-check",
+      "path": "reports/link-check.csv",
+      "title": "Latest link check",
+      "description": "The result of the latest full weekly check, one row per resource. Replaced every run; earlier versions are in git history.",
+      "schema": {
+        "fields": [
+          {
+            "name": "Resource ID",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "URL",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Checked",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Result",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "OK",
+                "CHANGED",
+                "MINOR_EDIT",
+                "REDIRECTED",
+                "SOFT_404",
+                "DEAD",
+                "INCONCLUSIVE",
+                "BLOCKED_BY_ROBOTS"
+              ]
+            }
+          },
+          {
+            "name": "Previous Result",
+            "type": "string",
+            "description": "The result of the previous full check, blank if none. Used to tell new problems from known ones."
+          },
+          {
+            "name": "Status",
+            "type": "string",
+            "description": "HTTP status or network error code."
+          },
+          {
+            "name": "Final URL",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Text Length",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "Page Says Updated",
+            "type": "string",
+            "description": "The page's own 'Last updated' date, if it shows one, as written."
+          },
+          {
+            "name": "Note",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Fails In A Row",
+            "type": "integer",
+            "description": "Consecutive failed checks."
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "runs",
+      "path": "reports/runs.csv",
+      "title": "Run log",
+      "description": "One row per full weekly check: when, how long, and what it found. For spotting a broken scraper.",
+      "schema": {
+        "fields": [
+          {
+            "name": "Run Date",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Started (UTC)",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "Seconds",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "Commit",
+            "type": "string",
+            "description": "Code version that ran."
+          },
+          {
+            "name": "Checked",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "OK",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "CHANGED",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "MINOR_EDIT",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "REDIRECTED",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "SOFT_404",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "DEAD",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "INCONCLUSIVE",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "BLOCKED_BY_ROBOTS",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "Changes Logged",
+            "type": "integer",
+            "description": ""
+          },
+          {
+            "name": "Requests Retried",
+            "type": "integer",
+            "description": ""
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Charlie Gedeon",
+      "role": "author",
+      "path": "https://charliegedeon.com"
+    }
+  ]
+}

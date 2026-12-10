@@ -1,0 +1,166 @@
+name: Weekly check
+
+# The regular, cheap part of the pipeline. See docs/pipeline.md.
+#
+#   check    opens every URL in data/resources.csv, saves its text, logs what
+#            changed (no LLM, no secrets, read-only token)
+#   review   sends only the changed pages to Claude for a summary and tag
+#            proposals (has the API key, read-only token, skipped without a key)
+#   publish  commits the results, updates the "Weekly check" issue, and posts
+#            a comment that @mentions you (so GitHub emails it) only in weeks
+#            with something new (write token, never sees the API key)
+#
+# The only file in data/ it writes is data/source-terms.csv (what each source
+# says about reuse). It never edits the hand-made data or the live site.
+
+on:
+  schedule:
+    - cron: "0 11 * * 1"   # Mondays 11:00 UTC (6 or 7 AM Eastern)
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only check this resource (an ID like R042, or part of a URL). Blank = all"
+        required: false
+        default: ""
+      skip_review:
+        description: "Skip the AI review step"
+        type: boolean
+        default: false
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/check-links.js", "tools/lib.js", "tools/review_changes.py", ".github/workflows/weekly-check.yml"]
+
+permissions: {}
+
+concurrency:
+  group: weekly-check-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install pdftotext
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Check every page
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then node tools/check-links.js --only "$ONLY"; else node tools/check-links.js; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: check
+          path: |
+            reports/
+            history/
+            data/source-terms.csv
+          retention-days: 30
+
+  review:
+    needs: check
+    if: ${{ !inputs.skip_review }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: check
+          path: .
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "anthropic==2.18.0"
+      - name: Review changed pages
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          REVIEW_MODEL: ${{ vars.REVIEW_MODEL }}
+          REVIEW_MAX: ${{ vars.REVIEW_MAX }}
+          REVIEW_MAX_USD: ${{ vars.REVIEW_MAX_USD }}
+        run: |
+          # Blank repository variables mean "use the defaults in the script".
+          [ -z "$REVIEW_MODEL" ] && unset REVIEW_MODEL
+          [ -z "$REVIEW_MAX" ] && unset REVIEW_MAX
+          [ -z "$REVIEW_MAX_USD" ] && unset REVIEW_MAX_USD
+          python3 tools/review_changes.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: review
+          path: |
+            history/reviews.csv
+            history/tag-proposals.csv
+            reports/review.md
+          if-no-files-found: ignore
+          retention-days: 30
+
+  publish:
+    needs: [check, review]
+    if: ${{ always() && needs.check.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: check
+          path: .
+      - uses: actions/download-artifact@v4
+        if: ${{ needs.review.result == 'success' }}
+        continue-on-error: true
+        with:
+          name: review
+          path: .
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add reports history data/source-terms.csv
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "Weekly check $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Update the Weekly check issue
+        # Only for the real schedule on the default branch, not branch test runs.
+        if: ${{ github.ref_name == github.event.repository.default_branch }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NOTIFY: ${{ vars.NOTIFY }}   # GitHub logins to email; blank = the repository owner
+          OWNER: ${{ github.repository_owner }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          sha=$(git rev-parse HEAD)
+          {
+            cat reports/link-check.md
+            [ -f reports/review.md ] && [ "$(date -u +%F)" = "$(sed -n 's/^# AI review of changed pages, //p' reports/review.md)" ] && { echo; echo "---"; echo; cat reports/review.md; }
+            echo; echo "_[Run log]($RUN_URL)_"
+          } | sed "s#](\.\./#](https://github.com/$REPO/blob/$sha/#g" | head -c 60000 > /tmp/body.md
+          gh label create weekly-check --color BFD4F2 --description "Weekly page check" -R "$REPO" 2>/dev/null || true
+          n=$(gh issue list -R "$REPO" --label weekly-check --state open --json number --jq '.[0].number')
+          if [ -z "$n" ]; then
+            url=$(gh issue create -R "$REPO" --title "Weekly check" --label weekly-check --body-file /tmp/body.md)
+          else
+            gh issue edit "$n" -R "$REPO" --body-file /tmp/body.md
+            url="https://github.com/$REPO/issues/$n"
+          fi
+          # The email: a comment that @mentions NOTIFY, only when something is new
+          # this week (see tools/weekly-email.js). Quiet weeks send nothing.
+          NOTIFY="${NOTIFY:-$OWNER}" SHA="$sha" ISSUE_URL="$url" node tools/weekly-email.js /tmp/email.md
+          if [ -s /tmp/email.md ]; then
+            gh issue comment "$url" --body-file /tmp/email.md
+          fi

@@ -1,7 +1,7 @@
 URL: http://www.ocadu.ca/about-ocad-u/artificial-intelligence-ocad-u
 Final URL: https://www.ocadu.ca/about-ocad-u/artificial-intelligence-ocad-u
 Title: Artificial Intelligence at OCAD U | OCAD University
-Fetched: 2026-12-04
+Fetched: 2026-12-10
 
 Breadcrumb
 Home
@@ -69,6 +69,9 @@ These commitments stem from OCAD U’s AI principles, which were developed by OC
 AI at OCAD U news
 rgb(0,0,0)
 See more news
+AI innovation grants fund projects exploring how AI can shape creative practice and art and design education
+The University has announced the inaugural recipients of the AI Teaching and Learning Innovation Grant program.
+December 8, 2026
 From AI to wearable tech to inclusive design: seed grants support OCAD U researchers
 Six OCAD U researchers have received SSHRC Explore Research Seed Grants to support their projects.
 November 3, 2026
@@ -84,6 +87,3 @@ September 16, 2026
 OCAD U launches new AI Teaching and Learning Innovation Grant Program
 Faculty can submit proposals to design, pilot and assess new pedagogical and curricular approaches to AI in art and design education.
 June 1, 2026
-New report promotes responsible adoption of AI in universities
-A report released by the Council of Ontario Universities provides recommendations for the federal and Ontario governments and Ontario universities.
-May 29, 2026

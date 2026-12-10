@@ -113,19 +113,37 @@ function rootDomain(host) {
 /* ---------- HTTP ---------- */
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-async function get(url, { timeout = 25000, raw = false } = {}) {
+/* One HTTP GET. With retries > 0, retries timeouts, resets, 429 and 5xx (with backoff,
+   honouring a short Retry-After). Never retries 404/410/403: those are answers. */
+const RETRYABLE = new Set(["TIMEOUT", "ECONNRESET", "ETIMEDOUT", "EAI_AGAIN", "UND_ERR_SOCKET", "UND_ERR_CONNECT_TIMEOUT"]);
+async function get(url, { timeout = 25000, retries = 0, headers = {} } = {}) {
+  let r, attempts = 0;
+  for (;;) {
+    attempts++;
+    r = await getOnce(url, timeout, headers);
+    const again = (r.status === 0 && RETRYABLE.has(r.error)) || r.status === 429 || (r.status >= 500 && r.status < 600);
+    if (!again || attempts > retries) break;
+    const ra = Number(r.retryAfter);
+    await sleep(Number.isFinite(ra) && ra > 0 ? Math.min(ra, 30) * 1000 : 2000 * attempts * attempts);
+  }
+  return { ...r, attempts };
+}
+
+async function getOnce(url, timeout, headers) {
   const t0 = Date.now();
   try {
     const res = await fetch(url, {
       redirect: "follow",
       signal: AbortSignal.timeout(timeout),
       headers: { "User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml,application/pdf;q=0.9,*/*;q=0.8",
-                 "Accept-Language": "en-CA,en;q=0.9,fr-CA;q=0.8,fr;q=0.7" },
+                 "Accept-Language": "en-CA,en;q=0.9,fr-CA;q=0.8,fr;q=0.7", ...headers },
     });
     const type = (res.headers.get("content-type") || "").toLowerCase();
     let buf = Buffer.from(await res.arrayBuffer());
     if (buf.length > 25e6) buf = buf.subarray(0, 25e6);
-    return { ok: res.ok, status: res.status, finalUrl: res.url || url, type, buf, ms: Date.now() - t0 };
+    return { ok: res.ok, status: res.status, finalUrl: res.url || url, type, buf, ms: Date.now() - t0,
+             etag: res.headers.get("etag") || "", lastModified: res.headers.get("last-modified") || "",
+             retryAfter: res.headers.get("retry-after") || "" };
   } catch (e) {
     const code = e.name === "TimeoutError" ? "TIMEOUT" : (e.cause && e.cause.code) || e.name || "ERROR";
     return { ok: false, status: 0, error: code, finalUrl: url, type: "", buf: Buffer.alloc(0), ms: Date.now() - t0 };
@@ -177,6 +195,116 @@ async function pool(items, n, fn) {
   return out;
 }
 
+/* Like pool, but at most one request at a time per host, with a pause
+   between requests to the same host. Different hosts run in parallel. */
+async function politePool(items, keyOf, n, gapMs, fn) {
+  const groups = new Map();
+  items.forEach((it, k) => {
+    let h; try { h = new URL(keyOf(it)).hostname; } catch { h = "?" + k; }
+    if (!groups.has(h)) groups.set(h, []);
+    groups.get(h).push(k);
+  });
+  const out = new Array(items.length);
+  await pool([...groups.values()], n, async ks => {
+    for (let j = 0; j < ks.length; j++) {
+      if (j) await sleep(gapMs);
+      out[ks[j]] = await fn(items[ks[j]], ks[j]);
+    }
+  });
+  return out;
+}
+
+/* ---------- robots.txt ---------- */
+/* Reads the group for our agent ("canuniai") or "*", and applies the
+   longest matching Allow/Disallow rule. A robots.txt we can't read allows. */
+const robotsCache = new Map();
+async function robotsAllows(url) {
+  let u; try { u = new URL(url); } catch { return true; }
+  if (!robotsCache.has(u.origin)) robotsCache.set(u.origin, (async () => {
+    const r = await get(u.origin + "/robots.txt", { timeout: 10000, retries: 1 });
+    const body = r.ok ? r.buf.toString("utf8") : "";
+    return /<html/i.test(body.slice(0, 500)) ? [] : parseRobots(body);
+  })());
+  const rules = await robotsCache.get(u.origin);
+  const p = u.pathname + u.search;
+  let best = null;
+  for (const rule of rules) {
+    if (rule.re.test(p) && (!best || rule.len > best.len || (rule.len === best.len && rule.allow))) best = rule;
+  }
+  return !best || best.allow;
+}
+
+function parseRobots(text) {
+  const groups = []; let cur = null, lastWasAgent = false;
+  for (let line of text.split(/\r?\n/)) {
+    line = line.replace(/#.*/, "").trim();
+    const m = line.match(/^([a-z-]+)\s*:\s*(.*)$/i);
+    if (!m) continue;
+    const k = m[1].toLowerCase(), v = m[2].trim();
+    if (k === "user-agent") {
+      if (!lastWasAgent) { cur = { agents: [], rules: [] }; groups.push(cur); }
+      cur.agents.push(v.toLowerCase()); lastWasAgent = true;
+    } else {
+      lastWasAgent = false;
+      if (!cur || (k !== "allow" && k !== "disallow") || !v) continue;
+      const re = new RegExp("^" + v.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*").replace(/\\\$$/, "$"));
+      cur.rules.push({ allow: k === "allow", re, len: v.length });
+    }
+  }
+  const mine = groups.filter(g => g.agents.some(a => a !== "*" && "canuniai-scan".includes(a)));
+  const chosen = mine.length ? mine : groups.filter(g => g.agents.includes("*"));
+  return chosen.flatMap(g => g.rules);
+}
+
+/* ---------- change detection ---------- */
+/* Lines that change without the page's meaning changing. They are ignored
+   when comparing two versions of a page, but kept in the saved text. */
+const NOISE = [
+  /^(page )?(last )?(updated|modified|reviewed|revised)\b.{0,60}$/i,
+  /^(derni[eè]re )?(mise à jour|modifi[eé]e? le|r[eé]vis[eé]e? le)\b.{0,60}$/i,
+  /^(©|copyright\s*(©|&copy;|\(c\)|\d{4}))/i,              // footer: "© 2026 University", not "Copyright and AI"
+  /^.{0,80}(all rights reserved|tous droits r[eé]serv[eé]s)\.?$/i,
+  /^(skip to|aller au) (main )?(content|contenu)/i,
+  /^(cookie (notice|settings|preferences|policy)|we use cookies|this (web)?site uses cookies|nous utilisons des (t[ée]moins|cookies))/i,
+  /^(posted|published|publi[eé]) (on|le)\b.{0,40}$/i,
+  /^[\d\s\/.,:-]{4,30}$/,                                  // a bare date or time
+  /^(mon|tue|wed|thu|fri|sat|sun)[a-z]*,? .{0,40}\d{4}$/i,  // "Tuesday, December 9, 2026"
+];
+
+/* The page as a list of lines to compare: whitespace and quotes tidied, noise dropped. */
+function comparable(text) {
+  return String(text || "").normalize("NFC").replace(/[’‘]/g, "'").replace(/[“”]/g, '"')
+    .split("\n").map(l => l.replace(/\s+/g, " ").trim())
+    .filter(l => l && !NOISE.some(re => re.test(l)));
+}
+
+/* Line diff (longest common subsequence). Returns the removed and added lines in order. */
+function lineDiff(a, b) {
+  let s = 0; while (s < a.length && s < b.length && a[s] === b[s]) s++;
+  let e = 0; while (e < a.length - s && e < b.length - s && a[a.length - 1 - e] === b[b.length - 1 - e]) e++;
+  const A = a.slice(s, a.length - e), B = b.slice(s, b.length - e);
+  const ops = [];
+  if (A.length * B.length > 4e6) {             // huge rewrite: fall back to set difference
+    const sa = new Set(A), sb = new Set(B);
+    A.forEach(l => { if (!sb.has(l)) ops.push(["-", l]); });
+    B.forEach(l => { if (!sa.has(l)) ops.push(["+", l]); });
+    return ops;
+  }
+  const n = A.length, m = B.length, W = m + 1;
+  const T = new Uint32Array((n + 1) * W);
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+    T[i * W + j] = A[i] === B[j] ? T[(i + 1) * W + j + 1] + 1 : Math.max(T[(i + 1) * W + j], T[i * W + j + 1]);
+  let i = 0, j = 0;
+  while (i < n && j < m) {
+    if (A[i] === B[j]) { i++; j++; }
+    else if (T[(i + 1) * W + j] >= T[i * W + j + 1]) ops.push(["-", A[i++]]);
+    else ops.push(["+", B[j++]]);
+  }
+  while (i < n) ops.push(["-", A[i++]]);
+  while (j < m) ops.push(["+", B[j++]]);
+  return ops;
+}
+
 function arg(name, def) {
   const i = process.argv.indexOf("--" + name);
   if (i < 0) return def;
@@ -185,4 +313,5 @@ function arg(name, def) {
 }
 
 module.exports = { ROOT, UA, parseCsv, toCsv, readCsv, fold, slug, decode, htmlTitle, htmlToText, links, hash,
-  normUrl, rootDomain, sleep, get, maybeGunzip, fetchPage, pool, arg };
+  normUrl, rootDomain, sleep, get, maybeGunzip, fetchPage, pool, politePool, robotsAllows, parseRobots,
+  comparable, lineDiff, arg };

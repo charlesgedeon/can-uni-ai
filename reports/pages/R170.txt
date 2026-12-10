@@ -1,7 +1,7 @@
 URL: https://saea-tlss.uottawa.ca/en/course-design/artificial-intelligence-ai
 Final URL: https://saea-tlss.uottawa.ca/en/course-design/artificial-intelligence-ai
 Title: Artificial Intelligence (AI)
-Fetched: 2026-12-04
+Fetched: 2026-12-10
 
 About the TLSS arrow_drop_down Faculty member arrow_forward
 Teaching Assistant arrow_forward
@@ -62,12 +62,8 @@ Special events series
 The Teaching and Learning Support Service (TLSS) is launching a new series of events around artificial intelligence (AI) in university teaching and learning. Based on a participatory and collaborative approach, we are pleased to welcome a variety of collaborators to share their expertise and experiences in AI in teaching and learning over the next few months.
 We also offer webinars organized by other academic institutions or organizations of interest.
 These webinars are offered as free additional resources. The opinions expressed in them do not necessarily reflect the views of the TLSS or the University of Ottawa.
-How to Design Online Courses Students Want to Show Up For
-Wednesday, December 9, 2026 1:00 pm
-- 2:00 pm
-Online via Zoom (Contact North Webinars)
-Online learning is not broken. Too many online courses, however, have become content warehouses with deadlines. Students learn to navigate clutter, locate hidden instructions, complete mechanical discussion posts and remain largely invisible. Disengagement is easy to hide, and feedback often arrives too late to influence learning...
-This event is organized and managed by Contact North .
+There are no events scheduled in this category for the moment.
+Please, visit this page regularly to check on new activities.
 Timely resources
 ChatGPT
 The launch last November of the latest version of OpenAI's ChatGPT application has created unprecedented media hype. What makes this tool so different is the breadth of its capabilities, which range from providing an immediate answer to a simple, factual question to writing essays and generating computer code. Over 100 million users have tested the application in just a few months.
@@ -198,4 +194,5 @@ One area where generative AI tools often fail is in repeating facts or quotation
 Related areas where ChatGPT seems to struggle include citations and discussion of any event or concept that has received relatively little attention in online discourse. To assess these limitations, you could try asking the system to generate your biography. Unless there are numerous accurate biographies of yourself online, ChatGPT is unlikely to generate a comprehensively correct biography.
 What are the ethical considerations regarding the use of generative AI systems?
 This is a threshold question that instructors may want to consider. Mainstream media has been covering this issue extensively, and alternate viewpoints are widely available.
-Given that ChatGPT is trained on materials that are available online, it is possible that it will repeat biases present online. OpenAI has invested substantial effort into addressing this problem, but it remains a 
+Given that ChatGPT is trained on materials that are available online, it is possible that it will repeat biases present online. OpenAI has invested substantial effort into addressing this problem, but it remains a danger with these types of systems. You may also want to familiarize yourself regarding questions about the way the technology was developed and trained (e.g., who were the persons who trained it?), the way we use the responses it provides, and the long-term impacts of these technologies on the world.
+The Provost is consulting with faculty and staff experts on these larger questions involving ChatGPT and ot
