@@ -71,8 +71,8 @@ const DEPT = /^(the )?(department|dept\.?|division|d[eé]partement) (of|de|des|d
 const PROGRAM = /^(the )?(program|programme) (of|in|en|de|d['’])\b|^[A-Z][\w'’,.&-]*( [\w'’,.&-]+){0,5} (program|programme)$/i;
 const NOT_UNIT = /high school|school board|summer school|school year|continuing|extended (learning|education)|faculty (and|&) staff|faculty (resources|members|directory|positions|association|development|handbook|affairs|relations|careers|council|of record)|for faculty|staff|alumni|news|events|give|donat|apply|admission|careers|minutes|committee|(co-?op|exchange|shuttle|waiver|employment|award|scholarship|mentorship|ambassador|bursary|internship|wellness) program|program(s|mes)? (finder|search|list|a-z)|all programs|graduate programs?$|undergraduate programs?$|^programs?$|^departments?$|^schools?$|^faculties$|^programmes?$|^facultés$|^départements$|\((ba|bsc|bba|ma|msc|med|bed|phd|bm|bcd|mcd|basc|bscn|bkin|mak)\b/i;
 /* Central offices that faculty pages link to, which are not departments. */
-const CENTRAL_SEG = /^(ctl|tlc|cte|it|its|ist|research|research-innovation|recherche|recherche-innovation|notre-universite|our-university|about|about-us|a-propos|students?|etudiants?|current-students|future-students|library|biblio|bibliotheque|registrar|registraire|admissions?|news|nouvelles|events|evenements|alumni|careers|carrieres|hr|human-resources|ressources-humaines|finance|services|student-services|campus|international|provost|president|secretariat|governance|gouvernance|policies|politiques|graduate-studies|grad|en|fr|give|giving|donate|contact|jobs|emplois|media|communications)$/i;
-const CENTRAL_HOST = /^(www\d*|teaching|learning|ctl|tlc|cte|taylorinstitute|library|lib|biblio|research|grad|graduate|it|its|news|events|apply|give|alumni|careers|my|portal|login|sso|mail|webmail|calendar|maps?|shop|store|milieux|students?|studentservices|registrar)\./i;
+const CENTRAL_SEG = /^(ctl|tlc|cte|it|its|ist|research|research-innovation|recherche|recherche-innovation|notre-universite|our-university|about|about-us|a-propos|students?|etudiants?|current-students|future-students|library|biblio|bibliotheque|registrar|registraire|admissions?|news|nouvelles|events|evenements|alumni|careers|carrieres|hr|human-resources|ressources-humaines|finance|services|student-services|campus|international|provost|president|secretariat|governance|gouvernance|policies|politiques|graduate-studies|grad|en|fr|give|giving|donate|contact|jobs|emplois|media|communications|academics?|academique|programs?|programmes?|study|etudes|discover|decouvrir|explore|futurefunder)$/i;
+const CENTRAL_HOST = /^(www\d*|teaching|learning|ctl|tlc|cte|taylorinstitute|library|lib|biblio|research|grad|graduate|it|its|news|events|apply|give|alumni|careers|my|portal|login|sso|mail|webmail|calendar|maps?|shop|store|milieux|students?|studentservices|registrar|futurefunder|giving|foundation)\./i;
 /* On a faculty's homepage, a short title-case link to its own top-level folder or
    subdomain is usually a department ("English, Drama & Creative Writing" → /english/). */
 const GENERIC = /^(home|about|about us|contact|contact us|news|events|apply|programs?|students?|current students|future students|research|people|faculty|staff|directory|give|giving|alumni|careers|jobs|calendar|library|search|menu|login|log in|sign in|maps?|visit|resources|undergraduate|graduate|admissions|explore|learn more|read more|more|welcome|overview|français|english|accessibility|privacy|copyright|sitemap|emergency)$/i;
@@ -221,6 +221,37 @@ async function scan(inst) {
       faculty: level === "Department or Program" && parent ? parent.name : "", graduateSchool: grad, foundOn: parent ? parent.url : "" });
   };
   for (const p of pages) for (const l of L.links(p.html, p.url)) addUnit(l, null);
+
+  // With a focus, also recognise focus units by their address (business.example.ca,
+  // /commerce/) and try the usual addresses, since many sites list faculties only
+  // in menus built by JavaScript.
+  if (FOCUS) {
+    const seen = new Set();
+    const tryUnit = async (url, text) => {
+      const k = keyOf(url); if (seen.has(k)) return; seen.add(k);
+      let pre; try { pre = unitPrefix(url); } catch { return; }
+      if ([...units.values()].some(u => u.prefix === pre && u.level === "Faculty or School")) return;
+      const p = await fetch(url);
+      if (p.status !== 200 || !p.html || !inRoot(p.finalUrl)) return;
+      const name = clean(text) && FOCUS.test(clean(text)) ? clean(text) : clean((p.title || "").split(/\s[|–—-]\s/)[0]);
+      if (!FOCUS.test(name + " " + pathOf(p.finalUrl) + " " + new URL(p.finalUrl).hostname)) return;
+      const fpre = unitPrefix(p.finalUrl);
+      if (mainHosts.has(fpre.replace(/\/$/, "")) || units.has(fpre)) return;
+      units.set(fpre, { prefix: fpre, url: p.finalUrl, name: name || fpre, level: "Faculty or School", faculty: "", graduateSchool: false, foundOn: "address", home: p });
+    };
+    for (const p of pages) for (const l of L.links(p.html, p.url)) {
+      let u; try { u = new URL(l.url); } catch { continue; }
+      const first = u.pathname.split("/").filter(Boolean)[0] || "";
+      const sub = u.hostname.split(".")[0];
+      if (inRoot(l.url) && (FOCUS.test(sub) && u.pathname.length <= 1 || FOCUS.test(first) && u.pathname.split("/").filter(Boolean).length <= 2))
+        await tryUnit(l.url, l.text);
+    }
+    if (FOCUS_ARG.toLowerCase() === "business") {
+      for (const sub of ["business", "commerce", "management", "gestion"]) await tryUnit(`https://${sub}.${root}/`, "");
+      for (const pth of ["/business", "/commerce", "/management", "/school-of-business", "/faculty-of-business", "/business-school", "/gestion", "/en/business"])
+        await tryUnit(origin + pth, "");
+    }
+  }
 
   // Faculties' homepages, for their departments.
   const inFocus = u => !FOCUS || FOCUS.test(u.name) || FOCUS.test(pathOf(u.url)) || FOCUS.test(u.prefix.split("/")[0].split(".")[0]);
