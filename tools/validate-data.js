@@ -86,7 +86,7 @@ for (const res of pkg.resources) {
 }
 
 (tables.tags || []).forEach((t, i) => {
-  if (t.Value === "Yes" && (!t["Evidence (quote)"] || !t.URL)) errors.push(`data/tags.csv: row ${i + 2}: a Yes needs a quote and a URL`);
+  if (t.Value !== "Not found" && (!t["Evidence (quote)"] || !t.URL)) errors.push(`data/tags.csv: row ${i + 2}: a ${t.Value} needs a quote and a URL`);
 });
 
 warnings.forEach(w => console.log("warning  " + w));

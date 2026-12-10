@@ -434,11 +434,12 @@
           {
             "name": "Value",
             "type": "string",
-            "description": "",
+            "description": "Yes: the institution's own page says so (with a quote). Undecided: the page explicitly says the question is still open, with a quote and the date it was read. Not found: not found on the pages read, which does not mean the institution doesn't do it.",
             "constraints": {
               "required": true,
               "enum": [
                 "Yes",
+                "Undecided",
                 "Not found"
               ]
             }

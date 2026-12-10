@@ -160,8 +160,12 @@ sequence. Each insight gets its own anchor, so you can link to one directly:
 
 ### `tags` — one row per institution and tag
 
-`Value` is `Yes` or `Not found`. A `Yes` row needs `URL` and `Evidence (quote)`;
-that quote is what the site shows. `Tag` must be one of the 16 names listed in
+`Value` is `Yes`, `Undecided` or `Not found`. `Undecided` is for when the
+institution says outright that it hasn't settled the question yet (Emily Carr
+on AI detectors, for example), as distinct from saying nothing; `Checked` dates
+that statement. A `Yes` or `Undecided` row needs `URL` and `Evidence (quote)`;
+that quote is what the site shows. (The site currently shows `Undecided` as
+Not found.) `Tag` must be one of the 16 names listed in
 `assets/app.js` (`DIMS`), and `Checked` is the date the pages were read.
 
 `Source` is `Sample statement` when no official statement was found and the Yes rests on sample wording offered for
