@@ -12,3 +12,8 @@
 - Use Charlie's name rather than pronouns when referring to Charlie.
 - Automated posts (GitHub releases, scheduled PRs) come from a bot account
   and say they are automatic in their first line.
+- When Charlie says they checked a source by hand (for example by sending a
+  screenshot or PDF in chat), record it: fill `Checked By` = `Charlie` and
+  `Checked On` = the date in `history/reviews.csv` for that change, or in
+  `data/resources.csv` for that document. Never fill these from a merge or
+  approval alone. Charlie never has to click or toggle anything for this.

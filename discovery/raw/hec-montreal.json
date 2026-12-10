@@ -4,12 +4,11 @@
  "base": "https://www.hec.ca/",
  "hosts": [
   "www.hec.ca",
-  "libguides.hec.ca",
-  "ia.hec.ca"
+  "libguides.hec.ca"
  ],
- "sitemaps": 7,
- "sitemapUrls": 14017,
- "crawled": 41,
+ "sitemaps": 4,
+ "sitemapUrls": 14024,
+ "crawled": 40,
  "rawMatches": 50,
  "allMatchedUrls": [
   "https://libguides.hec.ca/Integration_IAG",

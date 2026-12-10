@@ -60,7 +60,8 @@ PRICES = {"claude-opus-5-5": (4.0, 20.0), "claude-sonnet-5-5": (2.0, 10.0), "cla
 REVIEW_KINDS = {"CHANGED", "FIRST_SEEN"}
 
 REVIEW_COLS = ["Change ID", "Reviewed", "Resource ID", "Institution", "Model", "Status", "Substantive",
-               "Change Type", "Page Voice", "Summary", "Input Tokens", "Output Tokens", "Cost (USD)"]
+               "Change Type", "Page Voice", "Summary", "Input Tokens", "Output Tokens", "Cost (USD)",
+               "Checked By", "Checked On"]  # filled only when a person checked the source by hand
 PROPOSAL_COLS = ["Change ID", "Proposed", "Institution", "Resource ID", "URL", "Tag", "Evidence (quote)",
                  "From A Sample", "Quote Found On Page", "Model", "Decision", "Decision Note"]
 

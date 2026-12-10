@@ -1,18 +1,18 @@
-# Discovery recall, 2026-12-04
+# Discovery recall, 2026-12-10
 
-Known URLs for scanned institutions: 197
+Known URLs for scanned institutions: 198
 
-- Found and kept after reading the page: **138** (70%)
-- Matched by URL at all (before the 40-page cap and text filter): **141** (72%)
+- Found and kept after reading the page: **141** (71%)
+- Matched by URL at all (before the 40-page cap and text filter): **145** (73%)
 
-Institutions scanned: 98 · with at least one candidate: 83 · errors: 0
+Institutions scanned: 98 · with at least one candidate: 80 · errors: 0
 
 ## Not found again
 
 "host not scanned" means the URL lives on a host discovery never reached; that's a gap in the subdomain list, not the filters.
 
 - MacEwan University: https://www.macewan.ca/about-macewan/teaching/resources/generative-ai/
-- Emily Carr University of Art + Design: https://www.ecuad.ca/about/leadership-and-governance/policies/ai-guidelines
+- Emily Carr University of Art + Design: https://ecuad.ca/university-policies/generative-artificial-intelligence/
 - Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial
 - Thompson Rivers University: https://aieducation.trubox.ca/ (host not scanned)
 - University of British Columbia: https://genai.ubc.ca/guidance/principles/ (matched, dropped by cap or text filter)
@@ -20,6 +20,7 @@ Institutions scanned: 98 · with at least one candidate: 83 · errors: 0
 - University of Winnipeg: https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html
 - St. Thomas University: https://libguides.thomasu.edu/AILiteracy/Home (host not scanned)
 - Université de Moncton: https://www.umoncton.ca/integrite/intelligence_artificielle
+- University of New Brunswick: https://lib.unb.ca/guides/artificial-intelligence-ai-undergraduate-students (matched, dropped by cap or text filter)
 - Memorial University of Newfoundland: https://www.mun.ca/citl/explore/generative-ai/
 - Dalhousie University: https://dal.ca.libguides.com/genai/teaching
 - Mount Saint Vincent University: https://libguides.msvu.ca/ai/teaching
@@ -30,16 +31,14 @@ Institutions scanned: 98 · with at least one candidate: 83 · errors: 0
 - Queen’s University: https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements
 - Toronto Metropolitan University: https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/
 - University of Ottawa: https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage
-- University of Toronto: https://teaching.utoronto.ca/teaching-uoft-genai/
 - University of Waterloo: https://uwaterloo.ca/associate-vice-president-academic/artificial-intelligence-uw
 - University of Windsor: https://www.uwindsor.ca/ai/303/generative-ai-faculty
-- Western University: https://ai.uwo.ca/Guidance/index.html
 - Wilfrid Laurier University: https://researchcentres.wlu.ca/teaching-and-learning/building/generative-ai-in-teaching-and-learning.html
 - University of Prince Edward Island: https://sites.google.com/view/instructional-resources/guidance-on-using-generative-ai-in-teaching-and-learning (host not scanned)
 - Université de Montréal: https://esp.umontreal.ca/fileadmin/esp/documents/PDF/Lignes_directrices_Utilisation_IA_Memoire_et_these_Octobre2024.pdf (host not scanned)
 - Université du Québec à Trois-Rivières: https://oraprdnt.uqtr.uquebec.ca/portail/gscw031?owa_no_site=7759 (host not scanned)
 - Université du Québec en Abitibi-Témiscamingue: https://www.uqat.ca/uqat/ia/
-- Université Laval: https://www.ulaval.ca/technologies-de-linformation/systemes-dintelligence-artificielle/ia-etudes (matched, dropped by cap or text filter)
+- Université Laval: https://www.ti.ulaval.ca/intelligence-artificielle/ia-et-etudes (host not scanned)
 - Acadia University: https://history.acadiau.ca/departmental-ai-policy.html (host not scanned)
 - Acadia University: https://laws.acadiau.ca/program-info/artificial-intelligence.html (host not scanned)
 - Brandon University: https://brandonu.ca/senate-office/files/2024/12/Academic-Integrity-Policy-20241217.pdf
@@ -47,7 +46,7 @@ Institutions scanned: 98 · with at least one candidate: 83 · errors: 0
 - Carleton University: https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf
 - Lakehead University: https://lakeheadu.ca/students/student-life/student-conduct/academic-integrity/chatgpt-ai-tools
 - MacEwan University: https://macewan.ca/c/documents/ai-best-practices-guidelines.pdf
-- Memorial University of Newfoundland: https://mun.ca/senate/media/production/memorial/administrative/senate/media-library/reports/Statement on Generative AI.pdf
+- Memorial University of Newfoundland: https://mun.ca/senate/media/production/memorial/administrative/senate/media-library/reports/Statement%20on%20Generative%20AI.pdf
 - Queen’s University: https://www.queensu.ca/ctl/resources/ai-teaching-and-learning
 - Queen’s University: https://www.queensu.ca/ai/strategic-framework/guiding-principles-responsible-use
 - Toronto Metropolitan University: https://torontomu.ca/academicintegrity/ai
@@ -59,14 +58,13 @@ Institutions scanned: 98 · with at least one candidate: 83 · errors: 0
 - Université du Québec en Abitibi-Témiscamingue: https://www.uqat.ca/resources/pdf/uqat/ia/balises-utilisation-ia.pdf
 - Université Laval: https://enseigner.ulaval.ca/system/files/public/numerique/intelligence-articielle/principes-directeurs.pdf (host not scanned)
 - University of Alberta: https://www.ualberta.ca/en/artificial-intelligence/artificial-intelligence-framework.html (matched, dropped by cap or text filter)
-- University of British Columbia: https://genai.ubc.ca/guidelines-for-all-uses-of-genai-in-teaching-learning/
-- University of Guelph: https://guides.lib.uoguelph.ca/GenAIStudents (host not scanned)
+- University of British Columbia: https://academicintegrity.ubc.ca/genai/ (matched, dropped by cap or text filter)
+- University of Calgary: https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources
 - University of New Brunswick: https://www.unb.ca/gradstudies/current/resources/regulations-and-guidelines/ai-guidelines.html
 - University of Prince Edward Island: https://sites.google.com/view/instructional-resources/spotlights/guidance-on-gen-ai (host not scanned)
 - University of the Fraser Valley: https://www.ufv.ca/media/assets/teaching--learning-centre/forms/AI-Guidelines-21-01-2026.pdf
-- University of Toronto: https://guides.library.utoronto.ca/AILiteracyFramework (host not scanned)
-- University of Toronto: https://www.utsc.utoronto.ca/ctl/using-genai-students (host not scanned)
 - University of Waterloo: https://uwaterloo.ca/associate-vice-president-academic/uw-course-outline-suggestions-generative-artificial
 - University of Waterloo: https://uwaterloo.ca/academic-integrity/artificial-intelligence-and-chatgpt
 - University of Windsor: https://www.uwindsor.ca/ai/308/uwindsor-guidance-generative-ai
 - University of Windsor: https://www.uwindsor.ca/ai/305/generative-ai-students
+- Royal Roads University: https://www.royalroads.ca/sites/default/files/2026-12/rru_ai_guidance_document_2026-12.pdf

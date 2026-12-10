@@ -340,6 +340,16 @@
             "description": "One or two sentences."
           },
           {
+            "name": "Checked By",
+            "type": "string",
+            "description": "Who opened this document and confirmed it by hand. Empty means not checked by a person."
+          },
+          {
+            "name": "Checked On",
+            "type": "date",
+            "description": "When that hand check happened."
+          },
+          {
             "name": "Publish",
             "type": "string",
             "description": "No hides the row.",
@@ -914,6 +924,16 @@
             "name": "Cost (USD)",
             "type": "number",
             "description": "Estimated."
+          },
+          {
+            "name": "Checked By",
+            "type": "string",
+            "description": "Who opened the source and confirmed the summary by hand. Empty means not checked by a person."
+          },
+          {
+            "name": "Checked On",
+            "type": "date",
+            "description": "When that hand check happened."
           }
         ]
       },
