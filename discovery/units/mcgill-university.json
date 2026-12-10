@@ -2,21 +2,13 @@
  "institution": "McGill University",
  "province": "Quebec",
  "base": "https://www.mcgill.ca/",
- "requests": 113,
+ "requests": 271,
  "directoryPages": [
   "https://www.mcgill.ca/",
   "https://www.mcgill.ca/faculties/",
   "https://www.mcgill.ca/academics/"
  ],
  "units": [
-  {
-   "level": "Faculty or School",
-   "faculty": "Desautels Faculty of Management",
-   "department": "",
-   "name": "Desautels Faculty of Management",
-   "url": "https://www.mcgill.ca/faculties/desautels-faculty-management",
-   "prefix": "mcgill.ca/faculties/desautels-faculty-management/"
-  },
   {
    "level": "Faculty or School",
    "faculty": "Faculty of Dental Medicine and Oral Health Sciences",
@@ -82,12 +74,60 @@
    "prefix": "mcgill.ca/faculties/faculte-des-sciences-de-lagriculture-et-de-lenvironnement/"
   },
   {
-   "level": "Faculty or School",
-   "faculty": "Sustainable Growth Initiative (SGI) | Desautels Faculty of Management - McGill University",
-   "department": "",
-   "name": "Sustainable Growth Initiative (SGI) | Desautels Faculty of Management - McGill University",
-   "url": "https://www.mcgill.ca/desautels/initiatives-institutes/sustainable-growth-initiative-sgi",
-   "prefix": "mcgill.ca/desautels/initiatives-institutes/sustainable-growth-initiative-sgi/"
+   "level": "Department or Program",
+   "faculty": "Faculty of Dental Medicine and Oral Health Sciences",
+   "department": "Faculties and Schools",
+   "name": "Faculties and Schools",
+   "url": "https://www.mcgill.ca/faculties/",
+   "prefix": "mcgill.ca/faculties/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Dental Medicine and Oral Health Sciences",
+   "department": "Oral and Maxillofacial Surgery (OMFS)",
+   "name": "Oral and Maxillofacial Surgery (OMFS)",
+   "url": "https://www.mcgill.ca/omfs/",
+   "prefix": "mcgill.ca/omfs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Dental Medicine and Oral Health Sciences",
+   "department": "Alan Edward Centre for Research on Pain",
+   "name": "Alan Edward Centre for Research on Pain",
+   "url": "https://www.mcgill.ca/painresearch/",
+   "prefix": "mcgill.ca/painresearch/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Dental Medicine and Oral Health Sciences",
+   "department": "Centre for Bone and Periodontal Research",
+   "name": "Centre for Bone and Periodontal Research",
+   "url": "https://bone.mcgill.ca/",
+   "prefix": "bone.mcgill.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Dental Medicine and Oral Health Sciences",
+   "department": "McGill Institute for Advanced Materials (MIAM)",
+   "name": "McGill Institute for Advanced Materials (MIAM)",
+   "url": "https://www.mcgill.ca/miam/",
+   "prefix": "mcgill.ca/miam/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Dental Medicine and Oral Health Sciences",
+   "department": "Facility for Electron Microscopy Research (FEMR)",
+   "name": "Facility for Electron Microscopy Research (FEMR)",
+   "url": "https://www.mcgill.ca/femr/",
+   "prefix": "mcgill.ca/femr/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Dental Medicine and Oral Health Sciences",
+   "department": "Cookie notice",
+   "name": "Cookie notice",
+   "url": "https://www.mcgill.ca/privacy-notice",
+   "prefix": "mcgill.ca/privacy-notice/"
   },
   {
    "level": "Department or Program",
@@ -114,12 +154,20 @@
    "prefix": "mcgill.ca/education/about-us/kinesiology-physical-education-kpe/"
   },
   {
-   "level": "Faculty or School",
-   "faculty": "Minors within the Faculty of Education",
-   "department": "",
-   "name": "Minors within the Faculty of Education",
-   "url": "https://www.mcgill.ca/education/programs/bachelors-minors/education-minors",
-   "prefix": "mcgill.ca/education/programs/bachelors-minors/education-minors/"
+   "level": "Department or Program",
+   "faculty": "Faculty of Education",
+   "department": "McGill Institute for Human Development and Well-Being (IHDW)",
+   "name": "McGill Institute for Human Development and Well-Being (IHDW)",
+   "url": "https://www.mcgill.ca/ihdw/",
+   "prefix": "mcgill.ca/ihdw/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Peter Guo-hua Fu School of Architecture",
+   "name": "Peter Guo-hua Fu School of Architecture",
+   "url": "https://www.mcgill.ca/architecture/",
+   "prefix": "mcgill.ca/architecture/"
   },
   {
    "level": "Faculty or School",
@@ -130,12 +178,124 @@
    "prefix": "mcgill.ca/urbanplanning/"
   },
   {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Bioengineering",
+   "name": "Bioengineering",
+   "url": "https://www.mcgill.ca/bioengineering/",
+   "prefix": "mcgill.ca/bioengineering/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Chemical Engineering",
+   "name": "Chemical Engineering",
+   "url": "https://www.mcgill.ca/chemeng/",
+   "prefix": "mcgill.ca/chemeng/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Civil Engineering",
+   "name": "Civil Engineering",
+   "url": "https://www.mcgill.ca/civil/",
+   "prefix": "mcgill.ca/civil/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Electrical and Computer Engineering",
+   "name": "Electrical and Computer Engineering",
+   "url": "https://www.mcgill.ca/ece/",
+   "prefix": "mcgill.ca/ece/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Mechanical Engineering",
+   "name": "Mechanical Engineering",
+   "url": "https://www.mcgill.ca/mecheng/",
+   "prefix": "mcgill.ca/mecheng/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Mining and Materials Engineering",
+   "name": "Mining and Materials Engineering",
+   "url": "https://www.mcgill.ca/minmat/",
+   "prefix": "mcgill.ca/minmat/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Brace Centre for Water Resources Management",
+   "name": "Brace Centre for Water Resources Management",
+   "url": "https://www.mcgill.ca/brace/",
+   "prefix": "mcgill.ca/brace/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "Centre for Intelligent Machines (CIM)",
+   "name": "Centre for Intelligent Machines (CIM)",
+   "url": "https://www.mcgill.ca/cim/",
+   "prefix": "mcgill.ca/cim/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Engineering",
+   "department": "MIAE (McGill Institute for Aerospace Engineering)",
+   "name": "MIAE (McGill Institute for Aerospace Engineering)",
+   "url": "https://www.mcgill.ca/miae/",
+   "prefix": "mcgill.ca/miae/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law",
+   "department": "Institute of Air & Space Law",
+   "name": "Institute of Air & Space Law",
+   "url": "https://www.mcgill.ca/iasl/",
+   "prefix": "mcgill.ca/iasl/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law",
+   "department": "Centre for Human Rights and Legal Pluralism",
+   "name": "Centre for Human Rights and Legal Pluralism",
+   "url": "https://www.mcgill.ca/humanrights/",
+   "prefix": "mcgill.ca/humanrights/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law",
+   "department": "Centre for Intellectual Property Policy",
+   "name": "Centre for Intellectual Property Policy",
+   "url": "https://www.mcgill.ca/centre-intellectual-property-policy/",
+   "prefix": "mcgill.ca/centre-intellectual-property-policy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Law",
+   "department": "Quebec Research Centre of Private and Comparative Law",
+   "name": "Quebec Research Centre of Private and Comparative Law",
+   "url": "https://www.mcgill.ca/centre-crepeau/",
+   "prefix": "mcgill.ca/centre-crepeau/"
+  },
+  {
    "level": "Faculty or School",
    "faculty": "School of Communication Sciences & Disorders",
    "department": "",
    "name": "School of Communication Sciences & Disorders",
    "url": "https://www.mcgill.ca/scsd/",
    "prefix": "mcgill.ca/scsd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Ingram School of Nursing",
+   "name": "Ingram School of Nursing",
+   "url": "https://www.mcgill.ca/nursing/",
+   "prefix": "mcgill.ca/nursing/"
   },
   {
    "level": "Faculty or School",
@@ -168,6 +328,334 @@
    "name": "School of Population and Global Health",
    "url": "https://www.mcgill.ca/spgh/",
    "prefix": "mcgill.ca/spgh/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Anatomy and Cell Biology",
+   "name": "Anatomy and Cell Biology",
+   "url": "https://www.mcgill.ca/anatomy/",
+   "prefix": "mcgill.ca/anatomy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Anesthesia",
+   "name": "Anesthesia",
+   "url": "https://www.mcgill.ca/anesthesia/",
+   "prefix": "mcgill.ca/anesthesia/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Biochemistry",
+   "name": "Biochemistry",
+   "url": "https://www.mcgill.ca/biochemistry/",
+   "prefix": "mcgill.ca/biochemistry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Biomedical Engineering",
+   "name": "Biomedical Engineering",
+   "url": "https://www.mcgill.ca/bme/",
+   "prefix": "mcgill.ca/bme/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Critical care medicine",
+   "name": "Critical care medicine",
+   "url": "https://www.mcgill.ca/criticalcare/",
+   "prefix": "mcgill.ca/criticalcare/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Diagnostic Radiology",
+   "name": "Diagnostic Radiology",
+   "url": "https://www.mcgill.ca/radiology/",
+   "prefix": "mcgill.ca/radiology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Emergency Medicine",
+   "name": "Emergency Medicine",
+   "url": "https://www.mcgill.ca/emergency/",
+   "prefix": "mcgill.ca/emergency/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Epidemiology, Biostatistics & Occupational Health",
+   "name": "Epidemiology, Biostatistics & Occupational Health",
+   "url": "https://www.mcgill.ca/epi-biostat-occh/",
+   "prefix": "mcgill.ca/epi-biostat-occh/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Equity, Ethics and Policy",
+   "name": "Equity, Ethics and Policy",
+   "url": "https://www.mcgill.ca/equity-ethics-policy/",
+   "prefix": "mcgill.ca/equity-ethics-policy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Family Medicine",
+   "name": "Family Medicine",
+   "url": "https://www.mcgill.ca/familymed/",
+   "prefix": "mcgill.ca/familymed/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Global and Public Health",
+   "name": "Global and Public Health",
+   "url": "https://www.mcgill.ca/global-public-health/",
+   "prefix": "mcgill.ca/global-public-health/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Human Genetics",
+   "name": "Human Genetics",
+   "url": "https://www.mcgill.ca/humangenetics/",
+   "prefix": "mcgill.ca/humangenetics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Medicine",
+   "name": "Medicine",
+   "url": "https://www.mcgill.ca/deptmedicine/",
+   "prefix": "mcgill.ca/deptmedicine/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Microbiology & Immunology",
+   "name": "Microbiology & Immunology",
+   "url": "https://www.mcgill.ca/microimm/",
+   "prefix": "mcgill.ca/microimm/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Neurology & Neurosurgery",
+   "name": "Neurology & Neurosurgery",
+   "url": "https://www.mcgill.ca/neurology-neurosurgery/",
+   "prefix": "mcgill.ca/neurology-neurosurgery/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Obstetrics & Gynecology",
+   "name": "Obstetrics & Gynecology",
+   "url": "https://www.mcgill.ca/obgyn/",
+   "prefix": "mcgill.ca/obgyn/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Oncology",
+   "name": "Oncology",
+   "url": "https://www.mcgill.ca/oncology/",
+   "prefix": "mcgill.ca/oncology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Ophthalmology and Visual Sciences",
+   "name": "Ophthalmology and Visual Sciences",
+   "url": "https://www.mcgill.ca/ophthalmology/",
+   "prefix": "mcgill.ca/ophthalmology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Otolaryngology - Head & Neck Surgery",
+   "name": "Otolaryngology - Head & Neck Surgery",
+   "url": "https://www.mcgill.ca/ent/",
+   "prefix": "mcgill.ca/ent/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Pathology",
+   "name": "Pathology",
+   "url": "https://www.mcgill.ca/pathology/",
+   "prefix": "mcgill.ca/pathology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Pediatric Surgery",
+   "name": "Pediatric Surgery",
+   "url": "https://www.mcgill.ca/pediatricsurgery/",
+   "prefix": "mcgill.ca/pediatricsurgery/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Pediatrics",
+   "name": "Pediatrics",
+   "url": "https://www.mcgill.ca/peds/",
+   "prefix": "mcgill.ca/peds/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Pharmacology & Therapeutics",
+   "name": "Pharmacology & Therapeutics",
+   "url": "https://www.mcgill.ca/pharma/",
+   "prefix": "mcgill.ca/pharma/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Physiology",
+   "name": "Physiology",
+   "url": "https://www.mcgill.ca/physiology/",
+   "prefix": "mcgill.ca/physiology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Psychiatry",
+   "name": "Psychiatry",
+   "url": "https://www.mcgill.ca/psychiatry/",
+   "prefix": "mcgill.ca/psychiatry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Social Studies of Medicine",
+   "name": "Social Studies of Medicine",
+   "url": "https://www.mcgill.ca/ssom/",
+   "prefix": "mcgill.ca/ssom/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Surgery",
+   "name": "Surgery",
+   "url": "https://www.mcgill.ca/surgery/",
+   "prefix": "mcgill.ca/surgery/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Artificial Cells & Organs Research Centre",
+   "name": "Artificial Cells & Organs Research Centre",
+   "url": "https://www.mcgill.ca/artcell/",
+   "prefix": "mcgill.ca/artcell/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Centre for Research in Neuroscience",
+   "name": "Centre for Research in Neuroscience",
+   "url": "https://www.mcgill.ca/crn/",
+   "prefix": "mcgill.ca/crn/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Centre for Research on Brain, Language and Music",
+   "name": "Centre for Research on Brain, Language and Music",
+   "url": "https://www.mcgill.ca/brain-language-music/",
+   "prefix": "mcgill.ca/brain-language-music/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Centre for Research in Reproduction and Development",
+   "name": "Centre for Research in Reproduction and Development",
+   "url": "https://www.mcgill.ca/crrd/",
+   "prefix": "mcgill.ca/crrd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Centre for RNA Sciences",
+   "name": "Centre for RNA Sciences",
+   "url": "https://www.mcgill.ca/rna/",
+   "prefix": "mcgill.ca/rna/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "J.D. MacLean Centre for Tropical Diseases",
+   "name": "J.D. MacLean Centre for Tropical Diseases",
+   "url": "https://www.mcgill.ca/tropmed/",
+   "prefix": "mcgill.ca/tropmed/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Ludmer Centre for Neuroinformatics and Mental Health",
+   "name": "Ludmer Centre for Neuroinformatics and Mental Health",
+   "url": "https://www.mcgill.ca/ludmercentre/",
+   "prefix": "mcgill.ca/ludmercentre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "McGill Centre for Viral Diseases",
+   "name": "McGill Centre for Viral Diseases",
+   "url": "https://www.mcgill.ca/mcvd/",
+   "prefix": "mcgill.ca/mcvd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "McGill Centre for Translational Research in Cancer",
+   "name": "McGill Centre for Translational Research in Cancer",
+   "url": "https://www.mcgill.ca/translational-research-cancer/",
+   "prefix": "mcgill.ca/translational-research-cancer/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "McGill International TB Centre",
+   "name": "McGill International TB Centre",
+   "url": "https://www.mcgill.ca/tb/",
+   "prefix": "mcgill.ca/tb/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "McGill Research Centre on Complex Traits",
+   "name": "McGill Research Centre on Complex Traits",
+   "url": "https://complextraits.centre.mcgill.ca/",
+   "prefix": "complextraits.centre.mcgill.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Research Centre for Cannabis",
+   "name": "Research Centre for Cannabis",
+   "url": "https://www.mcgill.ca/cannabis/",
+   "prefix": "mcgill.ca/cannabis/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Steinberg Centre for Simulation and Interactive Learning",
+   "name": "Steinberg Centre for Simulation and Interactive Learning",
+   "url": "https://www.mcgill.ca/medsimcentre/",
+   "prefix": "mcgill.ca/medsimcentre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Centre for Medical Education",
+   "name": "Centre for Medical Education",
+   "url": "https://www.mcgill.ca/ugme/",
+   "prefix": "mcgill.ca/ugme/"
   },
   {
    "level": "Department or Program",
@@ -242,12 +730,244 @@
    "prefix": "mcgill.ca/urology/"
   },
   {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Global Health Programs",
+   "name": "Global Health Programs",
+   "url": "https://www.mcgill.ca/globalhealth/",
+   "prefix": "mcgill.ca/globalhealth/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Medical Physics Unit",
+   "name": "Medical Physics Unit",
+   "url": "https://www.mcgill.ca/medphys/",
+   "prefix": "mcgill.ca/medphys/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Programs in Whole Person Care",
+   "name": "Programs in Whole Person Care",
+   "url": "https://www.mcgill.ca/wholepersoncare/",
+   "prefix": "mcgill.ca/wholepersoncare/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Institute of Health Sciences Education",
+   "name": "Institute of Health Sciences Education",
+   "url": "https://www.mcgill.ca/ihse/",
+   "prefix": "mcgill.ca/ihse/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Medicine and Health Sciences",
+   "department": "Montreal Neurological Institute",
+   "name": "Montreal Neurological Institute",
+   "url": "https://www.mcgill.ca/neuro/",
+   "prefix": "mcgill.ca/neuro/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Bieler School of Environment",
+   "name": "Bieler School of Environment",
+   "url": "https://www.mcgill.ca/environment/",
+   "prefix": "mcgill.ca/environment/"
+  },
+  {
    "level": "Faculty or School",
    "faculty": "School of Computer Science",
    "department": "",
    "name": "School of Computer Science",
    "url": "https://www.cs.mcgill.ca/",
    "prefix": "cs.mcgill.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Atmospheric and Oceanic Sciences",
+   "name": "Atmospheric and Oceanic Sciences",
+   "url": "https://www.mcgill.ca/meteo/",
+   "prefix": "mcgill.ca/meteo/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Biology",
+   "name": "Biology",
+   "url": "https://www.mcgill.ca/biology/",
+   "prefix": "mcgill.ca/biology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry",
+   "name": "Chemistry",
+   "url": "https://www.mcgill.ca/chemistry/",
+   "prefix": "mcgill.ca/chemistry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Earth & Planetary Sciences",
+   "name": "Earth & Planetary Sciences",
+   "url": "https://www.mcgill.ca/eps/",
+   "prefix": "mcgill.ca/eps/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Geography",
+   "name": "Geography",
+   "url": "https://www.mcgill.ca/geography/",
+   "prefix": "mcgill.ca/geography/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "name": "Mathematics and Statistics",
+   "url": "https://www.mcgill.ca/mathstat/",
+   "prefix": "mcgill.ca/mathstat/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Psychology",
+   "name": "Psychology",
+   "url": "https://www.mcgill.ca/psychology/",
+   "prefix": "mcgill.ca/psychology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Redpath Museum",
+   "name": "Redpath Museum",
+   "url": "https://www.mcgill.ca/redpath/",
+   "prefix": "mcgill.ca/redpath/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Cognitive Science",
+   "name": "Cognitive Science",
+   "url": "https://www.mcgill.ca/cogsci/",
+   "prefix": "mcgill.ca/cogsci/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Earth System Science",
+   "name": "Earth System Science",
+   "url": "https://www.mcgill.ca/earthsystemscience/",
+   "prefix": "mcgill.ca/earthsystemscience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Neuroscience",
+   "name": "Neuroscience",
+   "url": "https://www.mcgill.ca/neuroscience/",
+   "prefix": "mcgill.ca/neuroscience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Sustainability, Science and Society",
+   "name": "Sustainability, Science and Society",
+   "url": "https://www.mcgill.ca/sss/",
+   "prefix": "mcgill.ca/sss/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Bellairs Research Institute",
+   "name": "Bellairs Research Institute",
+   "url": "https://www.mcgill.ca/bellairs/",
+   "prefix": "mcgill.ca/bellairs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "McGill Arctic Research Station",
+   "name": "McGill Arctic Research Station",
+   "url": "https://www.mcgill.ca/mars/",
+   "prefix": "mcgill.ca/mars/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "McGill Subarctic Research Station",
+   "name": "McGill Subarctic Research Station",
+   "url": "https://www.mcgill.ca/msars/",
+   "prefix": "mcgill.ca/msars/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Wilder and Helen Penfield Nature Reserve",
+   "name": "Wilder and Helen Penfield Nature Reserve",
+   "url": "https://www.mcgill.ca/penfieldreserve/",
+   "prefix": "mcgill.ca/penfieldreserve/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Cell Imaging and Analysis Network",
+   "name": "Cell Imaging and Analysis Network",
+   "url": "https://www.mcgill.ca/cian/",
+   "prefix": "mcgill.ca/cian/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Centre for the Physics of Materials",
+   "name": "Centre for the Physics of Materials",
+   "url": "https://cpm.research.mcgill.ca/",
+   "prefix": "cpm.research.mcgill.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Computational and Data Systems Initiative (CDSI)",
+   "name": "Computational and Data Systems Initiative (CDSI)",
+   "url": "https://www.mcgill.ca/cdsi/",
+   "prefix": "mcgill.ca/cdsi/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Nanotools Microfab Laboratory",
+   "name": "Nanotools Microfab Laboratory",
+   "url": "https://www.mcgill.ca/microfab/",
+   "prefix": "mcgill.ca/microfab/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Office for Science and Society (OSS)",
+   "name": "Office for Science and Society (OSS)",
+   "url": "https://www.mcgill.ca/oss/",
+   "prefix": "mcgill.ca/oss/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Science",
+   "department": "Phytotron",
+   "name": "Phytotron",
+   "url": "https://www.mcgill.ca/phytotron/",
+   "prefix": "mcgill.ca/phytotron/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Max Bell School of Public Policy",
+   "name": "Max Bell School of Public Policy",
+   "url": "https://www.mcgill.ca/maxbellschool/",
+   "prefix": "mcgill.ca/maxbellschool/"
   },
   {
    "level": "Faculty or School",
@@ -274,6 +994,174 @@
    "prefix": "mcgill.ca/religiousstudies/"
   },
   {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Anthropology",
+   "name": "Anthropology",
+   "url": "https://www.mcgill.ca/anthropology/",
+   "prefix": "mcgill.ca/anthropology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Art History and Communication Studies",
+   "name": "Art History and Communication Studies",
+   "url": "https://www.mcgill.ca/ahcs/",
+   "prefix": "mcgill.ca/ahcs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "East Asian Studies",
+   "name": "East Asian Studies",
+   "url": "https://www.mcgill.ca/eas/",
+   "prefix": "mcgill.ca/eas/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Economics",
+   "name": "Economics",
+   "url": "https://www.mcgill.ca/economics/",
+   "prefix": "mcgill.ca/economics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "French Language Centre",
+   "name": "French Language Centre",
+   "url": "https://www.mcgill.ca/flc/",
+   "prefix": "mcgill.ca/flc/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "History and Classical Studies",
+   "name": "History and Classical Studies",
+   "url": "https://www.mcgill.ca/history/",
+   "prefix": "mcgill.ca/history/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Languages, Literatures and Cultures",
+   "name": "Languages, Literatures and Cultures",
+   "url": "https://www.mcgill.ca/langlitcultures/",
+   "prefix": "mcgill.ca/langlitcultures/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Jewish Studies",
+   "name": "Jewish Studies",
+   "url": "https://www.mcgill.ca/jewishstudies/",
+   "prefix": "mcgill.ca/jewishstudies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Linguistics",
+   "name": "Linguistics",
+   "url": "https://www.mcgill.ca/linguistics/",
+   "prefix": "mcgill.ca/linguistics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Philosophy",
+   "name": "Philosophy",
+   "url": "https://www.mcgill.ca/philosophy/",
+   "prefix": "mcgill.ca/philosophy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Political Science",
+   "name": "Political Science",
+   "url": "https://www.mcgill.ca/politicalscience/",
+   "prefix": "mcgill.ca/politicalscience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Sociology",
+   "name": "Sociology",
+   "url": "https://www.mcgill.ca/sociology/",
+   "prefix": "mcgill.ca/sociology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Burney Centre",
+   "name": "Burney Centre",
+   "url": "https://www.mcgill.ca/burneycentre/",
+   "prefix": "mcgill.ca/burneycentre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Centre for International Peace and Security Studies",
+   "name": "Centre for International Peace and Security Studies",
+   "url": "https://www.mcgill.ca/peace-security/",
+   "prefix": "mcgill.ca/peace-security/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Centre on Population Dynamics",
+   "name": "Centre on Population Dynamics",
+   "url": "https://www.mcgill.ca/popcentre/",
+   "prefix": "mcgill.ca/popcentre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Centre for Research on Children and Families",
+   "name": "Centre for Research on Children and Families",
+   "url": "https://www.mcgill.ca/crcf/",
+   "prefix": "mcgill.ca/crcf/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Centre for Society, Technology and Development (STANDD)",
+   "name": "Centre for Society, Technology and Development (STANDD)",
+   "url": "https://www.mcgill.ca/standd/",
+   "prefix": "mcgill.ca/standd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Institute for Gender, Sexuality and Feminist Studies",
+   "name": "Institute for Gender, Sexuality and Feminist Studies",
+   "url": "https://www.mcgill.ca/igsf/",
+   "prefix": "mcgill.ca/igsf/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Institute of Islamic Studies",
+   "name": "Institute of Islamic Studies",
+   "url": "https://www.mcgill.ca/islamicstudies/",
+   "prefix": "mcgill.ca/islamicstudies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "McGill Institute for the Study of Canada",
+   "name": "McGill Institute for the Study of Canada",
+   "url": "https://www.mcgill.ca/misc/",
+   "prefix": "mcgill.ca/misc/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des arts",
+   "department": "Institute for the Study of International Development",
+   "name": "Institute for the Study of International Development",
+   "url": "https://www.mcgill.ca/isid/",
+   "prefix": "mcgill.ca/isid/"
+  },
+  {
    "level": "Faculty or School",
    "faculty": "School of Human Nutrition",
    "department": "",
@@ -284,21 +1172,152 @@
   {
    "level": "Department or Program",
    "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Animal Science",
+   "name": "Animal Science",
+   "url": "https://www.mcgill.ca/animal/",
+   "prefix": "mcgill.ca/animal/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Bioresource Engineering",
+   "name": "Bioresource Engineering",
+   "url": "https://www.mcgill.ca/bioeng/",
+   "prefix": "mcgill.ca/bioeng/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Food Science and Agricultural Chemistry",
+   "name": "Food Science and Agricultural Chemistry",
+   "url": "https://www.mcgill.ca/foodscience/",
+   "prefix": "mcgill.ca/foodscience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Natural Resource Sciences - Agricultural Economics",
+   "name": "Natural Resource Sciences - Agricultural Economics",
+   "url": "https://www.mcgill.ca/nrs/",
+   "prefix": "mcgill.ca/nrs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Plant Science",
+   "name": "Plant Science",
+   "url": "https://www.mcgill.ca/plant/",
+   "prefix": "mcgill.ca/plant/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
    "department": "Farm Management and Technology Program",
    "name": "Farm Management and Technology Program",
    "url": "https://www.mcgill.ca/fmt/",
    "prefix": "mcgill.ca/fmt/"
   },
   {
-   "level": "Department or Program",
-   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
-   "department": "Faculty of Agricultural and Environmental Sciences Foundation Year Program",
+   "level": "Faculty or School",
+   "faculty": "Faculty of Agricultural and Environmental Sciences Foundation Year Program",
+   "department": "",
    "name": "Faculty of Agricultural and Environmental Sciences Foundation Year Program",
    "url": "https://www.mcgill.ca/macdonald/undergraduates/new-students/foundation-year",
    "prefix": "mcgill.ca/macdonald/undergraduates/new-students/foundation-year/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Centre for Indigenous Peoples' Nutrition and Environment",
+   "name": "Centre for Indigenous Peoples' Nutrition and Environment",
+   "url": "https://www.mcgill.ca/cine/",
+   "prefix": "mcgill.ca/cine/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Water Innovation Lab",
+   "name": "Water Innovation Lab",
+   "url": "https://www.mcgill.ca/h2oinnovation/",
+   "prefix": "mcgill.ca/h2oinnovation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Institute of Parasitology",
+   "name": "Institute of Parasitology",
+   "url": "https://www.mcgill.ca/parasitology/",
+   "prefix": "mcgill.ca/parasitology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Institute for Global Food Security",
+   "name": "Institute for Global Food Security",
+   "url": "https://www.mcgill.ca/globalfoodsecurity/",
+   "prefix": "mcgill.ca/globalfoodsecurity/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "Dairy Information Systems Group",
+   "name": "Dairy Information Systems Group",
+   "url": "https://www.mcgill.ca/dis/",
+   "prefix": "mcgill.ca/dis/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculté des sciences de l'agriculture et de l'environnement",
+   "department": "McGill University Herbarium",
+   "name": "McGill University Herbarium",
+   "url": "https://www.mcgill.ca/herbarium/",
+   "prefix": "mcgill.ca/herbarium/"
   }
  ],
- "scannedUnits": 23,
- "aiUrlsInUnits": 0,
- "candidates": []
+ "scannedUnits": 108,
+ "aiUrlsInUnits": 2,
+ "candidates": [
+  {
+   "url": "https://www.mcgill.ca/pathology/programs/programs/phd-position-artificial-intelligence-and-computational-pathology",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Faculty of Medicine and Health Sciences",
+    "department": "Pathology",
+    "name": "Pathology",
+    "url": "https://www.mcgill.ca/pathology/",
+    "prefix": "mcgill.ca/pathology/"
+   },
+   "how": "unit page",
+   "anchor": "Learn More",
+   "status": 200,
+   "finalUrl": "https://www.mcgill.ca/pathology/programs/programs/phd-position-artificial-intelligence-and-computational-pathology",
+   "kind": "html",
+   "title": "PhD Position in Artificial Intelligence and Computational Pathology | Department of Pathology - McGill University",
+   "textLength": 4664,
+   "aiMentions": 9,
+   "policyWords": 1,
+   "text": "PhD Position in Artificial Intelligence and Computational Pathology | Department of Pathology - McGill University\nOffline\nError loading page resources\nPlease try to reload the page to display it correctly. For more information, see this article .\n'>\nMcGill University\nDepartment of Pathology\nA leader in pathology education and research\nEnter your keywords\nMain navigation\nHome\nAbout Us\nFaculty\nMedical Education\nGraduate Studies\nResearch\nClinical Sites\nNews & Events\nAwards\nMcGill.CA / Department of Pathology / Graduate Studies / Programs\nSection menu\nPrograms M.Sc. Program\nPh.D. Program\nPhD Position in Artificial Intelligence and Computational Pathology\nCourses\nHow to Apply\nGraduate Funding/Awards\nGuidelines and Milestones\nMeet Some of Our Graduate Students\nPathology Student Society (PSS)\nKey Contacts\nSupport and Resources\nTeaching Assistant Positions\nPhD Position in Artificial Intelligence and Computational Pathology\nWe are inviting applications for a fully funded PhD position under supervision by Dr. Mahdi S. Hosseini in Pathology Department at McGill University and Computer Science Department at Concordia University, Montreal. The successful candidate will enroll in the Department of Pathology at McGill University.\nThis PhD lies at the intersection of artificial intelligence, computational pathology, and computational medicine with emphasis on design and development of, including but not limited to:\n(a) computer aided diagnostics (CAD) systems for clinical pathology,\n(b) biomarker discovery tools,\n(c) multimodal learning for pathology,\n(d) efficient vision-language modeling for pathology,\n(e) interpretable and explainable AI models in pathology,\nAdequate computational resources will be provided for conducting this project.\nCandidate Requirement.\nYou are a high-caliber student with demonstrated research experience with:\n-Excellent academic background with high CGPA in both BSc and MSc degrees in Computer Science, Electrical and Computer Engineering, Biomedical Engineering, or related fields\n-Prior research experience and at least one publication (conference or journal) in relevant areas such as deep learning, computer vision, medical imaging, or computational pathology\n-Strong theoretical understanding of AI and deep learning\n-Proven hands-on experience with PyTorch and implementation of custom deep learning models\n-Self-motivation, critical thinking, and willingness to work in an interdisciplinary research environment\nSupervisory Information .\nThis PhD position will be mainly supervised by Dr. Mahdi S. Hosseini is a Gina Cody Research Chair and Assistant Professor of Computer Science at Concordia, McGill Pathology, and Affiliate Member of Mila–Quebec AI Institute. He leads the Atlas Analytics Lab, developing deep learning and computer vision algorithms for computational pathology. His recent honors include the Amazon Research Award (2023). See his Google Scholar for recent publications.\nIn addition, the student will benefit from potential co-supervisory role from clinical pathologist(s) at McGill.\nExpected Start Date . As early as possible in 2026.\nHow to Apply? Prepare and send your documents by emailing to mahdi.hosseini [at] mcgill.ca , with email subject line: [PhD-Pathology-McGill: Your-Name], including cover letter (personalized and relevant to this position), curriculum Vitae (CV), copy of your technical report/paper publications, and unofficial transcripts from both BSc and MSc.\nOnly selected candidates will be contacted for interviews.\nAbout Montreal . Montreal is a top-ranked city for students and a global hub for AI research, home to institutions such as Mila, IVADO. Leading tech companies like Amazon, Google, Meta, and Microsoft have AI labs here.\nEquity and Diversity . We welcome applicants from all backgrounds and are committed to fostering an inclusive and diverse research environment.\nFor more information on opening positions, please visit Atlas Analytics Lab\nBack to top\nDepartment and University Information\nDepartment of Pathology\nACADEMIC SITE\nDuff Medical Building, (B wing)\n3775 University Street Room B4\nMontreal, Quebec H3A 2B4\nMUHC SITE\n1001 Decarie Blvd Block E04\nMontreal, Quebec H4A 3J1\nColumn 1 Useful Links Minerva\nGraduate Admissions\nMcGill Pathology Residents\nMcGill Libraries\nPubMed\nMUHC\nMaude Abbott Medical Museum\nColumn 2 Professional Organizations Collège des médecins du Québec\nCanadian Association of Pathologists\nInternational Academy of Pathologists\nRoyal College of Physicians and Surgeons of Canada\nCollege of American Pathologists\nColumn 3\nMcGill University\nCopyright &copy; 2026 McGill University\nAccessibility\nCookie notice\nCookie settings\nLog in"
+  },
+  {
+   "url": "https://www.mcgill.ca/bme/article/student-spotlight-andrea-gomez-jaime-msc-student-bbme-competes-mit-hardware-x-ai-hackathon",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Faculty of Medicine and Health Sciences",
+    "department": "Biomedical Engineering",
+    "name": "Biomedical Engineering",
+    "url": "https://www.mcgill.ca/bme/",
+    "prefix": "mcgill.ca/bme/"
+   },
+   "how": "unit page",
+   "anchor": "shares what inspired her to apply to the MIT Hardware x AI Hackathon, the project her team developed during the competit",
+   "status": 200,
+   "finalUrl": "https://www.mcgill.ca/bme/article/student-spotlight-andrea-gomez-jaime-msc-student-bbme-competes-mit-hardware-x-ai-hackathon",
+   "kind": "html",
+   "title": "Student spotlight: Andrea Gómez Jaime, MSc Student in BBME, competes in MIT Hardware x AI Hackathon | Biomedical Engineering - McGill University",
+   "textLength": 14193,
+   "aiMentions": 23,
+   "policyWords": 5,
+   "text": "Student spotlight: Andrea Gómez Jaime, MSc Student in BBME, competes in MIT Hardware x AI Hackathon | Biomedical Engineering - McGill University\nOffline\nError loading page resources\nPlease try to reload the page to display it correctly. For more information, see this article .\n'>\nMcGill University\nSchool of Biomedical Sciences\nBiomedical Engineering\nEnter your keywords\nMain navigation\nHome\nAbout Us\nNews\nFaculty\nResearch\nStudies\nResources\nSeminars\nJobs & Internships\nInnovation & Translation\nHome\nStudent spotlight: Andrea Gómez Jaime, MSc Student in BBME, competes in MIT Hardware x AI Hackathon\nAndrea Gómez Jaime recently represented McGill at the inaugural MIT Hardware x AI Hackathon (Hard Mode), where her team designed an interactive music box that transforms physiological signals into personalized music.\nBiomedical Engineering | 18 Mar 2026\nAdd to calendar\nFacebook\nLinkedIn\nTweet Widget\nAndrea Gómez Jaime, a first-year MSc student in the Biological and Biomedical Engineering (BBME) program, recently participated in the inaugural MIT Hardware x AI Hackathon (Hard Mode) held at the MIT Media Lab from March 6–8. In this student spotlight, Andrea shares what inspired her to apply, the project her team developed during the competition, and the lessons she learned from the experience.\nQ: Congratulations on your acceptance and participation in this hackathon! It must have been a really exciting opportunity. Can you tell us abit about what the MIT Hardware x AI Hackathon is[1] and what drew you to apply?\nThe Media Lab is well-established at MIT – it's an interdisciplinary lab with biomedical engineering, design, computer engineering, and other focuses – and this is the first time that they’ve done this hackathon competition. At McGill, I’m part of the Shared Reality Lab and the Biofluids and Global Health Lab , and this hackathon was related to both of these labs and the approaches we use. At Hard Mode, the organizers wanted to reframe what a normal hackathon is, and what we can use software and applications for. With how AI [artificial intelligence] has re-shifted the types of things that we can do with the tools that we have, and the amount of things that we can accomplish in a short time, the organizers wanted us to see how we could embed AI into the physical world. The purpose was to build a physical product and not just an interface – which is what drew me to apply. I thought this was a good challenge for me to reflect on how I could interact with AI outside of an app. Now that AI is out there, it’s not going to stop. We will need to learn how to use it and what we can do with it beyond applications and chat bots.\nQ: What was the application process like?\nI heard about it by chance. I’m a big fan of the work done at the MIT Media Lab, and while I was visiting a friend in Boston, I came across the opportunity. It was perfect timing. In the application process, I had an interview and had to submit my portfolio of all the projects that I’ve done across computer engineering, hardware, and wet lab-based projects. I also had to submit a short paragraph about which track I wanted to submit the project into, who I am, and what my interests are – this allowed for a pre-reflection of what I wanted to do in this competition and allowed me to reflect on how we could integrate AI into a new hardware and use it differently than how it’s already used.\nQ: Can you briefly describe your research and how it connects to this competition? What project did you work on during the hackathon and which of the 6 Core Tracks[2] were you involved in?\nI’m working in computer vision systems that can read lateral flow assays and then I’m also able to work in public health through AI. In the Shared Reality Lab, we are encouraged to have side projects that we are part of external to our thesis, while we are in the process of completing our degree. I’ve been very interested in the trend of smart patches and how we can record biomedical data and biosignals from our bodies, other than with smart watches. In the lab, I’m hoping to work on a side project where I’m interested in creating a smart tattoo!\nOnce I started building the team within the hackathon, I knew I wanted to do something outside of my grad school research, and still use data tracking and a dashboard approach, integrating vitals measurements.\nOur team chose the Reflect track because many of our members had biomedical engineering backgrounds and wanted to use the data we collected in this competition for something other than health-related projects. We wanted something that would ground you in the moment, pulling you away from your screens and allowing you to be more present. Ultimately, we designed a music box that generates music based on how your day was.\nWe mapped this using heart rate sensors and galvanic skin response sensors, tracking changes in skin conductivity associated with micro-sweat droplets and sweat gland activity. The micro-sweat drops will be present when you’re excited or stressed, but when you’re calm or sad, their presence will be lower. Similarly, heart rate varies as our emotions change, becoming faster or slower if we are more excited or calmer. We used these signals to determine and track the user’s emotional state throughout the day. Then, we used an LSTM [Long Short-Term Memory network], which is designed to learn patterns across time, to allow the system to understand how the user’s mood was evolving during the day and translate those patterns into musical parameters, like melody and tempo. Based on this, the system generates music that plays when the user hand-cranks the arm of the music box. The idea is that instead of just pressing a play button, users actively create their music as a grounding exercise.\nThe music box is like a “Spotify Wrapped” using your vitals!\nWe really took our time conceptualizing this and it was great to work with people from other industries to see how they think and conceptualize ideas prior to creating th"
+  }
+ ]
 }
