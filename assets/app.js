@@ -24,7 +24,8 @@ function setData(data) {
   const docs = {};
   (data.resources || []).filter(r => yes(r.Publish) && r.Institution).forEach(r => {
     (docs[fold(r.Institution)] ||= []).push({ id: r["Resource ID"] || "", t: docTitle(r["Resource Title"], r["Document Type"]),
-      u: r.URL, k: r["Document Type"], by: r["Issued By"], a: r.Audience, l: r.Language, f: r.Format });
+      u: r.URL, k: r["Document Type"], by: r["Issued By"], a: r.Audience, l: r.Language, f: r.Format,
+      lv: r.Level || "Institution", fac: r["Faculty or School"] || "", dep: r["Department or Program"] || "" });
   });
   INSTS = (data.institutions || []).filter(r => yes(r.Publish) && r.Institution).map(r => ({
     s: slug(r.Institution), n: r.Institution, p: PROV[r.Province] || r.Province || "", prov: r.Province || "",
@@ -346,6 +347,19 @@ const ISSUER = {
   "Faculty or School": "individual faculties and schools",
   "IT Services": "IT services",
 };
+/* A university's documents. When some come from faculties or departments,
+   they get their own headings, so the institution-wide ones stay on top. */
+const uDocCard = d => `<a class="doccard" href="${esc(d.u)}" target="_blank" rel="noopener">
+        <span class="doccard__k">${esc(d.k)}</span>
+        <span class="doccard__t">${esc(d.t)}</span>
+        <span class="doccard__m">${unitName(d) ? esc(unitName(d)) : esc((d.by || "").replace(" / Unattributed", ""))}${d.a ? ` · for ${esc(d.a.toLowerCase().split("; ").join(" and "))}` : ""}${d.l && d.l !== "English" ? ` · ${esc(d.l)}` : ""}</span>
+        <span class="doccard__go" aria-hidden="true">↗</span></a>`;
+function uDocGroups(i) {
+  const groups = LEVELS.map(l => ({ l, docs: i.d.filter(d => d.lv === l.v) })).filter(g => g.docs.length);
+  if (groups.length === 1 && groups[0].l.v === "Institution") return `<div class="doccards">${i.d.map(uDocCard).join("")}</div>`;
+  const head = { Institution: "Institution-wide", "Faculty or School": "From faculties and schools", "Department or Program": "From departments and programs" };
+  return groups.map(g => `<h3 class="small docsec__h">${head[g.l.v]} · ${g.docs.length}</h3><div class="doccards">${g.docs.map(uDocCard).join("")}</div>`).join("");
+}
 function university(i) {
   const tagged = TAGGED.has(i.n);
   const issuers = {};
@@ -368,12 +382,7 @@ function university(i) {
     </div>
     ${tagged ? qs : `<section class="u-q"><p class="lede" style="font-size:19px">No published generative-AI guidance was found for ${esc(i.n)}. If that's wrong, <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">tell me</a>.</p></section>`}
     ${extras.length ? `<p class="small" style="padding:18px 0;border-top:1px solid var(--line)">Also mentions: ${extras.map(t => `<a href="${link({ dim: "more", tag: t.name })}">${esc(t.name)}</a>`).join(", ")}</p>` : ""}
-    ${i.d.length ? `<section class="docsec"><h2>Documents <span class="small">${i.d.length}</span></h2><div class="doccards">${
-      i.d.map(d => `<a class="doccard" href="${esc(d.u)}" target="_blank" rel="noopener">
-        <span class="doccard__k">${esc(d.k)}</span>
-        <span class="doccard__t">${esc(d.t)}</span>
-        <span class="doccard__m">${esc((d.by || "").replace(" / Unattributed", ""))}${d.a ? ` · for ${esc(d.a.toLowerCase().split("; ").join(" and "))}` : ""}${d.l && d.l !== "English" ? ` · ${esc(d.l)}` : ""}</span>
-        <span class="doccard__go" aria-hidden="true">↗</span></a>`).join("")}</div></section>` : ""}
+    ${i.d.length ? `<section class="docsec"><h2>Documents <span class="small">${i.d.length}</span></h2>${uDocGroups(i)}</section>` : ""}
     <p class="small" style="margin-top:36px">Read and tagged by AI, spot-checked by Charlie. <a href="about.html">How this is made</a> · <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">Suggest a correction</a></p>
   </div>`;
 }
@@ -400,6 +409,13 @@ const MARKS = {
   "Assessment or outcomes rethought": "Assessment redesign",
   "Openly licensed": "Openly licensed",
 };
+/* Level: which part of the institution a document speaks for (resources.csv Level). */
+const LEVELS = [
+  { id: "institution", label: "Whole institution", v: "Institution" },
+  { id: "faculty", label: "A faculty or school", v: "Faculty or School" },
+  { id: "department", label: "A department or program", v: "Department or Program" },
+];
+const unitName = d => d.lv === "Department or Program" ? [d.dep, d.fac].filter(Boolean).join(", ") : d.lv === "Faculty or School" ? d.fac : "";
 const RES = p => "resources.html" + (Object.keys(p).length ? "#?" + new URLSearchParams(p) : "");
 
 function resFilter(p) {
@@ -408,12 +424,13 @@ function resFilter(p) {
   return DOCS.filter(d => (!need || need.types.includes(d.k))
     && (!who || who.re.test(d.a || ""))
     && (!p.prov || d.inst.p === p.prov)
+    && (!p.level || (LEVELS.find(l => l.id === p.level) || {}).v === d.lv)
     && (!p.lang || d.l === p.lang || (d.l === "Bilingual" && p.lang !== "Bilingual"))
     && (!p.reuse || d.m.length)
-    && (!q || [d.t, d.i, d.inst.c, d.inst.prov, d.k, d.by, (d.m || []).map(m => MARKS[m]).join(" ")].some(v => fold(v).includes(q))));
+    && (!q || [d.t, d.i, d.inst.c, d.inst.prov, d.k, d.by, d.fac, d.dep, (d.m || []).map(m => MARKS[m]).join(" ")].some(v => fold(v).includes(q))));
 }
 function docCard(d, showInst) {
-  const meta = [esc((d.by || "").replace(" / Unattributed", "")),
+  const meta = [unitName(d) ? esc(unitName(d)) : esc((d.by || "").replace(" / Unattributed", "")),
     d.a ? `for ${esc(d.a.toLowerCase().split("; ").join(" and "))}` : "",
     d.l && d.l !== "English" ? esc(d.l) : "", d.f === "PDF" ? "PDF" : ""].filter(Boolean).join(" · ");
   return `<div class="doccard doccard--res">
@@ -458,6 +475,7 @@ function resources(p) {
     </div>
     <div class="selrow">
       ${sel("for", "For", FOR.map(f => [f.id, f.label]))}
+      ${sel("level", "Level", LEVELS.map(l => [l.id, l.label]))}
       ${sel("prov", "Province", provs.map(v => [v, Object.keys(PROV).find(k => PROV[k] === v) || v]))}
       ${sel("lang", "Language", langs.map(v => [v, v]))}
       ${sel("group", "Group by", [["institution", "Institution"]]).replace(">All<", ">Type<")}

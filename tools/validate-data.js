@@ -13,6 +13,7 @@
        pattern cells match, integer/number cells are numbers
      - primary keys are unique, foreign keys point at real rows
      - tags.csv: a Yes has a quote and a URL
+     - resources.csv: faculty and department names match the Level
 
    Exits 1 if anything in data/ or history/ is wrong, so the check in
    .github/workflows/validate.yml fails. Problems in reports/ (machine
@@ -87,6 +88,16 @@ for (const res of pkg.resources) {
 
 (tables.tags || []).forEach((t, i) => {
   if (t.Value !== "Not found" && (!t["Evidence (quote)"] || !t.URL)) errors.push(`data/tags.csv: row ${i + 2}: a ${t.Value} needs a quote and a URL`);
+});
+
+// resources.csv: the unit names go with the Level.
+(tables.resources || []).forEach((r, i) => {
+  const at = `data/resources.csv: row ${i + 2}`;
+  if (r.Level === "Institution" && (r["Faculty or School"] || r["Department or Program"]))
+    errors.push(`${at}: an Institution row should leave "Faculty or School" and "Department or Program" blank`);
+  if (r.Level === "Faculty or School" && !r["Faculty or School"]) errors.push(`${at}: a Faculty or School row needs the faculty's name`);
+  if (r.Level === "Faculty or School" && r["Department or Program"]) errors.push(`${at}: a Faculty or School row should leave "Department or Program" blank`);
+  if (r.Level === "Department or Program" && !r["Department or Program"]) errors.push(`${at}: a Department or Program row needs the department's or program's name`);
 });
 
 warnings.forEach(w => console.log("warning  " + w));

@@ -73,6 +73,7 @@ what goes on the site.
 | Mondays | `tools/check-links.js` | Opens every URL in `data/resources.csv`, flags dead, moved, empty or blocked pages, and diffs each page's text against last week's, ignoring noise like dates and footers. No LLM. | `reports/link-check.md`, `reports/link-check.csv`, `reports/runs.csv`, `history/changes.csv`, `history/diffs/` |
 | Mondays, after the check | `tools/review_changes.py` | Sends only the changed pages to Claude: does the change matter, what kind, a one-line summary, and tags the page now supports (each quote checked word for word). Skipped if no API key is set. | `history/reviews.csv`, `history/tag-proposals.csv`, `reports/review.md` |
 | 1st of the month | `tools/discover.js` | For each institution's `Base URL`, reads its sitemaps and crawls its teaching, library and integrity pages (English and French), keeping pages that discuss AI. It never looks at existing URLs while searching; afterwards it reports how many it found again. | `discovery/candidates.csv`, `discovery/recall.md`, `discovery/raw/` |
+| 2nd of the month | `tools/discover-units.js`, then `tools/judge_units.py` | Finds each institution's faculties, schools and departments from its directory pages and link text, then looks for AI pages inside each unit's part of the site (sitemap URLs under its path, its own sitemap, its homepage and student or policy pages). Keeps pages that discuss AI in the words of a rule. If an API key is set, Claude then judges each new candidate: is it really guidance, at which level, and the unit names as the page states them. | `discovery/units.md`, `discovery/units.csv`, `discovery/unit-candidates.csv`, `discovery/unit-judgments.csv` |
 | Every push | `tools/validate-data.js` | Checks every CSV against the codebook in `datapackage.json`. | Pass or fail, with row numbers |
 
 **Run it:** Actions ▸ *Weekly check* (or *Scan university AI pages* for
@@ -85,7 +86,10 @@ with something new, a short comment @mentions you there, so GitHub emails it
 **Then:** the candidates are sorted by hand into a review file (for example
 `discovery/review-2026-12.csv`). `tools/verify-review.js` (or the *Verify
 review sheet* action) opens every row and suggests Approve = Y / N / ?.
-Approved rows are added to `data/resources.csv`.
+Approved rows are added to `data/resources.csv`. For faculty and department
+pages, `discovery/unit-judgments.csv` already has the row filled in
+(Level, names, title, type, audience, a checked quote): put `Add` in
+`Decision` and copy the row across.
 
 The crawl can't see everything. Pages on other domains (Google Sites, a
 WordPress blog on a different host) and sites that block bots are missed, so
@@ -132,7 +136,9 @@ and a faculty-level policy are three rows, not a fight over one link.
 | `Issued By` | Teaching & Learning Centre · Library · Provost / Academic Leadership · Academic Integrity Office · Faculty or School · IT Services · University-wide / Unattributed |
 | `Issuing Unit (verbatim)` | The unit's own name, e.g. "MacPherson Institute". |
 | `Audience` | Semicolon-separated: `Instructors; Students` |
-| `Scope` | University-wide · Faculty/School · Program · Graduate only |
+| `Level` | Institution · Faculty or School · Department or Program. Whose courses or students the document covers, not which website hosts it. A graduate school whose rules cover every graduate program is Institution (say so in `Audience`). Required. |
+| `Faculty or School` | The faculty's or school's own name, e.g. "Faculty of Medicine". Filled for Faculty or School rows, and for Department or Program rows when the page says which faculty the department is in. |
+| `Department or Program` | The department's or program's own name, e.g. "Department of History and Classics". Filled for Department or Program rows only. |
 | `Stance` | Permissive · Instructor discretion · Restrictive · Prohibited · Not stated |
 | `Mentions Detection Tools` | Yes · No · Unclear |
 | `Mentions Environmental Impact` | Yes · No |
@@ -234,5 +240,5 @@ the search box.
 **Two data notes carried over from the old site,** both worth a look:
 UQAM's URL points at `cpu.umontreal.ca`, which belongs to Université de
 Montréal; and Université de Montréal's own link is to the École de santé
-publique, so it's faculty-level rather than university-wide. The new `Scope`
-column is the right place to record that distinction.
+publique. The PDF itself covers graduate studies across the whole
+university, so its `Level` is Institution even though a school hosts it.

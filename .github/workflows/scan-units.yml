@@ -1,0 +1,75 @@
+name: Find faculty and department AI pages
+
+# Monthly, the day after the central discovery scan: looks inside each
+# institution's faculty, school and department sites for AI guidance
+# (tools/discover-units.js), then, if ANTHROPIC_API_KEY is set, asks Claude
+# whether each candidate really is guidance and at which level
+# (tools/judge_units.py). Results are committed back to the branch it ran on:
+#   discovery/units.md, units.csv, unit-candidates.csv, unit-judgments.csv
+# Nothing here edits data/*.csv or the live site.
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only scan institutions whose name contains this; separate several with | (blank = all)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "0 13 2 * *"   # 2nd of each month, 13:00 UTC
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/discover-units.js", "tools/judge_units.py", ".github/workflows/scan-units.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan-units-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # A push to a work branch scans a fixed sample, not every institution.
+  SAMPLE: "Acadia|Brandon|University of Ottawa|McGill|University of British Columbia|University of Toronto|University of Alberta|University of Calgary|University of Waterloo|Dalhousie|Concordia|University of Saskatchewan"
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install pdftotext
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
+      - name: Find faculty and department pages
+        env:
+          ONLY: ${{ inputs.only }}   # passed as data, never pasted into the script
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ -n "$ONLY" ]; then node tools/discover-units.js --only "$ONLY"
+          elif [ "$EVENT" = "push" ]; then node tools/discover-units.js --only "$SAMPLE"
+          else node tools/discover-units.js
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "anthropic==2.18.0"
+      - name: Judge the candidates (skipped without an API key)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 tools/judge_units.py
+
+      # Commit before failing anything, so the results always survive.
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add discovery 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Faculty and department scan $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

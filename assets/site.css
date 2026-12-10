@@ -170,6 +170,7 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .docsec{margin-top:40px}
 .docsec h2{font-size:28px;margin-bottom:14px}
 .docsec h2 .small{font-family:var(--sans);font-size:15px;margin-left:6px}
+.docsec__h{font-family:var(--sans);font-weight:600;text-transform:none;margin:22px 0 10px;color:var(--muted,inherit)}
 .doccards{display:grid;gap:12px}
 .doccard{position:relative;display:flex;flex-direction:column;gap:4px;padding:18px 52px 18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);transition:border-color .15s,box-shadow .15s}
 .doccard:hover{border-color:var(--maroon-line);box-shadow:0 4px 16px rgba(28,25,23,.07)}
