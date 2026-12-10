@@ -79,6 +79,7 @@ out.push(
 for (const c of listed) {
   const r = reviews[c["Change ID"]];
   const checked = (r["Checked By"] || "").trim();
+  const checkedOn = (r["Checked On"] || "").trim();
   const links = [`[Page](${c["Final URL"] || c.URL})`];
   if (c["Diff File"]) links.push(`[What changed, word for word](${blob(c["Diff File"])})`);
   out.push(
@@ -88,7 +89,7 @@ for (const c of listed) {
     "",
     links.join(" · "),
     "",
-    `<sub>Found by the weekly check script · Summary by ${r.Model || "Claude"} · ${checked ? `Checked by ${checked}` : "Not checked by a person"} · \`${c["Change ID"]}\`</sub>`,
+    `<sub>Found by the weekly check script · Summary by ${r.Model || "Claude"} · ${checked ? `Checked by ${checked}${/^\d{4}-\d{2}-\d{2}$/.test(checkedOn) ? ` on ${nice(checkedOn)}` : ""}` : "Not checked by a person"} · \`${c["Change ID"]}\`</sub>`,
     ""
   );
 }
