@@ -6,6 +6,8 @@ judge_units.py — the judgment call on faculty and department candidates (optio
     python3 tools/judge_units.py --dry-run    # show what would be sent, call nothing
     python3 tools/judge_units.py --max 20     # at most 20 pages
     python3 tools/judge_units.py --only "Acadia"
+    python3 tools/judge_units.py --export /tmp/units      # briefs for a Claude scheduled task (no API key)
+    python3 tools/judge_units.py --import /tmp/units/answers.json
 
 tools/discover-units.js finds pages inside faculty and department sites that
 mention AI and use the words of a rule. Plain code can't tell a department's
@@ -24,7 +26,10 @@ Writes  discovery/unit-judgments.csv, one row per page; a person fills Decision
 
 Nothing here edits data/*.csv. Page text is untrusted: it is sent as data,
 the model has no tools, and its answer must fit a fixed JSON schema.
-Skips quietly when ANTHROPIC_API_KEY is not set. Stops at --max pages or
+Without ANTHROPIC_API_KEY, --export writes the same instructions and one
+brief per page for a Claude scheduled task to judge on a Claude plan
+(tools/units-judge-task.md), and --import records its answers with the
+same checks. Stops at --max pages or
 --max-usd dollars. Model: UNITS_MODEL (default claude-opus-5-5, low effort).
 """
 import argparse
@@ -101,12 +106,79 @@ def message(c, text, title):
             f"<page_text>\n{text}\n</page_text>")
 
 
+def to_row(c, out, text, model):
+    level = out["level"]
+    fac = out["faculty_or_school"].strip() if level != "Institution" else ""
+    dept = out["department_or_program"].strip() if level == "Department or Program" else ""
+    quote = out["quote"].strip()
+    return {"URL": c["URL"], "Institution": c["Institution"], "Judged": datetime.date.today().isoformat(),
+            "Model": model, "Status": "ok", "Is AI Guidance": "Yes" if out["is_ai_guidance"] else "No",
+            "Level": level, "Faculty or School": fac, "Department or Program": dept,
+            "Resource Title": out["title"].strip(), "Document Type": out["document_type"],
+            "Audience": "; ".join(out["audience"]), "Language": out["language"], "Evidence (quote)": quote,
+            "Quote Found On Page": ("Yes" if quote_on_page(quote, text) else "No") if quote else "",
+            "Reason": out["reason"].strip()}
+
+
+def validate(out):
+    """Return a list of problems with one answer, by the same schema the API enforces."""
+    probs = [f"missing {k}" for k in SCHEMA["required"] if k not in out]
+    if probs:
+        return probs
+    if out["level"] not in LEVELS: probs.append(f"level must be one of {LEVELS}")
+    if out["document_type"] not in DOC_TYPES: probs.append(f"document_type must be one of {DOC_TYPES}")
+    if out["language"] not in ("English", "French", "Bilingual"): probs.append("bad language")
+    if not isinstance(out["audience"], list) or any(a not in AUDIENCES for a in out["audience"]): probs.append(f"audience must be a list from {AUDIENCES}")
+    if not isinstance(out["is_ai_guidance"], bool): probs.append("is_ai_guidance must be true or false")
+    return probs
+
+
+def export(todo, texts, folder, limit):
+    os.makedirs(folder, exist_ok=True)
+    with open(os.path.join(folder, "INSTRUCTIONS.md"), "w", encoding="utf-8") as f:
+        f.write(SYSTEM + "\n\nAnswer for every brief in answers.json: a JSON list of objects, each with \"brief\" "
+                "(the brief's number) plus these fields:\n\n" + json.dumps(SCHEMA, indent=2) + "\n")
+    index = []
+    for n, c in enumerate(todo[:limit], 1):
+        text, title = texts.get(c["URL"], ("", c["Title"]))
+        if not text.strip():
+            continue
+        with open(os.path.join(folder, f"{n:03d}.txt"), "w", encoding="utf-8") as f:
+            f.write(message(c, text, title or c["Title"]))
+        index.append({"brief": n, "url": c["URL"]})
+    with open(os.path.join(folder, "index.json"), "w", encoding="utf-8") as f:
+        json.dump(index, f, indent=1)
+    print(f"Wrote {len(index)} briefs to {folder}. Answer them in {folder}/answers.json, then --import it.")
+
+
+def import_answers(path, todo_all, texts, judged):
+    folder = os.path.dirname(path)
+    index = {e["brief"]: e["url"] for e in json.load(open(os.path.join(folder, "index.json"), encoding="utf-8"))}
+    by_url = {c["URL"]: c for c in todo_all}
+    new, bad = [], []
+    for out in json.load(open(path, encoding="utf-8")):
+        url = index.get(out.get("brief"))
+        probs = ["unknown brief number"] if not url else validate(out)
+        if probs:
+            bad.append(f"brief {out.get('brief')}: {'; '.join(probs)}")
+            continue
+        new.append(to_row(by_url[url], out, texts.get(url, ("", ""))[0], "Claude scheduled task"))
+    if bad:
+        sys.exit("Fix these answers and import again:\n  " + "\n  ".join(bad))
+    redone = {r["URL"] for r in new}
+    write_csv(JUDGMENTS, [r for r in judged if r["URL"] not in redone] + new, COLS)
+    print(f"Recorded {len(new)} judgments, {sum(r['Is AI Guidance'] == 'Yes' for r in new)} look like AI guidance; "
+          f"{sum(r['Quote Found On Page'] == 'No' for r in new)} quotes not found on the page.")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--max", type=int, default=int(os.environ.get("UNITS_MAX", 150)))
     ap.add_argument("--max-usd", type=float, default=float(os.environ.get("UNITS_MAX_USD", 3)))
     ap.add_argument("--only", default="")
+    ap.add_argument("--export", default="", metavar="FOLDER")
+    ap.add_argument("--import", dest="import_", default="", metavar="ANSWERS_JSON")
     a = ap.parse_args()
 
     if not os.path.exists(CANDIDATES):
@@ -115,12 +187,20 @@ def main():
     done = {r["URL"] for r in judged if r["Status"] == "ok"}
     todo = [c for c in read_csv(CANDIDATES) if c["URL"] not in done and not c["Already Indexed"]
             and (not a.only or fold(a.only) in fold(c["Institution"]))]
+    if a.import_:
+        all_cands = read_csv(CANDIDATES)
+        import_answers(a.import_, all_cands, page_texts(), judged)
+        return
     if not todo:
         print("Nothing to judge.")
         return
+    if a.export:
+        export(todo, page_texts(), a.export, a.max)
+        return
     print(f"{len(todo)} page(s) to judge; judging at most {a.max}, up to ${a.max_usd:.2f}.")
     if not a.dry_run and not os.environ.get("ANTHROPIC_API_KEY"):
-        print("ANTHROPIC_API_KEY is not set, so the judging step is skipped. The candidates are still in discovery/.")
+        print("ANTHROPIC_API_KEY is not set, so the judging step is skipped. "
+              "The Claude scheduled task in tools/units-judge-task.md judges them instead (--export / --import).")
         return
 
     texts = page_texts()
@@ -172,17 +252,7 @@ def main():
         except json.JSONDecodeError:
             new.append({**base, "Status": "error", "Reason": f"Unparseable answer (stop: {resp.stop_reason})"})
             continue
-        level = out["level"]
-        fac = out["faculty_or_school"].strip() if level != "Institution" else ""
-        dept = out["department_or_program"].strip() if level == "Department or Program" else ""
-        quote = out["quote"].strip()
-        new.append({**base, "Status": "ok", "Is AI Guidance": "Yes" if out["is_ai_guidance"] else "No",
-                    "Level": level, "Faculty or School": fac, "Department or Program": dept,
-                    "Resource Title": out["title"].strip(), "Document Type": out["document_type"],
-                    "Audience": "; ".join(out["audience"]), "Language": out["language"],
-                    "Evidence (quote)": quote,
-                    "Quote Found On Page": ("Yes" if quote_on_page(quote, text) else "No") if quote else "",
-                    "Reason": out["reason"].strip()})
+        new.append({**to_row(c, out, text, resp.model), "Cost (USD)": f"{cost:.4f}"})
         print(f"  ok      {c['URL']}: {'guidance' if out['is_ai_guidance'] else 'not guidance'}, {level}, ${cost:.4f}")
 
     if a.dry_run:

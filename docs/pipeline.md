@@ -136,13 +136,17 @@ integrity links, so it mostly finds central offices. A second monthly pass,
 3. **Read the best few** (4 per unit, 80 per institution) and keep pages
    that mention AI at least three times and use the words of a rule
    (policy, permitted, syllabus, academic integrity, lignes directrices…).
-4. **Judge** (only with `ANTHROPIC_API_KEY`). `tools/judge_units.py` asks
+4. **Judge.** With an `ANTHROPIC_API_KEY` secret, `tools/judge_units.py` asks
    Claude whether each new candidate is really guidance, at which level,
    and for the unit names as the page states them, plus a title, type,
    audience and a quote that code checks against the page. Answers go to
    `discovery/unit-judgments.csv` with an empty `Decision` column.
    Roughly 2 to 4 cents a page at the default model; `UNITS_MAX` (150) and
    `UNITS_MAX_USD` ($3) cap a run.
+   Without a key (the current setup), a scheduled Claude task does the same
+   judging on a Claude plan: `--export` writes the instructions and one
+   brief per page, the task answers them, and `--import` records the answers
+   with the same checks. Its prompt is `tools/units-judge-task.md`.
 5. **A person decides.** Put `Add` in `Decision`, copy the row into
    `data/resources.csv` with a new Resource ID, and the weekly check
    starts watching it like any other page.
