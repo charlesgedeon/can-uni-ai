@@ -914,6 +914,16 @@
             "name": "Cost (USD)",
             "type": "number",
             "description": "Estimated."
+          },
+          {
+            "name": "Checked By",
+            "type": "string",
+            "description": "Who opened the source and confirmed the summary by hand. Empty means not checked by a person."
+          },
+          {
+            "name": "Checked On",
+            "type": "date",
+            "description": "When that hand check happened."
           }
         ]
       },

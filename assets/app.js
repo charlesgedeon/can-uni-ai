@@ -68,7 +68,8 @@ function setHistory(h) {
     if (!c.Detected) return;
     const w = wk(c.Detected), r = rev[c["Change ID"]], inst = BY_NAME[fold(c.Institution)];
     const x = { id: c["Change ID"], date: c.Detected, inst, name: inst ? inst.n : c.Institution, url: c.URL, diff: c["Diff File"] || "",
-      doc: docOf[c["Resource ID"]], type: r ? r["Change Type"] : "", sum: r ? r.Summary : "", model: r ? r.Model : "" };
+      doc: docOf[c["Resource ID"]], type: r ? r["Change Type"] : "", sum: r ? r.Summary : "", model: r ? r.Model : "",
+      checkedBy: r ? (r["Checked By"] || "").trim() : "", checkedOn: r ? (r["Checked On"] || "").trim() : "" };
     if (c.Kind === "FIRST_SEEN") w.first.push(x);
     else if (c.Kind === "MINOR_EDIT" || (r && r.Substantive !== "Yes")) w.minor.push(x);
     else if (!r) w.pending.push(x);
@@ -506,13 +507,20 @@ function insight(id) {
    the milestones backdated from git history (history/milestones.csv). */
 const longDate = d => { const t = new Date(d + "T12:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-CA", { month: "long", day: "numeric", year: "numeric" }); };
 const GH = "https://github.com/charlesgedeon/can-uni-ai/blob/main/";
+/* Who did what, from the data: the script found it, Claude summarized it,
+   and a person checked it only when history/reviews.csv says so. */
+const modelName = m => /claude/i.test(m || "") ? "Claude" : (m || "AI");
+function provenance(x) {
+  const checked = x.checkedBy ? `Checked by ${esc(x.checkedBy)}${x.checkedOn ? ` on ${esc(longDate(x.checkedOn))}` : ""}` : "Not checked by a person";
+  return `Found by the weekly check script · Summary by ${esc(modelName(x.model))} · ${checked}`;
+}
 function changeItem(x) {
   const k = KIND_LABEL[x.type];
   return `<div class="chg">
     <p class="chg__i">${k ? `<span class="chg__k">${esc(k)}</span>` : ""}${x.inst ? `<a href="index.html#${x.inst.s}">${esc(x.name)}</a>` : esc(x.name)}${x.doc ? ` <span>· ${esc(x.doc.t)}</span>` : ""}</p>
     <p class="chg__s">${esc(x.sum)} <span class="ai" title="Written by ${esc(x.model)} from the changed text. Check the exact wording below.">AI summary</span></p>
     ${x.diff ? `<details class="chg__d" data-diff="${esc(x.diff)}"><summary>What changed, word for word</summary><div class="diff"><p class="small">Loading…</p></div></details>` : ""}
-    <p class="chg__m"><a href="${esc(x.url)}" target="_blank" rel="noopener">Source page ↗</a></p></div>`;
+    <p class="chg__m">${provenance(x)} · <a href="${esc(x.url)}" target="_blank" rel="noopener" style="white-space:nowrap">Source page ↗</a></p></div>`;
 }
 const names = xs => [...new Set(xs.map(x => x.name))].join(", ");
 function weekEntry(w) {
