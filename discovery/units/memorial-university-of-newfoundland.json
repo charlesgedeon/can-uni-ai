@@ -1,0 +1,282 @@
+{
+ "institution": "Memorial University of Newfoundland",
+ "province": "Newfoundland and Labrador",
+ "base": "https://www.mun.ca/",
+ "requests": 52,
+ "directoryPages": [
+  "https://www.mun.ca/",
+  "https://www.mun.ca/facultyrelations/",
+  "https://www.mun.ca/main/working-at-memorial/",
+  "https://www.mun.ca/people_departments/",
+  "https://www.mun.ca/people_departments/faculties-and-schools/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Business Administration",
+   "department": "",
+   "name": "Faculty of Business Administration",
+   "url": "https://www.mun.ca/business/",
+   "prefix": "mun.ca/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.mun.ca/educ/",
+   "prefix": "mun.ca/educ/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering and Applied Science",
+   "department": "",
+   "name": "Faculty of Engineering and Applied Science",
+   "url": "https://www.mun.ca/engineering/",
+   "prefix": "mun.ca/engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Humanities and Social Sciences",
+   "department": "",
+   "name": "Faculty of Humanities and Social Sciences",
+   "url": "https://www.mun.ca/hss/",
+   "prefix": "mun.ca/hss/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Medicine",
+   "department": "",
+   "name": "Faculty of Medicine",
+   "url": "https://www.mun.ca/medicine/",
+   "prefix": "mun.ca/medicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing",
+   "department": "",
+   "name": "Faculty of Nursing",
+   "url": "https://www.mun.ca/nursing/",
+   "prefix": "mun.ca/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.mun.ca/science/",
+   "prefix": "mun.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Fisheries",
+   "department": "",
+   "name": "School of Fisheries",
+   "url": "https://www.mi.mun.ca/departments/schooloffisheries/",
+   "prefix": "mi.mun.ca/departments/schooloffisheries/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Maritime Studies",
+   "department": "",
+   "name": "School of Maritime Studies",
+   "url": "https://www.mi.mun.ca/departments/schoolofmaritimestudies/",
+   "prefix": "mi.mun.ca/departments/schoolofmaritimestudies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Ocean Technology",
+   "department": "",
+   "name": "School of Ocean Technology",
+   "url": "https://www.mi.mun.ca/departments/schoolofoceantechnology/",
+   "prefix": "mi.mun.ca/departments/schoolofoceantechnology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Arctic and Subarctic Studies",
+   "department": "",
+   "name": "School of Arctic and Subarctic Studies",
+   "url": "https://www.mun.ca/labradorcampus/school-of-arctic-and-subarctic-studies/",
+   "prefix": "mun.ca/labradorcampus/school-of-arctic-and-subarctic-studies/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies",
+   "url": "https://www.mun.ca/sgs/",
+   "prefix": "mun.ca/sgs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Human Kinetics and Recreation",
+   "department": "",
+   "name": "School of Human Kinetics and Recreation",
+   "url": "https://www.mun.ca/hkr/",
+   "prefix": "mun.ca/hkr/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Music",
+   "department": "",
+   "name": "School of Music",
+   "url": "https://www.mun.ca/music/",
+   "prefix": "mun.ca/music/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Pharmacy",
+   "department": "",
+   "name": "School of Pharmacy",
+   "url": "https://www.mun.ca/pharmacy/",
+   "prefix": "mun.ca/pharmacy/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Social Work",
+   "department": "",
+   "name": "School of Social Work",
+   "url": "https://www.mun.ca/socialwork/",
+   "prefix": "mun.ca/socialwork/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Arts & Social Science",
+   "department": "",
+   "name": "School of Arts & Social Science",
+   "url": "https://www.mun.ca/grenfellcampus/programs--schools/school-of-arts--social-science/",
+   "prefix": "mun.ca/grenfellcampus/programs--schools/school-of-arts--social-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Fine Arts",
+   "department": "",
+   "name": "School of Fine Arts",
+   "url": "https://www.mun.ca/grenfellcampus/programs--schools/school-of-fine-arts/",
+   "prefix": "mun.ca/grenfellcampus/programs--schools/school-of-fine-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Science and the Environment",
+   "department": "",
+   "name": "School of Science and the Environment",
+   "url": "https://www.mun.ca/grenfellcampus/programs--schools/school-of-science-and-the-environment/",
+   "prefix": "mun.ca/grenfellcampus/programs--schools/school-of-science-and-the-environment/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Campus Maps",
+   "name": "Campus Maps",
+   "url": "https://www.mun.ca/campus_map/",
+   "prefix": "mun.ca/campus_map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "People and Departments",
+   "name": "People and Departments",
+   "url": "https://www.mun.ca/people_departments/",
+   "prefix": "mun.ca/people_departments/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Brightspace",
+   "name": "Brightspace",
+   "url": "https://online.mun.ca/",
+   "prefix": "online.mun.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Memorial University",
+   "name": "Memorial University",
+   "url": "https://www.mun.ca/main/",
+   "prefix": "mun.ca/main/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Accreditations and partnerships",
+   "name": "Accreditations and partnerships",
+   "url": "https://www.mun.ca/business/accreditations-and-partnerships/",
+   "prefix": "mun.ca/business/accreditations-and-partnerships/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Get engaged",
+   "name": "Get engaged",
+   "url": "https://www.mun.ca/business/centres-and-engagement/",
+   "prefix": "mun.ca/business/centres-and-engagement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "About our MER program",
+   "name": "About our MER program",
+   "url": "https://www.mun.ca/business/graduate/master-of-employment-relations-mer/about-our-mer-program/",
+   "prefix": "mun.ca/business/graduate/master-of-employment-relations-mer/about-our-mer-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "About our M.Sc. program",
+   "name": "About our M.Sc. program",
+   "url": "https://www.mun.ca/business/graduate/master-of-science-msc-in-management/about-our-msc-program/",
+   "prefix": "mun.ca/business/graduate/master-of-science-msc-in-management/about-our-msc-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Embark",
+   "name": "Embark",
+   "url": "https://www.mun.ca/business/embark/",
+   "prefix": "mun.ca/business/embark/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Research and teaching",
+   "name": "Research and teaching",
+   "url": "https://www.mun.ca/business/research-and-teaching/",
+   "prefix": "mun.ca/business/research-and-teaching/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Awards program",
+   "name": "Awards program",
+   "url": "https://www.mun.ca/business/centres-and-engagement/awards-program/",
+   "prefix": "mun.ca/business/centres-and-engagement/awards-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Experiential Learning Program",
+   "name": "Experiential Learning Program",
+   "url": "https://www.mun.ca/business/centres-and-engagement/experiential-learning-program/",
+   "prefix": "mun.ca/business/centres-and-engagement/experiential-learning-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Web Feedback",
+   "name": "Web Feedback",
+   "url": "https://www.mun.ca/feedback/",
+   "prefix": "mun.ca/feedback/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty of Business Administration",
+   "department": "Site Map",
+   "name": "Site Map",
+   "url": "https://www.mun.ca/business/site-map/",
+   "prefix": "mun.ca/business/site-map/"
+  }
+ ],
+ "scannedUnits": 15,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

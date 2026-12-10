@@ -1,0 +1,92 @@
+{
+ "institution": "Ambrose University",
+ "province": "Alberta",
+ "base": "https://ambrose.edu/",
+ "requests": 58,
+ "directoryPages": [
+  "https://ambrose.edu/",
+  "https://ambrose.edu/meet-ambrose/faculty/",
+  "https://ambrose.edu/academics/",
+  "https://ambrose.edu/academics/school-of-education/",
+  "https://ambrose.edu/academics/school-of-business/",
+  "https://ambrose.edu/academics/faculty-of-theology/",
+  "https://ambrose.edu/academics/faculty-of-arts-science/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts & Science",
+   "department": "",
+   "name": "Faculty of Arts & Science",
+   "url": "https://ambrose.edu/academics/faculty-of-arts-science/",
+   "prefix": "ambrose.edu/academics/faculty-of-arts-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Theology",
+   "department": "",
+   "name": "Faculty of Theology",
+   "url": "https://ambrose.edu/academics/faculty-of-theology/",
+   "prefix": "ambrose.edu/academics/faculty-of-theology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://ambrose.edu/academics/school-of-business/",
+   "prefix": "ambrose.edu/academics/school-of-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Education",
+   "department": "",
+   "name": "School of Education",
+   "url": "https://ambrose.edu/academics/school-of-education/",
+   "prefix": "ambrose.edu/academics/school-of-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Meet Ambrose",
+   "name": "Meet Ambrose",
+   "url": "https://ambrose.edu/meet-ambrose/",
+   "prefix": "ambrose.edu/meet-ambrose/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Academics",
+   "name": "Academics",
+   "url": "https://ambrose.edu/academics/",
+   "prefix": "ambrose.edu/academics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Campus Life",
+   "name": "Campus Life",
+   "url": "https://ambrose.edu/campus-life/",
+   "prefix": "ambrose.edu/campus-life/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Terms of Use & Privacy Policy",
+   "name": "Terms of Use & Privacy Policy",
+   "url": "https://ambrose.edu/privacy-policy/",
+   "prefix": "ambrose.edu/privacy-policy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Land Acknowledgement",
+   "name": "Land Acknowledgement",
+   "url": "https://ambrose.edu/land-acknowledgement/",
+   "prefix": "ambrose.edu/land-acknowledgement/"
+  }
+ ],
+ "scannedUnits": 6,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

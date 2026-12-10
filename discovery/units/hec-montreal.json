@@ -1,0 +1,13 @@
+{
+ "institution": "HEC Montréal",
+ "province": "Quebec",
+ "base": "https://www.hec.ca/",
+ "requests": 21,
+ "directoryPages": [
+  "https://www.hec.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

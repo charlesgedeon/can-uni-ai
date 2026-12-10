@@ -1,0 +1,24 @@
+{
+ "institution": "McMaster University",
+ "province": "Ontario",
+ "base": "https://www.mcmaster.ca/",
+ "requests": 27,
+ "directoryPages": [
+  "https://www.mcmaster.ca/",
+  "https://directories.mcmaster.ca/faculty-staff/",
+  "https://www.mcmaster.ca/"
+ ],
+ "units": [
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies",
+   "url": "https://gs.mcmaster.ca/",
+   "prefix": "gs.mcmaster.ca/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

@@ -1,0 +1,13 @@
+{
+ "institution": "Royal Roads University",
+ "province": "British Columbia",
+ "base": "https://www.royalroads.ca/",
+ "requests": 20,
+ "directoryPages": [
+  "https://www.royalroads.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

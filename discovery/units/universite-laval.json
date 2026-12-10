@@ -1,0 +1,16 @@
+{
+ "institution": "Université Laval",
+ "province": "Quebec",
+ "base": "https://www.ulaval.ca/",
+ "requests": 33,
+ "directoryPages": [
+  "https://www.ulaval.ca/",
+  "https://www.ulaval.ca/facultes",
+  "https://www.ulaval.ca/en/faculties",
+  "https://www.ulaval.ca/en/academics"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

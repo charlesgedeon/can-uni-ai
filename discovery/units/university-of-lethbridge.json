@@ -1,0 +1,74 @@
+{
+ "institution": "University of Lethbridge",
+ "province": "Alberta",
+ "base": "https://www.ulethbridge.ca/",
+ "requests": 81,
+ "directoryPages": [
+  "https://www.ulethbridge.ca/",
+  "https://www.ulethbridge.ca/directory",
+  "https://www.ulethbridge.ca/academics/faculties-and-schools",
+  "https://www.ulethbridge.ca/about/administrative-departments",
+  "https://www.ulethbridge.ca/academics"
+ ],
+ "units": [
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies programs",
+   "url": "https://www.ulethbridge.ca/future-student/graduate-studies/programs",
+   "prefix": "ulethbridge.ca/future-student/graduate-studies/programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts & Science",
+   "department": "",
+   "name": "Faculty of Arts & Science",
+   "url": "https://www.ulethbridge.ca/artsci",
+   "prefix": "ulethbridge.ca/artsci/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.ulethbridge.ca/education",
+   "prefix": "ulethbridge.ca/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Fine Arts",
+   "department": "",
+   "name": "Faculty of Fine Arts",
+   "url": "https://www.ulethbridge.ca/fine-arts",
+   "prefix": "ulethbridge.ca/fine-arts/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies",
+   "url": "https://www.ulethbridge.ca/graduate-studies",
+   "prefix": "ulethbridge.ca/graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Sciences",
+   "department": "",
+   "name": "Faculty of Health Sciences",
+   "url": "https://www.ulethbridge.ca/healthsciences",
+   "prefix": "ulethbridge.ca/healthsciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Liberal Education",
+   "department": "",
+   "name": "School of Liberal Education",
+   "url": "https://www.ulethbridge.ca/liberal-education",
+   "prefix": "ulethbridge.ca/liberal-education/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

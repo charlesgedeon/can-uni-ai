@@ -1,0 +1,19 @@
+{
+ "institution": "Western University",
+ "province": "Ontario",
+ "base": "https://www.uwo.ca/",
+ "requests": 25,
+ "directoryPages": [
+  "https://www.uwo.ca/",
+  "https://www.uwo.ca/faculty_staff/index.html",
+  "https://www.uwo.ca/academics/index.html",
+  "https://www.uwo.ca/campus_life/academics_learning.html",
+  "https://www.ivey.uwo.ca/",
+  "https://music.uwo.ca/",
+  "https://www.uwo.ca/academics/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

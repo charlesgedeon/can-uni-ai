@@ -1,0 +1,13 @@
+{
+ "institution": "École nationale d’administration publique",
+ "province": "Quebec",
+ "base": "https://enap.ca/",
+ "requests": 20,
+ "directoryPages": [
+  "https://enap.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

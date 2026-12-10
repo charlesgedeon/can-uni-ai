@@ -1,7 +1,7 @@
 Page ID,Institution,URL,Result,Length
 T343,Dalhousie University,https://www.dal.ca/dept/clt/e-learning/AI_Resource.html,HTTP 404,1509
 T344,Dalhousie University,https://dal.ca/dept/clt/e-learning/AI_Resource/GenAI-in-TeachingandLearning-CoP.html,HTTP 404,1509
-T346,Royal Roads University,https://www.royalroads.ca/sites/default/files/2024-05/RRU%20AI%20Guidance%20Document%202024-05.pdf,HTTP 403,283
+T346,Royal Roads University,https://www.royalroads.ca/sites/default/files/2024-05/RRU%20AI%20Guidance%20Document%202024-05.pdf,HTTP 403,281
 T347,Royal Roads University,https://www.royalroads.ca/current-students/academic-regulations-policies-procedures/generative-ai,HTTP 403,282
 T348,Royal Roads University,https://royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial,HTTP 403,308
 T349,Royal Roads University,https://royalroads.ca/current-students/generative-ai-assistive-technology,HTTP 403,262
@@ -12,4 +12,4 @@ T353,Emily Carr University of Art + Design,https://cdn.ecuad.ca/assets/hero-imag
 T354,Emily Carr University of Art + Design,https://ecuad.ca/university-policies/generative-artificial-intelligence/,HTTP 403,33
 T355,Nipissing University,https://www.nipissingu.ca/sites/default/files/2026-05/generative-AI-guide-for-students.pdf,HTTP 403,16
 T356,St. Francis Xavier University,https://www.stfx.ca/node/36791,HTTP 403,215
-T357,St. Francis Xavier University,https://stfx.ca/node/31461,HTTP 403,209
+T357,St. Francis Xavier University,https://stfx.ca/node/31461,HTTP 403,211

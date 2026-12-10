@@ -1,0 +1,14 @@
+{
+ "institution": "Trent University",
+ "province": "Ontario",
+ "base": "https://www.trentu.ca/",
+ "requests": 79,
+ "directoryPages": [
+  "https://www.trentu.ca/",
+  "https://www.trentu.ca/about/contact/administrative-departments"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

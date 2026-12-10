@@ -1,0 +1,63 @@
+{
+ "institution": "OCAD University",
+ "province": "Ontario",
+ "base": "https://www.ocadu.ca/",
+ "requests": 28,
+ "directoryPages": [
+  "https://www.ocadu.ca/",
+  "https://www.ocadu.ca/student-services/centre-emerging-artists-and-designers/career-development/graduate-school-fair",
+  "https://www.ocadu.ca/academics/faculty-arts-science",
+  "https://www.ocadu.ca/academics/faculty-design",
+  "https://www.ocadu.ca/academics/faculty-art",
+  "https://www.ocadu.ca/academics/explore-faculty",
+  "https://www.ocadu.ca/academics/school-graduate-studies",
+  "https://www.ocadu.ca/about-ocad-u/sustainability/sustainable-futures-faculty-fellowship",
+  "https://www.ocadu.ca/about-ocad-u/sustainability/academics-and-research",
+  "https://www.ocadu.ca/academics"
+ ],
+ "units": [
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies",
+   "url": "https://www.ocadu.ca/academics/school-graduate-studies",
+   "prefix": "ocadu.ca/academics/school-graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Art",
+   "department": "",
+   "name": "Faculty of Art",
+   "url": "https://www.ocadu.ca/academics/faculty-art",
+   "prefix": "ocadu.ca/academics/faculty-art/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Design",
+   "department": "",
+   "name": "Faculty of Design",
+   "url": "https://www.ocadu.ca/academics/faculty-design",
+   "prefix": "ocadu.ca/academics/faculty-design/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts & Science",
+   "department": "",
+   "name": "Faculty of Arts & Science",
+   "url": "https://www.ocadu.ca/academics/faculty-arts-science",
+   "prefix": "ocadu.ca/academics/faculty-arts-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Art",
+   "department": "",
+   "name": "Faculty of Art",
+   "url": "https://www.ocadu.ca/academics/explore-faculty?field_department_target_id=430",
+   "prefix": "ocadu.ca/academics/explore-faculty/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

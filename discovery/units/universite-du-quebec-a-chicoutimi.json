@@ -1,0 +1,13 @@
+{
+ "institution": "Université du Québec à Chicoutimi",
+ "province": "Quebec",
+ "base": "https://www.uqac.ca/",
+ "requests": 20,
+ "directoryPages": [
+  "https://www.uqac.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

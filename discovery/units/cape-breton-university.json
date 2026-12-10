@@ -1,0 +1,49 @@
+{
+ "institution": "Cape Breton University",
+ "province": "Nova Scotia",
+ "base": "https://www.cbu.ca/",
+ "requests": 57,
+ "directoryPages": [
+  "https://www.cbu.ca/",
+  "https://www.cbu.ca/faculty-staff/",
+  "https://www.cbu.ca/academics/programs/",
+  "https://www.cbu.ca/academics/schools/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School Of Arts And Social Sciences",
+   "department": "",
+   "name": "School Of Arts And Social Sciences",
+   "url": "https://www.cbu.ca/academics/schools/school-of-arts-and-social-sciences/",
+   "prefix": "cbu.ca/academics/schools/school-of-arts-and-social-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Education and Health",
+   "department": "",
+   "name": "School of Education and Health",
+   "url": "https://www.cbu.ca/academics/schools/school-of-education-and-health/",
+   "prefix": "cbu.ca/academics/schools/school-of-education-and-health/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Nursing",
+   "department": "",
+   "name": "School of Nursing",
+   "url": "https://www.cbu.ca/academics/schools/school-of-nursing/",
+   "prefix": "cbu.ca/academics/schools/school-of-nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Science and Technology",
+   "department": "",
+   "name": "School of Science and Technology",
+   "url": "https://www.cbu.ca/academics/schools/school-of-science-and-technology/",
+   "prefix": "cbu.ca/academics/schools/school-of-science-and-technology/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

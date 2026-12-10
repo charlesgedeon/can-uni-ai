@@ -1,0 +1,15 @@
+{
+ "institution": "Vancouver Island University",
+ "province": "British Columbia",
+ "base": "https://www.viu.ca/",
+ "requests": 22,
+ "directoryPages": [
+  "https://www.viu.ca/",
+  "https://employees.viu.ca/",
+  "https://www.viu.ca/department-directory"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

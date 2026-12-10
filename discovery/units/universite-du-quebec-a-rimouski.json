@@ -1,0 +1,24 @@
+{
+ "institution": "Université du Québec à Rimouski",
+ "province": "Quebec",
+ "base": "https://www.uqar.ca/",
+ "requests": 21,
+ "directoryPages": [
+  "https://www.uqar.ca/",
+  "https://www.uqar.ca/luniversite/departements-et-corps-professoral/departements/",
+  "https://www.uqar.ca/luniversite/departements-et-corps-professoral/"
+ ],
+ "units": [
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de mathématiques, informatique et génie En savoir plus",
+   "name": "Département de mathématiques, informatique et génie En savoir plus",
+   "url": "https://www.uqar.ca/luniversite/departements/departement-de-mathematiques-informatique-et-genie/",
+   "prefix": "uqar.ca/luniversite/departements/departement-de-mathematiques-informatique-et-genie/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

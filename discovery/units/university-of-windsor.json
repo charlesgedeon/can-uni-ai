@@ -1,0 +1,14 @@
+{
+ "institution": "University of Windsor",
+ "province": "Ontario",
+ "base": "https://www.uwindsor.ca/",
+ "requests": 23,
+ "directoryPages": [
+  "https://www.uwindsor.ca/",
+  "https://www.future.uwindsor.ca/medical-pathway/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

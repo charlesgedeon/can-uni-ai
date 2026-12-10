@@ -1,0 +1,84 @@
+{
+ "institution": "Wilfrid Laurier University",
+ "province": "Ontario",
+ "base": "https://www.wlu.ca/",
+ "requests": 22,
+ "directoryPages": [
+  "https://www.wlu.ca/",
+  "https://login.microsoftonline.com/b45a5125-b298-46bc-8b89-ea5a7343fde8/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUFCNUlURUM0amxsd0tTTEt3MGROTzE2S2lpK0Q0ZDVBRTVjemUyaVlUR3ovVGVUNm1kajg2WjljNDFZaldlL3E1Q0xjbUR2Uzkwd3Q0V1lWOFZVUXdGdStvQzY5NE53NGc3eXE2bDVZc2FBSHl5dU9VUVlYTEwwdUprdWhta2haQUFBQUJqck1sUk4wYU02VTFjeWxZcERBYTNrLzByejA2MVk5MTg9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1BQjVJVEVDNGpsbHdLU0xLdzBkTk8xNktpaStENGQ1QUU1Y3plMmlZVEd6L1RlVDZtZGo4Nlo5YzQxWWpXZS9xdz09IiwieSI6IkFBQUFNSkNMY21EdlM5MHd0NFdZVjhWVVF3RnUrb0M2OTROdzRnN3lxNmw1WXNhQUh5eXVPVVFZWExMMHVKa3VobWtoWkE9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=6D1D7A63AC9AAF6A19EE14197DE415ABA18996DA0EC3BF37%2DE1B3B1CD0BCC28BE213F730CA732FEB586D4E5206C430306A53E1F761DDA88A9&redirect%5Furi=https%3A%2F%2Flauriercloud%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFFNElBUklTQ1YlMkZJU1ZGV2ZrQktFWTI4SHFCb0w1NXlHaFJJSnMzektEdGJqVHJHRk1DRVpCR3B1YWNNdUNJZ3hNWW0xV3NheHJIRUxhR1lEN2ltbGFSaFFScjU4WjFKd3Vyb3FKZm9jNjZzaDkwVkZtb1U5biUyRmk3NU5oYzFzM2kzTWpTclRLJTJGWVJuSXVTcE9BZkl4cm50VVZrblpOTGZSWTNIV3F5YnVTNFJGVDVWYVhBd0hJQkd5b0NTNzclMkJjcXc3eWZ5bmtlTGJVOEMyQTBZdjJxQkUxNTZlRDc3V05lbFJGdjNCNWxkWnhQS0JLRlZoTXZqQUlQWG10R3RWc2FzTEhFVElkUjFzZEdrUjEzMVZ5QXR3S1ZpMnRON3ZVJTJCQkxEb3BrS3k4amdzTXdNcU9TeSUyRjlON3F6TSUyQmRubkl3QUlySTVOSnNQS1J0Z3V1bG15VWljaDFhTU0xVGdUVEZTY25yRG90bTZhT1Zmb3FBdjFScmZ3dDBiQ2s4R0hjRGN6WnRvSmlCamx0d2NDcWxUMmVJdlV2d1N2RUo0WkZqUDM2WERkam5KbzdDaWElMkI&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=0c2857a2%2D5057%2D0001%2Daae7%2Dc833901dce7b",
+  "https://www.wlu.ca/academics/faculties/index.html",
+  "https://www.wlu.ca/academics/index.html",
+  "https://www.wlu.ca/404/404.html?req=%2Ffaculties%3Fref%3Dfaculties",
+  "https://wlu.ca/academics/",
+  "https://wlu.ca/academics/faculties/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.wlu.ca/academics/faculties/faculty-of-arts/index.html",
+   "prefix": "wlu.ca/academics/faculties/faculty-of-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.wlu.ca/academics/faculties/faculty-of-education/index.html",
+   "prefix": "wlu.ca/academics/faculties/faculty-of-education/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate and Postdoctoral Studies",
+   "url": "https://www.wlu.ca/academics/faculties/graduate-and-postdoctoral-studies/index.html",
+   "prefix": "wlu.ca/academics/faculties/graduate-and-postdoctoral-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Human and Social Sciences",
+   "department": "",
+   "name": "Faculty of Human and Social Sciences",
+   "url": "https://www.wlu.ca/academics/faculties/faculty-of-human-and-social-sciences/index.html",
+   "prefix": "wlu.ca/academics/faculties/faculty-of-human-and-social-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Liberal Arts",
+   "department": "",
+   "name": "Faculty of Liberal Arts",
+   "url": "https://www.wlu.ca/academics/faculties/faculty-of-liberal-arts/index.html",
+   "prefix": "wlu.ca/academics/faculties/faculty-of-liberal-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Music",
+   "department": "",
+   "name": "Faculty of Music",
+   "url": "https://www.wlu.ca/academics/faculties/faculty-of-music/index.html",
+   "prefix": "wlu.ca/academics/faculties/faculty-of-music/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.wlu.ca/academics/faculties/faculty-of-science/index.html",
+   "prefix": "wlu.ca/academics/faculties/faculty-of-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of International Policy and Governance",
+   "department": "",
+   "name": "School of International Policy and Governance",
+   "url": "https://www.wlu.ca/academics/faculties/school-of-international-policy-and-governance/index.html",
+   "prefix": "wlu.ca/academics/faculties/school-of-international-policy-and-governance/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

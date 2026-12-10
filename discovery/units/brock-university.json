@@ -1,0 +1,64 @@
+{
+ "institution": "Brock University",
+ "province": "Ontario",
+ "base": "https://brocku.ca/",
+ "requests": 22,
+ "directoryPages": [
+  "https://brocku.ca/",
+  "https://brocku.ca/directory/",
+  "https://brocku.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Applied Health Sciences",
+   "department": "",
+   "name": "Faculty of Applied Health Sciences",
+   "url": "https://brocku.ca/applied-health-sciences",
+   "prefix": "brocku.ca/applied-health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://brocku.ca/education",
+   "prefix": "brocku.ca/education/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies and Postdoctoral Affairs",
+   "url": "https://brocku.ca/graduate-studies",
+   "prefix": "brocku.ca/graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Humanities",
+   "department": "",
+   "name": "Faculty of Humanities",
+   "url": "https://brocku.ca/humanities",
+   "prefix": "brocku.ca/humanities/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Mathematics and Science",
+   "department": "",
+   "name": "Faculty of Mathematics and Science",
+   "url": "https://brocku.ca/mathematics-science",
+   "prefix": "brocku.ca/mathematics-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Sciences",
+   "department": "",
+   "name": "Faculty of Social Sciences",
+   "url": "https://brocku.ca/social-science",
+   "prefix": "brocku.ca/social-science/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

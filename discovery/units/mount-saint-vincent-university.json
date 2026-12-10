@@ -1,0 +1,36 @@
+{
+ "institution": "Mount Saint Vincent University",
+ "province": "Nova Scotia",
+ "base": "https://www.msvu.ca/",
+ "requests": 37,
+ "directoryPages": [
+  "https://www.msvu.ca/",
+  "https://www.msvu.ca/academics/faculty-of-education/graduate-programs-in-education/school-psychology/",
+  "https://www.msvu.ca/academics/faculty-of-education/graduate-programs-in-education/elementary-and-middle-school-education/",
+  "https://www.msvu.ca/academics/faculty-of-education/",
+  "https://www.msvu.ca/academics/",
+  "https://www.msvu.ca/academics",
+  "https://www.msvu.ca/academics/bachelor-of-arts-ba/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.msvu.ca/academics/faculty-of-education/",
+   "prefix": "msvu.ca/academics/faculty-of-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Communication Studies",
+   "name": "Department of Communication Studies",
+   "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/department-of-communication-studies/",
+   "prefix": "msvu.ca/academics/professional-studies-at-the-mount/department-of-communication-studies/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

@@ -1,0 +1,202 @@
+{
+ "institution": "Royal Military College of Canada",
+ "province": "Ontario",
+ "base": "https://www.rmc-cmr.ca/",
+ "requests": 17,
+ "directoryPages": [
+  "https://www.rmc-cmr.ca/en",
+  "https://www.rmc-cmr.ca/en/list-instructors-a-z",
+  "https://www.rmc-cmr.ca/en/academic-wing/faculties-departments-and-programmes",
+  "https://www.rmc-cmr.ca/en/academic-wing/academic-programmes",
+  "https://www.rmc-cmr.ca/en/search/site/faculties",
+  "https://www.rmc-cmr.ca/en/search/site/faculties%20schools",
+  "https://www.rmc-cmr.ca/en/search/site/academics",
+  "https://www.rmc-cmr.ca/en/search/site/academics%20faculties",
+  "https://www.rmc-cmr.ca/en/search/site/academics%20faculties%20schools",
+  "https://www.rmc-cmr.ca/en/search/site/academics%20departments",
+  "https://www.rmc-cmr.ca/en/search/site/departments",
+  "https://www.rmc-cmr.ca/en/search/site/academic%20units",
+  "https://www.rmc-cmr.ca/en/search/site/schools"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Sciences and Humanities",
+   "department": "",
+   "name": "Faculty of Social Sciences and Humanities",
+   "url": "https://www.rmc-cmr.ca/en/faculty-social-sciences-humanities",
+   "prefix": "rmc-cmr.ca/en/faculty-social-sciences-humanities/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering",
+   "department": "",
+   "name": "Faculty of Engineering",
+   "url": "https://www.rmc-cmr.ca/en/faculty-engineering",
+   "prefix": "rmc-cmr.ca/en/faculty-engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.rmc-cmr.ca/en/faculty-science",
+   "prefix": "rmc-cmr.ca/en/faculty-science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Applied Military Science",
+   "name": "Department of Applied Military Science",
+   "url": "https://www.rmc-cmr.ca/en/applied-military-science/welcome-department-applied-military-science-ams",
+   "prefix": "rmc-cmr.ca/en/applied-military-science/welcome-department-applied-military-science-ams/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Chemistry and Chemical Engineering",
+   "name": "Department of Chemistry and Chemical Engineering",
+   "url": "https://www.rmc-cmr.ca/en/node/3236",
+   "prefix": "rmc-cmr.ca/en/node/3236/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Civil Engineering",
+   "name": "Department of Civil Engineering",
+   "url": "https://www.rmc-cmr.ca/en/civil-engineering/department-civil-engineering",
+   "prefix": "rmc-cmr.ca/en/civil-engineering/department-civil-engineering/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Defence Studies",
+   "name": "Department of Defence Studies",
+   "url": "https://www.rmc-cmr.ca/en/department-defence-studies",
+   "prefix": "rmc-cmr.ca/en/department-defence-studies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Electrical and Computer Engineering",
+   "name": "Department of Electrical and Computer Engineering",
+   "url": "https://www.rmc-cmr.ca/en/electrical-and-computer-engineering/electrical-and-computer-engineering",
+   "prefix": "rmc-cmr.ca/en/electrical-and-computer-engineering/electrical-and-computer-engineering/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of English",
+   "name": "Department of English",
+   "url": "https://www.rmc-cmr.ca/en/english/department-english-royal-military-college-canada",
+   "prefix": "rmc-cmr.ca/en/english/department-english-royal-military-college-canada/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of French, Literature, and Culture",
+   "name": "Department of French, Literature, and Culture",
+   "url": "https://www.rmc-cmr.ca/en/french-literature-culture/department",
+   "prefix": "rmc-cmr.ca/en/french-literature-culture/department/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of History",
+   "name": "Department of History",
+   "url": "https://www.rmc-cmr.ca/en/node/3271",
+   "prefix": "rmc-cmr.ca/en/node/3271/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Management",
+   "name": "Department of Management",
+   "url": "https://www.rmc-cmr.ca/en/management/department-management",
+   "prefix": "rmc-cmr.ca/en/management/department-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Mathematics and Computer Science",
+   "name": "Department of Mathematics and Computer Science",
+   "url": "https://www.rmc-cmr.ca/en/mathematics-and-computer-science/department-mathematics-and-computer-science",
+   "prefix": "rmc-cmr.ca/en/mathematics-and-computer-science/department-mathematics-and-computer-science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Mechanical and Aerospace Engineering",
+   "name": "Department of Mechanical and Aerospace Engineering",
+   "url": "https://www.rmc-cmr.ca/en/mechanical-and-aerospace-engineering/department-mechanical-aerospace-engineering",
+   "prefix": "rmc-cmr.ca/en/mechanical-and-aerospace-engineering/department-mechanical-aerospace-engineering/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Military Psychology and Leadership",
+   "name": "Department of Military Psychology and Leadership",
+   "url": "https://www.rmc-cmr.ca/en/military-psychology-and-leadership/department-military-psychology-and-leadership",
+   "prefix": "rmc-cmr.ca/en/military-psychology-and-leadership/department-military-psychology-and-leadership/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Physics and Space Science",
+   "name": "Department of Physics and Space Science",
+   "url": "https://www.rmc-cmr.ca/en/physics/welcome-department-physics",
+   "prefix": "rmc-cmr.ca/en/physics/welcome-department-physics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Political Science and Economics",
+   "name": "Department of Political Science and Economics",
+   "url": "https://www.rmc-cmr.ca/en/political-science/department-political-science",
+   "prefix": "rmc-cmr.ca/en/political-science/department-political-science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "The Department of Chemistry and Chemical Engineering",
+   "name": "The Department of Chemistry and Chemical Engineering",
+   "url": "https://www.rmc-cmr.ca/en/chemistry-and-chemical-engineering/chemistry-and-chemical-engineering",
+   "prefix": "rmc-cmr.ca/en/chemistry-and-chemical-engineering/chemistry-and-chemical-engineering/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "History Department",
+   "name": "History Department",
+   "url": "https://www.rmc-cmr.ca/en/history/History-department",
+   "prefix": "rmc-cmr.ca/en/history/history-department/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Physics and Space Science",
+   "name": "Department of Physics and Space Science",
+   "url": "https://www.rmc-cmr.ca/en/physics-space-science/department-physics-space-science",
+   "prefix": "rmc-cmr.ca/en/physics-space-science/department-physics-space-science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Political Science and Economics",
+   "name": "Department of Political Science and Economics",
+   "url": "https://www.rmc-cmr.ca/en/political-science-Economics/department-political-science-and-economics",
+   "prefix": "rmc-cmr.ca/en/political-science-economics/department-political-science-and-economics/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "The Division of Graduate Studies",
+   "url": "https://www.rmc-cmr.ca/en/registrars-office/graduate-studies-division",
+   "prefix": "rmc-cmr.ca/en/registrars-office/graduate-studies-division/"
+  }
+ ],
+ "scannedUnits": 1,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

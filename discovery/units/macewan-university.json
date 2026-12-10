@@ -1,0 +1,17 @@
+{
+ "institution": "MacEwan University",
+ "province": "Alberta",
+ "base": "https://www.macewan.ca/",
+ "requests": 21,
+ "directoryPages": [
+  "https://www.macewan.ca/home/",
+  "https://www.macewan.ca/academics/index.html",
+  "https://www.macewan.ca/academics/",
+  "https://www.macewan.ca/academics/faculties-schools/",
+  "https://www.macewan.ca/academics/academic-departments/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

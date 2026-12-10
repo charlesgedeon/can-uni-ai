@@ -1,0 +1,14 @@
+{
+ "institution": "Toronto Metropolitan University",
+ "province": "Ontario",
+ "base": "https://www.torontomu.ca/",
+ "requests": 21,
+ "directoryPages": [
+  "https://www.torontomu.ca/",
+  "https://www.torontomu.ca/faculty-staff/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

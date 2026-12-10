@@ -1,0 +1,34 @@
+{
+ "institution": "University of Victoria",
+ "province": "British Columbia",
+ "base": "https://www.uvic.ca/",
+ "requests": 29,
+ "directoryPages": [
+  "https://www.uvic.ca/",
+  "https://www.uvic.ca/faculty-staff/index.php",
+  "https://news.uvic.ca/2026/field-school-connects-japanese-canadian-internment-history-to-community/",
+  "https://www.uvic.ca/academics/faculties-schools-and-services/index.php",
+  "https://www.uvic.ca/law/index.php"
+ ],
+ "units": [
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Find a service or department",
+   "name": "Find a service or department",
+   "url": "https://www.uvic.ca/search/departments/",
+   "prefix": "uvic.ca/search/departments/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Law",
+   "department": "",
+   "name": "Faculty of Law",
+   "url": "https://www.uvic.ca/law/index.php",
+   "prefix": "uvic.ca/law/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

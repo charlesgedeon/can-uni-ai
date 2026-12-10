@@ -1,0 +1,16 @@
+{
+ "institution": "St. Mary’s University (Calgary)",
+ "province": "Alberta",
+ "base": "https://stmu.ca/",
+ "requests": 49,
+ "directoryPages": [
+  "https://stmu.ca/",
+  "https://stmu.ca/faculty/",
+  "https://stmu.ca/campus-life/student-clubs/health-well-being/stmu-cares-faculty/",
+  "https://stmu.ca/academics/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

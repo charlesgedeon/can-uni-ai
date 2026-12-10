@@ -1,0 +1,653 @@
+{
+ "institution": "Université de Sherbrooke",
+ "province": "Quebec",
+ "base": "https://www.usherbrooke.ca/",
+ "requests": 120,
+ "directoryPages": [
+  "https://www.usherbrooke.ca/",
+  "https://www.usherbrooke.ca/decouvrir/nous-contacter/facultes-et-departements?utm_source=redirection&utm_medium=facultes"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "École de gestion",
+   "department": "",
+   "name": "École de gestion",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/",
+   "prefix": "usherbrooke.ca/ecole-gestion/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de gestion",
+   "department": "",
+   "name": "École de gestion",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de droit",
+   "department": "",
+   "name": "Faculté de droit",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/droit",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/droit/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de génie",
+   "department": "",
+   "name": "Faculté de génie",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/genie",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/genie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des lettres et sciences humaines",
+   "department": "",
+   "name": "Faculté des lettres et sciences humaines",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/flsh",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/flsh/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de médecine et des sciences de la santé",
+   "department": "",
+   "name": "Faculté de médecine et des sciences de la santé",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/fmss",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/fmss/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences",
+   "department": "",
+   "name": "Faculté des sciences",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/sciences",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences de l'activité physique",
+   "department": "",
+   "name": "Faculté des sciences de l'activité physique",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/fasap",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/fasap/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des lettres et sciences humaines",
+   "department": "",
+   "name": "Faculté des lettres et sciences humaines",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/flsh",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/flsh/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences",
+   "department": "",
+   "name": "Faculté des sciences",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/sciences",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de droit",
+   "department": "",
+   "name": "Faculté de droit",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/droit",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/droit/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de gestion",
+   "department": "",
+   "name": "École de gestion",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/ecole-gestion",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/ecole-gestion/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de médecine et des sciences de la santé",
+   "department": "",
+   "name": "Faculté de médecine et des sciences de la santé",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/fmss",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/fmss/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de génie",
+   "department": "",
+   "name": "Faculté de génie",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/genie",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/genie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences de l'activité physique",
+   "department": "",
+   "name": "Faculté des sciences de l'activité physique",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/fasap",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/facultes/fasap/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de gestion",
+   "department": "",
+   "name": "École de gestion",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/ecole-de-gestion",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/ecole-de-gestion/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de droit",
+   "department": "",
+   "name": "Faculté de droit",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-de-droit",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-de-droit/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de génie",
+   "department": "",
+   "name": "Faculté de génie",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-de-genie",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-de-genie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des lettres et sciences humaines",
+   "department": "",
+   "name": "Faculté des lettres et sciences humaines",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-des-lettres-et-sciences-humaines",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-des-lettres-et-sciences-humaines/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de médecine et sciences de la santé",
+   "department": "",
+   "name": "Faculté de médecine et sciences de la santé",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-de-medecine-et-sciences-de-la-sante",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-de-medecine-et-sciences-de-la-sante/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences",
+   "department": "",
+   "name": "Faculté des sciences",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-des-sciences",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-des-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences de l'activité physique",
+   "department": "",
+   "name": "Faculté des sciences de l'activité physique",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-des-sciences-de-activite-physique",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-des-sciences-de-activite-physique/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de théologie et d'études religieuses",
+   "department": "",
+   "name": "Faculté de théologie et d'études religieuses",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-de-theologie-et-etudes-religieuses",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/doctorats-honorifiques/faculte-de-theologie-et-etudes-religieuses/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de gestion",
+   "department": "",
+   "name": "École de gestion",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/ecole-de-gestion",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/ecole-de-gestion/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de droit",
+   "department": "",
+   "name": "Faculté de droit",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-de-droit",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-de-droit/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de génie",
+   "department": "",
+   "name": "Faculté de génie",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-de-genie",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-de-genie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des lettres et sciences humaines",
+   "department": "",
+   "name": "Faculté des lettres et sciences humaines",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-des-lettres-et-sciences-humaines",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-des-lettres-et-sciences-humaines/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de médecine et sciences de la santé",
+   "department": "",
+   "name": "Faculté de médecine et sciences de la santé",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-de-medecine-et-sciences-de-la-sante",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-de-medecine-et-sciences-de-la-sante/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences",
+   "department": "",
+   "name": "Faculté des sciences",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-des-sciences",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-des-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences de l'activité physique",
+   "department": "",
+   "name": "Faculté des sciences de l'activité physique",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-des-sciences-de-activite-physique",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-des-sciences-de-activite-physique/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de théologie et d'études religieuses",
+   "department": "",
+   "name": "Faculté de théologie et d'études religieuses",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-de-theologie-et-etudes-religieuses",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/notre-histoire/emeritats/faculte-de-theologie-et-etudes-religieuses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Communauté étudiante Personnel de L' UdeS Outils Emplois",
+   "name": "Communauté étudiante Personnel de L' UdeS Outils Emplois",
+   "url": "https://www.usherbrooke.ca/communaute-etudiante",
+   "prefix": "usherbrooke.ca/communaute-etudiante/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Bottin",
+   "name": "Bottin",
+   "url": "https://www.usherbrooke.ca/bottin",
+   "prefix": "usherbrooke.ca/bottin/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Demande d’aide informatique (Casius)",
+   "name": "Demande d’aide informatique (Casius)",
+   "url": "https://www.usherbrooke.ca/casius/",
+   "prefix": "usherbrooke.ca/casius/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Dictionnaire Usito",
+   "name": "Dictionnaire Usito",
+   "url": "https://usito.usherbrooke.ca/",
+   "prefix": "usito.usherbrooke.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Genote",
+   "name": "Genote",
+   "url": "https://www.usherbrooke.ca/genote/",
+   "prefix": "usherbrooke.ca/genote/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Impression mobile (SIMUS)",
+   "name": "Impression mobile (SIMUS)",
+   "url": "https://simus.usherbrooke.ca/",
+   "prefix": "simus.usherbrooke.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Tous les services informatiques",
+   "name": "Tous les services informatiques",
+   "url": "https://www.usherbrooke.ca/services-informatiques/",
+   "prefix": "usherbrooke.ca/services-informatiques/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Courriel USherbrooke",
+   "name": "Courriel USherbrooke",
+   "url": "https://messagerie.usherbrooke.ca/",
+   "prefix": "messagerie.usherbrooke.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Découvrir l' UdeS",
+   "name": "Découvrir l' UdeS",
+   "url": "https://www.usherbrooke.ca/decouvrir",
+   "prefix": "usherbrooke.ca/decouvrir/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Personnel de L' UdeS",
+   "name": "Personnel de L' UdeS",
+   "url": "https://www.usherbrooke.ca/personnel",
+   "prefix": "usherbrooke.ca/personnel/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "École",
+   "name": "École",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/ecole",
+   "prefix": "usherbrooke.ca/ecole-gestion/ecole/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Personnel",
+   "name": "Personnel",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/personnel",
+   "prefix": "usherbrooke.ca/ecole-gestion/personnel/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Recherche",
+   "name": "Recherche",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/recherche",
+   "prefix": "usherbrooke.ca/ecole-gestion/recherche/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "International",
+   "name": "International",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/vivre-une-experience-a-international",
+   "prefix": "usherbrooke.ca/ecole-gestion/vivre-une-experience-a-international/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Nous joindre",
+   "name": "Nous joindre",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/contact",
+   "prefix": "usherbrooke.ca/ecole-gestion/contact/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Intranet",
+   "name": "Intranet",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/intranet",
+   "prefix": "usherbrooke.ca/ecole-gestion/intranet/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Programme d’intervention dans la communauté (PIC)",
+   "name": "Programme d’intervention dans la communauté (PIC)",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/ecole/espace-ideaction-entrepreneurial/pic",
+   "prefix": "usherbrooke.ca/ecole-gestion/ecole/espace-ideaction-entrepreneurial/pic/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Département de finance",
+   "name": "Département de finance",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/personnel/professeurs/finance",
+   "prefix": "usherbrooke.ca/ecole-gestion/personnel/professeurs/finance/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Département de fiscalité",
+   "name": "Département de fiscalité",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/personnel/professeurs/fiscalite",
+   "prefix": "usherbrooke.ca/ecole-gestion/personnel/professeurs/fiscalite/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Département de gestion des ressources humaines",
+   "name": "Département de gestion des ressources humaines",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/personnel/professeurs/gestion-ressources-humaines",
+   "prefix": "usherbrooke.ca/ecole-gestion/personnel/professeurs/gestion-ressources-humaines/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Département de management",
+   "name": "Département de management",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/personnel/professeurs/management",
+   "prefix": "usherbrooke.ca/ecole-gestion/personnel/professeurs/management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Département de marketing",
+   "name": "Département de marketing",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/personnel/professeurs/marketing",
+   "prefix": "usherbrooke.ca/ecole-gestion/personnel/professeurs/marketing/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Département des sciences comptables",
+   "name": "Département des sciences comptables",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/personnel/professeurs/sciences-comptables",
+   "prefix": "usherbrooke.ca/ecole-gestion/personnel/professeurs/sciences-comptables/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Département des systèmes d'information et méthodes quantitatives de gestion",
+   "name": "Département des systèmes d'information et méthodes quantitatives de gestion",
+   "url": "https://www.usherbrooke.ca/ecole-gestion/personnel/professeurs/simqg",
+   "prefix": "usherbrooke.ca/ecole-gestion/personnel/professeurs/simqg/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Centre Laurent Beaudoin",
+   "name": "Centre Laurent Beaudoin",
+   "url": "https://www.usherbrooke.ca/centrelaurentbeaudoin/",
+   "prefix": "usherbrooke.ca/centrelaurentbeaudoin/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Bureau des gouverneurs",
+   "name": "Bureau des gouverneurs",
+   "url": "https://www.usherbrooke.ca/gouverneurs/",
+   "prefix": "usherbrooke.ca/gouverneurs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Santé et sécurité Sécurité de l'information Urgence",
+   "name": "Santé et sécurité Sécurité de l'information Urgence",
+   "url": "https://www.usherbrooke.ca/smsp/",
+   "prefix": "usherbrooke.ca/smsp/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Droit",
+   "name": "Droit",
+   "url": "https://www.usherbrooke.ca/droit/",
+   "prefix": "usherbrooke.ca/droit/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Éducation",
+   "name": "Éducation",
+   "url": "https://www.usherbrooke.ca/education/",
+   "prefix": "usherbrooke.ca/education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Génie",
+   "name": "Génie",
+   "url": "https://www.usherbrooke.ca/genie/",
+   "prefix": "usherbrooke.ca/genie/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Lettres et sciences humaines",
+   "name": "Lettres et sciences humaines",
+   "url": "https://www.usherbrooke.ca/flsh/",
+   "prefix": "usherbrooke.ca/flsh/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Médecine et sciences de la santé",
+   "name": "Médecine et sciences de la santé",
+   "url": "https://www.usherbrooke.ca/medecine/",
+   "prefix": "usherbrooke.ca/medecine/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Sciences",
+   "name": "Sciences",
+   "url": "https://www.usherbrooke.ca/sciences/",
+   "prefix": "usherbrooke.ca/sciences/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Sciences de l'activité physique",
+   "name": "Sciences de l'activité physique",
+   "url": "https://www.usherbrooke.ca/fasap/",
+   "prefix": "usherbrooke.ca/fasap/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Centre sportif",
+   "name": "Centre sportif",
+   "url": "https://www.usherbrooke.ca/sport/",
+   "prefix": "usherbrooke.ca/sport/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "La Fondation",
+   "name": "La Fondation",
+   "url": "https://www.usherbrooke.ca/lafondation/",
+   "prefix": "usherbrooke.ca/lafondation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Ressources financières",
+   "name": "Ressources financières",
+   "url": "https://www.usherbrooke.ca/srf/",
+   "prefix": "usherbrooke.ca/srf/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Ressources humaines",
+   "name": "Ressources humaines",
+   "url": "https://www.usherbrooke.ca/srh/",
+   "prefix": "usherbrooke.ca/srh/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Stages et développement professionnel",
+   "name": "Stages et développement professionnel",
+   "url": "https://www.usherbrooke.ca/ssdp/",
+   "prefix": "usherbrooke.ca/ssdp/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Site Web",
+   "name": "Site Web",
+   "url": "https://www.usherbrooke.ca/longueuil/",
+   "prefix": "usherbrooke.ca/longueuil/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Données financières",
+   "name": "Données financières",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/finances",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/finances/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Recherche",
+   "name": "Recherche",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/recherche",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/recherche/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Effectif étudiant",
+   "name": "Effectif étudiant",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/etudiants",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/etudiants/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Programmes de formation",
+   "name": "Programmes de formation",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/formations",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/formations/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Régime coopératif",
+   "name": "Régime coopératif",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/coop",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/coop/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion",
+   "department": "Personnel",
+   "name": "Personnel",
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/personnel",
+   "prefix": "usherbrooke.ca/decouvrir/a-propos/udes-en-chiffres/ecole-gestion/personnel/"
+  }
+ ],
+ "scannedUnits": 51,
+ "aiUrlsInUnits": 9,
+ "candidates": [
+  {
+   "url": "https://www.usherbrooke.ca/decouvrir/a-propos/priorites-institutionnelles/intelligence-artificielle",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "École de gestion",
+    "department": "Découvrir l' UdeS",
+    "name": "Découvrir l' UdeS",
+    "url": "https://www.usherbrooke.ca/decouvrir",
+    "prefix": "usherbrooke.ca/decouvrir/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.usherbrooke.ca/decouvrir/a-propos/priorites-institutionnelles/intelligence-artificielle",
+   "kind": "html",
+   "title": "L'intelligence artificielle à l'UdeS - Découvrir l'UdeS - Université de Sherbrooke",
+   "textLength": 1471,
+   "aiMentions": 4,
+   "policyWords": 6,
+   "text": "L'intelligence artificielle à l'UdeS - Découvrir l'UdeS - Université de Sherbrooke\nAller au contenu\nL'intelligence artificielle à l'UdeS\nÀ l’Université de Sherbrooke, l’intelligence artificielle est un levier de transformation responsable, humaine et durable au service de sa mission et de la société.\nVoir le site de l'intelligence artificielle à l'UdeS\nCe site Web utilise des fichiers témoins (cookies) essentiels à son bon fonctionnement.\nVous pouvez paramétrer l'utilisation de témoins facultatifs nous permettant d'optimiser votre expérience à travers le site.\nVoir la Politique de confidentialité\nGérer les paramètres\nAutoriser les témoins\nParamètres des témoins\nPour obtenir plus d’information sur la nature et l’utilisation des témoins, voir la Politique de confidentialité .\nTémoins essentiels\nCes témoins sont nécessaires au bon fonctionnement du site Web. Ils permettent de maintenir\nl’accès à certaines sections sécurisées et de conserver des critères de recherche, par exemple.\nCes témoins ne peuvent être désactivés.\nToujours autorisés\nTémoins analytiques\nCes témoins nous aident à comprendre votre utilisation de notre site Web et nous permettent d'améliorer l’expérience qu'il propose.\nAutoriser\nTémoins publicitaires\nCes témoins sont utilisés pour vous proposer des publicités pertinentes en fonction de votre navigation sur notre site. Ces publicités peuvent être émises par l'Université de Sherbrooke ou d'autres entités.\nAutoriser\nAnnuler\nEnregistrer"
+  }
+ ]
+}

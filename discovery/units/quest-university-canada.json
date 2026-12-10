@@ -1,0 +1,25 @@
+{
+ "institution": "Quest University Canada",
+ "province": "British Columbia",
+ "base": "https://questu.ca/",
+ "requests": 16,
+ "directoryPages": [
+  "https://questu.ca/",
+  "https://questu.ca/?page_id=103",
+  "https://questu.ca/faculties/",
+  "https://questu.ca/faculties-and-schools/",
+  "https://questu.ca/academics/",
+  "https://questu.ca/academics/faculties/",
+  "https://questu.ca/academics/faculties-schools/",
+  "https://questu.ca/academics/departments/",
+  "https://questu.ca/departments/",
+  "https://questu.ca/academic-units/",
+  "https://questu.ca/schools/",
+  "https://questu.ca/en/faculties/",
+  "https://questu.ca/en/academics/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}
