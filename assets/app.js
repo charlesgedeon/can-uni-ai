@@ -24,7 +24,7 @@ function setData(data) {
   const docs = {};
   (data.resources || []).filter(r => yes(r.Publish) && r.Institution).forEach(r => {
     (docs[fold(r.Institution)] ||= []).push({ id: r["Resource ID"] || "", t: docTitle(r["Resource Title"], r["Document Type"]),
-      u: r.URL, k: r["Document Type"], by: r["Issued By"], a: r.Audience, l: r.Language, f: r.Format });
+      u: r.URL, k: r["Document Type"], by: r["Issued By"], a: r.Audience, l: r.Language, f: r.Format, ck: (r["Checked By"] || "").trim(), ckd: (r["Checked On"] || "").trim() });
   });
   INSTS = (data.institutions || []).filter(r => yes(r.Publish) && r.Institution).map(r => ({
     s: slug(r.Institution), n: r.Institution, p: PROV[r.Province] || r.Province || "", prov: r.Province || "",
@@ -416,7 +416,8 @@ function resFilter(p) {
 function docCard(d, showInst) {
   const meta = [esc((d.by || "").replace(" / Unattributed", "")),
     d.a ? `for ${esc(d.a.toLowerCase().split("; ").join(" and "))}` : "",
-    d.l && d.l !== "English" ? esc(d.l) : "", d.f === "PDF" ? "PDF" : ""].filter(Boolean).join(" · ");
+    d.l && d.l !== "English" ? esc(d.l) : "", d.f === "PDF" ? "PDF" : "",
+    d.ck ? `<span title="${esc(d.ck)} opened this document and confirmed it by hand${d.ckd ? " on " + esc(d.ckd) : ""}. Other entries were found and read by Claude.">Checked by ${esc(d.ck)}</span>` : ""].filter(Boolean).join(" · ");
   return `<div class="doccard doccard--res">
     <span class="doccard__k">${esc(d.k)}${showInst ? ` · <a href="index.html#${d.inst.s}">${esc(d.i)}</a>` : ""}</span>
     <a class="doccard__t" href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.t)}<span class="doccard__go" aria-hidden="true">↗</span></a>
