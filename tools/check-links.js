@@ -27,9 +27,10 @@
      CHANGED            the text changed in a way worth reading
      MINOR_EDIT         a line or two changed
      REDIRECTED         ends up at a different page (not just http→https or www.)
-     SOFT_404           loads but is a stub, error page or JS-only shell
+     SOFT_404           loads but is an error page, or under 500 characters with no
+                        mention of AI (a stub or JS-only shell)
      DEAD               404/410, or the host no longer resolves
-     INCONCLUSIVE       403/429/5xx/timeout: often bot-blocking, check by hand
+     INCONCLUSIVE       403/429/5xx/timeout or a bot check (HTTP 202): check by hand
      BLOCKED_BY_ROBOTS  the site's robots.txt asks crawlers not to read it
 
    How "changed" is decided: both versions are split into lines, noise
@@ -55,6 +56,7 @@ const TERMS_COLS = ["Resource ID", "Institution", "URL", "Licence", "Licence URL
   "Robots.txt", "Terms Checked"];
 const NOT_FOUND = /page not found|404 error|page introuvable|page non trouv|cannot be found|n'existe pas|no longer available/i;
 const MAX_TEXT = 20000;
+const AI_WORDS = /\b(AI|IA|IAg|GenAI|ChatGPT)\b|artificial intelligence|intelligence artificielle|g[ée]n[ée]rative?/i;
 
 const CHANGE_COLS = ["Change ID", "Detected", "Resource ID", "Institution", "URL", "Final URL", "Kind",
   "Lines Removed", "Lines Added", "Percent Changed", "Old Length", "New Length", "Old Hash", "New Hash", "Diff File"];
@@ -169,7 +171,11 @@ function missingQuotes(tags, pageId, text) {
     let result, note = "";
     if (p.error === "ENOTFOUND" || p.status === 404 || p.status === 410) result = "DEAD";
     else if (!p.ok) result = "INCONCLUSIVE";
-    else if (len < 500 || NOT_FOUND.test(p.title) || NOT_FOUND.test(p.text.slice(0, 400))) result = "SOFT_404";
+    // 202 with (almost) nothing is a bot challenge, not a missing page: people see it fine.
+    else if (p.status === 202 && len < 500) { result = "INCONCLUSIVE"; p.error = "bot check (HTTP 202)"; }
+    else if (NOT_FOUND.test(p.title) || NOT_FOUND.test(p.text.slice(0, 400))) result = "SOFT_404";
+    // Short is fine when it's about AI: some policies really are two sentences.
+    else if (len < 500 && !AI_WORDS.test(p.text)) result = "SOFT_404";
     else if (L.normUrl(p.finalUrl) !== L.normUrl(row.URL)) result = "REDIRECTED";
     else result = "OK";
 
