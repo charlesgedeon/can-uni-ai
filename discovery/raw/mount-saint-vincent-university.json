@@ -5,16 +5,16 @@
  "hosts": [
   "www.msvu.ca",
   "libguides.msvu.ca",
+  "tlc.msvu.ca",
   "learn.msvu.ca"
  ],
- "sitemaps": 20,
- "sitemapUrls": 4687,
- "crawled": 122,
- "rawMatches": 7,
+ "sitemaps": 23,
+ "sitemapUrls": 4697,
+ "crawled": 123,
+ "rawMatches": 6,
  "allMatchedUrls": [
   "https://libguides.msvu.ca/ai",
   "https://www.msvu.ca/social-media-is-teaching-children-how-to-use-ai-how-can-teachers-keep-up/",
-  "https://www.msvu.ca/academics/professional-studies-at-the-mount/bachelor-of-business-administration/accelerate-your-learning/ai-prep-for-industry-spotlight-session/",
   "https://www.msvu.ca/public-lecture-to-explore-the-ethical-challenges-and-opportunities-of-ai-in-education/",
   "https://www.msvu.ca/rethinking-ai-in-the-classroom-meet-msvus-dr-michael-pin-chuan-lin/",
   "https://libguides.msvu.ca/academic_integrity",
@@ -46,19 +46,6 @@
    "textLength": 6035,
    "aiMentions": 35,
    "text": "Johanathan Woodworth , Mount Saint Vincent University\nArtificial intelligence (AI) is reshaping how students write essays, practise languages and complete assignments . Teachers are also experimenting with AI for lesson planning, grading and feedback. The pace is so fast that schools, universities and policymakers are struggling to keep up.\nWhat often gets overlooked in this rush is a basic question: how are students and teachers actually learning to use AI?\nRight now, most of this learning happens informally. Students trade advice on TikTok or Discord, or even ask ChatGPT for instructions. Teachers swap tips in staff rooms or glean information from LinkedIn discussions.\nThese networks spread knowledge quickly but unevenly, and they rarely encourage reflection on deeper issues such as bias, surveillance or equity. That is where formal teacher education could make a difference.\nVox looks at how AI is impacting education.\nBeyond curiosity\nResearch shows that educators are under-prepared for AI. A recent study found many lack skills to assess the reliability and ethics of AI tools. Professional development often stops at technical training and neglects wider implications . Meanwhile, uncritical use of AI risks amplifying bias and inequity .\nIn response, I designed a professional development module within a graduate-level course at Mount Saint Vincent University . Teacher candidates engaged in:\nHands-on exploration of AI for feedback and plagiarism detection;\nCollaborative design of assessments that integrated AI tools;\nCase analysis of ethical dilemmas in multilingual classrooms.\nThe goal was not simply to learn how to use AI, but to move from casual experimentation to critical engagement.\nCritical thinking for future teachers\nDuring the sessions, patterns quickly emerged. Teacher candidates were enthusiastic about AI to begin with, and remained so. Participants reported a stronger ability to evaluate tools, recognize bias and apply AI thoughtfully.\nI also noticed that the language around AI shifted. Initially, teacher candidates were unsure about where to start, but by the end of the sessions, they were confidently using terms like “algorithmic bias” and “informed consent” with confidence.\nTeacher candidates increasingly framed AI literacy as professional judgment, connected to pedagogy, cultural responsiveness and their own teacher identity. They saw literacy not only as understanding algorithms but also as making ethical classroom decisions.\nThe pilot suggests enthusiasm is not the missing ingredient. Structured education gave teacher candidates the tools and vocabulary to think critically about AI.\nInconsistent approaches\nThese classroom findings mirror broader institutional challenges. Universities worldwide have adopted fragmented policies: some ban AI, others cautiously endorse it and many remain vague. This inconsistency leads to confusion and mistrust .\nAlongside my colleague Emily Ballantyne, we examined how AI policy frameworks can be adapted for Canadian higher education . Faculty recognized AI’s potential but voiced concerns about equity, academic integrity and workload.\nWe proposed a model that introduced a “relational and affective” dimension, emphasizing that AI affects trust and the dynamics of teaching relationships, not only efficiency. In practice, this means that AI not only changes how assignments are completed, but also reshapes the ways students and instructors relate to one another in class and beyond.\nPut differen"
-  },
-  {
-   "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/bachelor-of-business-administration/accelerate-your-learning/ai-prep-for-industry-spotlight-session/",
-   "tier": "strong",
-   "source": "crawl",
-   "anchor": "AI Prep for Industry Spotlight Session",
-   "status": 200,
-   "finalUrl": "https://www.msvu.ca/academics/professional-studies-at-the-mount/bachelor-of-business-administration/accelerate-your-learning/ai-prep-for-industry-spotlight-session/",
-   "kind": "html",
-   "title": "AI Prep for Industry Spotlight Session",
-   "textLength": 893,
-   "aiMentions": 6,
-   "text": "with\nMed Kharbach , Adjunct Professor, Faculty of Education, MSVU\nMed Kharbach, PhD, is an Adjunct Professor in the Faculty of Education at Mount Saint Vincent University in Halifax, Canada, where he teaches in the graduate and BEd programs. His research examines how generative AI is reshaping literacy, assessment, and teacher education, with a particular focus on critical AI literacy and discourse analysis. With Dr. Johanathan Woodworth, he co-developed the BEARA framework for pedagogical AI integration and the VAAI framework for defensible assessment, and their book on BEARA is under contract with University of Toronto Press. His work has appeared in Postdigital Science and Education, Discourse & Communication, and Intersection, and in edited volumes from Routledge, Emerald, UBC Press, and World Scientific. He is also the author of Teaching with AI and Critical Thinking with AI."
   },
   {
    "url": "https://www.msvu.ca/public-lecture-to-explore-the-ethical-challenges-and-opportunities-of-ai-in-education/",

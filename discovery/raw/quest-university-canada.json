@@ -5,9 +5,9 @@
  "hosts": [
   "questu.ca"
  ],
- "sitemaps": 3,
+ "sitemaps": 1,
  "sitemapUrls": 0,
- "crawled": 1,
+ "crawled": 25,
  "rawMatches": 0,
  "allMatchedUrls": [],
  "candidates": []
