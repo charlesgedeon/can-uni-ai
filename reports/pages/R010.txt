@@ -1,7 +1,7 @@
 URL: https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html
 Final URL: https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html
 Title: Our Approach to AI - Simon Fraser University
-Fetched: 2026-12-10
+Fetched: 2026-12-14
 
 Simon Fraser University
 About
@@ -144,8 +144,7 @@ Stories & Events Stories
 Events Calender
 National Day for Truth and Reconciliation
 National Indigenous Peoples Month
-Connections & Contacts Units & Departments
-Indigenous Scholars
+Connections & Contacts Indigenous Scholars
 SFU News north_east
 Give to SFU north_east
 Dashboard
@@ -454,4 +453,4 @@ Student Services
 Michael Brydon (Vice-Chair)
 Beedie School of Business
 James Peltier
-In
+Information Technology
