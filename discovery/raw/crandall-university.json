@@ -3,11 +3,13 @@
  "province": "New Brunswick",
  "base": "https://www.crandallu.ca/",
  "hosts": [
+  "www.crandallu.ca",
+  "library.crandallu.ca",
   "crandallu.libguides.com"
  ],
- "sitemaps": 1,
+ "sitemaps": 7,
  "sitemapUrls": 2,
- "crawled": 2,
+ "crawled": 3,
  "rawMatches": 0,
  "allMatchedUrls": [],
  "candidates": []
