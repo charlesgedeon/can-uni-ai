@@ -14,7 +14,7 @@
 let PAGE = "index";
 let INSTS = [], EV = [], INSIGHTS = [];
 let BY_NAME = {}, BY_SLUG = {}, TAGGED = new Set(), PUBLISHED = [], CHECKED = "", DOCS = [];
-let WEEKS = [], MILESTONES = [];
+let WEEKS = [], MILESTONES = [], UNITS = [];
 
 const PROV = { "Alberta": "AB", "British Columbia": "BC", "Manitoba": "MB", "New Brunswick": "NB",
   "Newfoundland and Labrador": "NL", "Nova Scotia": "NS", "Ontario": "ON", "Prince Edward Island": "PE",
@@ -29,13 +29,20 @@ function setData(data) {
   });
   INSTS = (data.institutions || []).filter(r => yes(r.Publish) && r.Institution).map(r => ({
     s: slug(r.Institution), n: r.Institution, p: PROV[r.Province] || r.Province || "", prov: r.Province || "",
-    c: r.City || "", lang: r["Language of Instruction"] || "", d: docs[fold(r.Institution)] || [] }))
+    c: r.City || "", lang: r["Language of Instruction"] || "", d: docs[fold(r.Institution)] || [], units: [] }))
     .sort((a, b) => fold(a.n).localeCompare(fold(b.n)));
   BY_NAME = Object.fromEntries(INSTS.map(i => [fold(i.n), i]));
   BY_SLUG = Object.fromEntries(INSTS.map(i => [i.s, i]));
   EV = (data.tags || []).filter(r => /^yes$/i.test(r.Value || "") && BY_NAME[fold(r.Institution)])
     .map(r => ({ i: BY_NAME[fold(r.Institution)].n, t: r.Tag, q: clip(r["Evidence (quote)"] || ""), u: r.URL,
       sm: /sample/i.test(r.Source || ""), from: r["Sample from"] || "" }));
+  /* units.csv: faculties and schools checked for AI guidance of their own. */
+  UNITS = (data.units || []).filter(r => yes(r.Publish) && BY_NAME[fold(r.Institution)])
+    .map(r => ({ inst: BY_NAME[fold(r.Institution)], n: r.Level === "Department or Program" ? r["Department or Program"] : r["Faculty or School"],
+      type: r["Unit Type"] || "", url: r["Unit URL"] || "", own: r.Approach === "Own guidance", g: r["Own Guidance URL"] || "",
+      checked: r.Checked || "", how: r["How Checked"] || "", note: r.Notes || "" }))
+    .sort((a, b) => fold(a.n).localeCompare(fold(b.n)));
+  UNITS.forEach(u => u.inst.units.push(u));
   TAGGED = new Set((data.tags || []).map(r => BY_NAME[fold(r.Institution)]?.n).filter(Boolean));
   PUBLISHED = INSTS.filter(i => i.d.length || TAGGED.has(i.n));
   const marks = {};
@@ -360,6 +367,22 @@ function uDocGroups(i) {
   const head = { Institution: "Institution-wide", "Faculty or School": "From faculties and schools", "Department or Program": "From departments and programs" };
   return groups.map(g => `<h3 class="small docsec__h">${head[g.l.v]} · ${g.docs.length}</h3><div class="doccards">${g.docs.map(uDocCard).join("")}</div>`).join("");
 }
+/* Units checked for guidance of their own (units.csv): either a link to
+   their guidance, or a note that they follow the university's. */
+const unitLine = u => `<div class="unit ${u.own ? "unit--own" : ""}">
+    <span class="unit__n">${u.url ? `<a href="${esc(u.url)}" target="_blank" rel="noopener">${esc(u.n)}</a>` : esc(u.n)}${u.type ? ` <span class="small">· ${esc(u.type.toLowerCase())}</span>` : ""}</span>
+    <span class="unit__ap">${u.own ? `<a href="${esc(u.g)}" target="_blank" rel="noopener">Has its own AI guidance ↗</a>` : "Follows the university's guidance"}</span>
+    ${u.note ? `<span class="small unit__note">${esc(u.note)}</span>` : ""}
+  </div>`;
+function uUnits(i) {
+  if (!i.units.length) return "";
+  const last = i.units.map(u => u.checked).sort().pop();
+  return `<section class="docsec"><h2>Faculties and schools <span class="small">${i.units.length} checked</span></h2>
+    <p class="small">Does the faculty or school publish AI guidance of its own, or does it follow ${esc(i.n)}'s? A unit that follows the university's has no guidance of its own that a search could find; instructors may still set rules in their syllabi.</p>
+    <div class="units">${i.units.map(unitLine).join("")}</div>
+    <p class="small">${esc(unitHow(i.units))}${last ? ` Last checked ${esc(dayMonthYear(last))}.` : ""}</p></section>`;
+}
+const unitHow = us => { const h = [...new Set(us.map(u => u.how).filter(Boolean))]; return h.length === 1 ? h[0].replace(/;?\s*$/, ".") : "How each was checked is in data/units.csv."; };
 function university(i) {
   const tagged = TAGGED.has(i.n);
   const issuers = {};
@@ -383,6 +406,7 @@ function university(i) {
     ${tagged ? qs : `<section class="u-q"><p class="lede" style="font-size:19px">No published generative-AI guidance was found for ${esc(i.n)}. If that's wrong, <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">tell me</a>.</p></section>`}
     ${extras.length ? `<p class="small" style="padding:18px 0;border-top:1px solid var(--line)">Also mentions: ${extras.map(t => `<a href="${link({ dim: "more", tag: t.name })}">${esc(t.name)}</a>`).join(", ")}</p>` : ""}
     ${i.d.length ? `<section class="docsec"><h2>Documents <span class="small">${i.d.length}</span></h2>${uDocGroups(i)}</section>` : ""}
+    ${uUnits(i)}
     <p class="small" style="margin-top:36px">Read and tagged by AI, spot-checked by Charlie. <a href="about.html">How this is made</a> · <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">Suggest a correction</a></p>
   </div>`;
 }
@@ -456,6 +480,23 @@ function resList(p) {
       ${g.sub ? `<p class="small resgroup__sub">${esc(g.sub)}</p>` : ""}
       <div class="doccards">${g.docs.map(d => docCard(d, !byInst)).join("")}</div></section>`).join("")}`;
 }
+/* Units of one type (business schools first): which have guidance of
+   their own and which follow their university's. */
+function unitPanels() {
+  const types = [...new Set(UNITS.map(u => u.type).filter(Boolean))];
+  return types.map(t => {
+    const us = UNITS.filter(u => u.type === t), own = us.filter(u => u.own), cen = us.filter(u => !u.own);
+    const row = u => `<li><a href="index.html#${u.inst.s}">${esc(u.n)}</a> <span class="small">${esc(u.inst.n)}</span>${u.own ? ` · <a href="${esc(u.g)}" target="_blank" rel="noopener" class="small">guidance ↗</a>` : ""}</li>`;
+    const plural = t.toLowerCase().replace(/school$/, "schools").replace(/([^s])$/, "$1s");
+    return `<details class="help unitpanel"><summary><strong>${esc(t)}s: their own AI guidance, or the university's?</strong>
+        <span class="small">${own.length} of ${us.length} ${esc(plural)} checked publish their own</span></summary>
+      <div class="unitcols">
+        <div><h3>Have their own · ${own.length}</h3><ul>${own.map(row).join("")}</ul></div>
+        <div><h3>Follow the university's · ${cen.length}</h3><ul>${cen.map(row).join("")}</ul></div>
+      </div>
+      <p class="small">"Follow the university's" means no guidance of the ${esc(t.toLowerCase())}'s own was found; instructors may still set rules in their syllabi. ${esc(unitHow(us))}</p></details>`;
+  }).join("");
+}
 function resources(p) {
   const provs = [...new Set(DOCS.map(d => d.inst.p).filter(Boolean))].sort();
   const langs = [...new Set(DOCS.map(d => d.l).filter(l => l && l !== "Bilingual"))].sort();
@@ -481,6 +522,7 @@ function resources(p) {
       ${sel("group", "Group by", [["institution", "Institution"]]).replace(">All<", ">Type<")}
       <label class="chk"><input type="checkbox" data-k="reuse"${p.reuse ? " checked" : ""}> Has syllabus wording, assessment ideas or an open licence</label>
     </div>
+    ${unitPanels()}
     <div id="reslist">${resList(p)}</div>
     <p class="small" style="margin-top:36px">Found and sorted by AI, spot-checked by Charlie. Links are checked monthly. <a href="about.html">How this is made</a> · <a href="${SITE.contact}" target="_blank" rel="noopener">Suggest a missing document</a></p>
   </div>`;

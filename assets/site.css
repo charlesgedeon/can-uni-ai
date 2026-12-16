@@ -267,3 +267,15 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .quiet{color:var(--muted);font-size:15px;padding:8px 0 0}
 .quiet summary{cursor:pointer}
 .ent .prose{font-size:16px;line-height:1.6;color:var(--ink-2)}
+
+/* units.csv: faculties and schools with their own AI guidance, or not */
+.units{display:flex;flex-direction:column;border-top:1px solid var(--line);margin:14px 0}
+.unit{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.unit__ap{font-size:15px;color:var(--muted)}
+.unit--own .unit__ap{color:var(--ink);font-weight:600}
+.unit__note{flex-basis:100%}
+.unitpanel summary{cursor:pointer;padding:16px 0 4px;display:flex;flex-direction:column;gap:2px}
+.unitcols{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;margin:10px 0}
+.unitcols h3{font-size:15px;margin:8px 0}
+.unitcols ul{margin:0;padding-left:18px;font-size:15px;line-height:1.7}
+@media (max-width:640px){.unitcols{grid-template-columns:1fr}}

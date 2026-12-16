@@ -24,13 +24,14 @@ robots.txt, identifies itself, and reads each page about once a week.
 
 ## Editing the data
 
-Everything the site shows comes from four files:
+Everything the site shows comes from five files:
 
 ```
 data/institutions.csv   one row per institution
 data/resources.csv      one row per document
 data/insights.csv       the Insights page
 data/tags.csv           one row per institution and tag: Yes or Not found, with the quote
+data/units.csv          one row per faculty or school checked: its own AI guidance, or the university's
 ```
 
 `data/tags.csv` is a copy of `taxonomy/tags-2026-12.csv`. When the tagging is
@@ -163,6 +164,19 @@ gracefully; a document with only a URL still shows up.
 Use a blockquote for the NotebookLM disclosure boxes. `Order` controls the
 sequence. Each insight gets its own anchor, so you can link to one directly:
 `insights.html#who-actually-writes-genai-guidance`.
+
+### `units` — one row per faculty, school or department checked
+
+Answers one question per unit: does it publish AI guidance of its own, or does
+it follow its university's central guidance? `Approach` is `Own guidance` or
+`Central only`. An `Own guidance` row needs `Own Guidance URL`, and each of its
+documents also gets a row in `resources.csv`. `Central only` means none was
+found, not that the unit has no rules: instructors may still set them in their
+syllabi. Only checked units are listed; the first batch is 25 business schools,
+found by Claude with a web search per school and the faculty crawl
+(`tools/discover-units.js --focus business`). `How Checked` says who checked a
+row; write "checked by Charlie" only when Charlie did. The site shows these on
+each university's page and as a panel per `Unit Type` on the Resources page.
 
 ### `tags` — one row per institution and tag
 
