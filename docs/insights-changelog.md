@@ -15,6 +15,32 @@ shows how each topic has moved over time.
 
 ---
 
+## 2026-12-17: Policy labels checked
+
+**Basis:** the 198 resources in `data/resources.csv`. Claude opened each of the 9 documents labelled Policy and recorded its number, approving body, scope and audience. Not checked by a person yet: Charlie is opening four of the pages (Regina, Trinity Western, Acadia History, uOttawa Medicine).
+**Previous version:** [`insights-archive/2026-12-17.csv`](insights-archive/2026-12-17.csv)
+
+**Rule now used for "Policy":** a number or a place in the official policy register, a named approving body, and institution-wide reach. Procedures and directives that meet all three count. Department, program and faculty rules are labelled Guidelines even when they call themselves policies.
+
+### Data changes
+
+- R041 uOttawa Faculty of Medicine, R062 Acadia History and Classics, R063 Acadia Law and Society: Policy → Guidelines.
+- R060 Regina OPS-080-050: audience Students; Instructors; Staff → Instructors; Staff (the page says "All University employees").
+- R138 Université de Montréal Directive 10.70: audience Students; Instructors; Staff → Staff (the directive is for administrative staff).
+
+### Trend markers
+
+| Measure | 3 Dec 2026 | 17 Dec 2026 |
+|---|---|---|
+| Resources in the directory | 197 | 198 |
+| Documents typed as "Policy" | 9 of 197 | 6 of 198 |
+
+### Changes by insight
+
+- **I001 Policy vs guidelines: corrected.** 6 of 198, not 9 of 197. The claim that real policies "mostly govern staff, IT and procurement rather than the classroom" was too strong: three do, Trinity Western and Brandon set rules for courses, and SAIT covers both. Added Brandon's Academic Integrity Policy and uOttawa Medicine, and stated the rule.
+
+---
+
 ## 2026-12-03 (evening): Five insights from the policy tags
 
 **Basis:** the 16 tags applied to 75 institutions in `taxonomy/tags-2026-12.csv`, read from the full text of pages in `reports/pages/` and `taxonomy/pages/`. Every quote was checked word for word by script against the fetched text. No existing insight changed, so no archive file was needed. Each new insight adds a "What's working elsewhere" section with international practice.
