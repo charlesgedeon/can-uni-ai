@@ -105,6 +105,10 @@ To get only these emails from GitHub:
 3. Settings ▸ Notifications ▸ **GitHub Actions**: **Email**, *only notify for
    failed workflows*, so you hear if a run breaks.
 
+Once the week's summaries are merged, a bot also publishes a GitHub Release
+for weeks with substantive changes. To get those too, use **Watch** ▸
+**Custom** ▸ **Releases** in step 2 instead. See [`releases.md`](releases.md).
+
 ## What each run produces
 
 | File | What it is | Replaced or appended |

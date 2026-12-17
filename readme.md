@@ -20,6 +20,16 @@ the licence it states (if any), its copyright line, a link to its terms page,
 and whether its robots.txt allows automated reading. The scanner respects
 robots.txt, identifies itself, and reads each page about once a week.
 
+## Following changes
+
+In weeks when an institution's AI guidance changes in a way that matters,
+a bot publishes a [GitHub Release](https://github.com/charlesgedeon/can-uni-ai/releases)
+with what changed and a zip of the dataset. To follow along, click
+**Watch ▸ Custom ▸ Releases** on this page, or add
+`https://github.com/charlesgedeon/can-uni-ai/releases.atom` to a feed reader.
+Releases are written and posted automatically, with summaries by Claude;
+see [`docs/releases.md`](docs/releases.md).
+
 ---
 
 ## Editing the data

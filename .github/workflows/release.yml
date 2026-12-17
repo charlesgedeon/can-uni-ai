@@ -1,0 +1,102 @@
+name: Weekly release
+
+# Publishes a GitHub Release for each week with changes worth reading,
+# once that week's summaries are on main. See docs/releases.md.
+#
+#   - runs when history/reviews.csv changes on main (the weekly summaries
+#     pull request was merged), or by hand
+#   - one release per check date that has at least one change the review
+#     called substantive, tagged updates-YYYY-MM-DD; dates that already
+#     have a release are skipped, so it is safe to run again
+#   - the notes come from tools/build-release.js and open with a line saying
+#     they were published automatically, with summaries by Claude
+#   - the release is created with the workflow token, so its author is
+#     github-actions[bot], never a person
+#   - attaches a zip of data/, history/, datapackage.json, CITATION.cff and
+#     LICENSE.md as of the commit that triggered it
+#
+# No secrets, no API key. On a pull request that changes this file or the
+# script, it only does a dry run: the notes appear in the run summary.
+
+on:
+  push:
+    branches: [main]
+    paths: ["history/reviews.csv"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show the notes in the run summary; publish nothing"
+        type: boolean
+        default: false
+  pull_request:
+    paths: ["tools/build-release.js", ".github/workflows/release.yml"]
+
+permissions: {}
+
+concurrency:
+  group: weekly-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write        # create releases and their tags
+      pull-requests: read    # find the pull request that brought the summaries in
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Publish releases for new weeks
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+          DRY_RUN: ${{ github.event_name == 'pull_request' || inputs.dry_run == true }}
+        run: |
+          set -euo pipefail
+
+          # Who merged the summaries in, if they came through a pull request.
+          PR_NUMBER=""; MERGED_BY=""
+          if [ "${{ github.event_name }}" = "push" ]; then
+            PR_NUMBER=$(gh api "repos/$REPO/commits/$SHA/pulls" --jq '[.[] | select(.merged_at != null)][0].number // empty' || true)
+            [ -n "$PR_NUMBER" ] && MERGED_BY=$(gh api "repos/$REPO/pulls/$PR_NUMBER" --jq '.merged_by.login // empty' || true)
+          fi
+          export PR_NUMBER MERGED_BY
+
+          gh api "repos/$REPO/releases?per_page=100" --jq '.[].tag_name' > /tmp/existing.txt || : > /tmp/existing.txt
+          node tools/build-release.js --dates > /tmp/dates.txt
+          echo "Weeks with substantive changes: $(tr '\n' ' ' < /tmp/dates.txt)"
+
+          published=0
+          while read -r date; do
+            tag="updates-$date"
+            if grep -qx "$tag" /tmp/existing.txt; then echo "$tag already released"; continue; fi
+
+            export ZIP_NAME="can-uni-ai-data-$date.zip"
+            node tools/build-release.js "$date" "/tmp/rel/$date"
+            mkdir -p dist
+            rm -f "dist/$ZIP_NAME"
+            zip -qr "dist/$ZIP_NAME" data history datapackage.json CITATION.cff LICENSE.md
+
+            {
+              echo "## $tag: $(cat "/tmp/rel/$date/title.txt")"
+              echo; echo "Attachment: \`$ZIP_NAME\` ($(du -h "dist/$ZIP_NAME" | cut -f1))"; echo
+              cat "/tmp/rel/$date/notes.md"; echo
+            } >> "$GITHUB_STEP_SUMMARY"
+
+            if [ "$DRY_RUN" = "true" ]; then echo "Dry run: would publish $tag"; continue; fi
+
+            # Oldest first, so the newest week ends up marked Latest.
+            gh release create "$tag" "dist/$ZIP_NAME" -R "$REPO" \
+              --target "$SHA" \
+              --title "$(cat "/tmp/rel/$date/title.txt")" \
+              --notes-file "/tmp/rel/$date/notes.md"
+            published=$((published + 1))
+          done < /tmp/dates.txt
+
+          echo "Published $published release(s)."
