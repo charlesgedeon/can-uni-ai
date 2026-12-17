@@ -172,10 +172,10 @@ it follow its university's central guidance? `Approach` is `Own guidance` or
 `Central only`. An `Own guidance` row needs `Own Guidance URL`, and each of its
 documents also gets a row in `resources.csv`. `Central only` means none was
 found, not that the unit has no rules: instructors may still set them in their
-syllabi. Only checked units are listed: so far 25 business schools and 22
-education faculties. The business schools were checked by Claude with a web
+syllabi. Only checked units are listed: so far business schools, education and law faculties and
+medical schools. The business schools were checked by Claude with a web
 search per school and the faculty crawl
-(`tools/discover-units.js --focus business`), the education faculties with a
+(`tools/discover-units.js --focus business`), the others with a
 web search each. `How Checked` says who checked a
 row; write "checked by Charlie" only when Charlie did. The site shows these on
 each university's page and as a panel per `Unit Type` on the Resources page.
