@@ -382,7 +382,9 @@ function uUnits(i) {
     <div class="units">${i.units.map(unitLine).join("")}</div>
     <p class="small">${esc(unitHow(i.units))}${last ? ` Last checked ${esc(dayMonthYear(last))}.` : ""}</p></section>`;
 }
-const unitHow = us => { const h = [...new Set(us.map(u => u.how).filter(Boolean))]; return h.length === 1 ? h[0].replace(/;?\s*$/, ".") : "How each was checked is in data/units.csv."; };
+const unitHow = us => { const h = [...new Set(us.map(u => u.how).filter(Boolean))]; return h.length === 1 ? h[0].replace(/;?\s*$/, ".")
+  : h.every(x => /by Claude/.test(x) && /not yet checked by a person/.test(x)) ? "Checked by Claude with web searches; not yet checked by a person."
+  : "How each was checked is in data/units.csv."; };
 function university(i) {
   const tagged = TAGGED.has(i.n);
   const issuers = {};
@@ -487,9 +489,9 @@ function unitPanels() {
   return types.map(t => {
     const us = UNITS.filter(u => u.type === t), own = us.filter(u => u.own), cen = us.filter(u => !u.own);
     const row = u => `<li><a href="index.html#${u.inst.s}">${esc(u.n)}</a> <span class="small">${esc(u.inst.n)}</span>${u.own ? ` · <a href="${esc(u.g)}" target="_blank" rel="noopener" class="small">guidance ↗</a>` : ""}</li>`;
-    const plural = t.toLowerCase().replace(/school$/, "schools").replace(/([^s])$/, "$1s");
-    return `<details class="help unitpanel"><summary><strong>${esc(t)}s: their own AI guidance, or the university's?</strong>
-        <span class="small">${own.length} of ${us.length} ${esc(plural)} checked publish their own</span></summary>
+    const many = t.replace(/y$/, "ie") + "s";
+    return `<details class="help unitpanel"><summary><strong>${esc(many)}: their own AI guidance, or the university's?</strong>
+        <span class="small">${own.length} of ${us.length} ${esc(many.toLowerCase())} checked publish their own</span></summary>
       <div class="unitcols">
         <div><h3>Have their own · ${own.length}</h3><ul>${own.map(row).join("")}</ul></div>
         <div><h3>Follow the university's · ${cen.length}</h3><ul>${cen.map(row).join("")}</ul></div>
