@@ -33,6 +33,10 @@ see `docs/pipeline.md` for how. Column definitions are in
 - **The model's columns are its reading, not fact.** `reviews.csv` and
   `tag-proposals.csv` record which model answered. Use the diff when it
   matters. Only tags a person accepted reach `data/tags.csv`.
+- **`Checked By` / `Checked On` in `reviews.csv` mean a person opened the
+  source and confirmed the summary.** They stay empty otherwise, and the site
+  then says "Not checked by a person". Merging the weekly review PR approves
+  the batch to go live; it does not fill these columns.
 - Tracking started on 2026-12-09. Earlier snapshots of the page text exist in
   git from 2026-12-04.
 
