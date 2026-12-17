@@ -218,18 +218,27 @@
             }
           },
           {
-            "name": "Scope",
+            "name": "Level",
             "type": "string",
-            "description": "",
+            "description": "Which part of the institution the document governs or speaks for. Institution: the whole institution, including central offices (teaching centre, library, provost, senate) and a graduate school whose rules cover every graduate program. Faculty or School: one faculty, school or college inside the institution. Department or Program: one department, program or division inside a faculty. Judge by whose courses or students it covers, not by which website hosts it.",
             "constraints": {
+              "required": true,
               "enum": [
-                "University-wide",
-                "Faculty/School",
-                "Program",
-                "Graduate only",
-                ""
+                "Institution",
+                "Faculty or School",
+                "Department or Program"
               ]
             }
+          },
+          {
+            "name": "Faculty or School",
+            "type": "string",
+            "description": "For Faculty or School and Department or Program rows: the faculty's or school's own name as the institution writes it, e.g. \"Faculty of Medicine\". Blank for Institution rows, and blank for a department when the page does not say which faculty it belongs to."
+          },
+          {
+            "name": "Department or Program",
+            "type": "string",
+            "description": "For Department or Program rows: the department's or program's own name, e.g. \"Department of History and Classics\". Blank otherwise."
           },
           {
             "name": "Stance",
@@ -552,6 +561,131 @@
                 "Yes",
                 "No",
                 ""
+              ]
+            }
+          }
+        ]
+      },
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "units",
+      "path": "data/units.csv",
+      "title": "Units",
+      "description": "Faculties, schools and departments that have been checked for AI guidance of their own, one row per unit. It answers whether a unit publishes its own guidance or follows its university's central guidance. Only units that someone has checked are listed; the first batch is business schools.",
+      "schema": {
+        "primaryKey": [
+          "Institution",
+          "Faculty or School",
+          "Department or Program"
+        ],
+        "fields": [
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": "Must match institutions.csv exactly.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Level",
+            "type": "string",
+            "description": "Faculty or School, or Department or Program.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Faculty or School",
+                "Department or Program"
+              ]
+            }
+          },
+          {
+            "name": "Faculty or School",
+            "type": "string",
+            "description": "The faculty's or school's name, as the university writes it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Department or Program",
+            "type": "string",
+            "description": "For a department or program, its name; blank for a faculty or school."
+          },
+          {
+            "name": "Unit Type",
+            "type": "string",
+            "description": "What kind of unit, for filtering: for example Business school."
+          },
+          {
+            "name": "Unit URL",
+            "type": "string",
+            "description": "The unit's homepage."
+          },
+          {
+            "name": "Approach",
+            "type": "string",
+            "description": "Own guidance: the unit publishes AI guidance or rules of its own (anything beyond course-level syllabus statements). Central only: none was found, so it follows the university's central guidance.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Own guidance",
+                "Central only"
+              ]
+            }
+          },
+          {
+            "name": "Own Guidance URL",
+            "type": "string",
+            "description": "For Own guidance, the main page or document. Each document also gets a row in resources.csv."
+          },
+          {
+            "name": "Checked",
+            "type": "date",
+            "description": "When the unit was last checked.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "How Checked",
+            "type": "string",
+            "description": "Who or what checked it, for example \"Web search and site crawl by Claude; not yet checked by a person\". Say \"checked by Charlie\" only when Charlie did.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Notes",
+            "type": "string",
+            "description": "What was found, especially for Central only units with pages that look related."
+          },
+          {
+            "name": "Publish",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No",
+                ""
+              ]
+            }
+          }
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "Institution"
+            ],
+            "reference": {
+              "resource": "institutions",
+              "fields": [
+                "Institution"
               ]
             }
           }

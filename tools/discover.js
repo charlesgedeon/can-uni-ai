@@ -32,10 +32,10 @@ const OUT = path.join(L.ROOT, "discovery");
 
 /* Tune these if recall is low. They are tested against the URL path,
    and for crawled links, against the link text too. */
-const AI_TERM = /(^|[^a-z])(ai|ia|iag|genai|gen-ai|llms?|chatgpt|copilot|gpt)([^a-z]|$)|artificial[-_ ]?intelligence|intelligence[-_ ]?artificielle|generative|g[eé]n[eé]rati(ve|f)|machine[-_ ]?learning/i;
+const AI_TERM = L.AI_TERM;   // shared with discover-units.js, defined in lib.js
 const ACADEMIC = /teach|learn|course|syllab|instruct|facult|student|academic|integrity|assess|pedagog|enseign|apprentiss|[eé]tudiant|cours|int[eé]grit|plagiar|librar|libguide|guide|polic|politique|principle|principe|ctl|tlc|senate|s[eé]nat|provost|registrar|r[eè]glement|regulation|use-of|usage|utilisation|toolkit|resource|ressource|faq/i;
 const INTEGRITY = /academic[-_ ]?integrity|academic[-_ ]?misconduct|int[eé]grit[eé][-_ ]?(acad|intellect)|plagiar/i;
-const EXCLUDE = /news|nouvelles|actualit|events?\b|[eé]v[eé]nement|\/20\d\d\/\d\d\/|stories|press|media-release|communiqu|careers?|jobs|emploi|\/people\/|\/profiles?\/|\/directory\/|alumni|dipl[oô]m[eé]s|magazine|podcast|\/tag\/|\/category\/|\/author\/|\/research\/(labs?|groups?)\/|\.(jpe?g|png|gif|svg|webp|mp4|mp3|zip|docx?|pptx?|xlsx?)$/i;
+const EXCLUDE = L.EXCLUDE;
 const FOLLOW = /teach|learn|enseign|p[eé]dagog|librar|biblioth|integrity|int[eé]grit|student|[eé]tudiant|faculty|instruct|academic|acad[eé]mique|provost|vice-recteur|\b(ctl|tlc|cte|citl|ctlt|cat|tls)\b|guides?|resources|ressources|policies|politiques|r[eè]glements|(^|[^a-z])(ai|ia|genai)([^a-z]|$)|artificial|artificielle|generative/i;
 
 const SUBDOMAINS = ["libguides", "guides", "ai", "genai", "ia", "teaching", "ctl", "tlc", "cte", "citl", "ctlt",

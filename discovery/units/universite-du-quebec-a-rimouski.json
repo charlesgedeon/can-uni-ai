@@ -1,0 +1,166 @@
+{
+ "institution": "Université du Québec à Rimouski",
+ "province": "Quebec",
+ "base": "https://www.uqar.ca/",
+ "requests": 76,
+ "directoryPages": [
+  "https://www.uqar.ca/",
+  "https://www.uqar.ca/luniversite/departements-et-corps-professoral/departements/",
+  "https://www.uqar.ca/luniversite/departements-et-corps-professoral/"
+ ],
+ "units": [
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Département de mathématiques, informatique et génie En savoir plus",
+   "name": "Département de mathématiques, informatique et génie En savoir plus",
+   "url": "https://www.uqar.ca/luniversite/departements/departement-de-mathematiques-informatique-et-genie/",
+   "prefix": "uqar.ca/luniversite/departements/departement-de-mathematiques-informatique-et-genie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "",
+   "name": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "url": "https://www.uqar.ca/service-incendie-ergonomie-et-gestion-de-projet-prendre-soin-de-celles-et-ceux-qui-nous-protegent/",
+   "prefix": "uqar.ca/service-incendie-ergonomie-et-gestion-de-projet-prendre-soin-de-celles-et-ceux-qui-nous-protegent/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Management",
+   "department": "",
+   "name": "Management",
+   "url": "https://www.uqar.ca/cours/management/",
+   "prefix": "uqar.ca/cours/management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Portraits de l’UQAR",
+   "name": "Portraits de l’UQAR",
+   "url": "https://www.uqar.ca/portraits-de-luqar/",
+   "prefix": "uqar.ca/portraits-de-luqar/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Boutique en ligne",
+   "name": "Boutique en ligne",
+   "url": "https://boutique.uqar.ca/",
+   "prefix": "boutique.uqar.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Formation continue",
+   "name": "Formation continue",
+   "url": "https://www.uqar.ca/formation-continue/",
+   "prefix": "uqar.ca/formation-continue/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Nous joindre",
+   "name": "Nous joindre",
+   "url": "https://www.uqar.ca/nous-joindre/",
+   "prefix": "uqar.ca/nous-joindre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Portail",
+   "name": "Portail",
+   "url": "https://portail.uqar.ca/",
+   "prefix": "portail.uqar.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Institut des sciences de la mer (ISMER)",
+   "name": "Institut des sciences de la mer (ISMER)",
+   "url": "https://www.uqar.ca/institut-des-sciences-de-la-mer-ismer/",
+   "prefix": "uqar.ca/institut-des-sciences-de-la-mer-ismer/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Futurs étudiants et futures étudiantes",
+   "name": "Futurs étudiants et futures étudiantes",
+   "url": "https://www.uqar.ca/futurs-etudiants-et-futures-etudiantes/",
+   "prefix": "uqar.ca/futurs-etudiants-et-futures-etudiantes/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "L’Université",
+   "name": "L’Université",
+   "url": "https://www.uqar.ca/luniversite/",
+   "prefix": "uqar.ca/luniversite/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Entrepreneuriat",
+   "name": "Entrepreneuriat",
+   "url": "https://entrepreneuriat.uqar.ca/",
+   "prefix": "entrepreneuriat.uqar.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Protection des renseignements personnels",
+   "name": "Protection des renseignements personnels",
+   "url": "https://www.uqar.ca/protection-des-renseignements-personnels/",
+   "prefix": "uqar.ca/protection-des-renseignements-personnels/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Accessibilité",
+   "name": "Accessibilité",
+   "url": "https://www.uqar.ca/accessibilite/",
+   "prefix": "uqar.ca/accessibilite/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+   "department": "Plan du site",
+   "name": "Plan du site",
+   "url": "https://www.uqar.ca/plan-du-site/",
+   "prefix": "uqar.ca/plan-du-site/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Résultats de recherche de cours",
+   "name": "Résultats de recherche de cours",
+   "url": "https://www.uqar.ca/resultats-de-recherche-de-cours/",
+   "prefix": "uqar.ca/resultats-de-recherche-de-cours/"
+  }
+ ],
+ "scannedUnits": 15,
+ "aiUrlsInUnits": 4,
+ "candidates": [
+  {
+   "url": "https://www.uqar.ca/luniversite/intelligence-artificielle/",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Service incendie, ergonomie et gestion de projet : prendre soin de celles et ceux qui nous protègent",
+    "department": "L’Université",
+    "name": "L’Université",
+    "url": "https://www.uqar.ca/luniversite/",
+    "prefix": "uqar.ca/luniversite/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.uqar.ca/luniversite/intelligence-artificielle/",
+   "kind": "html",
+   "title": "Intelligence artificielle - Université du Québec à Rimouski",
+   "textLength": 20374,
+   "aiMentions": 88,
+   "policyWords": 15,
+   "text": "Intelligence artificielle\nL’UQAR souhaite favoriser une utilisation éclairée, responsable et éthique de l’intelligence artificielle afin de soutenir l’enseignement, la recherche et les activités institutionnelles, tout en plaçant le jugement humain, l’intégrité et le développement des compétences au cœur des pratiques.\nL’arrivée des outils d’intelligence artificielle ouvre des perspectives inédites pour les universités. Ces technologies transforment déjà les façons d’apprendre, d’enseigner, de faire de la recherche et d’offrir des services à notre communauté. Elles offrent de nouvelles possibilités pour soutenir l’innovation, le développement des connaissances et l’amélioration de nos pratiques dans l’ensemble des missions de l’Université.\nAfin d’accompagner cette évolution, l’UQAR a mis en place un comité-conseil institutionnel sur l’intelligence artificielle réunissant des membres de différents secteurs de l’Université. Ce comité favorise une réflexion concertée sur les occasions, les défis et les responsabilités liés à l’utilisation de l’IA, notamment en enseignement, en recherche et dans les activités administratives.\nÀ l’UQAR, nous croyons que l’intelligence artificielle doit être abordée avec ouverture, mais également avec rigueur et discernement. Son intégration doit s’appuyer sur les valeurs qui guident notre institution : l’intégrité, la responsabilité, l’équité, l’inclusion et le développement de l’esprit critique. Les technologies d’IA peuvent soutenir nos activités, mais elles ne remplacent ni l’expertise humaine, ni le jugement professionnel, ni la rigueur scientifique qui sont au cœur de la mission universitaire.\nNotre objectif est de favoriser une utilisation responsable, éthique et innovante de l’intelligence artificielle et d’accompagner le développement des compétences nécessaires pour évoluer dans un monde en transformation. C’est collectivement que nous construirons une culture institutionnelle où l’IA devient un levier au service de l’apprentissage, de la recherche, de l’innovation et de la société.\nAdel O. Dahmane\nVice-recteur à la formation et à la recherche\nNos principes pour un usage responsable de l’IA\nPréambule\nL’Université du Québec à Rimouski reconnaît l’intérêt croissant et le potentiel des outils d’intelligence artificielle (IA) dans les activités d’apprentissage, d’enseignement, de recherche et d’administration et encourage leur exploration dans le respect des valeurs universitaires.\nCes technologies ouvrent de nouvelles perspectives. L’Université considère essentiel de favoriser l’acquisition de connaissances et de compétences relatives à l’IA afin de préparer sa communauté à évoluer dans un monde en transformation.\nL’utilisation d’outils d’IA soulève toutefois des enjeux qui nécessitent un usage réfléchi, critique et responsable, fondé sur une compréhension de leurs capacités, de leurs limites et de leurs effets.\nL’ensemble de la communauté universitaire contribue à l’adoption de ces pratiques par son engagement. À cet effet, le présent énoncé de principe vise à guider l’intégration et l’usage responsables de l’IA au sein de la communauté de l’UQAR. Il repose sur trois valeurs fondamentales : la responsabilité et la rigueur, l’intégrité et la transparence, ainsi que l’équité et l’inclusion.\nResponsabilité et rigueur\nChaque membre de la communauté universitaire doit :\nRespecter les règles de l’UQAR, notamment la Politique encadrant l’utilisation des outils d’intelligence artificielle et le Règlement 7 : Infractions relatives aux études.\nSe conformer aux lois en vigueur.\nAssumer la responsabilité des usages et des contenus générés.\nLes outils d’IA peuvent produire des informations inexactes, biaisées ou incomplètes. La communauté universitaire doit faire preuve de vigilance et vérifier rigoureusement les contenus avant toute utilisation ou diffusion, puisqu’elle en devient responsable.\nL’usage du numérique, incluant l’IA, peut également avoir des effets sur :\nLes apprentissages et certains processus cognitifs;\nLes relations sociales;\nLa santé mentale et physique des personnes;\nL’environnement.\nDans ce contexte, l’UQAR recommande fortement d’adopter un usage prudent, critique et éclairé des technologies numériques, incluant les outils d’IA. À cette fin, les membres de la communauté universitaire sont invités à développer et à maintenir les connaissances et les compétences nécessaires pour comprendre les capacités, les limites et les risques associés à ces outils, ainsi qu’à vérifier la validité, l’exactitude et la pertinence des contenus générés avant toute utilisation ou diffusion.\nCommunauté étudiante\nL’étudiante ou l’étudiant demeure responsable des travaux, productions et évaluations qu’il ou elle soumet dans le cadre de sa formation.\nL’étudiante ou l’étudiant utilise les outils d’IA dans le respect des modalités précisées dans les plans de cours et les consignes d’évaluation.\nL’étudiante ou l’étudiant développe les connaissances, les compétences et les capacités de jugement attendues dans le cadre de sa formation, même lorsqu’il ou elle a recours à l’IA.\nPersonnes ayant des activités d’enseignement\nLes personnes ayant des activités d’enseignement exercent leur jugement professionnel et éthique dans l’intégration des outils d’IA aux activités d’enseignement, d’encadrement et d’évaluation.\nElles demeurent responsables des contenus pédagogiques, des rétroactions et des évaluations qu’elles produisent ou utilisent, même lorsqu’elles ont recours à l’IA.\nElles intègrent les outils d’IA de manière à soutenir les pratiques pédagogiques sans remplacer l’expertise disciplinaire, le jugement professionnel ni la relation pédagogique.\nPersonnes ayant des activités de recherche\nLes personnes ayant des activités de recherche exercent leur jugement scientifique, professionnel et éthique dans l’utilisation des outils d’IA.\nElles demeurent responsables des données, analyses, interprétations, résultats et publications qui en découlent.\nElles utilisent les outils d’IA dan"
+  }
+ ]
+}

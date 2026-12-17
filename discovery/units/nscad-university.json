@@ -1,0 +1,15 @@
+{
+ "institution": "NSCAD University",
+ "province": "Nova Scotia",
+ "base": "https://nscad.ca/",
+ "requests": 33,
+ "directoryPages": [
+  "https://nscad.ca/",
+  "https://nscad.ca/faculty-and-academic-support-directory/",
+  "https://nscad.ca/research/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

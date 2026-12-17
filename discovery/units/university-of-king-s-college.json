@@ -1,0 +1,15 @@
+{
+ "institution": "University of King’s College",
+ "province": "Nova Scotia",
+ "base": "https://ukings.ca/",
+ "requests": 42,
+ "directoryPages": [
+  "https://ukings.ca/",
+  "https://ukings.ca/campus-community/black-community-at-kings/supports-black-community/",
+  "https://ukings.ca/programs/for-faculty/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

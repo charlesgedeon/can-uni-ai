@@ -15,7 +15,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
-const TABS = ["institutions", "resources", "insights", "tags"];
+const TABS = ["institutions", "resources", "insights", "tags", "units"];
 /* Columns the pages don't read, left out of the snapshot to keep it small. */
 const DROP = { tags: ["Group", "Page ID"] };
 

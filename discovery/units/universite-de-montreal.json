@@ -1,0 +1,25 @@
+{
+ "institution": "Université de Montréal",
+ "province": "Quebec",
+ "base": "https://www.umontreal.ca/",
+ "requests": 33,
+ "directoryPages": [
+  "https://www.umontreal.ca/",
+  "https://www.umontreal.ca/facultes-et-ecoles/",
+  "https://www.umontreal.ca/en/faculties/",
+  "https://www.umontreal.ca/fr/facultes/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Health",
+   "department": "",
+   "name": "School of Public Health",
+   "url": "https://www.umontreal.ca/en/faculties-and-schools/",
+   "prefix": "umontreal.ca/en/faculties-and-schools/"
+  }
+ ],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

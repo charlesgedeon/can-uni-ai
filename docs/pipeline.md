@@ -35,6 +35,8 @@ decides what goes on the site.**
 | **Which tags does the page now support?** | **LLM**, quote verified by code | Reading for meaning in English and French. |
 | **Policy, guidance or sample wording?** | **LLM** | The distinction behind the "From a sample only" label. |
 | **What changed, in a sentence** | **LLM** | For the weekly issue, the site, or LinkedIn. |
+| Finding faculties, departments and their AI pages | Plain HTTP, link text, sitemaps (`discover-units.js`) | Unit names follow a few patterns ("Faculty of…", "Département de…"). |
+| **Is this unit page really AI guidance, and at which level?** | **LLM** (`judge_units.py`), quote verified by code | A department's AI policy and a page advertising an AI degree look alike to a regex. |
 | Accepting a tag onto the site | A person | The model proposes; it never edits `data/`. |
 
 On a typical week a handful of the ~200 pages change, so the model reads
@@ -104,6 +106,62 @@ To get only these emails from GitHub:
    issues, pull requests and pushes don't email you.
 3. Settings ▸ Notifications ▸ **GitHub Actions**: **Email**, *only notify for
    failed workflows*, so you hear if a run breaks.
+
+## Faculty and department pages
+
+`data/resources.csv` records every document an institution publishes,
+including ones from a single faculty, school or department, with three
+columns: `Level` (Institution · Faculty or School · Department or
+Program), `Faculty or School` and `Department or Program`. The site's
+Resources page filters on Level, and each university page lists unit
+documents under their own headings.
+
+The central discovery scan starts from homepages and teaching, library and
+integrity links, so it mostly finds central offices. A second monthly pass,
+`.github/workflows/scan-units.yml`, goes looking for the units first:
+
+1. **Find the units.** The homepage, the usual directory pages
+   (`/faculties`, `/academics`, `/departments`, `/facultes`… see
+   `DIR_PATHS`) and the links on them. Link text like "Faculty of Arts",
+   "School of Nursing" or "Faculté de droit" makes a faculty; "Department of
+   History", "Law and Society Program" or "Département de chimie" makes a
+   department. Each faculty's homepage is opened to list its departments,
+   so a department knows its faculty. A graduate school counts as
+   Institution. The list is saved as `discovery/units.csv`, which is useful
+   on its own.
+2. **Look inside each unit.** AI URLs from the main sitemap are assigned to
+   the unit whose path they sit under; a unit on its own subdomain gets its
+   own sitemap read; and the links on its homepage and up to three of its
+   student, policy or resources pages are checked.
+3. **Read the best few** (4 per unit, 80 per institution) and keep pages
+   that mention AI at least three times and use the words of a rule
+   (policy, permitted, syllabus, academic integrity, lignes directrices…).
+4. **Judge.** With an `ANTHROPIC_API_KEY` secret, `tools/judge_units.py` asks
+   Claude whether each new candidate is really guidance, at which level,
+   and for the unit names as the page states them, plus a title, type,
+   audience and a quote that code checks against the page. Answers go to
+   `discovery/unit-judgments.csv` with an empty `Decision` column.
+   Roughly 2 to 4 cents a page at the default model; `UNITS_MAX` (150) and
+   `UNITS_MAX_USD` ($3) cap a run.
+   Without a key (the current setup), a scheduled Claude task does the same
+   judging on a Claude plan: `--export` writes the instructions and one
+   brief per page, the task answers them, and `--import` records the answers
+   with the same checks. Its prompt is `tools/units-judge-task.md`.
+5. **A person decides.** Put `Add` in `Decision`, copy the row into
+   `data/resources.csv` with a new Resource ID, and the weekly check
+   starts watching it like any other page.
+
+Budget and manners: every request checks robots.txt first, one request at a
+time per host, 1.5 seconds apart, and at most 450 requests per institution.
+A push to a `claude/` branch that touches these scripts scans a fixed sample
+of 12 institutions instead of all of them. To scan one kind of unit, give the workflow a
+*focus*: `business` for business schools (names like Rotman, Sauder or
+John Molson are built in), or a pattern such as `nursing|health`. `discovery/units.md` reports, per
+institution, how many units were recognised and how many candidates were
+kept, and which known faculty and department rows the pass failed to find
+again. An institution with no units found usually builds its menu in
+JavaScript or lists units on a page the pass doesn't guess: add the page to
+`DIR_PATHS`, or search the web for that one.
 
 ## What each run produces
 

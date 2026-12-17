@@ -1,0 +1,433 @@
+{
+ "institution": "University of Ottawa",
+ "province": "Ontario",
+ "base": "https://www.uottawa.ca/",
+ "requests": 115,
+ "directoryPages": [
+  "https://www.uottawa.ca/en",
+  "https://www.uottawa.ca/about-us/faculties",
+  "https://www.uottawa.ca/about-us/faculty-staff",
+  "https://www.uottawa.ca/notre-universite/facultes"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.uottawa.ca/faculty-arts/",
+   "prefix": "uottawa.ca/faculty-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.uottawa.ca/faculty-education/",
+   "prefix": "uottawa.ca/faculty-education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering",
+   "department": "",
+   "name": "Faculty of Engineering",
+   "url": "https://www.uottawa.ca/faculty-engineering/",
+   "prefix": "uottawa.ca/faculty-engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Sciences",
+   "department": "",
+   "name": "Faculty of Health Sciences",
+   "url": "https://www.uottawa.ca/faculty-health-sciences/",
+   "prefix": "uottawa.ca/faculty-health-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de droit - Droit civil",
+   "department": "",
+   "name": "Faculté de droit - Droit civil",
+   "url": "https://www.uottawa.ca/faculte-droit/droit-civil",
+   "prefix": "uottawa.ca/faculte-droit/droit-civil/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Law - Common Law",
+   "department": "",
+   "name": "Faculty of Law - Common Law",
+   "url": "https://www.uottawa.ca/faculty-law/common-law",
+   "prefix": "uottawa.ca/faculty-law/common-law/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Medicine",
+   "department": "",
+   "name": "Faculty of Medicine",
+   "url": "https://www.uottawa.ca/faculty-medicine/",
+   "prefix": "uottawa.ca/faculty-medicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.uottawa.ca/faculty-science/",
+   "prefix": "uottawa.ca/faculty-science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Sciences",
+   "department": "",
+   "name": "Faculty of Social Sciences",
+   "url": "https://www.uottawa.ca/faculty-social-sciences/",
+   "prefix": "uottawa.ca/faculty-social-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des arts",
+   "department": "",
+   "name": "Faculté des arts",
+   "url": "https://www.uottawa.ca/faculte-arts/",
+   "prefix": "uottawa.ca/faculte-arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de génie",
+   "department": "",
+   "name": "Faculté de génie",
+   "url": "https://www.uottawa.ca/faculte-genie/",
+   "prefix": "uottawa.ca/faculte-genie/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences de la santé",
+   "department": "",
+   "name": "Faculté des sciences de la santé",
+   "url": "https://www.uottawa.ca/faculte-sciences-sante/",
+   "prefix": "uottawa.ca/faculte-sciences-sante/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de droit - Common Law",
+   "department": "",
+   "name": "Faculté de droit - Common Law",
+   "url": "https://www.uottawa.ca/faculte-droit/common-law",
+   "prefix": "uottawa.ca/faculte-droit/common-law/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté de médecine",
+   "department": "",
+   "name": "Faculté de médecine",
+   "url": "https://www.uottawa.ca/faculte-medecine/",
+   "prefix": "uottawa.ca/faculte-medecine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences",
+   "department": "",
+   "name": "Faculté des sciences",
+   "url": "https://www.uottawa.ca/faculte-sciences/",
+   "prefix": "uottawa.ca/faculte-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculté des sciences sociales",
+   "department": "",
+   "name": "Faculté des sciences sociales",
+   "url": "https://www.uottawa.ca/faculte-sciences-sociales/",
+   "prefix": "uottawa.ca/faculte-sciences-sociales/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "École de gestion Telfer",
+   "department": "",
+   "name": "École de gestion Telfer",
+   "url": "https://telfer.uottawa.ca/fr/",
+   "prefix": "telfer.uottawa.ca/fr/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Répertoire",
+   "name": "Répertoire",
+   "url": "https://telfer.uottawa.ca/fr/repertoire/",
+   "prefix": "telfer.uottawa.ca/fr/repertoire/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Carrefour du savoir Telfer",
+   "name": "Carrefour du savoir Telfer",
+   "url": "https://telfer.uottawa.ca/fr/carrefour-du-savoir-telfer/",
+   "prefix": "telfer.uottawa.ca/fr/carrefour-du-savoir-telfer/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Bureau de la recherche",
+   "name": "Bureau de la recherche",
+   "url": "https://telfer.uottawa.ca/fr/research/",
+   "prefix": "telfer.uottawa.ca/fr/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Notre communauté",
+   "name": "Notre communauté",
+   "url": "https://telfer.uottawa.ca/fr/notre-communaute/",
+   "prefix": "telfer.uottawa.ca/fr/notre-communaute/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Bibliothèque de gestion",
+   "name": "Bibliothèque de gestion",
+   "url": "https://telfer.uottawa.ca/fr/bibliotheque-de-gestion/",
+   "prefix": "telfer.uottawa.ca/fr/bibliotheque-de-gestion/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Laboratoire de recherche et d’apprentissage en finance",
+   "name": "Laboratoire de recherche et d’apprentissage en finance",
+   "url": "https://telfer.uottawa.ca/fr/laboratoire-de-recherche-et-d-apprentissage-en-finance/",
+   "prefix": "telfer.uottawa.ca/fr/laboratoire-de-recherche-et-d-apprentissage-en-finance/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Cartes du campus",
+   "name": "Cartes du campus",
+   "url": "http://cartes.uottawa.ca/",
+   "prefix": "cartes.uottawa.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "La marque Telfer",
+   "name": "La marque Telfer",
+   "url": "https://telfer.uottawa.ca/fr/marque/",
+   "prefix": "telfer.uottawa.ca/fr/marque/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Contactez-nous",
+   "name": "Contactez-nous",
+   "url": "https://telfer.uottawa.ca/fr/contact/",
+   "prefix": "telfer.uottawa.ca/fr/contact/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Nos piliers pour un meilleur Canada",
+   "name": "Nos piliers pour un meilleur Canada",
+   "url": "https://telfer.uottawa.ca/fr/meilleur-canada/",
+   "prefix": "telfer.uottawa.ca/fr/meilleur-canada/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Telfer Kanata-Nord",
+   "name": "Telfer Kanata-Nord",
+   "url": "https://telfer.uottawa.ca/fr/telfer-kanata-nord/",
+   "prefix": "telfer.uottawa.ca/fr/telfer-kanata-nord/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Cabinet de leadership stratégique",
+   "name": "Cabinet de leadership stratégique",
+   "url": "https://telfer.uottawa.ca/fr/cabinet-de-leadership-strategique/",
+   "prefix": "telfer.uottawa.ca/fr/cabinet-de-leadership-strategique/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Conseil consultatif des programmes de santé",
+   "name": "Conseil consultatif des programmes de santé",
+   "url": "https://telfer.uottawa.ca/fr/conseil-consultatif-des-programmes-de-sante/",
+   "prefix": "telfer.uottawa.ca/fr/conseil-consultatif-des-programmes-de-sante/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Aperçu des programmes &rsaquo;",
+   "name": "Aperçu des programmes &rsaquo;",
+   "url": "https://telfer.uottawa.ca/fr/programmes/",
+   "prefix": "telfer.uottawa.ca/fr/programmes/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "B.Com. — Baccalauréat en sciences commerciales",
+   "name": "B.Com. — Baccalauréat en sciences commerciales",
+   "url": "https://telfer.uottawa.ca/fr/bcom/",
+   "prefix": "telfer.uottawa.ca/fr/bcom/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Microprogrammes de premier cycle",
+   "name": "Microprogrammes de premier cycle",
+   "url": "https://telfer.uottawa.ca/fr/microprogrammes/",
+   "prefix": "telfer.uottawa.ca/fr/microprogrammes/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Certificats de premier cycle",
+   "name": "Certificats de premier cycle",
+   "url": "https://telfer.uottawa.ca/fr/certificats-du-premier-cycle/",
+   "prefix": "telfer.uottawa.ca/fr/certificats-du-premier-cycle/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Académies d’été",
+   "name": "Académies d’été",
+   "url": "https://telfer.uottawa.ca/fr/academies-dete/",
+   "prefix": "telfer.uottawa.ca/fr/academies-dete/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "MBA — Maîtrise en administration des affaires",
+   "name": "MBA — Maîtrise en administration des affaires",
+   "url": "https://telfer.uottawa.ca/fr/mba/",
+   "prefix": "telfer.uottawa.ca/fr/mba/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Microprogramme en gestion financière et comptable intégrée",
+   "name": "Microprogramme en gestion financière et comptable intégrée",
+   "url": "https://telfer.uottawa.ca/fr/microprogramme-en-gestion-financiere-et-comptable-integree-a-distance/",
+   "prefix": "telfer.uottawa.ca/fr/microprogramme-en-gestion-financiere-et-comptable-integree-a-distance/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "MGSS — Maîtrise en gestion des services de santé",
+   "name": "MGSS — Maîtrise en gestion des services de santé",
+   "url": "https://telfer.uottawa.ca/fr/mha/",
+   "prefix": "telfer.uottawa.ca/fr/mha/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "M.Sc. en gestion — Maîtrise ès sciences en gestion",
+   "name": "M.Sc. en gestion — Maîtrise ès sciences en gestion",
+   "url": "https://telfer.uottawa.ca/fr/mscmgt/",
+   "prefix": "telfer.uottawa.ca/fr/mscmgt/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Ph.D. — Doctorat en gestion",
+   "name": "Ph.D. — Doctorat en gestion",
+   "url": "https://telfer.uottawa.ca/fr/phd/",
+   "prefix": "telfer.uottawa.ca/fr/phd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "MBA pour cadres",
+   "name": "MBA pour cadres",
+   "url": "https://telfer.uottawa.ca/fr/emba/",
+   "prefix": "telfer.uottawa.ca/fr/emba/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "MBA international pour cadres au Maroc",
+   "name": "MBA international pour cadres au Maroc",
+   "url": "https://telfer.uottawa.ca/fr/mba-international-pour-cadres-au-maroc",
+   "prefix": "telfer.uottawa.ca/fr/mba-international-pour-cadres-au-maroc/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "MGSS pour cadres",
+   "name": "MGSS pour cadres",
+   "url": "https://telfer.uottawa.ca/fr/mgss-pour-cadres/",
+   "prefix": "telfer.uottawa.ca/fr/mgss-pour-cadres/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Programmes pour cadres",
+   "name": "Programmes pour cadres",
+   "url": "https://telfer.uottawa.ca/fr/executiveprograms/",
+   "prefix": "telfer.uottawa.ca/fr/executiveprograms/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Étudiants",
+   "name": "Étudiants",
+   "url": "https://telfer.uottawa.ca/fr/etudiants/",
+   "prefix": "telfer.uottawa.ca/fr/etudiants/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Diplômés",
+   "name": "Diplômés",
+   "url": "https://telfer.uottawa.ca/fr/telfer-ensemble-communaute-des-diplomee-et-diplome/",
+   "prefix": "telfer.uottawa.ca/fr/telfer-ensemble-communaute-des-diplomee-et-diplome/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Professeurs et personnel",
+   "name": "Professeurs et personnel",
+   "url": "https://telfer.uottawa.ca/fr/professeurs-et-personnel-administratif/",
+   "prefix": "telfer.uottawa.ca/fr/professeurs-et-personnel-administratif/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Employeurs",
+   "name": "Employeurs",
+   "url": "https://telfer.uottawa.ca/fr/employeurs/",
+   "prefix": "telfer.uottawa.ca/fr/employeurs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Donnez",
+   "name": "Donnez",
+   "url": "https://telfer.uottawa.ca/fr/donnez/",
+   "prefix": "telfer.uottawa.ca/fr/donnez/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "M.Sc. S.S. Maîtrise ès sciences en systèmes de santé",
+   "name": "M.Sc. S.S. Maîtrise ès sciences en systèmes de santé",
+   "url": "https://telfer.uottawa.ca/fr/mschs/",
+   "prefix": "telfer.uottawa.ca/fr/mschs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Études interdisciplinaires",
+   "name": "Études interdisciplinaires",
+   "url": "https://telfer.uottawa.ca/fr/etudes-interdisciplinaires/",
+   "prefix": "telfer.uottawa.ca/fr/etudes-interdisciplinaires/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "École de gestion Telfer",
+   "department": "Notre ouverture sur le monde",
+   "name": "Notre ouverture sur le monde",
+   "url": "https://telfer.uottawa.ca/fr/notre-ouverture-sur-le-monde/",
+   "prefix": "telfer.uottawa.ca/fr/notre-ouverture-sur-le-monde/"
+  }
+ ],
+ "scannedUnits": 36,
+ "aiUrlsInUnits": 3,
+ "candidates": []
+}

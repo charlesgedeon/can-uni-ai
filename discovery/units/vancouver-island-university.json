@@ -1,0 +1,280 @@
+{
+ "institution": "Vancouver Island University",
+ "province": "British Columbia",
+ "base": "https://www.viu.ca/",
+ "requests": 107,
+ "directoryPages": [
+  "https://www.viu.ca/",
+  "https://employees.viu.ca/",
+  "https://www.viu.ca/department-directory"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Management",
+   "department": "",
+   "name": "Management",
+   "url": "https://management.viu.ca/",
+   "prefix": "management.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Why VIU",
+   "name": "Why VIU",
+   "url": "https://www.viu.ca/why-viu",
+   "prefix": "viu.ca/why-viu/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Indigenous Education and Engagement",
+   "name": "Indigenous Education and Engagement",
+   "url": "https://indigenous.viu.ca/",
+   "prefix": "indigenous.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Department Directory",
+   "name": "Department Directory",
+   "url": "https://www.viu.ca/department-directory",
+   "prefix": "viu.ca/department-directory/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Governance, Administration and Planning",
+   "name": "Governance, Administration and Planning",
+   "url": "https://gov.viu.ca/",
+   "prefix": "gov.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Accreditation",
+   "name": "Accreditation",
+   "url": "https://www.viu.ca/accreditation",
+   "prefix": "viu.ca/accreditation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Equity, Diversity, Inclusion and Accessibility",
+   "name": "Equity, Diversity, Inclusion and Accessibility",
+   "url": "https://www.viu.ca/equity-diversity-inclusion-and-accessibility",
+   "prefix": "viu.ca/equity-diversity-inclusion-and-accessibility/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Key Facts",
+   "name": "Key Facts",
+   "url": "https://www.viu.ca/key-facts",
+   "prefix": "viu.ca/key-facts/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Find your program",
+   "name": "Find your program",
+   "url": "https://www.viu.ca/programs",
+   "prefix": "viu.ca/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Learning Services",
+   "name": "Learning Services",
+   "url": "https://www.viu.ca/learning-services",
+   "prefix": "viu.ca/learning-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Learning at VIU",
+   "name": "Learning at VIU",
+   "url": "https://www.viu.ca/learning-viu",
+   "prefix": "viu.ca/learning-viu/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Professional and Life Long Learning",
+   "name": "Professional and Life Long Learning",
+   "url": "https://pdt.viu.ca/",
+   "prefix": "pdt.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Tuition and Aid",
+   "name": "Tuition and Aid",
+   "url": "https://www.viu.ca/tuition-and-aid",
+   "prefix": "viu.ca/tuition-and-aid/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Student Services",
+   "name": "Student Services",
+   "url": "https://www.viu.ca/services-and-facilities",
+   "prefix": "viu.ca/services-and-facilities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Student Housing",
+   "name": "Student Housing",
+   "url": "https://studenthousing.viu.ca/",
+   "prefix": "studenthousing.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Learning Matters",
+   "name": "Learning Matters",
+   "url": "https://learningmatters.viu.ca/",
+   "prefix": "learningmatters.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Campus Store",
+   "name": "Campus Store",
+   "url": "https://campus-store.viu.ca/",
+   "prefix": "campus-store.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "International Students",
+   "name": "International Students",
+   "url": "https://international.viu.ca/",
+   "prefix": "international.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Employees and Faculty",
+   "name": "Employees and Faculty",
+   "url": "https://employees.viu.ca/",
+   "prefix": "employees.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Technology @ VIU",
+   "name": "Technology @ VIU",
+   "url": "https://technology.viu.ca/",
+   "prefix": "technology.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Nanaimo (Main Campus)",
+   "name": "Nanaimo (Main Campus)",
+   "url": "https://www.viu.ca/nanaimo-campus",
+   "prefix": "viu.ca/nanaimo-campus/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Cowichan",
+   "name": "Cowichan",
+   "url": "https://cowichan.viu.ca/",
+   "prefix": "cowichan.viu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Our Programs",
+   "name": "Our Programs",
+   "url": "https://management.viu.ca/our-programs",
+   "prefix": "management.viu.ca/our-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Student Opportunities",
+   "name": "Student Opportunities",
+   "url": "https://management.viu.ca/student-opportunities",
+   "prefix": "management.viu.ca/student-opportunities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Meet the Faculty",
+   "name": "Meet the Faculty",
+   "url": "https://management.viu.ca/meet-faculty",
+   "prefix": "management.viu.ca/meet-faculty/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Research and Excellence",
+   "name": "Research and Excellence",
+   "url": "https://management.viu.ca/research-excellence",
+   "prefix": "management.viu.ca/research-excellence/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Executive and Professional Development",
+   "name": "Executive and Professional Development",
+   "url": "https://management.viu.ca/executive-professional-development",
+   "prefix": "management.viu.ca/executive-professional-development/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Our BBA Learning Community",
+   "name": "Our BBA Learning Community",
+   "url": "https://management.viu.ca/our-bba-learning-community",
+   "prefix": "management.viu.ca/our-bba-learning-community/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Management by the Numbers",
+   "department": "",
+   "name": "Faculty of Management by the Numbers",
+   "url": "https://management.viu.ca/faculty-management-numbers",
+   "prefix": "management.viu.ca/faculty-management-numbers/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Start Your application",
+   "name": "Start Your application",
+   "url": "https://www.viu.ca/apply",
+   "prefix": "viu.ca/apply/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Campus Map",
+   "name": "Campus Map",
+   "url": "https://www.viu.ca/map",
+   "prefix": "viu.ca/map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Terms",
+   "name": "Terms",
+   "url": "https://www.viu.ca/terms",
+   "prefix": "viu.ca/terms/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management",
+   "department": "Website Feedback",
+   "name": "Website Feedback",
+   "url": "https://www.viu.ca/website-feedback",
+   "prefix": "viu.ca/website-feedback/"
+  }
+ ],
+ "scannedUnits": 32,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

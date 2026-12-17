@@ -1,0 +1,140 @@
+{
+ "institution": "Brandon University",
+ "province": "Manitoba",
+ "base": "https://www.brandonu.ca/",
+ "requests": 51,
+ "directoryPages": [
+  "https://www.brandonu.ca/",
+  "https://www.brandonu.ca/music/",
+  "https://www.brandonu.ca/health-studies/",
+  "https://www.brandonu.ca/science/",
+  "https://www.brandonu.ca/graduate-studies/",
+  "https://www.brandonu.ca/education/",
+  "https://www.brandonu.ca/arts/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.brandonu.ca/arts/",
+   "prefix": "brandonu.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.brandonu.ca/education/",
+   "prefix": "brandonu.ca/education/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://www.brandonu.ca/graduate-studies/",
+   "prefix": "brandonu.ca/graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.brandonu.ca/science/",
+   "prefix": "brandonu.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Studies",
+   "department": "",
+   "name": "Faculty of Health Studies",
+   "url": "https://www.brandonu.ca/health-studies/",
+   "prefix": "brandonu.ca/health-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Music",
+   "department": "",
+   "name": "School of Music",
+   "url": "https://www.brandonu.ca/music/",
+   "prefix": "brandonu.ca/music/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Health Studies Equity, Diversity, and Inclusion",
+   "department": "",
+   "name": "Faculty of Health Studies Equity, Diversity, and Inclusion",
+   "url": "https://www.brandonu.ca/health-studies/fhs-equity-diversity-and-inclusion-committee/",
+   "prefix": "brandonu.ca/health-studies/fhs-equity-diversity-and-inclusion-committee/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Administration",
+   "department": "",
+   "name": "Business Administration",
+   "url": "https://www.brandonu.ca/business-administration/",
+   "prefix": "brandonu.ca/business-administration/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "Campus Map",
+   "name": "Campus Map",
+   "url": "https://www.brandonu.ca/campus-map/",
+   "prefix": "brandonu.ca/campus-map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "Our Programs",
+   "name": "Our Programs",
+   "url": "https://www.brandonu.ca/business-administration/our-programs/",
+   "prefix": "brandonu.ca/business-administration/our-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "BU Course Calendar",
+   "name": "BU Course Calendar",
+   "url": "https://www.brandonu.ca/business-administration/bu-course-calendar/",
+   "prefix": "brandonu.ca/business-administration/bu-course-calendar/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "Scholarship Opportunities",
+   "name": "Scholarship Opportunities",
+   "url": "https://www.brandonu.ca/business-administration/scholarship-opportunities/",
+   "prefix": "brandonu.ca/business-administration/scholarship-opportunities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "Student Support and Resources",
+   "name": "Student Support and Resources",
+   "url": "https://www.brandonu.ca/business-administration/student-support/",
+   "prefix": "brandonu.ca/business-administration/student-support/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "Preparing for the CPA designation at Brandon University",
+   "name": "Preparing for the CPA designation at Brandon University",
+   "url": "https://www.brandonu.ca/business-administration/preparing-for-cpa/",
+   "prefix": "brandonu.ca/business-administration/preparing-for-cpa/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration",
+   "department": "Faculty Listing",
+   "name": "Faculty Listing",
+   "url": "https://www.brandonu.ca/business-administration/faculty/",
+   "prefix": "brandonu.ca/business-administration/faculty/"
+  }
+ ],
+ "scannedUnits": 8,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

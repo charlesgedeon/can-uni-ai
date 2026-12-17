@@ -1,0 +1,221 @@
+{
+ "institution": "Yorkville University",
+ "province": "New Brunswick",
+ "base": "https://www.yorkvilleu.ca/",
+ "requests": 78,
+ "directoryPages": [
+  "https://www.yorkvilleu.ca/",
+  "https://www.yorkvilleu.ca/faculty/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Business",
+   "department": "",
+   "name": "Business",
+   "url": "https://www.yorkvilleu.ca/business-programs/",
+   "prefix": "yorkvilleu.ca/business-programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Administration vs Business Management in Canada",
+   "department": "",
+   "name": "Business Administration vs Business Management in Canada",
+   "url": "https://www.yorkvilleu.ca/blog/business-administration-and-management/",
+   "prefix": "yorkvilleu.ca/blog/business-administration-and-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Education",
+   "name": "Education",
+   "url": "https://www.yorkvilleu.ca/faculty-of-education/",
+   "prefix": "yorkvilleu.ca/faculty-of-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Articulation Partners",
+   "name": "Articulation Partners",
+   "url": "https://www.yorkvilleu.ca/articulation-partners/",
+   "prefix": "yorkvilleu.ca/articulation-partners/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Tuition and Financing",
+   "name": "Tuition and Financing",
+   "url": "https://www.yorkvilleu.ca/tuition/",
+   "prefix": "yorkvilleu.ca/tuition/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Yorkville Referral Program",
+   "name": "Yorkville Referral Program",
+   "url": "https://www.yorkvilleu.ca/yorkville-referral-program/",
+   "prefix": "yorkvilleu.ca/yorkville-referral-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Faculty and Leadership",
+   "name": "Faculty and Leadership",
+   "url": "https://www.yorkvilleu.ca/faculty/",
+   "prefix": "yorkvilleu.ca/faculty/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Partnerships",
+   "name": "Partnerships",
+   "url": "https://www.yorkvilleu.ca/partnerships/",
+   "prefix": "yorkvilleu.ca/partnerships/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Resources and Policies",
+   "name": "Resources and Policies",
+   "url": "https://www.yorkvilleu.ca/resources/",
+   "prefix": "yorkvilleu.ca/resources/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Signature Learning Outcomes",
+   "name": "Signature Learning Outcomes",
+   "url": "https://www.yorkvilleu.ca/signature-learning-outcomes/",
+   "prefix": "yorkvilleu.ca/signature-learning-outcomes/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Convocation",
+   "name": "Convocation",
+   "url": "https://www.yorkvilleu.ca/convocation/",
+   "prefix": "yorkvilleu.ca/convocation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "International",
+   "name": "International",
+   "url": "https://www.yorkvilleu.ca/international-students/",
+   "prefix": "yorkvilleu.ca/international-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Blog",
+   "name": "Blog",
+   "url": "https://www.yorkvilleu.ca/blog/",
+   "prefix": "yorkvilleu.ca/blog/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Land Acknowledgement",
+   "name": "Land Acknowledgement",
+   "url": "https://www.yorkvilleu.ca/land-acknowledgement/",
+   "prefix": "yorkvilleu.ca/land-acknowledgement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Request Information",
+   "name": "Request Information",
+   "url": "https://www.yorkvilleu.ca/request-info/",
+   "prefix": "yorkvilleu.ca/request-info/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Get in Touch",
+   "name": "Get in Touch",
+   "url": "https://www.yorkvilleu.ca/contact-us/",
+   "prefix": "yorkvilleu.ca/contact-us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Merch Shop",
+   "name": "Merch Shop",
+   "url": "https://merch.yorkvilleu.ca/",
+   "prefix": "merch.yorkvilleu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Privacy Statement",
+   "name": "Privacy Statement",
+   "url": "https://www.yorkvilleu.ca/privacy-statement/",
+   "prefix": "yorkvilleu.ca/privacy-statement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Copyright Notice",
+   "name": "Copyright Notice",
+   "url": "https://www.yorkvilleu.ca/copyright-notice/",
+   "prefix": "yorkvilleu.ca/copyright-notice/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Disclaimers",
+   "name": "Disclaimers",
+   "url": "https://www.yorkvilleu.ca/disclaimers/",
+   "prefix": "yorkvilleu.ca/disclaimers/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Terms & Conditions",
+   "name": "Terms & Conditions",
+   "url": "https://www.yorkvilleu.ca/terms-conditions/",
+   "prefix": "yorkvilleu.ca/terms-conditions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration vs Business Management in Canada",
+   "department": "BBA vs Bcom",
+   "name": "BBA vs Bcom",
+   "url": "https://www.yorkvilleu.ca/bba-vs-bcom/",
+   "prefix": "yorkvilleu.ca/bba-vs-bcom/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Administration vs Business Management in Canada",
+   "department": "our online business program here",
+   "name": "our online business program here",
+   "url": "https://www.yorkvilleu.ca/study-online/",
+   "prefix": "yorkvilleu.ca/study-online/"
+  }
+ ],
+ "scannedUnits": 23,
+ "aiUrlsInUnits": 4,
+ "candidates": [
+  {
+   "url": "https://www.yorkvilleu.ca/blog/ai-ethics-the-future-of-therapy/",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Business",
+    "department": "Blog",
+    "name": "Blog",
+    "url": "https://www.yorkvilleu.ca/blog/",
+    "prefix": "yorkvilleu.ca/blog/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.yorkvilleu.ca/blog/ai-ethics-the-future-of-therapy/",
+   "kind": "html",
+   "title": "AI, Ethics & the Future of Therapy | Yorkville’s Inaugural 'Practice Forum' with Candice Alder - Yorkville",
+   "textLength": 15616,
+   "aiMentions": 84,
+   "policyWords": 14,
+   "text": "Blog\nAI, Ethics & the Future of Therapy | Yorkville’s Inaugural ‘Practice Forum’ with Candice Alder\nPublished: December 5, 2025\nYorkville University recently marked an important milestone with the launch of The Practice Forum – a new professional learning series designed to help Master of Arts in Counselling Psychology (MACP) students, alumni, and mental health practitioners stay informed, reflective, and ready to navigate the rapidly evolving world of counselling and psychotherapy.\nFor its inaugural session, the Forum welcomed Candice Alder, M.Ed., RCC , a clinical counsellor, AI ethicist, and president of the BC Association for Clinical Counsellors (BCACC) , for a dynamic 60-minute keynote titled AI in Therapy: Trends Shaping the Future of Counselling and Psychotherapy . A leading voice in the field, Candice authored Canada’s first ethical AI guidance for clinical practice (BCACC, 2025), serves as an IEEE CertifAIed assessor , and brings two decades of experience supporting children, youth, and families impacted by trauma and abuse.\nWatch the full discussion HERE!\nFollowing her keynote, Candice joined Yorkville University professor Dr. Cindi Saj for a fireside chat, before the floor opened to a lively audience Q&A facilitated by Yorkville faculty members Dr. Deborah Seabrook , Dr. Avideh Najibzadeh , Dr. Carolyn Phillips, Dr. Amjed Abojedi , and Dr. Shaelyn Kraemer . Together, they unpacked the emerging technologies reshaping mental health care and the ethical considerations practitioners need to keep top of mind.\nWith time running short, several thoughtful audience questions went unanswered during the live session – but Candice has since taken the time to respond to them:\nCanada is part of Five Eyes . In that sense, is data stored in Canada really protected from meddling or intrusion from the US government?\nFive Eyes is an intelligence-sharing alliance between Canada, the US, UK, Australia, and New Zealand that relates primarily to counter terrorism, cyber security threats, espionage threats, serious organized crime, and foreign interference. It is not a mechanism for warrantless cross border access, nor does it override Canadian privacy law. Domestic laws still protect Canadian data.\nWon’t the ‘mindful’ use of AI still influence clinicians?\nYes, AI – like anything else – is bound to influence clinicians and their practice, in the same way that journal articles, peer-to-peer consultation, and supervision influences clinicians. This is not inherently a bad thing. The important piece to remember is that no matter what influences you as a clinician, it is ultimately your responsibility to think critically and use your clinical experience to guide any and all decisions.\nAt what point does the weight of systemic responsibilities outweigh what individuals can hold? Are the companies also responsible?\nIf a clinician feels that the weight of systemic AI responsibilities exceeds their capacity to hold them, then this is a clear sign that using AI in your practice is not for you…at least until you build your skill set and knowledge base. While it is reasonable to expect that companies will hold some level of responsibility for their product/service, a company is not responsible for you – as a clinician – utilizing it in your practice. Utilizing AI is not obligatory. However, if you choose to leverage the benefits of AI, you must also have developed your capacity to do so in an ethical and responsible fashion.\nI am a Latino and most of the tools listening to my speech make mistakes while transcribing my speech. How can we be sure Latino communities, for example, are included in AI training? And how can we be sure that is happening with all the other groups residing in Canada? We are, by definition, a multicultural nation.\nThere is no broadly available AI transcription service that never makes mistakes, regardless of the ethnicity or spoken language of the subject. This is precisely why clinicians must always review AI outputs for completeness and accuracy prior to finalization. When considering the use of an AI transcription service in your clinical practice, it is always advisable to gather information from the service provider (either on their website and/or by reaching out to them directly) to determine if their service will best meet your clinical needs. This includes finding out if the AI was trained to recognize language, accents, dialects, etc. of the populations that you serve.\nIt has been mentioned a number of times that the AIs are training, but no one has said anything around the ethics of how the data was obtained. As professionals, don’t we owe it to other professionals to make sure that the data is obtained ethically?\nAbsolutely! When considering an AI tool or service for use, this is a great question to ask the tool/service provider to inform your decision making.\nHas there been any discussion about the use of LLMs that are locally stored on your encrypted computer to mitigate any concerns of data in transit?\nRegardless of where the AI is hosted, when data is moving between one location and another it should always have appropriate data security features in place. This includes, but is not limited to, strong encryption, TLS (transport layer security), and authentication and identity controls.\nAre there specific AI for minorities such as autism spectrum clients that help a counsellor’s competency?\nThis would be highly dependent on what precisely that counsellor is seeking support with. However, we are seeing the emergence of AI augmented tools to support learning, and we can expect innovative applications to continue to emerge.\nOne opportunity for discussion I see missing in the March 2025 Guidelines is the impact of AI on the mental health of ourselves as practitioners, and also the impact on our clients. We’re talking about responsible use of a technology that we know, based on copious research, can have deleterious effects on cognition, mental health, and social skills in the pe"
+  }
+ ]
+}

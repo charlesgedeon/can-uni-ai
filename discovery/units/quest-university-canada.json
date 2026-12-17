@@ -1,0 +1,90 @@
+{
+ "institution": "Quest University Canada",
+ "province": "British Columbia",
+ "base": "https://questu.ca/",
+ "requests": 36,
+ "directoryPages": [
+  "https://questu.ca/",
+  "https://questu.ca/?page_id=103",
+  "https://questu.ca/faculties/",
+  "https://questu.ca/faculties-and-schools/",
+  "https://questu.ca/academics/",
+  "https://questu.ca/academics/faculties/",
+  "https://questu.ca/academics/faculties-schools/",
+  "https://questu.ca/academics/departments/",
+  "https://questu.ca/departments/",
+  "https://questu.ca/academic-units/",
+  "https://questu.ca/schools/",
+  "https://questu.ca/en/faculties/",
+  "https://questu.ca/en/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Quest University Canada",
+   "department": "",
+   "name": "Quest University Canada",
+   "url": "https://questu.ca/business/",
+   "prefix": "questu.ca/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Quest University Canada",
+   "department": "",
+   "name": "Quest University Canada",
+   "url": "https://questu.ca/commerce/",
+   "prefix": "questu.ca/commerce/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Quest University Canada",
+   "department": "",
+   "name": "Quest University Canada",
+   "url": "https://questu.ca/management/",
+   "prefix": "questu.ca/management/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Quest University Canada",
+   "department": "",
+   "name": "Quest University Canada",
+   "url": "https://questu.ca/school-of-business/",
+   "prefix": "questu.ca/school-of-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Quest University Canada",
+   "department": "",
+   "name": "Quest University Canada",
+   "url": "https://questu.ca/faculty-of-business/",
+   "prefix": "questu.ca/faculty-of-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Quest University Canada",
+   "department": "",
+   "name": "Quest University Canada",
+   "url": "https://questu.ca/business-school/",
+   "prefix": "questu.ca/business-school/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Quest University Canada",
+   "department": "",
+   "name": "Quest University Canada",
+   "url": "https://questu.ca/gestion/",
+   "prefix": "questu.ca/gestion/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Quest University Canada",
+   "department": "",
+   "name": "Quest University Canada",
+   "url": "https://questu.ca/en/business/",
+   "prefix": "questu.ca/en/business/"
+  }
+ ],
+ "scannedUnits": 8,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

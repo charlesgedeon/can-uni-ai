@@ -1,0 +1,342 @@
+{
+ "institution": "HEC Montréal",
+ "province": "Quebec",
+ "base": "https://www.hec.ca/",
+ "requests": 113,
+ "directoryPages": [
+  "https://www.hec.ca/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "",
+   "name": "Pourquoi choisir HEC Montréal?",
+   "url": "https://www.hec.ca/pourquoi-choisir-hec-montreal",
+   "prefix": "hec.ca/pourquoi-choisir-hec-montreal/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Gestion durable et responsable",
+   "department": "",
+   "name": "Gestion durable et responsable",
+   "url": "https://www.hec.ca/gestion-durable-responsable/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Service de gestion de carrière",
+   "department": "",
+   "name": "Service de gestion de carrière",
+   "url": "https://www.hec.ca/service-gestion-carriere",
+   "prefix": "hec.ca/service-gestion-carriere/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Département de management",
+   "department": "",
+   "name": "Département de management",
+   "url": "https://www.hec.ca/management/",
+   "prefix": "hec.ca/management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Communauté étudiante",
+   "name": "Communauté étudiante",
+   "url": "https://www.hec.ca/communaute-etudiante",
+   "prefix": "hec.ca/communaute-etudiante/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Entreprises",
+   "name": "Entreprises",
+   "url": "https://www.hec.ca/entreprises/index.html",
+   "prefix": "hec.ca/entreprises/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Retraité(e)s",
+   "name": "Retraité(e)s",
+   "url": "https://www.hec.ca/retraites/index.html",
+   "prefix": "hec.ca/retraites/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Portail des cours",
+   "name": "Portail des cours",
+   "url": "https://www.hec.ca/cours/index.html",
+   "prefix": "hec.ca/cours/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "ZoneCours",
+   "name": "ZoneCours",
+   "url": "https://zonecours2.hec.ca/",
+   "prefix": "zonecours2.hec.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "ZoneRecherche",
+   "name": "ZoneRecherche",
+   "url": "https://zonerecherche.hec.ca/",
+   "prefix": "zonerecherche.hec.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Formations exécutives courtes",
+   "name": "Formations exécutives courtes",
+   "url": "https://ecole-dirigeants.hec.ca/",
+   "prefix": "ecole-dirigeants.hec.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Corps professoral",
+   "name": "Corps professoral",
+   "url": "https://www.hec.ca/profs/index.html",
+   "prefix": "hec.ca/profs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Nous joindre",
+   "name": "Nous joindre",
+   "url": "https://www.hec.ca/nous-joindre",
+   "prefix": "hec.ca/nous-joindre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Voyez pourquoi nous sommes votre premier choix",
+   "name": "Voyez pourquoi nous sommes votre premier choix",
+   "url": "https://www.hec.ca/pourquoi-choisir-hec-montreal/programmes-etudes",
+   "prefix": "hec.ca/pourquoi-choisir-hec-montreal/programmes-etudes/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Vivez des expériences d’apprentissage uniques",
+   "name": "Vivez des expériences d’apprentissage uniques",
+   "url": "https://www.hec.ca/pourquoi-choisir-hec-montreal/pedagogie-gestion",
+   "prefix": "hec.ca/pourquoi-choisir-hec-montreal/pedagogie-gestion/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Accédez à ce puissant écosystème",
+   "name": "Accédez à ce puissant écosystème",
+   "url": "https://www.hec.ca/pourquoi-choisir-hec-montreal/recherche-gestion",
+   "prefix": "hec.ca/pourquoi-choisir-hec-montreal/recherche-gestion/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Préparez-vous à agir pour le changement",
+   "name": "Préparez-vous à agir pour le changement",
+   "url": "https://www.hec.ca/pourquoi-choisir-hec-montreal/transition-durable",
+   "prefix": "hec.ca/pourquoi-choisir-hec-montreal/transition-durable/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Rejoignez ce réseau d’affaires influent",
+   "name": "Rejoignez ce réseau d’affaires influent",
+   "url": "https://www.hec.ca/pourquoi-choisir-hec-montreal/communaute-affaires",
+   "prefix": "hec.ca/pourquoi-choisir-hec-montreal/communaute-affaires/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Offrez-vous un parcours inoubliable",
+   "name": "Offrez-vous un parcours inoubliable",
+   "url": "https://www.hec.ca/pourquoi-choisir-hec-montreal/vie-etudiante",
+   "prefix": "hec.ca/pourquoi-choisir-hec-montreal/vie-etudiante/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Donnez-vous les moyens d’exprimer votre potentiel",
+   "name": "Donnez-vous les moyens d’exprimer votre potentiel",
+   "url": "https://www.hec.ca/pourquoi-choisir-hec-montreal/ecole-inclusive-bienveillante",
+   "prefix": "hec.ca/pourquoi-choisir-hec-montreal/ecole-inclusive-bienveillante/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Imprégnez-vous de cette effervescence",
+   "name": "Imprégnez-vous de cette effervescence",
+   "url": "https://www.hec.ca/pourquoi-choisir-hec-montreal/montreal",
+   "prefix": "hec.ca/pourquoi-choisir-hec-montreal/montreal/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "HEC Mag",
+   "name": "HEC Mag",
+   "url": "https://mag.hec.ca/",
+   "prefix": "mag.hec.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Balados",
+   "name": "Balados",
+   "url": "https://www.hec.ca/balados/",
+   "prefix": "hec.ca/balados/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Conditions d’utilisation",
+   "name": "Conditions d’utilisation",
+   "url": "https://www.hec.ca/conditions-utilisation",
+   "prefix": "hec.ca/conditions-utilisation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Pourquoi choisir HEC Montréal?",
+   "department": "Sécurité et mesures d'urgence",
+   "name": "Sécurité et mesures d'urgence",
+   "url": "https://www.hec.ca/securite",
+   "prefix": "hec.ca/securite/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Personnel",
+   "name": "Personnel",
+   "url": "https://www.hec.ca/intranet",
+   "prefix": "hec.ca/intranet/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "HEC en ligne",
+   "name": "HEC en ligne",
+   "url": "https://enligne.hec.ca/",
+   "prefix": "enligne.hec.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Nous joindre",
+   "name": "Nous joindre",
+   "url": "https://www.hec.ca/nous_joindre",
+   "prefix": "hec.ca/nous_joindre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Découvrez l’engagement de HEC Montréal",
+   "name": "Découvrez l’engagement de HEC Montréal",
+   "url": "https://www.hec.ca/gestion-durable-responsable/engagement-hec-montreal/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/engagement-hec-montreal/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Programmes d'études",
+   "name": "Programmes d'études",
+   "url": "https://www.hec.ca/gestion-durable-responsable/former-des-leaders-responsables/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/former-des-leaders-responsables/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Recherche et transfert",
+   "name": "Recherche et transfert",
+   "url": "https://www.hec.ca/gestion-durable-responsable/accroitre-production-de-savoirs-et-activites-de-transfert/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/accroitre-production-de-savoirs-et-activites-de-transfert/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Pratiques organisationnelles",
+   "name": "Pratiques organisationnelles",
+   "url": "https://www.hec.ca/gestion-durable-responsable/developper-des-pratiques-organisationnelles-exemplaires/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/developper-des-pratiques-organisationnelles-exemplaires/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Apprenez-en plus",
+   "name": "Apprenez-en plus",
+   "url": "https://www.hec.ca/gestion-durable-responsable/notre-ecosysteme/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/notre-ecosysteme/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Passez à l’action",
+   "name": "Passez à l’action",
+   "url": "https://www.hec.ca/gestion-durable-responsable/passez-a-l-action/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/passez-a-l-action/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "La Direction de la transition durable",
+   "name": "La Direction de la transition durable",
+   "url": "https://www.hec.ca/gestion-durable-responsable/direction-transition-durable/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/direction-transition-durable/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Plan d'action en DD, RSE et éthique",
+   "name": "Plan d'action en DD, RSE et éthique",
+   "url": "https://www.hec.ca/gestion-durable-responsable/plan-action/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/plan-action/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Gestion durable et responsable",
+   "department": "Initiative Measuring Beyond",
+   "name": "Initiative Measuring Beyond",
+   "url": "https://www.hec.ca/gestion-durable-responsable/initiative-measuring-beyond/index.html",
+   "prefix": "hec.ca/gestion-durable-responsable/initiative-measuring-beyond/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Département de management",
+   "department": "Étudier le management à HEC Montréal",
+   "name": "Étudier le management à HEC Montréal",
+   "url": "https://www.hec.ca/management/etudier/index.html",
+   "prefix": "hec.ca/management/etudier/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Département de management",
+   "department": "Curriculum de nos professeurs",
+   "name": "Curriculum de nos professeurs",
+   "url": "https://www.hec.ca/management/CVHTML/index.html",
+   "prefix": "hec.ca/management/cvhtml/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Département de management",
+   "department": "Nous joindre",
+   "name": "Nous joindre",
+   "url": "https://www.hec.ca/management/nous_joindre/index.html",
+   "prefix": "hec.ca/management/nous_joindre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Département de management",
+   "department": "Professeurs honoraires",
+   "name": "Professeurs honoraires",
+   "url": "https://www.hec.ca/management/profs_honoraires.html",
+   "prefix": "hec.ca/management/profs_honoraires/"
+  }
+ ],
+ "scannedUnits": 41,
+ "aiUrlsInUnits": 22,
+ "candidates": []
+}

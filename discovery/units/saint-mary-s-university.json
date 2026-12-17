@@ -1,0 +1,624 @@
+{
+ "institution": "Saint Mary’s University",
+ "province": "Nova Scotia",
+ "base": "https://www.smu.ca/",
+ "requests": 141,
+ "directoryPages": [
+  "https://www.smu.ca/",
+  "https://www.smu.ca/future-students/bcomm-programs/",
+  "https://www.smu.ca/future-students/bsc-programs/",
+  "https://www.smu.ca/future-students/ba-programs/",
+  "https://www.smu.ca/academics/departments/",
+  "https://www.smu.ca/departments/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts Programs",
+   "department": "",
+   "name": "Faculty of Arts Programs",
+   "url": "https://www.smu.ca/future-students/ba-programs/",
+   "prefix": "smu.ca/future-students/ba-programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science Programs",
+   "department": "",
+   "name": "Faculty of Science Programs",
+   "url": "https://www.smu.ca/future-students/bsc-programs/",
+   "prefix": "smu.ca/future-students/bsc-programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.smu.ca/arts/",
+   "prefix": "smu.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.smu.ca/faculty-of-science/",
+   "prefix": "smu.ca/faculty-of-science/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Division of Engineering",
+   "name": "Division of Engineering",
+   "url": "https://www.smu.ca/engineering/",
+   "prefix": "smu.ca/engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of the Environment",
+   "department": "",
+   "name": "School of the Environment",
+   "url": "https://www.smu.ca/academics/school-of-the-environment.html?clicktype=footer",
+   "prefix": "smu.ca/academics/school-of-the-environment/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Graduate Programs",
+   "department": "",
+   "name": "Business Graduate Programs",
+   "url": "https://www.smu.ca/sobey/graduateprograms/",
+   "prefix": "smu.ca/sobey/graduateprograms/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Sobey School of Business",
+   "department": "",
+   "name": "Sobey School of Business",
+   "url": "https://www.smu.ca/sobey/",
+   "prefix": "smu.ca/sobey/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Sobey’s Inspiration Hub",
+   "department": "",
+   "name": "Sobey’s Inspiration Hub",
+   "url": "https://www.smu.ca/sobeysinspirationhub/",
+   "prefix": "smu.ca/sobeysinspirationhub/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "IMPACT Fund",
+   "department": "",
+   "name": "IMPACT Fund",
+   "url": "https://www.smu.ca/sobey/impactfund/",
+   "prefix": "smu.ca/sobey/impactfund/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Management Program",
+   "department": "",
+   "name": "Management Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/management-program.html",
+   "prefix": "smu.ca/future-students/bcomm-programs/management-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Self-Service Banner",
+   "name": "Self-Service Banner",
+   "url": "https://www.smu.ca/selfservice",
+   "prefix": "smu.ca/selfservice/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "SMUPhone (Requires SMU network access)",
+   "name": "SMUPhone (Requires SMU network access)",
+   "url": "https://www.smu.ca/phonebooknetworkcheck/",
+   "prefix": "smu.ca/phonebooknetworkcheck/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "SMU Safe App",
+   "name": "SMU Safe App",
+   "url": "https://www.smu.ca/alert/",
+   "prefix": "smu.ca/alert/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Engineering Program",
+   "name": "Engineering Program",
+   "url": "https://www.smu.ca/future-students/eng-programs/",
+   "prefix": "smu.ca/future-students/eng-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Executive and Professional Development",
+   "name": "Executive and Professional Development",
+   "url": "https://www.smu.ca/epd/",
+   "prefix": "smu.ca/epd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Student Life",
+   "name": "Student Life",
+   "url": "https://www.smu.ca/student-life",
+   "prefix": "smu.ca/student-life/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Student Success Centre",
+   "name": "Student Success Centre",
+   "url": "https://www.smu.ca/studentsuccess/",
+   "prefix": "smu.ca/studentsuccess/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "International Student Centre Hub",
+   "name": "International Student Centre Hub",
+   "url": "https://www.smu.ca/isc/",
+   "prefix": "smu.ca/isc/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Career & Experiential Learning",
+   "name": "Career & Experiential Learning",
+   "url": "https://www.smu.ca/cel/",
+   "prefix": "smu.ca/cel/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Student Health Clinic",
+   "name": "Student Health Clinic",
+   "url": "https://www.smu.ca/healthclinic/",
+   "prefix": "smu.ca/healthclinic/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Fred Smithers Centre for Student Accessibility",
+   "name": "Fred Smithers Centre for Student Accessibility",
+   "url": "https://www.smu.ca/fsc/",
+   "prefix": "smu.ca/fsc/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Counselling Centre",
+   "name": "Counselling Centre",
+   "url": "https://www.smu.ca/counselling/",
+   "prefix": "smu.ca/counselling/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Athletics & Recreation (Homburg Centre)",
+   "name": "Athletics & Recreation (Homburg Centre)",
+   "url": "https://www.smu.ca/athletics-and-recreation",
+   "prefix": "smu.ca/athletics-and-recreation/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "Business Graduate Programs",
+   "department": "",
+   "name": "Graduate Studies & Research",
+   "url": "https://www.smu.ca/fgsr/",
+   "prefix": "smu.ca/fgsr/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Centre for Excellence in Teaching and Learning",
+   "name": "Centre for Excellence in Teaching and Learning",
+   "url": "https://studio.smu.ca/",
+   "prefix": "studio.smu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Degree/Credential Verification",
+   "name": "Degree/Credential Verification",
+   "url": "https://www.smu.ca/auradata/",
+   "prefix": "smu.ca/auradata/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Human Research Ethics Board",
+   "name": "Human Research Ethics Board",
+   "url": "https://www.smu.ca/hreb/",
+   "prefix": "smu.ca/hreb/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "SMU Safe App",
+   "name": "SMU Safe App",
+   "url": "https://www.smu.ca/alert-info.html",
+   "prefix": "smu.ca/alert-info/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Co-operative and Credit Union Management Degrees",
+   "name": "Co-operative and Credit Union Management Degrees",
+   "url": "https://www.smu.ca/coopdegrees/index.html",
+   "prefix": "smu.ca/coopdegrees/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Certificates",
+   "name": "Certificates",
+   "url": "https://www.smu.ca/sobey/graduateprograms/certificates/",
+   "prefix": "smu.ca/sobey/graduateprograms/certificates/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "David Sobey Retailing Centre &rarr;",
+   "name": "David Sobey Retailing Centre &rarr;",
+   "url": "https://www.smu.ca/dsc/",
+   "prefix": "smu.ca/dsc/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Atlantic Research Group (ARGEIAD) &rarr;",
+   "name": "Atlantic Research Group (ARGEIAD) &rarr;",
+   "url": "https://www.smu.ca/argeiad/",
+   "prefix": "smu.ca/argeiad/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "International Centre for Co‑operative Management &rarr;",
+   "name": "International Centre for Co‑operative Management &rarr;",
+   "url": "https://www.smu.ca/iccm/index.html",
+   "prefix": "smu.ca/iccm/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "CEARC &rarr;",
+   "name": "CEARC &rarr;",
+   "url": "https://www.smu.ca/cearc/",
+   "prefix": "smu.ca/cearc/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Graduate Students",
+   "name": "Graduate Students",
+   "url": "https://www.smu.ca/gradstudies/index.html?clicktype=footer",
+   "prefix": "smu.ca/gradstudies/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Conference Services",
+   "name": "Conference Services",
+   "url": "https://www.smu.ca/conferenceservices/?clicktype=footer",
+   "prefix": "smu.ca/conferenceservices/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Social Media Directory",
+   "name": "Social Media Directory",
+   "url": "https://www.smu.ca/social-media.html",
+   "prefix": "smu.ca/social-media/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Campus Maps",
+   "name": "Campus Maps",
+   "url": "https://www.smu.ca/campus-map",
+   "prefix": "smu.ca/campus-map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business Graduate Programs",
+   "department": "Privacy at SMU",
+   "name": "Privacy at SMU",
+   "url": "https://www.smu.ca/privacy/",
+   "prefix": "smu.ca/privacy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Master of Business Administration (MBA)",
+   "name": "Master of Business Administration (MBA)",
+   "url": "https://www.smu.ca/sobey/mba/",
+   "prefix": "smu.ca/sobey/mba/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Master of Business Analytics (MBAN)",
+   "name": "Master of Business Analytics (MBAN)",
+   "url": "https://www.smu.ca/sobey/mban/",
+   "prefix": "smu.ca/sobey/mban/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Master of Finance (MFIN)",
+   "name": "Master of Finance (MFIN)",
+   "url": "https://www.smu.ca/sobey/mfin/",
+   "prefix": "smu.ca/sobey/mfin/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Master of Technology Entrepreneurship & Innovation",
+   "name": "Master of Technology Entrepreneurship & Innovation",
+   "url": "https://www.smu.ca/sobey/mtei/",
+   "prefix": "smu.ca/sobey/mtei/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Master of Applied Economics (MAE)",
+   "name": "Master of Applied Economics (MAE)",
+   "url": "https://www.smu.ca/sobey/mae/",
+   "prefix": "smu.ca/sobey/mae/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "PhD in Business Administration",
+   "name": "PhD in Business Administration",
+   "url": "https://www.smu.ca/sobey/phd/",
+   "prefix": "smu.ca/sobey/phd/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Executive Doctorate of Business Administration",
+   "name": "Executive Doctorate of Business Administration",
+   "url": "https://www.smu.ca/sobey/edba/",
+   "prefix": "smu.ca/sobey/edba/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Graduate Diploma in Health Data Analytics",
+   "name": "Graduate Diploma in Health Data Analytics",
+   "url": "https://www.smu.ca/sobey/gdhda/",
+   "prefix": "smu.ca/sobey/gdhda/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Student Resources",
+   "name": "Student Resources",
+   "url": "https://www.smu.ca/sobey/studentresources/",
+   "prefix": "smu.ca/sobey/studentresources/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Current Student BComm Program & Advising",
+   "name": "Current Student BComm Program & Advising",
+   "url": "https://www.smu.ca/sobey/advising/",
+   "prefix": "smu.ca/sobey/advising/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Sobey School of Business",
+   "department": "Lead with Purpose Strategic Plan",
+   "name": "Lead with Purpose Strategic Plan",
+   "url": "https://www.smu.ca/sobey/leadwithpurpose/",
+   "prefix": "smu.ca/sobey/leadwithpurpose/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "IMPACT Fund",
+   "department": "IMPACT Fund Team",
+   "name": "IMPACT Fund Team",
+   "url": "https://www.smu.ca/sobey/impactfund/impactfundteam/",
+   "prefix": "smu.ca/sobey/impactfund/impactfundteam/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "IMPACT Fund",
+   "department": "Administration",
+   "name": "Administration",
+   "url": "https://www.smu.ca/sobey/impactfund/administration/",
+   "prefix": "smu.ca/sobey/impactfund/administration/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "IMPACT Fund",
+   "department": "Finance Program",
+   "name": "Finance Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/finance-program.html",
+   "prefix": "smu.ca/future-students/bcomm-programs/finance-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Department of Management",
+   "name": "Department of Management",
+   "url": "https://www.smu.ca/academics/sobey/management-department.html",
+   "prefix": "smu.ca/academics/sobey/management-department/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Accounting Program",
+   "name": "Accounting Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/accounting-program.html",
+   "prefix": "smu.ca/future-students/bcomm-programs/accounting-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Economics Program",
+   "name": "Economics Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/economics-program.html",
+   "prefix": "smu.ca/future-students/bcomm-programs/economics-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Entrepreneurship Program",
+   "name": "Entrepreneurship Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/entrepreneurship-program.html",
+   "prefix": "smu.ca/future-students/bcomm-programs/entrepreneurship-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "General Business Studies Program",
+   "name": "General Business Studies Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/general-business-studies-program.html",
+   "prefix": "smu.ca/future-students/bcomm-programs/general-business-studies-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Global Business Management Program",
+   "name": "Global Business Management Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/global-business-management-program.html",
+   "prefix": "smu.ca/future-students/bcomm-programs/global-business-management-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Human Resource Management Program",
+   "name": "Human Resource Management Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/human-resource-management-program.html",
+   "prefix": "smu.ca/future-students/bcomm-programs/human-resource-management-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Management Information Systems & Analytics Program",
+   "name": "Management Information Systems & Analytics Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/managementinformationsystemsanalyticsprogram/",
+   "prefix": "smu.ca/future-students/bcomm-programs/managementinformationsystemsanalyticsprogram/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Marketing Program",
+   "name": "Marketing Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/marketing-program.html",
+   "prefix": "smu.ca/future-students/bcomm-programs/marketing-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Sports Business Program",
+   "name": "Sports Business Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/sportsbusinessprogram/",
+   "prefix": "smu.ca/future-students/bcomm-programs/sportsbusinessprogram/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Management Program",
+   "department": "Sustainability Management Program",
+   "name": "Sustainability Management Program",
+   "url": "https://www.smu.ca/future-students/bcomm-programs/sustainabilitymanagementprogram/",
+   "prefix": "smu.ca/future-students/bcomm-programs/sustainabilitymanagementprogram/"
+  }
+ ],
+ "scannedUnits": 58,
+ "aiUrlsInUnits": 33,
+ "candidates": [
+  {
+   "url": "https://studio.smu.ca/schedule/2023/7/28/developing-syllabus-statements-that-address-the-use-of-generative-ai",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Business Graduate Programs",
+    "department": "Centre for Excellence in Teaching and Learning",
+    "name": "Centre for Excellence in Teaching and Learning",
+    "url": "https://studio.smu.ca/",
+    "prefix": "studio.smu.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://studio.smu.ca/schedule/2023/7/28/developing-syllabus-statements-that-address-the-use-of-generative-ai",
+   "kind": "html",
+   "title": "Developing Syllabus Statements that Address the Use of Generative AI — Centre for Excellence in Teaching and Learning",
+   "textLength": 1040,
+   "aiMentions": 6,
+   "policyWords": 6,
+   "text": "Back to All Events\nDeveloping Syllabus Statements that Address the Use of Generative AI\nFriday, July 28, 2023\n11:00 AM\n12:00 PM\n11:00\n12:00\nGoogle Calendar\nICS\nFriday, July 28 | 11:00 am to 12:00 pm | Atrium 216\nParticipants in this hands-on workshop will review some examples of language used to regulate the use of generative AI (such as ChatGPT and Bing Chat) in classroom settings. This will provide an opportunity to discuss how we will communicate expectations to students in the upcoming academic year. By the end of this session, participants will have some useful examples to incorporate in their syllabi as well as templates for academic integrity pledges (also known as honour statements) that can be shared as handouts or embedded in BrightSpace. If you have already found some syllabus language you’d like to share, please bring it with you. Click here to register and learn more of AI events.\nEarlier Event: July 28\nWriting and Academic Communication Tutorials\nLater Event: July 29\nWriting and Academic Communication Tutorials"
+  },
+  {
+   "url": "https://studio.smu.ca/schedule/ai-facts-25",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Business Graduate Programs",
+    "department": "Centre for Excellence in Teaching and Learning",
+    "name": "Centre for Excellence in Teaching and Learning",
+    "url": "https://studio.smu.ca/",
+    "prefix": "studio.smu.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://studio.smu.ca/schedule/ai-facts-25",
+   "kind": "html",
+   "title": "AI in Assessment: How Universities Are Responding and Innovating — Centre for Excellence in Teaching and Learning",
+   "textLength": 2111,
+   "aiMentions": 14,
+   "policyWords": 3,
+   "text": "Back to All Events\nAI in Assessment: How Universities Are Responding and Innovating\nWednesday, March 26, 2025\n11:00 AM\n1:25 PM\n11:00\n13:25\nGoogle Calendar\nICS\nExplore different perspectives on assessment in the age of AI in the upcoming University of Kent webinar, AI in Assessment: How Universities Are Responding and Innovating . The event features Danny Liu from the University of Sydney, one of the authors of FAQs about the two-lane approach to assessment in the age of AI .\nSchedule for the 26 th March:\n11:00 - 11:05 – Dr Phil Anthony (University of Kent): Introduction\n11:05 - 11:30 – Josh Freeman (hepi): Explosive Growth in Student AI Use: Insights from the 2025 HEPI/Kortext Survey\n11:30 – 11:45 – Dr Julie Voice & Professor Stian Reimers (City St George's, University of London): Permitting use of generative AI in assessment\n11:45 – 12:00 – Professor Danny Liu (The University of Sydney): The University of Sydney's \"two lane\" approach to assessment in the age of AI: Balancing integrity with relevance\n12:00 – 12:15 – Dr Andrew Struan, Dr Jennifer Boyle & Dr Scott Ramsay (University of Glasgow): AI and the 'other' AI: Academic Integrity\n12:15 – 12:30 – Hazel Farrell (South East Technological University): Reimagining Assessment: A Framework for an AI-Enhanced Classroom\n12:30 – 12:40 - Break\n12:40 – 12:55 – Deano Lund (UG Student - Leeds Trinity University): Neurodiversity and the need for stable AI guidelines\n12:55 – 13:10 – Dr Pauldy Otermans & Dr Stephanie Baines (Brunel University): AI-Proofing Assessments: RAG-Rating the Future of Education\n13:10 – 13:25 – Dr Cornelia Wiedenhofer & Britta Schrader (Oxford University Language Centre): Talking Your Way Through a Test: GenAI in Language Assessment\nTo register complete the Digitally Enhanced Education registration form ( if you haven’t already) . You will then be added to the University of Kent mailing list and will receive details and joining links for all their future events.\nEarlier Event: March 25\nWriting for an Application: Letters of Intent and Personal Statements\nLater Event: March 26\nCreating an Effective PPT and Poster"
+  },
+  {
+   "url": "https://studio.smu.ca/external-resources-ai",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Business Graduate Programs",
+    "department": "Centre for Excellence in Teaching and Learning",
+    "name": "Centre for Excellence in Teaching and Learning",
+    "url": "https://studio.smu.ca/",
+    "prefix": "studio.smu.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://studio.smu.ca/external-resources-ai",
+   "kind": "html",
+   "title": "External Resources on Generative AI in Higher Education — Centre for Excellence in Teaching and Learning",
+   "textLength": 21342,
+   "aiMentions": 204,
+   "policyWords": 27,
+   "text": "Artificial Intelligence\nArtificial Intelligence in Teaching and Learning\nExternal Resources on Generative AI in Higher Education\n2026 Teaching Symposium\nExternal Resources on Generative AI in Higher Education\nThis repository gathers tools, policies, reports, and professional learning materials from institutions and organizations around the world. These materials are provided for informational purposes and to support broader awareness of emerging practices. Whether you're an educator, student, or academic leader, you can explore the content to help navigate AI’s evolving role in teaching, learning, and research.\nCanada\nHESA AI Observatory\nAccess the resource\nThis resource introduces HESA's Observatory on AI Policies in Canadian Post-Secondary Education, a platform designed to facilitate cross-institutional learning and collaboration. It aims to share policies and guidelines on AI, keeping institutions informed of the latest developments through weekly emails. The Observatory supports post-secondary institutions in developing comprehensive AI policies by providing a centralized resource for information and inspiration.\nAI-Cademy Canada Summit for Post-Secondary Education (March 6-7, 2025) Calgary, AB\nAccess the resource\nThis report provides an overview of the HESA AI-Cademy Canada Summit, highlighting key sessions and presentations on AI integration in higher education. It covers topics such as AI policies, institutional frameworks, digital learning initiatives, and the role of AI in research and teaching. Attendees can gain insights from various institutions and experts on how AI is transforming post-secondary education in Canada.\nWritten by Julian L’Enfant, Studio for Teaching and Learning\nCIFAR Destination AI\nAccess the resource\nThis resource from CIFAR explore the role of artificial intelligence (AI) in everyday life and its future potential. It features insights from leading researchers, a report on Canadians' attitudes towards AI, and details about an AI course designed to help individuals understand AI's opportunities and challenges. The content aims to educate and inform readers about AI's impact on society.\nNavigating AI in Teaching and Learning: Values, Principles and Leading Practices (U15 Canada, September, 2024)\nAccess the resource\nThis page discusses the integration of generative AI tools in teaching and learning, highlighting the values, principles, and leading practices adopted by institutions. It addresses the benefits and challenges of AI, emphasizing the importance of ethical frameworks and academic integrity. The document aims to guide institutions in effectively incorporating AI technologies while maintaining trust and supporting shared values.\nPublications\nGenerative Al and Education Digital Pedagogies, Teaching Innovation and Learning Design\nB. Mairéad Pratschke (2024)\nThis volume addresses the knowledge gap around generative AI in education, highlighting its role in the evolving hybrid model of course design, delivery, and assessment. It advocates for a shift from learning as output to learning as a process, offering pedagogy-informed guidance on integrating AI as a collaborator in education. The book provides evidence-based advice and frameworks for effective teaching and learning with generative AI, helping educators and designers implement these practices.\nAustralia\nGenerative AI in higher education: Current practices and ways forward (January 2025)\nDanny Liu, Professor of Educational Technologies, The University of Sydney, Australia\nSimon Bates, Vice-Provost and Associate Vice President, Teaching and Learning, The University of British Columbia, Canada\nAccess the resource\nThis page presents a whitepaper from the Association of Pacific Rim Universities (APRU) on the current practices and future directions of generative AI in higher education. It explores the transformative impact of AI on teaching, learning, and research, offering a framework for action and collaboration among universities. The whitepaper emphasizes the urgency for institutions to adapt to AI advancements and provides practical recommendations for integrating AI responsibly and effectively.\nGen AI strategies for Australian higher education: Emerging practice (*TEQSA, November 2024)\nAccess the resource\nThis page outlines the Gen AI strategies for Australian higher education, providing a toolkit for institutions to integrate generative AI responsibly. It includes sections on processes, people, and practices, offering checklists, examples, and detailed guidance on risk assessment, student and staff support, assessment security, and communication strategies. The toolkit aims to help institutions navigate the challenges and opportunities of AI in education while maintaining academic integrity and enhancing learning outcomes.\nGen AI knowledge hub\nAccess the resource\nThis page serves as a knowledge hub for higher education providers, offering resources to navigate the challenges and opportunities presented by generative artificial intelligence (Gen AI). It includes *TEQSA-developed materials and good practice advice from various sources, covering topics like academic integrity, assessment reform, research, and student support. The hub is continuously updated to reflect the evolving landscape of Gen AI in education.\n*TEQSA (Tertiary Education Quality and Standards Agency)\nEurope\nCouncil of Europe and Artificial Intelligence\nAccess the resource\nThis page highlights the Council of Europe's efforts to ensure that artificial intelligence (AI) respects human rights, democracy, and the rule of law. It features updates on recent activities, including Ghana joining as an observer and various high-level conferences and webinars focused on AI governance and impact assessments.\nThe EU Artificial Intelligence Act: Up-to-date developments and analyses of the EU AI Act\nAccess the resource\nThis page provides an in-depth look at the EU Artificial Intelligence Act, the first comprehensive AI regulation by a major regulat"
+  },
+  {
+   "url": "https://studio.smu.ca/ai-in-teaching-and-learning",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Business Graduate Programs",
+    "department": "Centre for Excellence in Teaching and Learning",
+    "name": "Centre for Excellence in Teaching and Learning",
+    "url": "https://studio.smu.ca/",
+    "prefix": "studio.smu.ca/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://studio.smu.ca/ai-in-teaching-and-learning",
+   "kind": "html",
+   "title": "Artificial Intelligence in Teaching and Learning — Centre for Excellence in Teaching and Learning",
+   "textLength": 17592,
+   "aiMentions": 182,
+   "policyWords": 80,
+   "text": "Artificial Intelligence\nArtificial Intelligence in Teaching and Learning\nExternal Resources on Generative AI in Higher Education\n2026 Teaching Symposium\nThis page serves as a hub for guidance, resources, and support on the use of generative artificial intelligence (AI) in teaching, learning, and research at Saint Mary’s University. It brings together institutional guidelines, practical strategies, and curated materials to help faculty and staff engage with AI responsibly and effectively.\nAt Saint Mary's University, we encourage faculty, students, and staff to engage with generative AI tools responsibly and productively in teaching, learning, and research. As AI continues to evolve, institutional guidelines will support the SMU community in using AI ethically and effectively.\nIf you are using generative AI as part of your academic work, there are several key practical and ethical considerations you must follow. These guidelines will be routinely updated to reflect the latest developments in AI technologies.\nDownload the SMU Faculty Guidelines on the Use of Generative AI in Courses (PDF)\nFor additional context and sector-wide developments, you can also explore\nExternal Resources on Generative AI in Higher Education.\nThis page includes reports, policies, and examples from institutions and organizations around the world.\nFaculty and staff are also invited to join the\nSMU Faculty & Staff PLC 2025 | General\non Microsoft Teams, where ongoing discussions and updates about generative AI are shared.\nTo explore each section of this guide, use the quick links below:\nIntroduction\nTeaching Guide\nIntroduction to Generative AI\nOverview of Generative AI\nWhat is AI and How is It Used in Higher Education?\n+\nArtificial Intelligence (AI) refers to computer systems that analyze data, recognize patterns, and generate outputs such as predictions, content, or recommendations. A subset of AI, Generative AI (GenAI), can create text, code, images, and videos, significantly impacting teaching, learning, and assessment.\nIn higher education around the world, AI is being used in various ways, including:\nAcademic advising through chatbots and AI-powered platforms that provide personalized guidance\nCourse design and instruction where AI-driven tools help educators create customized learning experiences\nAssessment and feedback by automating grading, detecting plagiarism, and offering real-time insights\nWhat is AI Literacy?\n+\nLooking Ahead\n+\nAs AI continues to evolve, Saint Mary’s University will remain proactive in balancing innovation with ethical considerations. By implementing thoughtful policies, promoting AI literacy, and ensuring equitable access, we will strive to use AI to improve education while upholding academic standards.\nResponsible Use of AI at SMU\nSaint Mary's University Guidelines for the Use of Generative AI in Learning & Assessment\n+\nIf you are using generative AI as part of your academic work, there are several key practical and ethical considerations you must follow. SMU has established a set of guidelines to support the responsible use of generative AI in academic work. Developed by the Joint Subcommittee of Academic Integrity, the document is intended to help faculty and students engage with AI ethically, securely, and transparently while maintaining academic integrity.\nAs a living document, it will be updated regularly to reflect new developments in AI technologies.\n📄 Download the SMU Faculty Guidelines on the Use of Generative AI in Courses (PDF)\nWe welcome your input. To provide feedback on the guidelines, please email\nAcademic.Regulations@smu.ca .\nKey Considerations:\nAI tools should be used to enhance rather than replace critical thinking and learning.\nFaculty members determine AI use policies for their courses and must communicate them clearly in course outlines.\nStudents must acknowledge and cite AI-generated content appropriately.\nAny misuse of AI in assessments or coursework will be subject to SMU’s academic integrity policies.\nGeneral Principles for Ethical AI Use\n+\nAI tools offer valuable opportunities for learning and efficiency, but they also come with ethical responsibilities.\nWhen using AI, consider the following principles:\nTransparency – Clearly disclose when and how AI was used in academic work.\nIntegrity – Do not use AI to fabricate data, plagiarize content, or bypass critical thinking.\nFairness – Be aware of bias in AI outputs and verify information before relying on it.\nRespect for Others – Avoid using AI tools in ways that infringe on privacy, intellectual property, or consent.\nLearn more: Ethics of AI Tools (resource coming soon)\nCopyright & Intellectual Property Considerations\n+\nAI tools rely on vast datasets, some of which may include copyrighted materials. At SMU:\nUniversity-provided eResources (e.g., databases, journals, audiovisual materials) should not be fed into generative AI tools—even for study or research.\nFaculty and students should review licensing agreements before using third-party content with AI tools.\nBe mindful of intellectual property rights:\nEntering unpublished research data, exam questions, or proprietary university content into AI tools could lead to unauthorized disclosure.\nAI platforms may store and reuse prompts to improve their models—review each tool’s privacy settings before use.\nLink to Library eResources\nPrivacy & Security Guidelines\n+\nDo not input:\nPersonal data (e.g., names, addresses, biometric or medical information).\nUnpublished research or confidential material.\nCommercially sensitive data or intellectual property.\nCulturally significant Indigenous knowledge or restricted materials.\nData Protection Best Practices:\nOpt out of data collection when possible (e.g., turning off chat history in ChatGPT).\nUse university-approved AI tools with enterprise security protections.\nPatrick Power Library – Privacy & Data Security Guidelines\nAcknowledging AI in Academic Work\n+\nProper citation and attribution of AI-generated content is essential.\nCourse-spe"
+  }
+ ]
+}

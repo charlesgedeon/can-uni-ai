@@ -1,0 +1,549 @@
+{
+ "institution": "Concordia University",
+ "province": "Quebec",
+ "base": "https://www.concordia.ca/",
+ "requests": 116,
+ "directoryPages": [
+  "https://www.concordia.ca/",
+  "https://www.concordia.ca/academics/units.html",
+  "https://www.concordia.ca/schoolofhealth.html",
+  "https://www.concordia.ca/gradstudies.html",
+  "https://www.concordia.ca/jmsb.html",
+  "https://www.concordia.ca/ginacody.html",
+  "https://www.concordia.ca/finearts.html",
+  "https://www.concordia.ca/artsci.html",
+  "https://www.concordia.ca/gradstudies/future-students/programs.html",
+  "https://www.concordia.ca/jmsb/programs.html",
+  "https://www.concordia.ca/finearts/academics/future-students.html",
+  "https://www.concordia.ca/ginacody/programs.html",
+  "https://www.concordia.ca/artsci/programs.html"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts and Science",
+   "department": "",
+   "name": "Faculty of Arts and Science",
+   "url": "https://www.concordia.ca/artsci.html",
+   "prefix": "concordia.ca/artsci/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Fine Arts",
+   "department": "",
+   "name": "Faculty of Fine Arts",
+   "url": "https://www.concordia.ca/finearts.html",
+   "prefix": "concordia.ca/finearts/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies",
+   "url": "https://www.concordia.ca/gradstudies.html",
+   "prefix": "concordia.ca/gradstudies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health",
+   "department": "",
+   "name": "School of Health",
+   "url": "https://www.concordia.ca/schoolofhealth.html",
+   "prefix": "concordia.ca/schoolofhealth/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts and Science",
+   "department": "",
+   "name": "Faculty of Arts and Science",
+   "url": "https://www.concordia.ca/artsci/programs.html",
+   "prefix": "concordia.ca/artsci/programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Fine Arts",
+   "department": "",
+   "name": "Faculty of Fine Arts",
+   "url": "https://www.concordia.ca/finearts/academics/future-students.html",
+   "prefix": "concordia.ca/finearts/academics/future-students/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies",
+   "url": "https://www.concordia.ca/gradstudies/future-students/programs.html",
+   "prefix": "concordia.ca/gradstudies/future-students/programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Irish Studies",
+   "department": "",
+   "name": "School of Irish Studies",
+   "url": "https://www.concordia.ca/artsci/irish-studies.html",
+   "prefix": "concordia.ca/artsci/irish-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Community and Public Affairs",
+   "department": "",
+   "name": "School of Community and Public Affairs",
+   "url": "https://www.concordia.ca/artsci/scpa.html",
+   "prefix": "concordia.ca/artsci/scpa/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Cybersecurity and Intelligent Systems Engineering (CISE)",
+   "name": "Department of Cybersecurity and Intelligent Systems Engineering (CISE)",
+   "url": "https://www.concordia.ca/ginacody/cybersecurity-intelligent-systems-eng/programs.html",
+   "prefix": "concordia.ca/ginacody/cybersecurity-intelligent-systems-eng/programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "John Molson School of Business",
+   "department": "",
+   "name": "John Molson School of Business",
+   "url": "https://www.concordia.ca/jmsb.html",
+   "prefix": "concordia.ca/jmsb/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "John Molson Executive Centre",
+   "department": "",
+   "name": "John Molson Executive Centre",
+   "url": "https://www.concordia.ca/jmsb/executive-education.html",
+   "prefix": "concordia.ca/jmsb/executive-education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "John Molson School of Business",
+   "department": "",
+   "name": "John Molson School of Business",
+   "url": "https://www.concordia.ca/jmsb/programs.html",
+   "prefix": "concordia.ca/jmsb/programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "MBA",
+   "department": "",
+   "name": "MBA",
+   "url": "https://www.concordia.ca/jmsb/mba.html",
+   "prefix": "concordia.ca/jmsb/mba/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Concordia University’s John Molson Executive MBA",
+   "department": "",
+   "name": "Concordia University’s John Molson Executive MBA",
+   "url": "https://www.concordia.ca/jmsb/emba.html",
+   "prefix": "concordia.ca/jmsb/emba/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "MBA in Investment Management",
+   "department": "",
+   "name": "MBA in Investment Management",
+   "url": "https://www.concordia.ca/jmsb/mba-cfa.html",
+   "prefix": "concordia.ca/jmsb/mba-cfa/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty & research",
+   "department": "",
+   "name": "Faculty & research",
+   "url": "https://www.concordia.ca/jmsb/research.html",
+   "prefix": "concordia.ca/jmsb/research/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "John Molson Perspectives",
+   "department": "",
+   "name": "John Molson Perspectives",
+   "url": "https://www.concordia.ca/jmsb/perspectives.html",
+   "prefix": "concordia.ca/jmsb/perspectives/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Student life & services",
+   "department": "",
+   "name": "Student life & services",
+   "url": "https://www.concordia.ca/jmsb/services.html",
+   "prefix": "concordia.ca/jmsb/services/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Career Management Services (CMS)",
+   "department": "",
+   "name": "Career Management Services (CMS)",
+   "url": "https://www.concordia.ca/jmsb/career.html",
+   "prefix": "concordia.ca/jmsb/career/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "News & events",
+   "department": "",
+   "name": "News & events",
+   "url": "https://www.concordia.ca/jmsb/news.html",
+   "prefix": "concordia.ca/jmsb/news/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Events",
+   "department": "",
+   "name": "Events",
+   "url": "https://www.concordia.ca/jmsb/events.html",
+   "prefix": "concordia.ca/jmsb/events/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Alumni: John Molson School of Business",
+   "department": "",
+   "name": "Alumni: John Molson School of Business",
+   "url": "https://www.concordia.ca/jmsb/alumni.html",
+   "prefix": "concordia.ca/jmsb/alumni/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson School of Business",
+   "department": "Student Hub",
+   "name": "Student Hub",
+   "url": "https://www.concordia.ca/students.html",
+   "prefix": "concordia.ca/students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson School of Business",
+   "department": "IT services",
+   "name": "IT services",
+   "url": "https://www.concordia.ca/it.html",
+   "prefix": "concordia.ca/it/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson School of Business",
+   "department": "Printing",
+   "name": "Printing",
+   "url": "https://www.concordia.ca/print.html",
+   "prefix": "concordia.ca/print/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson School of Business",
+   "department": "Bachelor program",
+   "name": "Bachelor program",
+   "url": "https://www.concordia.ca/jmsb/programs/undergraduate/bachelor.html",
+   "prefix": "concordia.ca/jmsb/programs/undergraduate/bachelor/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson Executive Centre",
+   "department": "Parents",
+   "name": "Parents",
+   "url": "https://www.concordia.ca/parents.html",
+   "prefix": "concordia.ca/parents/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson Executive Centre",
+   "department": "Custom solutions",
+   "name": "Custom solutions",
+   "url": "https://www.concordia.ca/jmsb/executive-education/custom-solutions.html",
+   "prefix": "concordia.ca/jmsb/executive-education/custom-solutions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson Executive Centre",
+   "department": "Browse our programs",
+   "name": "Browse our programs",
+   "url": "https://www.concordia.ca/jmsb/executive-education/programs.html",
+   "prefix": "concordia.ca/jmsb/executive-education/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson School of Business",
+   "department": "Graduate - Professional",
+   "name": "Graduate - Professional",
+   "url": "https://www.concordia.ca/jmsb/programs/graduate.html",
+   "prefix": "concordia.ca/jmsb/programs/graduate/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson School of Business",
+   "department": "Co-operative education",
+   "name": "Co-operative education",
+   "url": "https://www.concordia.ca/jmsb/programs/co-op.html",
+   "prefix": "concordia.ca/jmsb/programs/co-op/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson School of Business",
+   "department": "Visiting & exchange opportunities",
+   "name": "Visiting & exchange opportunities",
+   "url": "https://www.concordia.ca/jmsb/programs/visiting-exchange.html",
+   "prefix": "concordia.ca/jmsb/programs/visiting-exchange/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson School of Business",
+   "department": "CPA - Chartered Professional Accountancy",
+   "name": "CPA - Chartered Professional Accountancy",
+   "url": "https://www.concordia.ca/jmsb/programs/cpa.html",
+   "prefix": "concordia.ca/jmsb/programs/cpa/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "MBA",
+   "department": "Program overview",
+   "name": "Program overview",
+   "url": "https://www.concordia.ca/jmsb/mba/program.html",
+   "prefix": "concordia.ca/jmsb/mba/program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "MBA",
+   "department": "Tuition & aid",
+   "name": "Tuition & aid",
+   "url": "https://www.concordia.ca/jmsb/mba/tuition-aid.html",
+   "prefix": "concordia.ca/jmsb/mba/tuition-aid/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "MBA",
+   "department": "Class profile overview",
+   "name": "Class profile overview",
+   "url": "https://www.concordia.ca/jmsb/mba/students.html",
+   "prefix": "concordia.ca/jmsb/mba/students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "MBA",
+   "department": "Steps to get started",
+   "name": "Steps to get started",
+   "url": "https://www.concordia.ca/jmsb/mba/get-started.html",
+   "prefix": "concordia.ca/jmsb/mba/get-started/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Concordia University’s John Molson Executive MBA",
+   "department": "Program overview",
+   "name": "Program overview",
+   "url": "https://www.concordia.ca/jmsb/emba/program.html",
+   "prefix": "concordia.ca/jmsb/emba/program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Concordia University’s John Molson Executive MBA",
+   "department": "Application process",
+   "name": "Application process",
+   "url": "https://www.concordia.ca/jmsb/emba/application.html",
+   "prefix": "concordia.ca/jmsb/emba/application/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Concordia University’s John Molson Executive MBA",
+   "department": "Tuition & funding",
+   "name": "Tuition & funding",
+   "url": "https://www.concordia.ca/jmsb/emba/tuition-funding.html",
+   "prefix": "concordia.ca/jmsb/emba/tuition-funding/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Concordia University’s John Molson Executive MBA",
+   "department": "Info sessions",
+   "name": "Info sessions",
+   "url": "https://www.concordia.ca/jmsb/emba/info-sessions.html",
+   "prefix": "concordia.ca/jmsb/emba/info-sessions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Concordia University’s John Molson Executive MBA",
+   "department": "Get in touch",
+   "name": "Get in touch",
+   "url": "https://www.concordia.ca/jmsb/emba/contact.html",
+   "prefix": "concordia.ca/jmsb/emba/contact/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "MBA in Investment Management",
+   "department": "Program overview",
+   "name": "Program overview",
+   "url": "https://www.concordia.ca/jmsb/mba-cfa/program.html",
+   "prefix": "concordia.ca/jmsb/mba-cfa/program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "MBA in Investment Management",
+   "department": "Tuition & aid",
+   "name": "Tuition & aid",
+   "url": "https://www.concordia.ca/jmsb/mba-cfa/tuition-aid.html",
+   "prefix": "concordia.ca/jmsb/mba-cfa/tuition-aid/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "MBA in Investment Management",
+   "department": "Class profile",
+   "name": "Class profile",
+   "url": "https://www.concordia.ca/jmsb/mba-cfa/students.html",
+   "prefix": "concordia.ca/jmsb/mba-cfa/students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "MBA in Investment Management",
+   "department": "Steps to get started",
+   "name": "Steps to get started",
+   "url": "https://www.concordia.ca/jmsb/mba-cfa/get-started.html",
+   "prefix": "concordia.ca/jmsb/mba-cfa/get-started/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty & research",
+   "department": "Research clusters",
+   "name": "Research clusters",
+   "url": "https://www.concordia.ca/jmsb/research/clusters.html",
+   "prefix": "concordia.ca/jmsb/research/clusters/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty & research",
+   "department": "Research centres",
+   "name": "Research centres",
+   "url": "https://www.concordia.ca/jmsb/research/centres.html",
+   "prefix": "concordia.ca/jmsb/research/centres/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Faculty & research",
+   "department": "Chairs and professorships",
+   "name": "Chairs and professorships",
+   "url": "https://www.concordia.ca/jmsb/research/chairs.html",
+   "prefix": "concordia.ca/jmsb/research/chairs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson Perspectives",
+   "department": "All topics",
+   "name": "All topics",
+   "url": "https://www.concordia.ca/jmsb/perspectives/topics.html",
+   "prefix": "concordia.ca/jmsb/perspectives/topics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson Perspectives",
+   "department": "Submissions",
+   "name": "Submissions",
+   "url": "https://www.concordia.ca/jmsb/perspectives/submissions.html",
+   "prefix": "concordia.ca/jmsb/perspectives/submissions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson Perspectives",
+   "department": "Case publications",
+   "name": "Case publications",
+   "url": "https://www.concordia.ca/jmsb/perspectives/case-publications.html",
+   "prefix": "concordia.ca/jmsb/perspectives/case-publications/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson Perspectives",
+   "department": "More research insights",
+   "name": "More research insights",
+   "url": "https://www.concordia.ca/jmsb/perspectives/research-insights.html",
+   "prefix": "concordia.ca/jmsb/perspectives/research-insights/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson Perspectives",
+   "department": "More conversation pieces",
+   "name": "More conversation pieces",
+   "url": "https://www.concordia.ca/jmsb/perspectives/conversations.html",
+   "prefix": "concordia.ca/jmsb/perspectives/conversations/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "John Molson Perspectives",
+   "department": "More research releases",
+   "name": "More research releases",
+   "url": "https://www.concordia.ca/jmsb/perspectives/research-releases.html",
+   "prefix": "concordia.ca/jmsb/perspectives/research-releases/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Student life & services",
+   "department": "Services for students",
+   "name": "Services for students",
+   "url": "https://www.concordia.ca/jmsb/services/for-students.html",
+   "prefix": "concordia.ca/jmsb/services/for-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Student life & services",
+   "department": "Community Service Initiative",
+   "name": "Community Service Initiative",
+   "url": "https://www.concordia.ca/jmsb/services/community-service-initiative.html",
+   "prefix": "concordia.ca/jmsb/services/community-service-initiative/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Student life & services",
+   "department": "Case competitions",
+   "name": "Case competitions",
+   "url": "https://www.concordia.ca/jmsb/services/competitions.html",
+   "prefix": "concordia.ca/jmsb/services/competitions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Student life & services",
+   "department": "Spaces & services",
+   "name": "Spaces & services",
+   "url": "https://www.concordia.ca/jmsb/services/facilities.html",
+   "prefix": "concordia.ca/jmsb/services/facilities/"
+  }
+ ],
+ "scannedUnits": 50,
+ "aiUrlsInUnits": 4,
+ "candidates": [
+  {
+   "url": "https://www.concordia.ca/it/ai/tools.html",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "John Molson School of Business",
+    "department": "IT services",
+    "name": "IT services",
+    "url": "https://www.concordia.ca/it.html",
+    "prefix": "concordia.ca/it/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.concordia.ca/it/ai/tools.html",
+   "kind": "html",
+   "title": "Generative Artificial Intelligence (GenAI) tools at Concordia | IT Services - Concordia University",
+   "textLength": 4449,
+   "aiMentions": 43,
+   "policyWords": 12,
+   "text": "Generative Artificial Intelligence (GenAI) tools at Concordia\nConcordia is committed to the responsible, ethical and secure use of generative AI (GenAI). Instructional and Information Technology Services (IITS) ensures that all GenAI tools deployed at the university meet rigorous standards for security, privacy, accessibility and legal compliance.\nOverview\nThis page provides an overview of the GenAI tools currently approved for use at Concordia. When using GenAI tools, members of the Concordia community are expected to adhere to Concordia's policies and guidelines , including those related to information security , privacy , and academic integrity .\nGenAI tools at Concordia\nMicrosoft Copilot Chat (Basic) Approved\nMicrosoft Copilot Chat is a generative AI assistant available to all Concordia faculty, staff and students through their university Microsoft 365 account . This basic, web-based version of Microsoft Copilot can be used for productivity and experimentation.\nCopilot Chat is our recommended generative AI tool for university-related work. When you sign in with your Concordia account, Microsoft’s enterprise data protection protects your prompts and responses, and Microsoft doesn’t use them to train its AI models . Free consumer AI tools don’t offer these protections. Don’t sign in with a personal Microsoft account (for example, Hotmail, Outlook or Live), which isn’t protected in the same way.\nWhen signed in with your Concordia account, you may use data classified up to Class 4 (restricted). Use extreme caution with sensitive personal information, such as Social Insurance Numbers (SINs), banking details, biometric identifiers and health information. Use it only for the purposes for which it was collected and in accordance with the Policy Regarding the Protection of Personal Information and Access to Information (SG-9) . Never enter non-public university data or personal information about students, staff or other constituents when signed in with a personal Microsoft account.\nAs with any generative AI tool, review Copilot’s responses for accuracy before relying on them.\nLearn more about Copilot Chat in the IT Service Catalog:\nFor students\nFor faculty and staff\nOllama Approved\nOpen models support open research. Ollama lets you run open models securely on a personal computer. Using large language models (LLMs) for research and development is allowed, including contained demos, local experiments, and model evaluation and benchmarking. Integrating LLMs with a virtual assistant is not permitted.\nChatGPT, Google Gemini , Claude, Perplexity and other virtual assistants (agents) leveraging generative AI  Not provided\nIITS does not provide licences for these GenAI tools and agents. Individual use for productivity and experimentation is permitted, provided it also complies with Concordia's policies and guidelines .\nMicrosoft 365 Copilot (Premium) Not provided\nThe Premium version is different from the Copilot chat. Concordia does not currently provide licences for this premium version of Microsoft 365 Copilot which is deeply integrated into Microsoft 365 software, but is investigating a secure and equitable access strategy.\nThis licence includes access to Copilot for Teams, Word, Outlook, PowerPoint, Excel, and other Microsoft 365 apps.\nDeepSeek Prohibited\nCannot be used on university networks, computing devices, or in conjunction with university data.\nAccuracy and responsibility\nAs with any generative AI tool, review and verify AI-generated content before using it. Responses may contain inaccuracies, omissions or content that requires additional fact-checking.\nBefore relying on a response:\nCheck facts, figures, dates and names against reliable sources.\nConfirm that any cited sources, quotations or links actually exist and say what the response claims.\nLook for missing context or perspectives.\nYou remain responsible for the accuracy of anything you use or share.\nLearn more\nAI guidance and resources for students, faculty and staff are available on the Library's AI Resources Hub .\nQuestions or feedback?\nConcordia aims to foster an environment where AI is used securely, responsibly, ethically, and in alignment with compliance requirements, institutional values, and national standards.\nFor questions or input on the use of GenAI at Concordia, contact:\nCaroline Santos\nDirector, Strategic AI Integration & Data Management\nConcordia AI Advisory Group Member\ncaroline.santos@concordia.ca"
+  },
+  {
+   "url": "https://www.concordia.ca/students/success/learning-support/resources/writing/suggestions-using-gen-ai-academic-writing.html",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "John Molson School of Business",
+    "department": "Student Hub",
+    "name": "Student Hub",
+    "url": "https://www.concordia.ca/students.html",
+    "prefix": "concordia.ca/students/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://www.concordia.ca/students/success/learning-support/resources/writing/suggestions-using-gen-ai-academic-writing.html",
+   "kind": "html",
+   "title": "Suggestions for using GenAI in academic writing | Student Success Centre - Concordia University",
+   "textLength": 4331,
+   "aiMentions": 34,
+   "policyWords": 15,
+   "text": "Suggestions for using Generative AI in academic writing\nBack to handouts page\nOn this page\nFollow your professor's instructions\nPermission and attribution\nUse GenAI carefully and critically\nGenerative Artificial Intelligence tools (GenAI) like Chat GPT have become increasingly popular among students for their ability to assist with academic writing in research, drafting and editing. It’s essential to use these tools ethically and in accordance with the principles of academic integrity, as defined by Concordia's Academic Code of Conduct .\nThe Student Learning Services team has developed the suggestions below to ensure that your use of GenAI supports your learning, stimulates your ability to think critically and adheres to academic integrity standards. By following these guidelines, you can enhance your writing while maintaining your authorship of your academic work.\nA useful framework to consider when thinking about the boundaries of GenAI is collaboration on assignments. While working with others can be an opportunity to develop and expand your ideas or refine your text, some assignments are intended to be completed applying only your knowledge. Unauthorized collaboration is an academic offense.\nThink of GenAI as a collaborator. It’s up to your professor how much collaboration is acceptable on each assignment so they can fairly and accurately evaluate your work.\nFollow your professor’s instructions\nSome professors may allow or encourage you to use GenAI for your assignments, while others may not. If the instructor does not mention the use of GenAI on their syllabus, ask if you are permitted to use it for your assignments, and in what capacity.\nYour professor might specify at what stage of an assignment you can use GenAI (for brainstorming, drafting or editing, for example), how much AI-generated content is acceptable, or which specific assignments it is allowed for. Do not assume it is allowed if your professor does not mention it. Always read instructions carefully and ask your professor if you need clarification.\nIf you cannot openly tell your professor that you used GenAI for your writing, then you should not use it.\nPermission and attribution\nUsing GenAI without permission or failing to clearly attribute or cite the AI-generated work, you risk being faced with an accusation of plagiarism . If you are permitted to use these types of generative tools for your academic work, you must cite them.\nCite GenAI in APA\nCite GenAI in MLA\nCheck the Concordia Library for more citation styles.\nSimply stating that you used AI does not show your professors how you used it. Some professors might provide additional instructions for demonstrating how you used GenAI and incorporated AI generated content.\nFor example, professors might ask for an appendix documenting your process or ask you to specify which parts of the text incorporated AI generated content. Explaining how you used GenAI can be an opportunity to reflect on and refine your process and further demonstrate your knowledge to your professors.\nIf you are permitted, use AI carefully and critically\nYou need a basis of understanding of your course content to assess whether the AI-generated content is helpful and relevant. Do your course readings, engage in lectures and make sure you thoroughly understand your assignment instructions. Knowing more about your topic will also allow you to prompt AI effectively and specifically, ensuring your work connects with course content and is not overly general.\nBe careful about the information you gather from GenAI; the Library has Critical Toolkit for Navigating Information you should review before simply using AI-generated content.\nEducate yourself about GenAI, its uses and its pitfalls. The Library's Quick Things for Digital Knowledge is a great place to start. The better informed you are, the more skillfully you can use AI to support your work rather than replacing your own thinking process.\nDo not share any sensitive or confidential data or research materials with GenAI. Familiarize yourself with the terms and conditions of the platform that you are using.\nTrust that your ideas are interesting and important, with GenAI as a tool to explore them further. Your writing should demonstrate original thought and effort and you should be able to explain and discuss your work."
+  }
+ ]
+}

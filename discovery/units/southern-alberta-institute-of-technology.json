@@ -1,0 +1,242 @@
+{
+ "institution": "Southern Alberta Institute of Technology",
+ "province": "Alberta",
+ "base": "https://www.sait.ca/",
+ "requests": 61,
+ "directoryPages": [
+  "https://www.sait.ca/",
+  "https://www.sait.ca/about-sait/academic-integrity/non-academic-conduct-for-faculty-and-staff",
+  "https://www.sait.ca/about-sait/academic-integrity/academic-conduct-for-faculty-and-staff",
+  "https://www.sait.ca/sait-schools/school-of-transportation",
+  "https://www.sait.ca/sait-schools/school-of-manufacturing-and-automation/school-of-manufacturing-and-automation-directory",
+  "https://www.sait.ca/sait-schools/school-of-manufacturing-and-automation",
+  "https://www.sait.ca/sait-schools/school-of-hospitality-and-tourism",
+  "https://www.sait.ca/sait-schools/school-of-health-and-public-safety",
+  "https://www.sait.ca/sait-schools/macphail-school-of-energy/macphail-school-directory",
+  "https://www.sait.ca/sait-schools/macphail-school-of-energy",
+  "https://www.sait.ca/sait-schools/school-of-construction/school-of-construction-directory",
+  "https://www.sait.ca/sait-schools/school-of-construction",
+  "https://www.sait.ca/sait-schools/school-of-business/school-of-business-directory"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/index",
+   "prefix": "sait.ca/sait-schools/school-of-business/index/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Construction",
+   "department": "",
+   "name": "School of Construction",
+   "url": "https://www.sait.ca/sait-schools/school-of-construction/index",
+   "prefix": "sait.ca/sait-schools/school-of-construction/index/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health and Public Safety",
+   "department": "",
+   "name": "School of Health and Public Safety",
+   "url": "https://www.sait.ca/sait-schools/school-of-health-and-public-safety/index",
+   "prefix": "sait.ca/sait-schools/school-of-health-and-public-safety/index/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Hospitality and Tourism",
+   "department": "",
+   "name": "School of Hospitality and Tourism",
+   "url": "https://www.sait.ca/sait-schools/school-of-hospitality-and-tourism/index",
+   "prefix": "sait.ca/sait-schools/school-of-hospitality-and-tourism/index/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Manufacturing and Automation",
+   "department": "",
+   "name": "School of Manufacturing and Automation",
+   "url": "https://www.sait.ca/sait-schools/school-of-manufacturing-and-automation/index",
+   "prefix": "sait.ca/sait-schools/school-of-manufacturing-and-automation/index/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Transportation",
+   "department": "",
+   "name": "School of Transportation",
+   "url": "https://www.sait.ca/sait-schools/school-of-transportation/index",
+   "prefix": "sait.ca/sait-schools/school-of-transportation/index/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health and Public Safety's Life Saver Award",
+   "department": "",
+   "name": "School of Health and Public Safety's Life Saver Award",
+   "url": "https://www.sait.ca/assets/documents/sait-schools/school-of-health-and-public-safety/hps-lifesaver-form.pdf",
+   "prefix": "sait.ca/assets/documents/sait-schools/school-of-health-and-public-safety/hps-lifesaver-form.pdf/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://www.sait.ca/sait-schools/school-of-business",
+   "prefix": "sait.ca/sait-schools/school-of-business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "SAIT Donors: Real Futures",
+   "name": "SAIT Donors: Real Futures",
+   "url": "https://www.sait.ca/donors/index.html",
+   "prefix": "sait.ca/donors/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Search sait.ca",
+   "name": "Search sait.ca",
+   "url": "https://www.sait.ca/search",
+   "prefix": "sait.ca/search/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Business and Leadership",
+   "name": "Business and Leadership",
+   "url": "https://www.sait.ca/programs-and-courses?areaofinterest=businessAndLeadership",
+   "prefix": "sait.ca/programs-and-courses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Student for a Day Program",
+   "name": "Student for a Day Program",
+   "url": "https://www.sait.ca/programs-and-courses/student-for-a-day",
+   "prefix": "sait.ca/programs-and-courses/student-for-a-day/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Indigenous Pathways Program",
+   "name": "Indigenous Pathways Program",
+   "url": "https://www.sait.ca/indigenous-community/specialized-programs/indigenous-pathways-program",
+   "prefix": "sait.ca/indigenous-community/specialized-programs/indigenous-pathways-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Foundational Learning Assistance Program",
+   "name": "Foundational Learning Assistance Program",
+   "url": "https://www.sait.ca/tuition-and-financial-aid/foundational-learning-program",
+   "prefix": "sait.ca/tuition-and-financial-aid/foundational-learning-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Property and Liability Insurance Program",
+   "name": "Property and Liability Insurance Program",
+   "url": "https://www.sait.ca/student-life/housing/property-and-liability-insurance-program",
+   "prefix": "sait.ca/student-life/housing/property-and-liability-insurance-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Early Support Program",
+   "name": "Early Support Program",
+   "url": "https://www.sait.ca/student-life/student-resources/issues-and-appeals/early-support",
+   "prefix": "sait.ca/student-life/student-resources/issues-and-appeals/early-support/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Process Operations Program",
+   "name": "Process Operations Program",
+   "url": "https://www.sait.ca/sait-schools/macphail-school-of-energy/process-operations-programs",
+   "prefix": "sait.ca/sait-schools/macphail-school-of-energy/process-operations-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Patient Partnership Program",
+   "name": "Patient Partnership Program",
+   "url": "https://www.sait.ca/sait-schools/school-of-health-and-public-safety/patient-partnership-program",
+   "prefix": "sait.ca/sait-schools/school-of-health-and-public-safety/patient-partnership-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Women in Skilled Trades Retention Program",
+   "name": "Women in Skilled Trades Retention Program",
+   "url": "https://www.sait.ca/about-sait/community-and-belonging/women-in-skilled-trades-retention-program",
+   "prefix": "sait.ca/about-sait/community-and-belonging/women-in-skilled-trades-retention-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Website Feedback",
+   "name": "Website Feedback",
+   "url": "https://www.sait.ca/website-feedback",
+   "prefix": "sait.ca/website-feedback/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Academic Advising",
+   "name": "Academic Advising",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/school-of-business-academic-advising",
+   "prefix": "sait.ca/sait-schools/school-of-business/school-of-business-academic-advising/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Accounting and Finance Programs",
+   "name": "Accounting and Finance Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/accounting-finance-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/accounting-finance-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Human Resource Management Programs",
+   "name": "Human Resource Management Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/human-resource-management-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/human-resource-management-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Leadership and Coaching Programs",
+   "name": "Leadership and Coaching Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/leadership-coaching-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/leadership-coaching-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Office and Administration Programs",
+   "name": "Office and Administration Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/office-administration-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/office-administration-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Supply Chain Programs",
+   "name": "Supply Chain Programs",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/supply-chain-programs",
+   "prefix": "sait.ca/sait-schools/school-of-business/supply-chain-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "School Directory",
+   "name": "School Directory",
+   "url": "https://www.sait.ca/sait-schools/school-of-business/school-of-business-directory",
+   "prefix": "sait.ca/sait-schools/school-of-business/school-of-business-directory/"
+  }
+ ],
+ "scannedUnits": 21,
+ "aiUrlsInUnits": 1,
+ "candidates": []
+}

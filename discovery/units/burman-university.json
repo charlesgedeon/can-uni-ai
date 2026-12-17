@@ -1,0 +1,275 @@
+{
+ "institution": "Burman University",
+ "province": "Alberta",
+ "base": "https://www.burmanu.ca/",
+ "requests": 79,
+ "directoryPages": [
+  "https://www.burmanu.ca/",
+  "https://www.burmanu.ca/news/2026-08-28/new-publication-burman-psychology-faculty",
+  "https://www.burmanu.ca/academics",
+  "https://www.burmanu.ca/facultyportal",
+  "https://myportal.burmanu.ca/faculty/login.asp",
+  "https://www.burmanu.ca/faculty-staff"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Business",
+   "department": "",
+   "name": "Business",
+   "url": "https://www.burmanu.ca/business",
+   "prefix": "burmanu.ca/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Certificate in Business Administration",
+   "department": "",
+   "name": "Certificate in Business Administration",
+   "url": "https://www.burmanu.ca/certificate-business-administration",
+   "prefix": "burmanu.ca/certificate-business-administration/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Diploma in Business Management",
+   "department": "",
+   "name": "Diploma in Business Management",
+   "url": "https://www.burmanu.ca/diploma-business-management",
+   "prefix": "burmanu.ca/diploma-business-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Dates & Deadlines",
+   "name": "Dates & Deadlines",
+   "url": "https://www.burmanu.ca/academicdates",
+   "prefix": "burmanu.ca/academicdates/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Financial Information",
+   "name": "Financial Information",
+   "url": "https://www.burmanu.ca/studentfinancialservices",
+   "prefix": "burmanu.ca/studentfinancialservices/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Registrar",
+   "name": "Registrar",
+   "url": "https://www.burmanu.ca/registraradmissionservices",
+   "prefix": "burmanu.ca/registraradmissionservices/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Life at Burman",
+   "name": "Life at Burman",
+   "url": "https://www.burmanu.ca/life",
+   "prefix": "burmanu.ca/life/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Viewbook",
+   "name": "Viewbook",
+   "url": "https://www.burmanu.ca/viewbook",
+   "prefix": "burmanu.ca/viewbook/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Residence Halls",
+   "name": "Residence Halls",
+   "url": "https://www.burmanu.ca/residence",
+   "prefix": "burmanu.ca/residence/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Athletics",
+   "name": "Athletics",
+   "url": "https://www.burmanu.ca/athletics",
+   "prefix": "burmanu.ca/athletics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "A-Z Index",
+   "name": "A-Z Index",
+   "url": "https://www.burmanu.ca/a-z",
+   "prefix": "burmanu.ca/a-z/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Community",
+   "name": "Community",
+   "url": "https://www.burmanu.ca/community",
+   "prefix": "burmanu.ca/community/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Parents",
+   "name": "Parents",
+   "url": "https://www.burmanu.ca/parents",
+   "prefix": "burmanu.ca/parents/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Request a transcript",
+   "name": "Request a transcript",
+   "url": "https://www.burmanu.ca/transcriptrequest",
+   "prefix": "burmanu.ca/transcriptrequest/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Campus Directory",
+   "name": "Campus Directory",
+   "url": "https://www.burmanu.ca/directory",
+   "prefix": "burmanu.ca/directory/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Campus Map",
+   "name": "Campus Map",
+   "url": "https://www.burmanu.ca/campus-map",
+   "prefix": "burmanu.ca/campus-map/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Transportation",
+   "name": "Transportation",
+   "url": "https://www.burmanu.ca/transportation",
+   "prefix": "burmanu.ca/transportation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Human Resources",
+   "name": "Human Resources",
+   "url": "https://www.burmanu.ca/humanresources",
+   "prefix": "burmanu.ca/humanresources/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Campus Calendar",
+   "name": "Campus Calendar",
+   "url": "https://www.burmanu.ca/campuscalendar",
+   "prefix": "burmanu.ca/campuscalendar/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Faculty Web Services",
+   "name": "Faculty Web Services",
+   "url": "https://www.burmanu.ca/facultyportal",
+   "prefix": "burmanu.ca/facultyportal/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "IT Help Desk",
+   "name": "IT Help Desk",
+   "url": "https://helpdesk.burmanu.ca/",
+   "prefix": "helpdesk.burmanu.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "See more",
+   "name": "See more",
+   "url": "https://www.burmanu.ca/faculty-staff",
+   "prefix": "burmanu.ca/faculty-staff/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Student Services",
+   "name": "Student Services",
+   "url": "https://www.burmanu.ca/studentservices",
+   "prefix": "burmanu.ca/studentservices/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Information Technology",
+   "name": "Information Technology",
+   "url": "https://www.burmanu.ca/informationtechnology",
+   "prefix": "burmanu.ca/informationtechnology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Password Change",
+   "name": "Password Change",
+   "url": "https://www.burmanu.ca/password",
+   "prefix": "burmanu.ca/password/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Student Success Centre",
+   "name": "Student Success Centre",
+   "url": "https://www.burmanu.ca/sakalastudentsuccess",
+   "prefix": "burmanu.ca/sakalastudentsuccess/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "PE Centre",
+   "name": "PE Centre",
+   "url": "https://www.burmanu.ca/pecentre",
+   "prefix": "burmanu.ca/pecentre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Security",
+   "name": "Security",
+   "url": "https://www.burmanu.ca/security",
+   "prefix": "burmanu.ca/security/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Request Info",
+   "name": "Request Info",
+   "url": "https://www.burmanu.ca/inforequest",
+   "prefix": "burmanu.ca/inforequest/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business",
+   "department": "Business Speaker Series",
+   "name": "Business Speaker Series",
+   "url": "https://www.burmanu.ca/speakerseries",
+   "prefix": "burmanu.ca/speakerseries/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business Advisory Board",
+   "department": "",
+   "name": "School of Business Advisory Board",
+   "url": "https://www.burmanu.ca/schoolofbusiness/advisoryboard",
+   "prefix": "burmanu.ca/schoolofbusiness/advisoryboard/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Certificate in Business Administration",
+   "department": "Entrepreneurship Micro-Credentials",
+   "name": "Entrepreneurship Micro-Credentials",
+   "url": "https://www.burmanu.ca/entrepreneurship",
+   "prefix": "burmanu.ca/entrepreneurship/"
+  }
+ ],
+ "scannedUnits": 31,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

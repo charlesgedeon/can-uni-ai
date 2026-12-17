@@ -1,0 +1,13 @@
+{
+ "institution": "The King’s University",
+ "province": "Alberta",
+ "base": "https://www.kingsu.ca/",
+ "requests": 34,
+ "directoryPages": [
+  "https://www.kingsu.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

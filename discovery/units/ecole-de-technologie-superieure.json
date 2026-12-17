@@ -1,0 +1,14 @@
+{
+ "institution": "École de technologie supérieure",
+ "province": "Quebec",
+ "base": "https://www.etsmtl.ca/",
+ "requests": 34,
+ "directoryPages": [
+  "https://www.etsmtl.ca/",
+  "https://www.etsmtl.ca/etudier-a-lets/departements"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

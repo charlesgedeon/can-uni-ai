@@ -1,0 +1,13 @@
+{
+ "institution": "Institut national de la recherche scientifique",
+ "province": "Quebec",
+ "base": "https://inrs.ca/",
+ "requests": 46,
+ "directoryPages": [
+  "https://inrs.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

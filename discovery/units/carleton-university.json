@@ -1,0 +1,736 @@
+{
+ "institution": "Carleton University",
+ "province": "Ontario",
+ "base": "https://carleton.ca/",
+ "requests": 286,
+ "directoryPages": [
+  "https://carleton.ca/",
+  "https://carleton.ca/academics/",
+  "https://cufed.carleton.ca/adfs/oauth2/authorize?scope=openid%20email%20profile&resource=bfcfb991-13f6-4f57-982a-7f54ad7f5569&state=eyJjc3JmIjoiNzIxZGU4ZWMzMDBlZTU1N2MxMDU5YTgyMTkyNWQzNGMiLCJyZWRpcmVjdCI6Imh0dHBzOlwvXC9pLmNhcmxldG9uLmNhXC8iLCJvcmlnaW4iOiJodHRwczpcL1wvaS5jYXJsZXRvbi5jYVwvd3AtbG9naW4ucGhwIn0%3D&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fi.carleton.ca%2Fwp-login.php&client_id=51d20bf6-68d3-4a18-969b-835db103234d",
+  "https://carleton.ca/academics/departments/",
+  "https://carleton.ca/directories/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts and Social Sciences Homepage",
+   "department": "",
+   "name": "Faculty of Arts and Social Sciences Homepage",
+   "url": "http://carleton.ca/fass/",
+   "prefix": "carleton.ca/fass/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of English Language and Literature",
+   "name": "Department of English Language and Literature",
+   "url": "http://carleton.ca/english/",
+   "prefix": "carleton.ca/english/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of French",
+   "name": "Department of French",
+   "url": "http://carleton.ca/french/",
+   "prefix": "carleton.ca/french/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Geography and Environmental Studies",
+   "name": "Department of Geography and Environmental Studies",
+   "url": "http://carleton.ca/geography/",
+   "prefix": "carleton.ca/geography/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of History",
+   "name": "Department of History",
+   "url": "http://carleton.ca/history/",
+   "prefix": "carleton.ca/history/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Philosophy",
+   "name": "Department of Philosophy",
+   "url": "http://carleton.ca/philosophy/",
+   "prefix": "carleton.ca/philosophy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Psychology",
+   "name": "Department of Psychology",
+   "url": "http://carleton.ca/psychology/",
+   "prefix": "carleton.ca/psychology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Sociology and Anthropology",
+   "name": "Department of Sociology and Anthropology",
+   "url": "http://carleton.ca/socanth/",
+   "prefix": "carleton.ca/socanth/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Cognitive Science",
+   "name": "Department of Cognitive Science",
+   "url": "http://carleton.ca/ics/",
+   "prefix": "carleton.ca/ics/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Canadian Studies",
+   "department": "",
+   "name": "School of Canadian Studies",
+   "url": "http://carleton.ca/canadianstudies/",
+   "prefix": "carleton.ca/canadianstudies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Linguistics and Language Studies",
+   "department": "",
+   "name": "School of Linguistics and Language Studies",
+   "url": "http://carleton.ca/slals/",
+   "prefix": "carleton.ca/slals/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering and Design Homepage",
+   "department": "",
+   "name": "Faculty of Engineering and Design Homepage",
+   "url": "http://carleton.ca/engineering-design/",
+   "prefix": "carleton.ca/engineering-design/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Civil and Environmental Engineering",
+   "name": "Department of Civil and Environmental Engineering",
+   "url": "http://carleton.ca/cee/",
+   "prefix": "carleton.ca/cee/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Electronics",
+   "name": "Department of Electronics",
+   "url": "http://carleton.ca/doe",
+   "prefix": "carleton.ca/doe/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Mechanical and Aerospace Engineering",
+   "name": "Department of Mechanical and Aerospace Engineering",
+   "url": "http://carleton.ca/mae/",
+   "prefix": "carleton.ca/mae/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Systems and Computer Engineering",
+   "name": "Department of Systems and Computer Engineering",
+   "url": "http://sce.carleton.ca/dept/sce.php",
+   "prefix": "sce.carleton.ca/dept/sce/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Public and Global Affairs Homepage",
+   "department": "",
+   "name": "Faculty of Public and Global Affairs Homepage",
+   "url": "http://carleton.ca/fpa/",
+   "prefix": "carleton.ca/fpa/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Economics",
+   "name": "Department of Economics",
+   "url": "http://carleton.ca/economics/",
+   "prefix": "carleton.ca/economics/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Law and Legal Studies",
+   "name": "Department of Law and Legal Studies",
+   "url": "http://carleton.ca/law/",
+   "prefix": "carleton.ca/law/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Political Science",
+   "name": "Department of Political Science",
+   "url": "http://carleton.ca/polisci/",
+   "prefix": "carleton.ca/polisci/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Journalism and Communication",
+   "department": "",
+   "name": "School of Journalism and Communication",
+   "url": "http://carleton.ca/sjc/",
+   "prefix": "carleton.ca/sjc/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Public Policy and Administration",
+   "department": "",
+   "name": "School of Public Policy and Administration",
+   "url": "http://carleton.ca/sppa/",
+   "prefix": "carleton.ca/sppa/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Social Work",
+   "department": "",
+   "name": "School of Social Work",
+   "url": "http://carleton.ca/socialwork/",
+   "prefix": "carleton.ca/socialwork/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science Homepage",
+   "department": "",
+   "name": "Faculty of Science Homepage",
+   "url": "https://science.carleton.ca/",
+   "prefix": "science.carleton.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Biology",
+   "name": "Department of Biology",
+   "url": "https://carleton.ca/biology/",
+   "prefix": "carleton.ca/biology/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Chemistry",
+   "name": "Department of Chemistry",
+   "url": "https://carleton.ca/chemistry/",
+   "prefix": "carleton.ca/chemistry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Earth Sciences",
+   "name": "Department of Earth Sciences",
+   "url": "https://earthsci.carleton.ca/",
+   "prefix": "earthsci.carleton.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Health Sciences",
+   "name": "Department of Health Sciences",
+   "url": "https://carleton.ca/healthsciences/",
+   "prefix": "carleton.ca/healthsciences/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Neuroscience",
+   "name": "Department of Neuroscience",
+   "url": "https://neuroscience.carleton.ca/",
+   "prefix": "neuroscience.carleton.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Physics",
+   "name": "Department of Physics",
+   "url": "https://physics.carleton.ca/",
+   "prefix": "physics.carleton.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Computer Science",
+   "department": "",
+   "name": "School of Computer Science",
+   "url": "https://scs.carleton.ca/",
+   "prefix": "scs.carleton.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Mathematics and Statistics",
+   "department": "",
+   "name": "School of Mathematics and Statistics",
+   "url": "https://carleton.ca/math/",
+   "prefix": "carleton.ca/math/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "College of the Humanities",
+   "department": "",
+   "name": "College of the Humanities",
+   "url": "https://carleton.ca/chum/",
+   "prefix": "carleton.ca/chum/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://carleton.ca/science/",
+   "prefix": "carleton.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business, The Sprott",
+   "department": "",
+   "name": "School of Business, The Sprott",
+   "url": "https://sprott.carleton.ca/",
+   "prefix": "sprott.carleton.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "",
+   "name": "Clayton H. Riddell Graduate Program in Political Management",
+   "url": "https://carleton.ca/politicalmanagement/",
+   "prefix": "carleton.ca/politicalmanagement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Bachelor of Accounting",
+   "name": "Bachelor of Accounting",
+   "url": "https://sprott.carleton.ca/bachelor-of-accounting/",
+   "prefix": "sprott.carleton.ca/bachelor-of-accounting/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Bachelor of Commerce",
+   "name": "Bachelor of Commerce",
+   "url": "https://sprott.carleton.ca/bachelor-of-commerce/",
+   "prefix": "sprott.carleton.ca/bachelor-of-commerce/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Bachelor of Entrepreneurship",
+   "name": "Bachelor of Entrepreneurship",
+   "url": "https://sprott.carleton.ca/bachelor-of-entrepreneurship/",
+   "prefix": "sprott.carleton.ca/bachelor-of-entrepreneurship/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Minors",
+   "name": "Minors",
+   "url": "https://sprott.carleton.ca/minors/",
+   "prefix": "sprott.carleton.ca/minors/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Post-Baccalaureate Diploma in Accounting",
+   "name": "Post-Baccalaureate Diploma in Accounting",
+   "url": "https://sprott.carleton.ca/accounting-diploma/",
+   "prefix": "sprott.carleton.ca/accounting-diploma/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Professional MBA",
+   "name": "Professional MBA",
+   "url": "https://sprott.carleton.ca/pmba/",
+   "prefix": "sprott.carleton.ca/pmba/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Online MBA",
+   "name": "Online MBA",
+   "url": "https://onlinessb.carleton.ca/",
+   "prefix": "onlinessb.carleton.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "MBA Shanghai",
+   "name": "MBA Shanghai",
+   "url": "https://sprott.carleton.ca/mba-shanghai/",
+   "prefix": "sprott.carleton.ca/mba-shanghai/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Master of Accounting",
+   "name": "Master of Accounting",
+   "url": "https://sprott.carleton.ca/macc/",
+   "prefix": "sprott.carleton.ca/macc/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Master of Finance",
+   "name": "Master of Finance",
+   "url": "https://sprott.carleton.ca/mfin/",
+   "prefix": "sprott.carleton.ca/mfin/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Technology Innovation Management",
+   "name": "Technology Innovation Management",
+   "url": "https://carleton.ca/tim/",
+   "prefix": "carleton.ca/tim/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Graduate Research Programs",
+   "name": "Graduate Research Programs",
+   "url": "https://sprott.carleton.ca/graduate-research-programs/",
+   "prefix": "sprott.carleton.ca/graduate-research-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "MSc in Management",
+   "name": "MSc in Management",
+   "url": "https://sprott.carleton.ca/msc-in-management/",
+   "prefix": "sprott.carleton.ca/msc-in-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "PhD in Management",
+   "name": "PhD in Management",
+   "url": "https://sprott.carleton.ca/phd-in-management/",
+   "prefix": "sprott.carleton.ca/phd-in-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Sprott Executive Education",
+   "name": "Sprott Executive Education",
+   "url": "https://sprott.carleton.ca/exec-ed/",
+   "prefix": "sprott.carleton.ca/exec-ed/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "About Sprott",
+   "name": "About Sprott",
+   "url": "https://sprott.carleton.ca/about-sprott/",
+   "prefix": "sprott.carleton.ca/about-sprott/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Our People",
+   "name": "Our People",
+   "url": "https://sprott.carleton.ca/our-people/",
+   "prefix": "sprott.carleton.ca/our-people/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "A Capital Location",
+   "name": "A Capital Location",
+   "url": "https://sprott.carleton.ca/our-location/",
+   "prefix": "sprott.carleton.ca/our-location/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "The Nicol Building",
+   "name": "The Nicol Building",
+   "url": "https://sprott.carleton.ca/the-nicol-building/",
+   "prefix": "sprott.carleton.ca/the-nicol-building/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Global Recognition",
+   "name": "Global Recognition",
+   "url": "https://sprott.carleton.ca/global-recognition/",
+   "prefix": "sprott.carleton.ca/global-recognition/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Collaborate with Sprott",
+   "name": "Collaborate with Sprott",
+   "url": "https://sprott.carleton.ca/collaborate-with-sprott/",
+   "prefix": "sprott.carleton.ca/collaborate-with-sprott/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Giving to Sprott",
+   "name": "Giving to Sprott",
+   "url": "https://sprott.carleton.ca/giving-to-sprott/",
+   "prefix": "sprott.carleton.ca/giving-to-sprott/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Employment Opportunities",
+   "name": "Employment Opportunities",
+   "url": "https://sprott.carleton.ca/employment-opportunities/",
+   "prefix": "sprott.carleton.ca/employment-opportunities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Future Student",
+   "name": "Future Student",
+   "url": "https://sprott.carleton.ca/future-students/",
+   "prefix": "sprott.carleton.ca/future-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Current Sprott Student",
+   "name": "Current Sprott Student",
+   "url": "https://sprott.carleton.ca/current-students/",
+   "prefix": "sprott.carleton.ca/current-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Employers",
+   "name": "Employers",
+   "url": "https://sprott.carleton.ca/employers/",
+   "prefix": "sprott.carleton.ca/employers/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Now",
+   "name": "Now",
+   "url": "https://sprott.carleton.ca/undergraduate-programs/",
+   "prefix": "sprott.carleton.ca/undergraduate-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Now",
+   "name": "Now",
+   "url": "https://sprott.carleton.ca/professional-graduate-programs/",
+   "prefix": "sprott.carleton.ca/professional-graduate-programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Learn more!",
+   "name": "Learn more!",
+   "url": "https://sprott.carleton.ca/strategic-plan-2025-2030/",
+   "prefix": "sprott.carleton.ca/strategic-plan-2025-2030/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Contact the Sprott School of Business",
+   "name": "Contact the Sprott School of Business",
+   "url": "https://sprott.carleton.ca/contact-us/",
+   "prefix": "sprott.carleton.ca/contact-us/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Professional Development",
+   "name": "Professional Development",
+   "url": "https://carleton.ca/future-edge/",
+   "prefix": "carleton.ca/future-edge/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Financial Aid",
+   "name": "Financial Aid",
+   "url": "https://carleton.ca/awards/",
+   "prefix": "carleton.ca/awards/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Initiatives",
+   "name": "Initiatives",
+   "url": "https://carleton.ca/cie/",
+   "prefix": "carleton.ca/cie/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Brightspace",
+   "name": "Brightspace",
+   "url": "https://brightspace.carleton.ca/",
+   "prefix": "brightspace.carleton.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Carleton Online",
+   "name": "Carleton Online",
+   "url": "https://carleton.ca/online/",
+   "prefix": "carleton.ca/online/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Housing",
+   "name": "Housing",
+   "url": "https://housing.carleton.ca/",
+   "prefix": "housing.carleton.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Parking",
+   "name": "Parking",
+   "url": "https://carleton.ca/parking/",
+   "prefix": "carleton.ca/parking/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Safety",
+   "name": "Safety",
+   "url": "https://carleton.ca/safety/",
+   "prefix": "carleton.ca/safety/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Dining Services",
+   "name": "Dining Services",
+   "url": "https://dining.carleton.ca/",
+   "prefix": "dining.carleton.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business, The Sprott",
+   "department": "Athletics & Recreation",
+   "name": "Athletics & Recreation",
+   "url": "https://athletics.carleton.ca/",
+   "prefix": "athletics.carleton.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Scholarships and Funding",
+   "name": "Scholarships and Funding",
+   "url": "https://carleton.ca/politicalmanagement/scholarships-and-funding/",
+   "prefix": "carleton.ca/politicalmanagement/scholarships-and-funding/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Program Overview",
+   "name": "Program Overview",
+   "url": "https://carleton.ca/politicalmanagement/welcome-message/",
+   "prefix": "carleton.ca/politicalmanagement/welcome-message/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Non-Degree Students",
+   "name": "Non-Degree Students",
+   "url": "https://carleton.ca/politicalmanagement/nondegree-students/",
+   "prefix": "carleton.ca/politicalmanagement/nondegree-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Course Descriptions",
+   "name": "Course Descriptions",
+   "url": "https://carleton.ca/politicalmanagement/course-descriptions/",
+   "prefix": "carleton.ca/politicalmanagement/course-descriptions/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Practicum",
+   "name": "Practicum",
+   "url": "https://carleton.ca/politicalmanagement/practicum/",
+   "prefix": "carleton.ca/politicalmanagement/practicum/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Frequently Asked Questions",
+   "name": "Frequently Asked Questions",
+   "url": "https://carleton.ca/politicalmanagement/faqs/",
+   "prefix": "carleton.ca/politicalmanagement/faqs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Our People",
+   "name": "Our People",
+   "url": "https://carleton.ca/politicalmanagement/our-people/",
+   "prefix": "carleton.ca/politicalmanagement/our-people/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Testimonials",
+   "name": "Testimonials",
+   "url": "https://carleton.ca/politicalmanagement/testimonials/",
+   "prefix": "carleton.ca/politicalmanagement/testimonials/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Employment Opportunities",
+   "name": "Employment Opportunities",
+   "url": "https://carleton.ca/politicalmanagement/employment-opportunities/",
+   "prefix": "carleton.ca/politicalmanagement/employment-opportunities/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "Arthur Kroeger College",
+   "name": "Arthur Kroeger College",
+   "url": "http://carleton.ca/akcollege/",
+   "prefix": "carleton.ca/akcollege/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Clayton H. Riddell Graduate Program in Political Management",
+   "department": "More info",
+   "name": "More info",
+   "url": "https://carleton.ca/politicalmanagement/apply-here/",
+   "prefix": "carleton.ca/politicalmanagement/apply-here/"
+  }
+ ],
+ "scannedUnits": 53,
+ "aiUrlsInUnits": 13,
+ "candidates": [
+  {
+   "url": "https://carleton.ca/tim/trustworthy-ai-lab/",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "School of Business, The Sprott",
+    "department": "Technology Innovation Management",
+    "name": "Technology Innovation Management",
+    "url": "https://carleton.ca/tim/",
+    "prefix": "carleton.ca/tim/"
+   },
+   "how": "unit page",
+   "anchor": "Trustworthy AI Lab",
+   "status": 200,
+   "finalUrl": "https://carleton.ca/tim/trustworthy-ai-lab/",
+   "kind": "html",
+   "title": "Trustworthy AI Lab - Technology Innovation Management",
+   "textLength": 4769,
+   "aiMentions": 31,
+   "policyWords": 6,
+   "text": "Trustworthy AI Lab\nTable of Contents\n1.\nThe Trustworthy AI Lab @ TIM, Carleton University\n1.1.\nLab Members\n1.2.\nTeaching Activities\n1.3.\nNew Pilot Project: Assessing Trustworthiness of Generative AI Applications in the Context Higher Education\n1.4.\nApproach\nThe Trustworthy AI Lab @ TIM, Carleton University\nThe mission of the Trustworthy AI Lab is to advance AI research, education, policy and best practices to support the adoption of ethical, responsible, mindful, sustainable and trustworthy AI systems and digital technologies in general.\nThe Trustworthy AI Lab is hosted and managed by the Technology Innovation Management Program at Carleton University. It is an interdisciplinary initiative involving multiple international researchers from various disciplines and providing a peer forum for academic and industrial research, value creation projects and applications. In addition, the Lab offers workshops and continuous learning possibilities for citizens, local and regional private entities, professionals, engineers and developers, and students who want to learn more about the ethical and trustworthy use of AI technologies and systems. A key aspect of the Trustworthy AI Lab is the engagement and support of student projects focusing on the evaluation of the trustworthiness of AI systems and digital technologies adopted by external organizations from both the private and public sectors.\nThe Trustworthy AI Lab is affiliated with the Z-Inspection® initiative. It adopts the Z-inspection trustworthiness process in combination with a comprehensive design thinking approach to the assessment of the trustworthiness of real-life AI systems and applications.\nLab Members\nStoyan Tanev , PhD, Associate Professor, TIM Program, Sprott School of Business, Carleton University\nSomaieh Nikpoor , PhD, Adjunct Professor, TIM Program, Sprott School of Business; Lead-AI Strategy and Data Science at the Government of Canada; Certified Z-Inspection Teaching Professional\nTony Bailetti , PhD, Associate Professor, TIM Program, Sprott School of Business, Carleton University\nNuša Fain , PhD, Assistant Professor, TIM Program, Sprott School of Business, Carleton University\nDavid Hudson , PhD, Adjunct Professor, TIM Program, Sprott School of Business; ICT Advisor at Innovation, Science and Economic Development Canada, Ottawa, Ontario, Canada\nRoberto V. Zicari , PhD, Affiliated professor, Yrkeshögskolan Arcada, Helsinki, Finland; Adjunct Professor, Seoul National University, South Korea\nNorm Vinson , PhD, Human-Computer Interaction (HCI) Research Officer at National Research Council Canada\nTeaching Activities\nThe Trustworthy AI Lab members are currently involved in the following educational activities:\nTIMG 5204, Responsible Artificial Intelligence, A summer Masters-level course of the Technology Innovation Management Program structured around the Z-Inspection evaluation framework.\nDesign Thinking for Digital Transformation (DT4DT) – 3 days professional development program for aspiring professionals and managers interested in adopting trustworthy digital technologies in driving digital business transformation initiatives.\nZ-Inspection® is a holistic process used to evaluate the trustworthiness of AI-based technologies at different stages of the AI lifecycle. It focuses, in particular, on the identification and discussion of ethical issues and tensions through the elaboration of socio-technical scenarios. It uses the European Union’s High-Level Expert Group’s (EU HLEG) guidelines for trustworthy AI.\nThe Z-Inspection® process is distributed under the terms and conditions of the Creative Commons (Attribution-Non Commercial-Share Alike CC BY-NC-SA) license.\nZ-Inspection® is listed in the new OECD Catalogue of AI Tools & Metrics\nNew Pilot Project: Assessing Trustworthiness of Generative AI Applications in the Context Higher Education\nThe Trustworthy AI Lab @ TIM, Carleton University is participating in this pilot project of the Z-inspection® initiative which aims at assessing the use of Generative AI in use cases emerging within the context of higher education.\nThis pilot project focuses on assessing the ethical, technical, domain-specific (i.e. higher education) and legal implications of the use of Generative AI-products/services within the university context.\nWe follow the UNESCO guidance for policymakers on AI and education, in particular, the policy recommendation 6: Pilot testing, monitoring and evaluation, and building an evidence base.\nApproach\nWe encourage and support students to adopt the Z-Inspection® process in identifying and engaging with an interdisciplinary team of experts for the sake of assessing the trustworthiness of Generative AI for their specific final Master projects.\nLearn More About The Pilot Project"
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "institution": "University of Regina",
+ "province": "Saskatchewan",
+ "base": "https://www.uregina.ca/",
+ "requests": 98,
+ "directoryPages": [
+  "https://www.uregina.ca/",
+  "https://www.uregina.ca/high-school/guidance-counsellors/index.html",
+  "https://www.uregina.ca/high-school/index.html",
+  "https://cas.cc.uregina.ca/cas/login?service=https%3A%2F%2Fursource.uregina.ca%2Findex.html",
+  "https://www.uregina.ca/academics/faculty-directory.html",
+  "https://www.uregina.ca/academics/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.uregina.ca/arts/",
+   "prefix": "uregina.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.uregina.ca/education/",
+   "prefix": "uregina.ca/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Engineering & Applied Science",
+   "department": "",
+   "name": "Faculty of Engineering & Applied Science",
+   "url": "https://www.uregina.ca/engineering/",
+   "prefix": "uregina.ca/engineering/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies & Research",
+   "url": "https://www.uregina.ca/gradstudies/",
+   "prefix": "uregina.ca/gradstudies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Kinesiology & Health Studies",
+   "department": "",
+   "name": "Faculty of Kinesiology & Health Studies",
+   "url": "https://www.uregina.ca/kinesiology-health-studies/index.html",
+   "prefix": "uregina.ca/kinesiology-health-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Media, Art, and Performance",
+   "department": "",
+   "name": "Faculty of Media, Art, and Performance",
+   "url": "https://www.uregina.ca/media-art-performance/index.html",
+   "prefix": "uregina.ca/media-art-performance/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing",
+   "department": "",
+   "name": "Faculty of Nursing",
+   "url": "https://www.uregina.ca/nursing/",
+   "prefix": "uregina.ca/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.uregina.ca/science/",
+   "prefix": "uregina.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Social Work",
+   "department": "",
+   "name": "Faculty of Social Work",
+   "url": "https://www.uregina.ca/socialwork/",
+   "prefix": "uregina.ca/socialwork/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Hill Levene School of Business",
+   "department": "",
+   "name": "Hill Levene School of Business",
+   "url": "https://www.uregina.ca/hill-levene-business/",
+   "prefix": "uregina.ca/hill-levene-business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "U of R Impact",
+   "name": "U of R Impact",
+   "url": "https://www.uregina.ca/impact/index.html",
+   "prefix": "uregina.ca/impact/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Leadership",
+   "name": "Leadership",
+   "url": "https://www.uregina.ca/university-leadership/index.html",
+   "prefix": "uregina.ca/university-leadership/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Sustainability",
+   "name": "Sustainability",
+   "url": "https://www.uregina.ca/sustainability/index.html",
+   "prefix": "uregina.ca/sustainability/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Costs and Aid",
+   "name": "Costs and Aid",
+   "url": "https://www.uregina.ca/cost-aid/index.html",
+   "prefix": "uregina.ca/cost-aid/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Experience U of R",
+   "name": "Experience U of R",
+   "url": "https://www.uregina.ca/experience/index.html",
+   "prefix": "uregina.ca/experience/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Food Services",
+   "name": "Food Services",
+   "url": "https://www.uregina.ca/foodservices/index.html",
+   "prefix": "uregina.ca/foodservices/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Housing Services",
+   "name": "Housing Services",
+   "url": "https://www.uregina.ca/housing-services/index.html",
+   "prefix": "uregina.ca/housing-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Hospitality Services",
+   "name": "Hospitality Services",
+   "url": "https://www.uregina.ca/hospitality-services/index.html",
+   "prefix": "uregina.ca/hospitality-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "IS Service Desk",
+   "name": "IS Service Desk",
+   "url": "https://www.uregina.ca/is/index.html",
+   "prefix": "uregina.ca/is/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Parking Services",
+   "name": "Parking Services",
+   "url": "https://www.uregina.ca/parking/index.html",
+   "prefix": "uregina.ca/parking/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Protective Services",
+   "name": "Protective Services",
+   "url": "https://www.uregina.ca/protective-services/index.html",
+   "prefix": "uregina.ca/protective-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Discover our Research",
+   "name": "Discover our Research",
+   "url": "https://www.uregina.ca/ur-research/index.html",
+   "prefix": "uregina.ca/ur-research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Office of Indigenous Engagement",
+   "name": "Office of Indigenous Engagement",
+   "url": "https://www.uregina.ca/indigenous-engagement/index.html",
+   "prefix": "uregina.ca/indigenous-engagement/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Camps and Youth",
+   "name": "Camps and Youth",
+   "url": "https://www.uregina.ca/camps/index.html",
+   "prefix": "uregina.ca/camps/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Inspiring Leadership Forum",
+   "name": "Inspiring Leadership Forum",
+   "url": "https://www.uregina.ca/inspiringleadership/index.html",
+   "prefix": "uregina.ca/inspiringleadership/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Adult Students",
+   "name": "Adult Students",
+   "url": "https://www.uregina.ca/adult-learners/index.html",
+   "prefix": "uregina.ca/adult-learners/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "HS Students",
+   "name": "HS Students",
+   "url": "https://www.uregina.ca/high-school/index.html",
+   "prefix": "uregina.ca/high-school/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "International Students",
+   "name": "International Students",
+   "url": "https://www.uregina.ca/ur-international/index.html",
+   "prefix": "uregina.ca/ur-international/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Transfer Students",
+   "name": "Transfer Students",
+   "url": "https://www.uregina.ca/transfer/index.html",
+   "prefix": "uregina.ca/transfer/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Paul J. Hill School of Business",
+   "name": "Paul J. Hill School of Business",
+   "url": "https://www.uregina.ca/hill-levene-business/hill-home/index.html",
+   "prefix": "uregina.ca/hill-levene-business/hill-home/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "Hill Levene School of Business",
+   "department": "",
+   "name": "Kenneth Levene Graduate School of Business",
+   "url": "https://www.uregina.ca/hill-levene-business/levene-home/index.html",
+   "prefix": "uregina.ca/hill-levene-business/levene-home/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "opportunities",
+   "name": "opportunities",
+   "url": "https://www.uregina.ca/hill-levene-business/business-collision/index.html",
+   "prefix": "uregina.ca/hill-levene-business/business-collision/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "View",
+   "name": "View",
+   "url": "https://www.uregina.ca/hill-levene-business/research/index.html",
+   "prefix": "uregina.ca/hill-levene-business/research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Request Info",
+   "name": "Request Info",
+   "url": "https://www.uregina.ca/request-information.html",
+   "prefix": "uregina.ca/request-information/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Accessibility Hub",
+   "name": "Accessibility Hub",
+   "url": "https://www.uregina.ca/accessibility/index.html",
+   "prefix": "uregina.ca/accessibility/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Housing",
+   "name": "Housing",
+   "url": "https://www.uregina.ca/housing/index.html",
+   "prefix": "uregina.ca/housing/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Mental Wellness Hub",
+   "name": "Mental Wellness Hub",
+   "url": "https://www.uregina.ca/student-mental-health/",
+   "prefix": "uregina.ca/student-mental-health/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Student Wellness Centre",
+   "name": "Student Wellness Centre",
+   "url": "https://www.uregina.ca/wellness-centre/",
+   "prefix": "uregina.ca/wellness-centre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "UR Courses",
+   "name": "UR Courses",
+   "url": "https://www.uregina.ca/urcourses/",
+   "prefix": "uregina.ca/urcourses/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "UR Self-Service",
+   "name": "UR Self-Service",
+   "url": "https://www.uregina.ca/self-service",
+   "prefix": "uregina.ca/self-service/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Directories",
+   "name": "Directories",
+   "url": "https://www.uregina.ca/web-directories/",
+   "prefix": "uregina.ca/web-directories/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "UR Source",
+   "name": "UR Source",
+   "url": "https://ursource.uregina.ca/",
+   "prefix": "ursource.uregina.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Hospitality Services",
+   "name": "Hospitality Services",
+   "url": "https://www.uregina.ca/hospitality/",
+   "prefix": "uregina.ca/hospitality/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "U Prairie Challenge",
+   "name": "U Prairie Challenge",
+   "url": "https://www.uregina.ca/uprairiechallenge/index.html",
+   "prefix": "uregina.ca/uprairiechallenge/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Hill Levene School of Business",
+   "department": "Policies",
+   "name": "Policies",
+   "url": "https://www.uregina.ca/policy/",
+   "prefix": "uregina.ca/policy/"
+  }
+ ],
+ "scannedUnits": 35,
+ "aiUrlsInUnits": 1,
+ "candidates": [
+  {
+   "url": "https://www.uregina.ca/university-leadership/office-provost/aiai-wg-2025.html",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "Hill Levene School of Business",
+    "department": "Leadership",
+    "name": "Leadership",
+    "url": "https://www.uregina.ca/university-leadership/index.html",
+    "prefix": "uregina.ca/university-leadership/"
+   },
+   "how": "unit page",
+   "anchor": "Generative AIAi Working Group",
+   "status": 200,
+   "finalUrl": "https://www.uregina.ca/university-leadership/office-provost/aiai-wg-2025.html",
+   "kind": "html",
+   "title": "Provost’s Working Group on Academic Integrity and Generative Artificial Intelligence Technology | University of Regina",
+   "textLength": 4089,
+   "aiMentions": 17,
+   "policyWords": 18,
+   "text": "U of R Home\nLeadership\nOffice of the Provost and Vice-President (Academic)\nAiAI Working Group\nProvost’s Working Group on Academic Integrity and Generative Artificial Intelligence Technology\nThe increasing prevalence of generative Artificial Intelligence Technology (AI) has implications for all post-secondary institutions in Canada. Implicated are core functions and values of the academy, such as: pedagogy--including teaching and learning practices, learning analytics and student support, distance and online education, assessment and grading of student work, data privacy and security, detection of plagiarism, and the need for professional development of faculty and staff (Al-Zaharani & Alasmari, 2024). AI will impact how we learn, teach, work, live, and make decisions (Slimi, 2023).\nThe Centre for Teaching and Learning (CTL) has provided initial guidelines for faculty and instructors at the University of Regina. Included on this website are AI guidelines, sample syllabus statements, and information about the U of R AI Working Group. Through the Academic Integrity Hub faculty and students are provided with information concerning academic integrity and academic misconduct. Faculty and students are also directed to the CTL for information about generative AI.\nThe University of Regina recently and directly experienced the impact of AI on academic integrity (Ai). There was a sudden significant increase in the cases of alleged academic misconduct during the 2024 academic year. Every post-secondary institution in Canada is “finding their way” with respect to AI and its impact on academic integrity. The Provost’s Working Group on AIAi addresses matters of concern to the academy at the University of Regina.\nObjectives and Outcomes:\nConduct an environmental scan of best practices, principles, and policies concerning AIAi within the Canadian academic eco-system.\nEngage in a root cause analysis of the sudden surge in alleged academic misconduct at the University of Regina in 2023/2024\nConsult with the Chief Governance Officer and investigating deans regarding current academic misconduct processes.\nConsider preventative strategies concerning misconduct to assist students and faculty using AIAi.\nIdentify the ethical dimensions concerning the use of AIAi\nIdentify and recommend resources to support faculty and students in the adoption and use of generative AI at the University of Regina. That is, identify the strengths of AIAi and its “place” within our teaching/learning ecosystem.\nIdentify relevant best practices, principles, and policies concerning AIAi relevant to the University of Regina.\nReview the survey tool and findings of the McCabe Survey on Academic Integrity.\nSubmit a report to Executive of Council (EOC) based on the findings of the working group (Date to be determined).\nMembership:\ndavid Gregory, Provost, Chair\nDean Shannon Dea, Faculty of Arts\nZhuruf Zarooq, URSU VP (Student Affairs)\nChris Oriet, Associate Dean, Faculty of Graduate Studies and Research\nEmily McNair, Associate Dean, Undergraduate Programs, Faculty of Business Administration\nBrian Sterenberg, Council Committee on Academic Mission (CCAM)\nCharisma Thomson, CCAM\nAlec Couros, Director, Centre for Teaching and Learning\nNilgün Onder, AVP (Academic)\nJasmeet Singh, University Communications & Marketing\nScott J. Wilson, Luther College\nEdward Doolittle, First Nations University\nVeronica Ramshaw, Library\nOrland Hoeber, Department Head, Computer Science\nSarah Stewart, Administrator, Academic Governance\nMarta Bashovski, Campion College\nWorking group supported by the Office of the AVP(Academic), Ms. Kristina Eckel\nReferences\nAl-Zahrani, A.M., Alasmari, T.M. Exploring the impact of artificial intelligence on higher education: The dynamics of ethical, social, and educational implications . Humanit Soc Sci Commun 11 , 912 (2024).\nZouhaier Slimi. The Impact of Artificial Intelligence on Higher Education : An Empirical Study, European Journal of Educational Sciences, March 2023 edition Vol.10 No.1 ISSN: 1857- 6036, 17, Deusto University-Spain, Doi:10.19044/ejes.v10no1a17"
+  }
+ ]
+}

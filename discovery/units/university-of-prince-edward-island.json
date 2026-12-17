@@ -1,0 +1,443 @@
+{
+ "institution": "University of Prince Edward Island",
+ "province": "Prince Edward Island",
+ "base": "https://www.upei.ca/",
+ "requests": 84,
+ "directoryPages": [
+  "https://www.upei.ca/",
+  "https://www.upei.ca/faculties-and-schools",
+  "https://www.upei.ca/directory",
+  "https://www.upei.ca/programs",
+  "https://www.upei.ca/index%2ephp/faculties-and-schools",
+  "https://www.upei.ca/index%2ephp/programs"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.upei.ca/arts",
+   "prefix": "upei.ca/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.upei.ca/education",
+   "prefix": "upei.ca/education/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://www.upei.ca/graduate-studies",
+   "prefix": "upei.ca/graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Indigenous Knowledge, Education, Research, and Applied Studies",
+   "department": "",
+   "name": "Faculty of Indigenous Knowledge, Education, Research, and Applied Studies",
+   "url": "https://www.upei.ca/faculty-of-indigenous-knowledge-education-research-and-applied-studies",
+   "prefix": "upei.ca/faculty-of-indigenous-knowledge-education-research-and-applied-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Medicine",
+   "department": "",
+   "name": "Faculty of Medicine",
+   "url": "https://www.upei.ca/medicine",
+   "prefix": "upei.ca/medicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing",
+   "department": "",
+   "name": "Faculty of Nursing",
+   "url": "https://www.upei.ca/nursing",
+   "prefix": "upei.ca/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.upei.ca/science",
+   "prefix": "upei.ca/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Sustainable Design Engineering",
+   "department": "",
+   "name": "Faculty of Sustainable Design Engineering",
+   "url": "https://www.upei.ca/engineering",
+   "prefix": "upei.ca/engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Mathematical and Computational Sciences",
+   "department": "",
+   "name": "School of Mathematical and Computational Sciences",
+   "url": "https://www.upei.ca/school-of-mathematical-and-computational-sciences",
+   "prefix": "upei.ca/school-of-mathematical-and-computational-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Climate Change and Adaptation",
+   "department": "",
+   "name": "School of Climate Change and Adaptation",
+   "url": "https://www.upei.ca/school-of-climate-change-and-adaptation",
+   "prefix": "upei.ca/school-of-climate-change-and-adaptation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Arts",
+   "department": "",
+   "name": "Faculty of Arts",
+   "url": "https://www.upei.ca/index%2ephp/arts",
+   "prefix": "upei.ca/index%2ephp/arts/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Education",
+   "department": "",
+   "name": "Faculty of Education",
+   "url": "https://www.upei.ca/index%2ephp/education",
+   "prefix": "upei.ca/index%2ephp/education/"
+  },
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "Faculty of Graduate Studies",
+   "url": "https://www.upei.ca/index%2ephp/graduate-studies",
+   "prefix": "upei.ca/index%2ephp/graduate-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Indigenous Knowledge, Education, Research, and Applied Studies",
+   "department": "",
+   "name": "Faculty of Indigenous Knowledge, Education, Research, and Applied Studies",
+   "url": "https://www.upei.ca/index%2ephp/faculty-of-indigenous-knowledge-education-research-and-applied-studies",
+   "prefix": "upei.ca/index%2ephp/faculty-of-indigenous-knowledge-education-research-and-applied-studies/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Medicine",
+   "department": "",
+   "name": "Faculty of Medicine",
+   "url": "https://www.upei.ca/index%2ephp/medicine",
+   "prefix": "upei.ca/index%2ephp/medicine/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Nursing",
+   "department": "",
+   "name": "Faculty of Nursing",
+   "url": "https://www.upei.ca/index%2ephp/nursing",
+   "prefix": "upei.ca/index%2ephp/nursing/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Science",
+   "department": "",
+   "name": "Faculty of Science",
+   "url": "https://www.upei.ca/index%2ephp/science",
+   "prefix": "upei.ca/index%2ephp/science/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Faculty of Sustainable Design Engineering",
+   "department": "",
+   "name": "Faculty of Sustainable Design Engineering",
+   "url": "https://www.upei.ca/index%2ephp/engineering",
+   "prefix": "upei.ca/index%2ephp/engineering/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Mathematical and Computational Sciences",
+   "department": "",
+   "name": "School of Mathematical and Computational Sciences",
+   "url": "https://www.upei.ca/index%2ephp/school-of-mathematical-and-computational-sciences",
+   "prefix": "upei.ca/index%2ephp/school-of-mathematical-and-computational-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Climate Change and Adaptation",
+   "department": "",
+   "name": "School of Climate Change and Adaptation",
+   "url": "https://www.upei.ca/index%2ephp/school-of-climate-change-and-adaptation",
+   "prefix": "upei.ca/index%2ephp/school-of-climate-change-and-adaptation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "McDougall Faculty of Business",
+   "department": "",
+   "name": "McDougall Faculty of Business",
+   "url": "https://www.upei.ca/business",
+   "prefix": "upei.ca/business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "International Students",
+   "name": "International Students",
+   "url": "https://www.upei.ca/international-students",
+   "prefix": "upei.ca/international-students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Parents and Supporters",
+   "name": "Parents and Supporters",
+   "url": "https://www.upei.ca/parents-and-supporters",
+   "prefix": "upei.ca/parents-and-supporters/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Contribute",
+   "name": "Contribute",
+   "url": "https://www.upei.ca/contribute",
+   "prefix": "upei.ca/contribute/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Faculties and Schools",
+   "name": "Faculties and Schools",
+   "url": "https://www.upei.ca/faculties-and-schools",
+   "prefix": "upei.ca/faculties-and-schools/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Professional Development",
+   "name": "Professional Development",
+   "url": "https://www.upei.ca/professional-development",
+   "prefix": "upei.ca/professional-development/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "UPEI Course Catalogue",
+   "name": "UPEI Course Catalogue",
+   "url": "https://www.upei.ca/course-catalogue",
+   "prefix": "upei.ca/course-catalogue/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Supports and Services",
+   "name": "Supports and Services",
+   "url": "https://www.upei.ca/student-supports-and-services",
+   "prefix": "upei.ca/student-supports-and-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Athletics and Recreation",
+   "name": "Athletics and Recreation",
+   "url": "https://www.upei.ca/ar",
+   "prefix": "upei.ca/ar/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Residence Life",
+   "name": "Residence Life",
+   "url": "https://www.upei.ca/residence",
+   "prefix": "upei.ca/residence/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Health and Wellness",
+   "name": "Health and Wellness",
+   "url": "https://www.upei.ca/health-centre",
+   "prefix": "upei.ca/health-centre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Research Services",
+   "name": "Research Services",
+   "url": "https://www.upei.ca/research-services",
+   "prefix": "upei.ca/research-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Tuition and Fees",
+   "name": "Tuition and Fees",
+   "url": "https://www.upei.ca/fees",
+   "prefix": "upei.ca/fees/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Scholarships | Financial Aid",
+   "name": "Scholarships | Financial Aid",
+   "url": "https://www.upei.ca/scholarships-and-awards",
+   "prefix": "upei.ca/scholarships-and-awards/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "About UPEI",
+   "name": "About UPEI",
+   "url": "https://www.upei.ca/about-upei",
+   "prefix": "upei.ca/about-upei/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Start your UPEI application",
+   "name": "Start your UPEI application",
+   "url": "https://upei.ca/applicationform",
+   "prefix": "upei.ca/applicationform/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Co-operative Education",
+   "name": "Co-operative Education",
+   "url": "https://www.upei.ca/co-op",
+   "prefix": "upei.ca/co-op/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Extracurriculars",
+   "name": "Extracurriculars",
+   "url": "https://www.upei.ca/business/students",
+   "prefix": "upei.ca/business/students/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Co-op Education",
+   "name": "Co-op Education",
+   "url": "https://www.upei.ca/business/co-op-education",
+   "prefix": "upei.ca/business/co-op-education/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Case Competition Program",
+   "name": "Case Competition Program",
+   "url": "https://www.upei.ca/business/case-competition-class",
+   "prefix": "upei.ca/business/case-competition-class/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Student Assistance and Awards",
+   "name": "Student Assistance and Awards",
+   "url": "https://www.upei.ca/business/student-assistance",
+   "prefix": "upei.ca/business/student-assistance/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Engage Magazine",
+   "name": "Engage Magazine",
+   "url": "https://www.upei.ca/business/engage",
+   "prefix": "upei.ca/business/engage/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Academic Calendar",
+   "name": "Academic Calendar",
+   "url": "https://www.upei.ca/calendar",
+   "prefix": "upei.ca/calendar/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Campus Login",
+   "name": "Campus Login",
+   "url": "https://www.upei.ca/campuslogin",
+   "prefix": "upei.ca/campuslogin/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Bookstore",
+   "name": "Bookstore",
+   "url": "https://www.upei.ca/bookstore",
+   "prefix": "upei.ca/bookstore/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Study Abroad",
+   "name": "Study Abroad",
+   "url": "https://www.upei.ca/studyabroad",
+   "prefix": "upei.ca/studyabroad/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Crisis Centre",
+   "name": "Crisis Centre",
+   "url": "https://www.upei.ca/crisis-centre",
+   "prefix": "upei.ca/crisis-centre/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Moodle",
+   "name": "Moodle",
+   "url": "http://moodle.upei.ca/",
+   "prefix": "moodle.upei.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Conference Services",
+   "name": "Conference Services",
+   "url": "https://www.upei.ca/conference",
+   "prefix": "upei.ca/conference/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Sexual Violence Prevention and Response Office",
+   "name": "Sexual Violence Prevention and Response Office",
+   "url": "https://www.upei.ca/svpro",
+   "prefix": "upei.ca/svpro/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Disclaimer",
+   "name": "Disclaimer",
+   "url": "https://www.upei.ca/disclaimer",
+   "prefix": "upei.ca/disclaimer/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "UPEI SAFE",
+   "name": "UPEI SAFE",
+   "url": "https://www.upei.ca/upei-safe",
+   "prefix": "upei.ca/upei-safe/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "McDougall Faculty of Business",
+   "department": "Website Edits",
+   "name": "Website Edits",
+   "url": "https://www.upei.ca/feedback?u=https://www.upei.ca/business",
+   "prefix": "upei.ca/feedback/"
+  }
+ ],
+ "scannedUnits": 33,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

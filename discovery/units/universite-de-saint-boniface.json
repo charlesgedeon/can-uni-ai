@@ -1,0 +1,13 @@
+{
+ "institution": "Université de Saint-Boniface",
+ "province": "Manitoba",
+ "base": "https://ustboniface.ca/",
+ "requests": 32,
+ "directoryPages": [
+  "https://ustboniface.ca/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

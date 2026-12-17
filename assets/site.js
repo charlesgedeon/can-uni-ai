@@ -4,8 +4,8 @@
 
    WHERE THE DATA LIVES
    --------------------
-   Four CSV files in this repo's data/ folder are the only source:
-   institutions.csv, resources.csv, insights.csv and tags.csv (the
+   Five CSV files in this repo's data/ folder are the only source:
+   institutions.csv, resources.csv, insights.csv, units.csv and tags.csv (the
    16 yes/no tags per institution, copied from taxonomy/).
    Edit them (by hand, in a spreadsheet app, or with an agent) and
    commit. Nothing else needs connecting.
@@ -23,7 +23,7 @@ const DATA = {
   /* Paths are relative to the page, so this works on GitHub Pages and
      on a local server alike. */
   base: "data/",
-  tabs: ["institutions", "resources", "insights", "tags"],
+  tabs: ["institutions", "resources", "insights", "tags", "units"],
   /* The weekly check's change log (see history/README.md). These may be
      empty, so a missing or empty file is not an error. */
   history: {

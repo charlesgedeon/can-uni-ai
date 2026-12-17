@@ -1,0 +1,13 @@
+{
+ "institution": "Luther College (University of Regina)",
+ "province": "Saskatchewan",
+ "base": "https://www.luthercollege.edu/",
+ "requests": 41,
+ "directoryPages": [
+  "https://www.luthercollege.edu/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

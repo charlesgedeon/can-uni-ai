@@ -1,0 +1,166 @@
+{
+ "institution": "McMaster University",
+ "province": "Ontario",
+ "base": "https://www.mcmaster.ca/",
+ "requests": 115,
+ "directoryPages": [
+  "https://www.mcmaster.ca/",
+  "https://directories.mcmaster.ca/faculty-staff/",
+  "https://www.mcmaster.ca/"
+ ],
+ "units": [
+  {
+   "level": "Institution",
+   "faculty": "",
+   "department": "",
+   "name": "School of Graduate Studies",
+   "url": "https://gs.mcmaster.ca/",
+   "prefix": "gs.mcmaster.ca/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "DeGroote School of Business",
+   "department": "",
+   "name": "DeGroote School of Business",
+   "url": "https://degroote.mcmaster.ca/",
+   "prefix": "degroote.mcmaster.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "McLean Centre for Collaborative Discovery",
+   "name": "McLean Centre for Collaborative Discovery",
+   "url": "https://mccd.degroote.mcmaster.ca/",
+   "prefix": "mccd.degroote.mcmaster.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "Strategic Plan",
+   "name": "Strategic Plan",
+   "url": "https://strategy.degroote.mcmaster.ca/",
+   "prefix": "strategy.degroote.mcmaster.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "Annual Report",
+   "name": "Annual Report",
+   "url": "https://report.degroote.mcmaster.ca/",
+   "prefix": "report.degroote.mcmaster.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "Student Resources",
+   "name": "Student Resources",
+   "url": "https://degroote.mcmaster.ca/student-resources/",
+   "prefix": "degroote.mcmaster.ca/student-resources/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "McMaster Menu",
+   "name": "McMaster Menu",
+   "url": "https://degroote.mcmaster.ca/mcmaster-menu/",
+   "prefix": "degroote.mcmaster.ca/mcmaster-menu/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "MBA programs",
+   "name": "MBA programs",
+   "url": "https://degroote.mcmaster.ca/programs/",
+   "prefix": "degroote.mcmaster.ca/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "See more stories",
+   "name": "See more stories",
+   "url": "https://degroote.mcmaster.ca/articles",
+   "prefix": "degroote.mcmaster.ca/articles/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "Career & Professional Development",
+   "name": "Career & Professional Development",
+   "url": "https://cpd.degroote.mcmaster.ca/",
+   "prefix": "cpd.degroote.mcmaster.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "Equity, Diversity, and Inclusion",
+   "name": "Equity, Diversity, and Inclusion",
+   "url": "https://edi.degroote.mcmaster.ca/",
+   "prefix": "edi.degroote.mcmaster.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "Recruit@DeGroote",
+   "name": "Recruit@DeGroote",
+   "url": "https://recruit.degroote.mcmaster.ca/",
+   "prefix": "recruit.degroote.mcmaster.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "Employee recognition",
+   "name": "Employee recognition",
+   "url": "https://recognition.degroote.mcmaster.ca/",
+   "prefix": "recognition.degroote.mcmaster.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "DeGroote Online Privacy Policy",
+   "name": "DeGroote Online Privacy Policy",
+   "url": "https://www.degroote.mcmaster.ca/privacy/",
+   "prefix": "degroote.mcmaster.ca/privacy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "McMaster Privacy Policy",
+   "name": "McMaster Privacy Policy",
+   "url": "https://www.mcmaster.ca/privacy/",
+   "prefix": "mcmaster.ca/privacy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "DeGroote School of Business",
+   "department": "Secret Link",
+   "name": "Secret Link",
+   "url": "https://degroote.mcmaster.ca/a7bbc7fa49ed65a4",
+   "prefix": "degroote.mcmaster.ca/a7bbc7fa49ed65a4/"
+  }
+ ],
+ "scannedUnits": 15,
+ "aiUrlsInUnits": 35,
+ "candidates": [
+  {
+   "url": "https://degroote.mcmaster.ca/articles/pushing-the-boundaries-of-ai/",
+   "unit": {
+    "level": "Department or Program",
+    "faculty": "DeGroote School of Business",
+    "department": "See more stories",
+    "name": "See more stories",
+    "url": "https://degroote.mcmaster.ca/articles",
+    "prefix": "degroote.mcmaster.ca/articles/"
+   },
+   "how": "sitemap",
+   "anchor": "",
+   "status": 200,
+   "finalUrl": "https://degroote.mcmaster.ca/articles/pushing-the-boundaries-of-ai/",
+   "kind": "html",
+   "title": "Pushing the boundaries of AI | DeGroote School of Business",
+   "textLength": 6874,
+   "aiMentions": 39,
+   "policyWords": 3,
+   "text": "INFORMATION SYSTEMS\nSOCIETAL IMPACT\nSTRATEGIC PLAN | OPERATIONAL EXCELLENCE\nSTRATEGIC PLAN | RESEARCH AND SCHOLARSHIP\nPushing the boundaries of AI\nMarch 24, 2026 &middot\nContributed by: Julienne Isaacs\nOpen share options\nShare\nTwitter\nFacebook\nLinkedIn\nMail\nCopy Link\nYufei Yuan, a professor of Information Systems at DeGroote, has been studying AI, neural networks and automated reasoning since the 1990s.\nBut he’s been interested in emerging technologies his entire life.\nAt age 25, armed with an undergraduate degree in mathematics, he designed a numerical control machine built with semiconductor technology. By age 30, he’d developed a computer system using small-scale integrated circuits for a bank. It was the middle of the Cultural Revolution, a period when the country had closed its doors to the West, and Chinese banks were still using the abacus. “I wanted to break those barriers. We spent three years, built a computer, built an operating system, and wrote the program,” he says.\n“Each of these experiences reinforced a central question that has guided my scholarly work ever since: How can new waves of information technology be harnessed to create meaningful benefits for society?”\nYuan believes AI can complement human labour—but humans will need to adapt. “AI does not “take” jobs; instead, people who know how to use AI will replace people who do not use AI,” he says.\nHis most-highly cited paper—it boasts a whopping 1182 citations at the time of writing—is about the “induction of fuzzy decision trees,” a method used in machine learning for classifying imprecise or vague human information, published back in 1995.\nThirty years later, Yuan is still publishing at a furious rate. His latest work examines how AI can be used to improve research and services—such as using AI to assist in risk analysis , and AI-empowered social media marketing . He is also conducting a study on AI-assisted health care that tackles an old health care problem: family doctors do not have time to listen to elderly patients for hours and might miss key information. “But ChatGPT is very patient,” says Yuan.\nWe asked Yuan about his career and his view on the role of AI in the workforce.\nLooking at the arc of your career, what are some overarching questions your work has always considered?\nThroughout my career, I have been driven by a deep curiosity about how emerging information technologies can transform human life and organizational practice.\nWhen I had the opportunity to study for a PhD in the United States, I deliberately chose the then new field of computer information systems because it allowed me to explore not only the technical dimensions of computing but also its organizational and societal implications.\nAcross decades of technological change—from early computing to the internet, mobile systems and now AI—I have remained focused on understanding how innovation can be used thoughtfully, responsibly and creatively to improve the way people work and live.\nWhy are you personally interested in AI?\nAI fascinates me because it represents one of humanity’s most ambitious intellectual undertakings: the effort to design systems that can emulate aspects of human cognition and perform tasks once believed to require unique human intelligence. The possibility that we can build tools capable of perception, reasoning, and learning is both inspiring and humbling. My interest lies not only in the technology itself, but also in what it reveals about human ingenuity and our ongoing drive to extend our capabilities through innovation.\nMy engagement with AI began early in its modern history. I developed a fuzzy logic rule induction algorithm for machine learning and built an expert system to support kidney transplant assignment—an experience that showed me how computational reasoning could assist with complex, high-stakes decisions.\nLater, I evaluated the performance of neural networks for financial analysis, exploring how machine learning models could uncover patterns beyond traditional statistical methods. Most recently, my work has focused on understanding how AI agents affect knowledge workers and how generative AI can be used to support qualitative data analysis.\nAcross these different phases, my interest in AI has remained consistent: I am drawn to the ways AI can augment human intelligence, expand our problem-solving capacity and open new possibilities for research and practice.\nHow can AI assist humans rather than replace them?\nAI is a human creation, and it is ultimately humans—not the technology—who determine how it is used. When I say that jobs are not replaced by AI, I mean that technology itself does not eliminate the work people do, by choosing how to use technology and by reorganizing work around it. AI is a tool, not an independent actor. It has no agency, intention, or decision-making power about the labor market.\nHumans decide where to apply AI, how to redesign workflows, and what new skills become valuable.\nA more accurate way to understand technological change is this:\nTasks get automated, not entire professions.\nRoles evolve, rather than disappear.\nWorkers who learn to use new tools often replace those who do not.\nIn this sense, AI does not “take” jobs; instead, people who know how to use AI will replace people who do not use AI. This pattern has repeated throughout history—from the introduction of calculators to spreadsheets to the internet. Each wave of technology changed the nature of work, but it also created new opportunities for those who adapted.\nWhat role do you see AI ideally playing in the workforce?\nIdeally, AI should take on tasks that are repetitive, time-consuming, or analytically intensive, freeing people to focus on higher-order work—creativity, judgment, empathy and strategic thinking. When used well, AI becomes a partner that enhances productivity, expands what individuals and organizations can accomplish, and opens new opportunities for innovation. The goal is not to substitute human intelligen"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "institution": "École Polytechnique de Montréal",
+ "province": "Quebec",
+ "base": "https://www.polymtl.ca/",
+ "requests": 33,
+ "directoryPages": [
+  "https://www.polymtl.ca/",
+  "https://www.polymtl.ca/renseignements-generaux/repertoires-et-services/departements",
+  "https://www.polymtl.ca/erreur-404",
+  "https://etudiant.polymtl.ca/etudes/"
+ ],
+ "units": [],
+ "scannedUnits": 0,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

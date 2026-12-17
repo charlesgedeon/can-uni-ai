@@ -1,0 +1,146 @@
+{
+ "institution": "Redeemer University",
+ "province": "Ontario",
+ "base": "https://www.redeemer.ca/",
+ "requests": 63,
+ "directoryPages": [
+  "https://www.redeemer.ca/",
+  "https://www.redeemer.ca/education/",
+  "https://www.redeemer.ca/business/",
+  "https://www.redeemer.ca/academics/",
+  "https://www.redeemer.ca/academics/offices/"
+ ],
+ "units": [
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://www.redeemer.ca/business/",
+   "prefix": "redeemer.ca/business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Education",
+   "department": "",
+   "name": "School of Education",
+   "url": "https://www.redeemer.ca/education/",
+   "prefix": "redeemer.ca/education/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Education Faculty",
+   "department": "",
+   "name": "School of Education Faculty",
+   "url": "https://www.redeemer.ca/education/faculty/",
+   "prefix": "redeemer.ca/education/faculty/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business Faculty",
+   "department": "",
+   "name": "School of Business Faculty",
+   "url": "https://www.redeemer.ca/business/faculty/",
+   "prefix": "redeemer.ca/business/faculty/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business Affiliations & Memberships",
+   "department": "",
+   "name": "School of Business Affiliations & Memberships",
+   "url": "https://www.redeemer.ca/business/affiliations-memberships/",
+   "prefix": "redeemer.ca/business/affiliations-memberships/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Business",
+   "department": "",
+   "name": "School of Business",
+   "url": "https://www.redeemer.ca/academics/school-of-business/",
+   "prefix": "redeemer.ca/academics/school-of-business/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "administrative department",
+   "name": "administrative department",
+   "url": "https://www.redeemer.ca/contact/administrative-departments/",
+   "prefix": "redeemer.ca/contact/administrative-departments/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Programs",
+   "department": "",
+   "name": "Business Programs",
+   "url": "https://www.redeemer.ca/business/programs/",
+   "prefix": "redeemer.ca/business/programs/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Mentorship",
+   "department": "",
+   "name": "Mentorship",
+   "url": "https://www.redeemer.ca/business/mentorship/",
+   "prefix": "redeemer.ca/business/mentorship/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Co-op",
+   "department": "",
+   "name": "Co-op",
+   "url": "https://www.redeemer.ca/business/co-op/",
+   "prefix": "redeemer.ca/business/co-op/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Management",
+   "department": "",
+   "name": "Management",
+   "url": "https://www.redeemer.ca/programs/management/",
+   "prefix": "redeemer.ca/programs/management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Co-ops",
+   "name": "Co-ops",
+   "url": "https://www.redeemer.ca/business/co-ops/",
+   "prefix": "redeemer.ca/business/co-ops/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "View the campus",
+   "name": "View the campus",
+   "url": "https://www.redeemer.ca/visit/",
+   "prefix": "redeemer.ca/visit/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Conference Services",
+   "name": "Conference Services",
+   "url": "https://www.redeemer.ca/conference-services/",
+   "prefix": "redeemer.ca/conference-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Media inquiries",
+   "name": "Media inquiries",
+   "url": "https://www.redeemer.ca/media-inquiries/",
+   "prefix": "redeemer.ca/media-inquiries/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "School of Business",
+   "department": "Privacy & Terms of Use",
+   "name": "Privacy & Terms of Use",
+   "url": "https://www.redeemer.ca/privacy-and-terms-of-use/",
+   "prefix": "redeemer.ca/privacy-and-terms-of-use/"
+  }
+ ],
+ "scannedUnits": 13,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}

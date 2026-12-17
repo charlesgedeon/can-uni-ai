@@ -1,0 +1,417 @@
+{
+ "institution": "Northern Alberta Institute of Technology",
+ "province": "Alberta",
+ "base": "https://www.nait.ca/",
+ "requests": 91,
+ "directoryPages": [
+  "https://www.nait.ca/nait/home",
+  "https://www.nait.ca/nait/admissions/transfer-credit-options/high-school-equivalency",
+  "https://kentico.nait.ca/nait/admissions/transfer-credit-options/high-school-transfer-credit",
+  "https://www.nait.ca/nait/schools-programs/school-of-transportation",
+  "https://www.nait.ca/schools-programs/school-of-media-and-information-technology",
+  "https://www.nait.ca/schools-programs/school-of-manufacturing-and-automation",
+  "https://www.nait.ca/schools-programs/school-of-health-and-life-sciences",
+  "https://www.nait.ca/schools-programs/school-of-energy-and-natural-resources",
+  "https://www.nait.ca/schools-programs/school-of-construction-and-building-sciences",
+  "https://www.nait.ca/nait/schools-programs/jr-shaw-school-of-business/department-of-culinary-arts-and-professional-food",
+  "https://www.nait.ca/nait/schools-programs/jr-shaw-school-of-business",
+  "https://www.nait.ca/nait/schools-programs"
+ ],
+ "units": [
+  {
+   "level": "Department or Program",
+   "faculty": "JR Shaw School of Business",
+   "department": "Department of Culinary Arts and Professional Food Studies",
+   "name": "Department of Culinary Arts and Professional Food Studies",
+   "url": "https://www.nait.ca/nait/schools-programs/jr-shaw-school-of-business/department-of-culinary-arts-and-professional-food",
+   "prefix": "nait.ca/nait/schools-programs/jr-shaw-school-of-business/department-of-culinary-arts-and-professional-food/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Construction and Building Sciences",
+   "department": "",
+   "name": "School of Construction and Building Sciences",
+   "url": "https://www.nait.ca/schools-programs/school-of-construction-and-building-sciences",
+   "prefix": "nait.ca/schools-programs/school-of-construction-and-building-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Energy and Natural Resources",
+   "department": "",
+   "name": "School of Energy and Natural Resources",
+   "url": "https://www.nait.ca/nait/schools-programs/school-of-energy-and-natural-resources",
+   "prefix": "nait.ca/nait/schools-programs/school-of-energy-and-natural-resources/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health and Life Sciences",
+   "department": "",
+   "name": "School of Health and Life Sciences",
+   "url": "https://www.nait.ca/nait/schools-programs/school-of-health-and-sciences",
+   "prefix": "nait.ca/nait/schools-programs/school-of-health-and-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Manufacturing and Automation",
+   "department": "",
+   "name": "School of Manufacturing and Automation",
+   "url": "https://www.nait.ca/nait/schools-programs/school-of-manufacturing-automation",
+   "prefix": "nait.ca/nait/schools-programs/school-of-manufacturing-automation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Media and Information Technology",
+   "department": "",
+   "name": "School of Media and Information Technology",
+   "url": "https://www.nait.ca/nait/schools-programs/school-of-media-and-information-technology",
+   "prefix": "nait.ca/nait/schools-programs/school-of-media-and-information-technology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Transportation",
+   "department": "",
+   "name": "School of Transportation",
+   "url": "https://www.nait.ca/nait/schools-programs/school-of-transportation",
+   "prefix": "nait.ca/nait/schools-programs/school-of-transportation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "",
+   "department": "Department of Culinary Arts and Professional Food Studies",
+   "name": "Department of Culinary Arts and Professional Food Studies",
+   "url": "https://kentico.nait.ca/nait/schools-programs/jr-shaw-school-of-business/department-of-culinary-arts-and-professional-food",
+   "prefix": "kentico.nait.ca/nait/schools-programs/jr-shaw-school-of-business/department-of-culinary-arts-and-professional-food/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Construction and Building Sciences",
+   "department": "",
+   "name": "School of Construction and Building Sciences",
+   "url": "https://kentico.nait.ca/schools-programs/school-of-construction-and-building-sciences",
+   "prefix": "kentico.nait.ca/schools-programs/school-of-construction-and-building-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Energy and Natural Resources",
+   "department": "",
+   "name": "School of Energy and Natural Resources",
+   "url": "https://kentico.nait.ca/nait/schools-programs/school-of-energy-and-natural-resources",
+   "prefix": "kentico.nait.ca/nait/schools-programs/school-of-energy-and-natural-resources/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health and Life Sciences",
+   "department": "",
+   "name": "School of Health and Life Sciences",
+   "url": "https://kentico.nait.ca/nait/schools-programs/school-of-health-and-sciences",
+   "prefix": "kentico.nait.ca/nait/schools-programs/school-of-health-and-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Manufacturing and Automation",
+   "department": "",
+   "name": "School of Manufacturing and Automation",
+   "url": "https://kentico.nait.ca/nait/schools-programs/school-of-manufacturing-automation",
+   "prefix": "kentico.nait.ca/nait/schools-programs/school-of-manufacturing-automation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Media and Information Technology",
+   "department": "",
+   "name": "School of Media and Information Technology",
+   "url": "https://kentico.nait.ca/nait/schools-programs/school-of-media-and-information-technology",
+   "prefix": "kentico.nait.ca/nait/schools-programs/school-of-media-and-information-technology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Transportation",
+   "department": "",
+   "name": "School of Transportation",
+   "url": "https://kentico.nait.ca/nait/schools-programs/school-of-transportation",
+   "prefix": "kentico.nait.ca/nait/schools-programs/school-of-transportation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Media and Information Technology",
+   "department": "",
+   "name": "School of Media and Information Technology",
+   "url": "https://www.nait.ca/schools-programs/school-of-media-and-information-technology",
+   "prefix": "nait.ca/schools-programs/school-of-media-and-information-technology/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Manufacturing and Automation",
+   "department": "",
+   "name": "School of Manufacturing and Automation",
+   "url": "https://www.nait.ca/schools-programs/school-of-manufacturing-and-automation",
+   "prefix": "nait.ca/schools-programs/school-of-manufacturing-and-automation/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Health and Life Sciences",
+   "department": "",
+   "name": "School of Health and Life Sciences",
+   "url": "https://www.nait.ca/schools-programs/school-of-health-and-life-sciences",
+   "prefix": "nait.ca/schools-programs/school-of-health-and-life-sciences/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "School of Energy and Natural Resources",
+   "department": "",
+   "name": "School of Energy and Natural Resources",
+   "url": "https://www.nait.ca/schools-programs/school-of-energy-and-natural-resources",
+   "prefix": "nait.ca/schools-programs/school-of-energy-and-natural-resources/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business & Industry",
+   "department": "",
+   "name": "Business & Industry",
+   "url": "https://www.nait.ca/business-industry",
+   "prefix": "nait.ca/business-industry/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business & Industry",
+   "department": "",
+   "name": "Business & Industry",
+   "url": "https://kentico.nait.ca/business-industry",
+   "prefix": "kentico.nait.ca/business-industry/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "JR Shaw School of Business",
+   "department": "",
+   "name": "JR Shaw School of Business",
+   "url": "https://www.nait.ca/nait/schools-programs/jr-shaw-school-of-business?&utm_source=Signage&utm_medium=ooh&utm_campaign=jrssb_spring_campaign",
+   "prefix": "nait.ca/nait/schools-programs/jr-shaw-school-of-business/"
+  },
+  {
+   "level": "Faculty or School",
+   "faculty": "Business Administration",
+   "department": "",
+   "name": "Business Administration",
+   "url": "https://www.nait.ca/programs/business-administration-management",
+   "prefix": "nait.ca/programs/business-administration-management/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Parking",
+   "name": "Parking",
+   "url": "https://www.nait.ca/parking",
+   "prefix": "nait.ca/parking/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Locations & Maps",
+   "name": "Locations & Maps",
+   "url": "https://www.nait.ca/maps",
+   "prefix": "nait.ca/maps/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Employers",
+   "name": "Employers",
+   "url": "https://www.nait.ca/employer-services",
+   "prefix": "nait.ca/employer-services/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Brightspace",
+   "name": "Brightspace",
+   "url": "https://lms.nait.ca/",
+   "prefix": "lms.nait.ca/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Frequently Asked Questions",
+   "name": "Frequently Asked Questions",
+   "url": "https://www.nait.ca/faq",
+   "prefix": "nait.ca/faq/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Centre for Advanced Medical Simulation",
+   "name": "Centre for Advanced Medical Simulation",
+   "url": "https://www.nait.ca/centre-for-advanced-medical-simulation",
+   "prefix": "nait.ca/centre-for-advanced-medical-simulation/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Find a Program",
+   "name": "Find a Program",
+   "url": "https://www.nait.ca/nait/admissions/programs",
+   "prefix": "nait.ca/nait/admissions/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Choosing Your NAIT Program",
+   "name": "Choosing Your NAIT Program",
+   "url": "https://www.nait.ca/nait/admissions/programs/choosing-your-nait-program",
+   "prefix": "nait.ca/nait/admissions/programs/choosing-your-nait-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Outreach and Well-being Leaders Program",
+   "name": "Outreach and Well-being Leaders Program",
+   "url": "https://www.nait.ca/nait/student-life/clubs-groups-community/outreach-and-well-being-leaders-program",
+   "prefix": "nait.ca/nait/student-life/clubs-groups-community/outreach-and-well-being-leaders-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Micro-credentials",
+   "name": "Micro-credentials",
+   "url": "https://www.nait.ca/micro-credentials",
+   "prefix": "nait.ca/micro-credentials/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "English as a Second Language",
+   "name": "English as a Second Language",
+   "url": "https://www.nait.ca/esl",
+   "prefix": "nait.ca/esl/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Foundational Learning Assistance Program",
+   "name": "Foundational Learning Assistance Program",
+   "url": "https://www.nait.ca/nait/admissions/financial-planning/student-awards-funding-options/esl-and-academic-upgrading-funding",
+   "prefix": "nait.ca/nait/admissions/financial-planning/student-awards-funding-options/esl-and-academic-upgrading-funding/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Disaster and Emergency Management Training",
+   "name": "Disaster and Emergency Management Training",
+   "url": "https://www.nait.ca/dem",
+   "prefix": "nait.ca/dem/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "International Application Checklist",
+   "name": "International Application Checklist",
+   "url": "https://www.nait.ca/application-checklist-international",
+   "prefix": "nait.ca/application-checklist-international/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Applied Research",
+   "name": "Applied Research",
+   "url": "https://www.nait.ca/applied-research",
+   "prefix": "nait.ca/applied-research/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Centre for Applied Disaster and Emergency Management",
+   "name": "Centre for Applied Disaster and Emergency Management",
+   "url": "https://www.nait.ca/cadem",
+   "prefix": "nait.ca/cadem/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Industry",
+   "name": "Industry",
+   "url": "https://www.nait.ca/industry",
+   "prefix": "nait.ca/industry/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Emergencies",
+   "name": "Emergencies",
+   "url": "https://www.nait.ca/emergency",
+   "prefix": "nait.ca/emergency/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Privacy Policy",
+   "name": "Privacy Policy",
+   "url": "https://www.nait.ca/privacy",
+   "prefix": "nait.ca/privacy/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "FOIP",
+   "name": "FOIP",
+   "url": "https://www.nait.ca/foip",
+   "prefix": "nait.ca/foip/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Terms of Use",
+   "name": "Terms of Use",
+   "url": "https://www.nait.ca/terms-of-use",
+   "prefix": "nait.ca/terms-of-use/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Credit Card Payments",
+   "name": "Credit Card Payments",
+   "url": "https://www.nait.ca/credit-card-payments",
+   "prefix": "nait.ca/credit-card-payments/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Find a Program",
+   "name": "Find a Program",
+   "url": "https://kentico.nait.ca/nait/admissions/programs",
+   "prefix": "kentico.nait.ca/nait/admissions/programs/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Choosing Your NAIT Program",
+   "name": "Choosing Your NAIT Program",
+   "url": "https://kentico.nait.ca/nait/admissions/programs/choosing-your-nait-program",
+   "prefix": "kentico.nait.ca/nait/admissions/programs/choosing-your-nait-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Outreach and Well-being Leaders Program",
+   "name": "Outreach and Well-being Leaders Program",
+   "url": "https://kentico.nait.ca/nait/student-life/clubs-groups-community/outreach-and-well-being-leaders-program",
+   "prefix": "kentico.nait.ca/nait/student-life/clubs-groups-community/outreach-and-well-being-leaders-program/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "Business & Industry",
+   "department": "Foundational Learning Assistance Program",
+   "name": "Foundational Learning Assistance Program",
+   "url": "https://kentico.nait.ca/nait/admissions/financial-planning/student-awards-funding-options/esl-and-academic-upgrading-funding",
+   "prefix": "kentico.nait.ca/nait/admissions/financial-planning/student-awards-funding-options/esl-and-academic-upgrading-funding/"
+  },
+  {
+   "level": "Department or Program",
+   "faculty": "JR Shaw School of Business",
+   "department": "Business Information Centre",
+   "name": "Business Information Centre",
+   "url": "https://www.nait.ca/nait/schools-programs/jr-shaw-school-of-business/business-information-centre",
+   "prefix": "nait.ca/nait/schools-programs/jr-shaw-school-of-business/business-information-centre/"
+  }
+ ],
+ "scannedUnits": 33,
+ "aiUrlsInUnits": 0,
+ "candidates": []
+}
