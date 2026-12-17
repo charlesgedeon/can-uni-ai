@@ -279,3 +279,6 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .unitcols h3{font-size:15px;margin:8px 0}
 .unitcols ul{margin:0;padding-left:18px;font-size:15px;line-height:1.7}
 @media (max-width:640px){.unitcols{grid-template-columns:1fr}}
+.unittabs{margin:14px 0 4px}
+.unittabs .pill small{color:inherit;opacity:.7;margin-left:4px}
+.unittabs .pill[aria-pressed=true]{color:#fff}

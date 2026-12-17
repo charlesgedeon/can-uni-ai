@@ -482,22 +482,33 @@ function resList(p) {
       ${g.sub ? `<p class="small resgroup__sub">${esc(g.sub)}</p>` : ""}
       <div class="doccards">${g.docs.map(d => docCard(d, !byInst)).join("")}</div></section>`).join("")}`;
 }
-/* Units of one type (business schools first): which have guidance of
-   their own and which follow their university's. */
+/* units.csv on the Resources page: one panel, with a switcher per unit
+   type (business schools, law faculties…). Each type lists which units
+   have guidance of their own and which follow their university's. */
 function unitPanels() {
-  const types = [...new Set(UNITS.map(u => u.type).filter(Boolean))];
-  return types.map(t => {
-    const us = UNITS.filter(u => u.type === t), own = us.filter(u => u.own), cen = us.filter(u => !u.own);
-    const row = u => `<li><a href="index.html#${u.inst.s}">${esc(u.n)}</a> <span class="small">${esc(u.inst.n)}</span>${u.own ? ` · <a href="${esc(u.g)}" target="_blank" rel="noopener" class="small">guidance ↗</a>` : ""}</li>`;
-    const many = t.replace(/y$/, "ie") + "s";
-    return `<details class="help unitpanel"><summary><strong>${esc(many)}: their own AI guidance, or the university's?</strong>
-        <span class="small">${own.length} of ${us.length} ${esc(many.toLowerCase())} checked publish their own</span></summary>
-      <div class="unitcols">
-        <div><h3>Have their own · ${own.length}</h3><ul>${own.map(row).join("")}</ul></div>
-        <div><h3>Follow the university's · ${cen.length}</h3><ul>${cen.map(row).join("")}</ul></div>
-      </div>
-      <p class="small">"Follow the university's" means no guidance of the ${esc(t.toLowerCase())}'s own was found; instructors may still set rules in their syllabi. ${esc(unitHow(us))}</p></details>`;
+  const count = t => UNITS.filter(u => u.type === t).length;
+  const types = [...new Set(UNITS.map(u => u.type).filter(Boolean))].sort((a, b) => count(b) - count(a));
+  if (!types.length) return "";
+  const many = t => t.replace(/y$/, "ie") + "s";
+  const row = u => `<li><a href="index.html#${u.inst.s}">${esc(u.n)}</a> <span class="small">${esc(u.inst.n)}</span>${u.own ? ` · <a href="${esc(u.g)}" target="_blank" rel="noopener" class="small">guidance ↗</a>` : ""}${u.own && u.note ? `<br><span class="small">${esc(u.note)}</span>` : ""}</li>`;
+  const own = UNITS.filter(u => u.own).length;
+  const tabs = types.map((t, i) => {
+    const us = UNITS.filter(u => u.type === t);
+    return `<button class="pill" data-unit-type="${i}" aria-pressed="${i === 0}">${esc(many(t))} <small>${us.filter(u => u.own).length}/${us.length}</small></button>`;
   }).join("");
+  const bodies = types.map((t, i) => {
+    const us = UNITS.filter(u => u.type === t), o = us.filter(u => u.own), c = us.filter(u => !u.own);
+    return `<div data-unit-body="${i}"${i ? " hidden" : ""}>
+      <div class="unitcols">
+        <div><h3>Have their own · ${o.length}</h3><ul>${o.map(row).join("") || "<li class=\"small\">None found</li>"}</ul></div>
+        <div><h3>Follow the university's · ${c.length}</h3><ul>${c.map(row).join("")}</ul></div>
+      </div></div>`;
+  }).join("");
+  return `<details class="help unitpanel"><summary><strong>Faculties and schools: their own AI guidance, or the university's?</strong>
+      <span class="small">${own} of ${UNITS.length} checked publish their own, across ${types.length} kinds of faculty</span></summary>
+    <div class="pills unittabs" role="group" aria-label="Kind of faculty">${tabs}</div>
+    ${bodies}
+    <p class="small">"Follow the university's" means no guidance of the faculty's own was found; instructors may still set rules in their syllabi. ${esc(unitHow(UNITS))}</p></details>`;
 }
 function resources(p) {
   const provs = [...new Set(DOCS.map(d => d.inst.p).filter(Boolean))].sort();
@@ -531,6 +542,10 @@ function resources(p) {
 }
 function wireResources(p) {
   const state = { ...p };
+  document.querySelectorAll("[data-unit-type]").forEach(b => b.onclick = () => {
+    document.querySelectorAll("[data-unit-type]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    document.querySelectorAll("[data-unit-body]").forEach(x => { x.hidden = x.dataset.unitBody !== b.dataset.unitType; });
+  });
   const update = () => {
     const clean = Object.fromEntries(Object.entries(state).filter(([, v]) => v));
     history.replaceState(null, "", RES(clean));
