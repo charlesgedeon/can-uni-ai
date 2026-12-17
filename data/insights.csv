@@ -1,22 +1,25 @@
 Insight ID,Order,Emoji,Title,Summary,Body (Markdown),Publish
-I001,10,📘,How many unis call it a ‘policy’ vs ‘guidelines’?,"Still very few call it a policy, and where real policies now exist they mostly govern staff, IT and procurement rather than the classroom.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
+I001,10,📘,How many unis call it a ‘policy’ vs ‘guidelines’?,"Still very few: 6 of 198 documents are institution-wide policies. Half govern staff, IT and procurement; the rest reach the classroom.","> **Disclosure:** Updated 17 December 2026 by Claude (Anthropic), after Claude checked each document labelled Policy for a policy number, an approving body and its scope. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
 
-**The short answer:** still very few. Only 9 of the 197 documents in this directory are policies. The rest are guidelines, guidance, principles, statements and resource hubs. What has changed since mid-2025 is that genuine, numbered, approved policies now exist, and they mostly govern **staff, IT systems and procurement rather than the classroom**.
+**The short answer:** still very few. Only 6 of the 198 documents in this directory are institution-wide policies. The rest are guidelines, guidance, principles, statements and resource hubs. What has changed since mid-2025 is that genuine, numbered, approved policies now exist. Three of the six govern **staff, IT systems and procurement**, two set rules for courses, and SAIT's covers both.
+
+Here a document counts as a policy when it has a number or sits in the official policy register, names an approving body, and applies to the whole institution. Department and faculty rules that call themselves policies are counted as guidelines.
 
 ### 🏛️ Real policies, aimed at operations
 
 - [University of Regina, OPS-080-050](https://www.uregina.ca/policy/browse-policy/policy-ops-080-050.html): an *Operations* policy approved by the President in May 2025, addressed to all university employees.
 - [Wilfrid Laurier University, Policy 9.6](https://wlu.ca/about/governance/assets/resources/9.6-use-procurement-and-developmnt-of-generative-artificial-intelligence.html): covers the use, **procurement and development** of GenAI, approved in May 2025, with an impact assessment process for new tools.
-- [SAIT, AD.2.15.3](https://www.sait.ca/assets/documents/about-sait/policies-and-procedures/administration/ad-2-15-3-use-of-ai-technologies-at-sait.pdf): sits under the Board's acceptable-use policy for computing resources (May 2025).
+- [SAIT, AD.2.15.3](https://www.sait.ca/assets/documents/about-sait/policies-and-procedures/administration/ad-2-15-3-use-of-ai-technologies-at-sait.pdf): a procedure under the Board's acceptable-use policy for computing resources (May 2025). It applies to employees and students, and covers academic integrity as well as administration and procurement.
 - [Université de Montréal, Directive 10.70](https://secretariatgeneral.umontreal.ca/public/secretariatgeneral/documents/doc_officiels/reglements/administration/adm10_70-Directive_utilisation_IA_generative.pdf): a directive for **administrative staff**, last amended in May 2026.
 
-### 🎓 The teaching exception
+### 🎓 Policies that reach the classroom
 
 - [Trinity Western University, Series A 2-30](https://www.twu.ca/sites/default/files/2026-02/Series%20A%202-30%20Use%20of%20Generative%20AI%20in%20Teaching%20and%20Learning.pdf) is a Senate-approved policy on GenAI in teaching and learning. It permits use within limits: AI must not subvert critical thinking or substitute for a student's personal involvement in producing their work.
+- [Brandon University's Academic Integrity Policy](https://brandonu.ca/senate-office/files/2024/12/Academic-Integrity-Policy-20241217.pdf) is a Senate policy on academic integrity in general. Its section on AI requires each instructor to state in writing, ideally on the course outline, how AI may and may not be used.
 
 ### 🏫 Policy at the department level
 
-Where the word ""policy"" reaches students, it is often a department or program speaking: [Acadia History and Classics](https://history.acadiau.ca/departmental-ai-policy.html), [Acadia Law and Society](https://laws.acadiau.ca/program-info/artificial-intelligence.html) and [Brandon English](https://www.brandonu.ca/english/acceptable-ai-use).
+Where the word ""policy"" reaches students, it is often a department, program or faculty speaking: [Acadia History and Classics](https://history.acadiau.ca/departmental-ai-policy.html), [Acadia Law and Society](https://laws.acadiau.ca/program-info/artificial-intelligence.html), [Brandon English](https://www.brandonu.ca/english/acceptable-ai-use) and [uOttawa's Faculty of Medicine graduate studies](https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage), which calls its policy ""a broad guideline"". Acadia's History page notes that the university itself has no overarching AI policy. These are counted as guidelines here.
 
 ### 🧩 Guidelines are still the default
 
@@ -26,7 +29,7 @@ Most institutions still publish guidelines, often described as living documents:
 
 Since 2025 a third genre has appeared: the institution-wide **framework** ([Carleton](https://carleton.ca/ai/wp-content/uploads/sites/106/2026/04/AI-Framework-for-Carleton-University.pdf), [Alberta](https://www.ualberta.ca/en/artificial-intelligence/artificial-intelligence-framework.html), [Mount Royal](https://www.mtroyal.ca/AI/framework-responsible-ai.htm), [Concordia](https://www.concordia.ca/provost/about/areas/ai-engagement-framework.html)). Quebec universities prefer **balises** (guideposts): [UQAT](https://www.uqat.ca/resources/pdf/uqat/ia/balises-utilisation-ia.pdf), [Sherbrooke](https://www.usherbrooke.ca/ssf/enseignement/intelligence-artificielle-ia/outils/balises-dutilisation-des-outils-diag), [INRS](https://inrs.ca/wp-content/uploads/REF-2025-Balises-utilisation-responsable-IA-etudes-20251010.pdf). See *From teaching tips to institutional frameworks* below.
 
-**Quick mental model:** *Policy* = rules for the institution's own systems and staff · *Framework* = the institution's stated position · *Guidelines* = rules of the house for each course · *Principles* = how we want to think about it.",Yes
+**Quick mental model:** *Policy* = approved, institution-wide rules, most often for the institution's own systems and staff · *Framework* = the institution's stated position · *Guidelines* = rules of the house for each course · *Principles* = how we want to think about it.",Yes
 I002,20,✍️,Who actually writes GenAI guidance at Canadian universities?,"Teaching centres and libraries write most of it, but provosts, senates and IT departments are now taking a larger share.","> **Disclosure:** Updated 3 December 2026 by Claude (Anthropic), working from the full text of the pages in this directory as fetched that day. Every example below was checked against the current page. Earlier versions of this insight are kept in the [insights changelog](https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/insights-changelog.md).
 
 **The short answer:** teaching centres and libraries still write most of it, but central leadership, governance bodies and IT departments are taking a bigger share as guidance hardens into policy.
