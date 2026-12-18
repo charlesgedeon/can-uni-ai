@@ -1,7 +1,7 @@
 URL: https://library.mtroyal.ca/ai
 Final URL: https://library.mtroyal.ca/ai
 Title: Guide to Generative AI for Academic Work - Artificial Intelligence - MRU Library Website at Mount Royal University
-Fetched: 2026-12-14
+Fetched: 2026-12-18
 
 Guide to Generative AI for Academic Work - Artificial Intelligence - MRU Library Website at Mount Royal University
 Skip to Main Content
@@ -214,4 +214,114 @@ Caution: Using AI for web search
 When finding a few articles on a common topic, AI web search may be sufficient. But for most academic research, library databases and library tools work better, especially when you need to be complete, accurate, and able to show your work.
 Many scholarly sources are not freely available on the open web, so AI chatbots won’t see them or be able to use them in their responses. AI tools don’t consistently indicate whether something is peer-reviewed. By contrast, Library tools provide access to licensed content and paywalled material.
 Library search tools provide more control over what sources are searched so that you can reproduce a search- useful for assignments and citations
-AI search results can vary over time, ranking is opaque, and citations are someti
+AI search results can vary over time, ranking is opaque, and citations are sometimes wrong. Even when AI search is your starting point, it is important to open the source it links to and verify claims.
+Deep research
+Deep research features go beyond their regular web search features. Using a multi-step investigation across many information sources, AI will develop a comprehensive sources list and synthesize findings, and produce evidence-based answers. It could be used to:
+Planning the research strategy
+Search multiple sources
+Evaluate credibility across sources
+Synthesize insights into a report
+Caution: Using deep research functions
+Though valuable and efficient, deep research is not a replacement for academic database search and analysis.
+Helpful for fast overviews, comparison points, and finding public web / open access material
+Not a replacement for library database searching (deep research usually won’t include MRU’s subscription databases or paywalled full text unless you supply it or connect an approved source)
+Reports and summaries only provide high-level overviews; treat them as a starting point.
+Always open and check the sources; verify key claims and citations in the original documents
+Keep in mind that AI cannot do your reading or critical thinking for you.
+AI can’t replace your reading and analysis for course work
+Study guides/coach
+A learning mode that focuses on understanding rather than quick answers. The AI asks you questions, breaks problems into smaller steps, and may show visuals or quizzes to help you practice.
+Project folders and organization
+Project folders allow users to organize chats into categories, such as my assignment or course.
+Web apps/services connections
+These features let the AI connect to tools you already use, such as Google Drive, Word docs, PowerPoint slides, Excel spreadsheets, GitHub (for code), or other platforms. With your permission, the AI can open and read files, summarize long documents, draft or revise content, analyze data, or pull in live information without you having to download and upload everything manually.
+Chat tools in Google Gemini
+Chat tools in ChatGPT
+Chat tools in Microsoft Copilot
+Further reading
+Google Gemini
+Learn Essential AI Skills: Many free courses on basic and intermedia AI skills
+About page: See section “What Gemini Can do” for details about voice, image creation, video creation, deep research, and other personalization.
+Google Gemini official blog
+OpenAI ChatGPT
+OpenAI Academy: Training and features
+OpenAI Help page: Questions and answers from user community
+OpenAI News: Latest developments about research and product feature
+Microsoft Copilot
+Microsoft 365 Copilot tutorial videos
+Copilot (consumer) FAQs
+Copilot blog: Platform developments and news
+Anthropic Claude
+Anthropic Academy
+Newsroom: Platform developments and news
+Perplexity
+Help Center
+Perplexity Blog: Platform developments, news, and research
+AI Models:
+Differences and Use Cases
+GenAI tools often provide users with different AI model choices, and different models are better suited for different tasks.
+Traditional AI models
+Reasoning AI models
+Often described as “instant” or “quick” in GenAI tools.
+Generate responses based on patterns learned from training data, producing fluent text quickly.
+Excel at everyday tasks, like drafting email text, summarizing a paragraph, creative writing, or brainstorming ideas
+Often described as “thinking” or “smart” in GenAI tools
+A new class of AI that has been tuned to break down complex tasks into logical steps or “chain-of-thought.” (IBM, n.d.).
+Perform much better on complex or multi-step tasks such math problems, coding/debugging, logical reasoning, long-form analysis (including long documents), etc.
+Example: Selecting between Fast and Thinking (i.e. reasoning) models in Google Gemini
+Example: Selecting between Auto, Instant, and Thinking (i.e. reasoning) models in ChatGPT
+Further reading
+IBM, What is reasoning in AI? (n.d.)
+OpenAI, Reasoning best practices (n.d.)
+UBC Wiki, Reasoning models (n.d.)
+GenAI vs Library Databases
+When to use what?
+Generative AI tools and academic library databases serve very different purposes, and AI tools do not replace the need for curated, transparent, and authoritative academic databases. For a list of academic databases that have AI functionality, see our FAQ page .
+Aspect
+Library Databases
+GenAI Tools
+Purpose
+Support rigorous academic research using authoritative sources
+Assist with brainstorming, summarizing, drafting, and exploratory questions
+Content access
+Provide full access to licensed journals, ebooks, datasets, and primary sources
+Limited to publicly available or licensed training data, cannot see most subscription content
+Transparency
+Sources are explicit, traceable, and fully citable
+Operate as a “black box,” sources and training data are often opaque or generalized
+Citations
+Provide reliable citations and persistent links
+May generate incomplete, incorrect, or fabricated citations
+Authority
+Content is curated, peer-reviewed, and selected by publishers and librarians
+Responses are probabilistic and may reflect bias or gaps in training data
+Search control
+Advanced search tools, filters, controlled vocabularies, and subject indexing
+Limited control over search logic and result ranking
+Reproducibility
+Searches are reproducible and results are stable
+Results may vary between queries or over time
+Two tools, two techniques for searching
+Library databases and GenAI tools require different types of inputs. A good database search uses a short, structured string of keywords. A good GenAI prompt uses natural language with plenty of context.
+Searching a database: keywords and operators
+Databases match your terms against fields like titles, abstracts, and subject headings. Effective searching means identifying the key concepts in your topic and combining them with Boolean operators (AND, OR, NOT).
+Example search string
+"social media" AND "sleep" AND "university students" Quotation marks keep phrases together. AND narrows results to records containing every term.
+Prompting GenAI: context and detail
+GenAI flips that logic. Instead of narrowing down to a few precise keywords, you open up with detail. The more context, role, and structure you provide, the more useful the output.
+Notice what this prompt does: it identifies the user (psych undergrad), states the task (comparison study guide), specifies the format (two-column table), names the content requirements (definition, theorist, example, distinction), and invites clarification.
+Example prompt
+I am a psychology undergraduate studying for a midterm on behaviourist theories. I need you to act as a tutor and create a comparison study guide for Classical vs. Operant Conditioning. Please present this as a two-column table that includes the key definition, the main theorist, a real-world example, and the key distinction between unconditioned and conditioned stimuli. Ask me clarifying questions before starting.
+Qualities of a good prompt
+There are several recognized approaches for writing effective AI prompts, such as Dr. Leo S Lo’s (2023) CLEAR framework . The suggestions below highlight common elements that appear across these frameworks. Effective prompting is not one-size-fits-all. The structure you choose depends on what you want the AI to produce.
+Set the scene: Explain what you are working on, the audience, and the context.
+State a clear task: Use explicit verbs like summarize, compare, explain, rewrite, generate examples, or conduct research, so the AI knows exactly what to do.
+Specify the answer format: Ask for a table, bullet list, short summary, or structured report, for example. If you want section headings, ask for them.
+Use rich, descriptive detail: Include background information, constraints, and what you already know. The more specific, the less the AI will assume on your behalf.
+Name desired sources of evidence: If doing web research, tell the AI what kinds of sources you want and from where.
+Include examples and boundaries: Tell the AI what you want and don’t want.
+Invite clarification: End the prompt with an invitation, such as the following - “Ask any clarifying questions before you start.”
+Example prompt
+I am a psychology undergraduate studying for a midterm on behavioral theories. I need you to act as a tutor and create a comparison study guide for Classical vs. Operant Conditioning.
+Please present this as a two-column table that compares the two concepts. The rows should include: Key Theorists, Core Definition, and a Real-World Example. Keep the definitions concise (under 2 sentences) and avoid complex academic jargon." Provide high-quality web sources and citations from peer-reviewed research for each bullet point. Please ask clarifying questions before beginning.
+2020
