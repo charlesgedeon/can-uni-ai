@@ -61,6 +61,7 @@ const HISTORY = {
   changes:    ["history/changes.csv",    ["Change ID", "Detected", "Resource ID", "Institution", "URL", "Kind", "Diff File"]],
   reviews:    ["history/reviews.csv",    ["Change ID", "Model", "Status", "Substantive", "Change Type", "Summary"]],
   milestones: ["history/milestones.csv", null],
+  corrections: ["history/corrections.csv", null],
   runs:       ["reports/runs.csv",       ["Run Date", "Checked"]],
 };
 snapshot.history = {};

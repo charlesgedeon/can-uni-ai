@@ -1,7 +1,7 @@
 URL: https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html
 Final URL: https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html
 Title: Our Approach to AI - Simon Fraser University
-Fetched: 2026-12-14
+Fetched: 2026-12-18
 
 Simon Fraser University
 About
@@ -453,4 +453,43 @@ Student Services
 Michael Brydon (Vice-Chair)
 Beedie School of Business
 James Peltier
-Information Technology
+Information Technology Services
+Keith Fong
+Information Technology Services
+Stefan Smulovitz
+Faculty of Communication, Art and Technology
+Kirk Benedict
+Information Technology Services
+Calvin Liu
+People, Equity and Inclusion
+AI Literacy Resource
+Purpose
+The SFU AI Literacy Resource is a university-wide initiative designed to build foundational AI literacy through accessible and engaging learning opportunities. The purpose of this initiative is to enhance and build foundational AI literacy among all staff and faculty at Simon Fraser University through an accessible suite of educational resources. This initiative includes:
+A self-paced AI Primer, adapted from the Beedie School of Business Executive Education program, offering a foundational understanding of AI and its responsible use.
+A series of AI Lunch and Learn sessions to foster curiosity, discussion, and engagement.
+Access
+The following resources for faculty and staff aim to demystify AI, highlight its relevance in professional and academic contexts and promote responsible use aligned with SFU’s values and AI Strategy. Faculty and staff can also access the Microsoft Copilot resources linked below to enhance productivity and streamline everyday tasks.
+Access the resource library here.
+*SFU login required
+Membership
+Name
+Role
+Unit/Faculty
+Fred Popowich
+Scientific Director
+SFU’s Big Data Hub
+Steve DiPaola
+Professor, Graduate Program Chair
+School of Interactive Arts & Technology
+Brian Stewart
+Chief Information Officer (CIO)
+Information Technology Services
+Fabiana Rassier
+Director, Special Initiatives
+SFU's Partnership Hub
+Calvin Liu
+Manager, Office of the Vice-President, People, Equity & Inclusion
+People, Equity & Inclusion
+Shreyashi Sanyal
+Strategic Project Manager
+SFU's Partnership Hub

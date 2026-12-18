@@ -1,7 +1,7 @@
 URL: https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html
 Final URL: https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html
 Title: Generative AI teaching guidelines | Centre for Teaching and Learning (CTL) - Concordia University
-Fetched: 2026-12-14
+Fetched: 2026-12-18
 
 Guidelines for Teaching with Generative Artificial Intelligence
 On this page
@@ -130,4 +130,12 @@ FAQ for Faculty
 Can I ban its use?
 Given that GenAI can perform functions that would affect the outcome of almost any university assignment, one response is to consider banning its use. While this may be a reasonable course of action in certain circumstances, such as establishing a standardized score for a specific skill, this should not be viewed as a comprehensive response to GenAI in higher education. Instead, we recommend determining how to include AI in the classroom and some best practices.
 Does the CTL recommend any specific GenAI detection tools?
-At the moment, Concordia has not approved of or acquired the use of any online AI detectors and therefore the use of them by staff or faculty is not permitted due to privacy laws and regulations (see the University’s obligations concerning Privacy & Protection of Personal Information ). To learn more about the University’s obligations when acquiring or using new software that could capture and/or share personal information contained in learner work, you may consult the Privacy Impact Assessment and f
+At the moment, Concordia has not approved of or acquired the use of any online AI detectors and therefore the use of them by staff or faculty is not permitted due to privacy laws and regulations (see the University’s obligations concerning Privacy & Protection of Personal Information ). To learn more about the University’s obligations when acquiring or using new software that could capture and/or share personal information contained in learner work, you may consult the Privacy Impact Assessment and for information about available resources, please consult the IITS Service Catalogue .
+Is there an official university policy about AI?
+The university does not currently have an official policy regarding the use of GenAI. One reason is that GenAI has not officially been adopted by the university, meaning that its use cannot be required in coursework. A second, more crucial reason, is that researchers and practitioners alike are trying to determine the best way to integrate AI in the university classroom. To learn more about how to navigate this evolving development while maintaining academic integrity, please refer to International Center for Academic Integrity or to the European Network for Academic Integrity .
+How do I change my assessments for GenAI?
+Visit Navigate assessment design and GenAI for more information on AI and assessments.
+Where can students learn more about appropriate use of GenAI in their course work?
+Professors play a key role in guiding students on how to use GenAI tools ethically and effectively within their specific field or context.
+Concordia Library has created resources for students, faculty and staff on on AI Literacy.
+The Student Success Centre has additional resources for students.
