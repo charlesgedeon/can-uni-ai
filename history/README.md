@@ -13,6 +13,8 @@ see `docs/pipeline.md` for how. Column definitions are in
 | `reviews.csv` | reviewed change: substantive or not, kind of change, page voice, summary | Claude, unverified |
 | `milestones.csv` | change found before weekly checks began, worked out by hand from git history | a person |
 | `tag-proposals.csv` | tag a changed page seems to support, with a quote | Claude; quotes checked by code; Decision by a person |
+| `corrections.csv` | published summary later found wrong: the corrected summary, what was wrong, how it was checked, evidence | whoever made the correction (named in the row) |
+| `corrections/` | evidence for corrections, such as `truncation-recheck.md` | code (`tools/recheck-truncated-diffs.js`) |
 
 ## Things to know before using it
 
@@ -33,6 +35,17 @@ see `docs/pipeline.md` for how. Column definitions are in
 - **The model's columns are its reading, not fact.** `reviews.csv` and
   `tag-proposals.csv` record which model answered. Use the diff when it
   matters. Only tags a person accepted reach `data/tags.csv`.
+- **Corrections are added, never edited in.** A wrong summary keeps its
+  row in `reviews.csv`; `corrections.csv` holds the fix, and the Updates
+  page and RSS feed show the corrected summary, the correction note and
+  the original wording. A correction also gets its own RSS item.
+- **Until 2026-12-17 the saved text was cut at 20,000 characters.** On long
+  pages that could make lines at the end look removed or added when they
+  had only crossed the cut (TMU, 2026-12-14, now corrected). The check now
+  keeps the whole page and, when a read is cut off, sets aside changes at
+  the very end instead of reporting them. `tools/recheck-truncated-diffs.js`
+  re-runs every past diff that touched the old cap; its output is in
+  `corrections/truncation-recheck.md`.
 - Tracking started on 2026-12-09. Earlier snapshots of the page text exist in
   git from 2026-12-04.
 

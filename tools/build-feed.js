@@ -7,6 +7,11 @@
    backdated milestone in history/milestones.csv. Quiet weeks add
    nothing, so subscribers only hear about real changes.
 
+   A summary corrected in history/corrections.csv is shown corrected in
+   its week's item, with the correction note and the original wording,
+   and the correction also gets an item of its own (dated the day it was
+   corrected) so subscribers who already read the week hear about it.
+
    The weekly-check workflow runs this after each check:
 
      node tools/build-feed.js
@@ -29,6 +34,12 @@ const rfc822 = d => new Date(d + "T12:00:00Z").toUTCString();
 
 const reviews = Object.fromEntries(read("history/reviews.csv")
   .filter(r => r.Status === "ok" && r.Substantive === "Yes").map(r => [r["Change ID"], r]));
+const GH = "https://github.com/charlesgedeon/can-uni-ai/blob/main/";
+const fixes = Object.fromEntries(read("history/corrections.csv").filter(f => f["Change ID"]).map(f => [f["Change ID"], f]));
+const evidence = f => f.Evidence ? ` <a href="${esc(/^https?:/.test(f.Evidence) ? f.Evidence : GH + f.Evidence)}">Evidence</a>` : "";
+const fixNote = (f, original) => `<p><strong>Corrected ${esc(long(f.Corrected))}.</strong> ${esc(f["What Was Wrong"])} ` +
+  `${esc(f["How It Was Checked"])}${evidence(f)}</p><p><em>Correction written by ${esc(f["Corrected By"])}. ` +
+  `Original summary, as first posted:</em> <s>${esc(original)}</s></p>`;
 const weeks = {};
 for (const c of read("history/changes.csv")) {
   const r = reviews[c["Change ID"]];
@@ -39,12 +50,20 @@ for (const c of read("history/changes.csv")) {
 const items = Object.entries(weeks).map(([wk, xs]) => {
   const n = new Set(xs.map(x => x.c.Institution)).size;
   const last = xs.map(x => x.c.Detected).sort().pop();
-  const body = "<ul>" + xs.map(({ c, r }) =>
-    `<li><strong>${esc(c.Institution)}</strong>: ${esc(r.Summary)} <a href="${esc(c.URL)}">Source page</a></li>`).join("") +
+  const body = "<ul>" + xs.map(({ c, r }) => { const f = fixes[c["Change ID"]];
+    return `<li><strong>${esc(c.Institution)}</strong>: ${esc(f ? f["Corrected Summary"] : r.Summary)} <a href="${esc(c.URL)}">Source page</a>` +
+      (f ? fixNote(f, r.Summary) : "") + `</li>`; }).join("") +
     "</ul><p><em>Summaries are written by AI from the changed text. The exact wording is on the Updates page.</em></p>";
   return { date: last, guid: `week-${wk}`, link: `${SITE}updates.html#week-${wk}`,
     title: `Week of ${long(wk)}: ${n === 1 ? `${xs[0].c.Institution} changed its` : `${n} universities changed their`} AI guidance`, body };
 });
+for (const [wk, xs] of Object.entries(weeks)) for (const { c, r } of xs) {
+  const f = fixes[c["Change ID"]];
+  if (!f || !f.Corrected) continue;
+  items.push({ date: f.Corrected, guid: `correction-${c["Change ID"]}`, link: `${SITE}updates.html#week-${wk}`,
+    title: `Correction: ${c.Institution}, week of ${long(wk)}`,
+    body: `<p>The summary for ${esc(c.Institution)} now reads: ${esc(f["Corrected Summary"])}</p>` + fixNote(f, r.Summary) });
+}
 for (const m of read("history/milestones.csv")) {
   if (!m.Date || !m.Title) continue;
   items.push({ date: m.Date, guid: `found-${m.Date}`, link: `${SITE}updates.html#found-${m.Date}`, title: m.Title,
