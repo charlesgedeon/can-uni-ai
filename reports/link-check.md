@@ -5,13 +5,13 @@
 - **DEAD**: 0
 - **SOFT_404**: 0
 - **REDIRECTED**: 3
-- **CHANGED**: 7
-- **INCONCLUSIVE**: 8
+- **CHANGED**: 3
+- **INCONCLUSIVE**: 12
 - **BLOCKED_BY_ROBOTS**: 4
 - **MINOR_EDIT**: 3
 - **OK**: 173
 
-**Needs a look: 18** (dead, stub, moved or changed pages, and pages that failed two runs in a row).
+**Needs a look: 14** (dead, stub, moved or changed pages, and pages that failed two runs in a row).
 
 ## REDIRECTED
 
@@ -21,13 +21,9 @@
 
 ## CHANGED
 
-- R012 University of British Columbia: https://genai.ubc.ca/guidance/principles/ (69 lines removed, 19 added (104.7% of text)) · [diff](../history/diffs/2026-12-20/R012.diff)
 - R069 British Columbia Institute of Technology: https://www.bcit.ca/learning-teaching-centre/generative-ai/ (17 lines removed, 0 added (17.8% of text)) · [diff](../history/diffs/2026-12-20/R069.diff)
 - R103 McMaster University: https://provost.mcmaster.ca/generative-artificial-intelligence-2/ (19 lines removed, 3 added (87.9% of text)) · [diff](../history/diffs/2026-12-20/R103.diff)
 - R139 Université de Montréal: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag (9 lines removed, 7 added (9% of text)) · [diff](../history/diffs/2026-12-20/R139.diff)
-- R154 University of British Columbia: https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/ (122 lines removed, 0 added (99% of text); the previous read was cut off; 19 lines at the end of the text set aside as unknown) · [diff](../history/diffs/2026-12-20/R154.diff)
-- R155 University of British Columbia: https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/ (176 lines removed, 19 added (102.4% of text)) · [diff](../history/diffs/2026-12-20/R155.diff)
-- R156 University of British Columbia: https://academicintegrity.ubc.ca/genai/ (104 lines removed, 19 added (103.7% of text)) · [diff](../history/diffs/2026-12-20/R156.diff)
 
 ## INCONCLUSIVE
 
@@ -39,6 +35,10 @@
 - R163 University of Lethbridge: https://www.ulethbridge.ca/teachingcentre/communicating-ai-expectations-students (UNABLE_TO_VERIFY_LEAF_SIGNATURE) **failed 2 runs in a row**
 - R164 University of Lethbridge: https://www.ulethbridge.ca/teachingcentre/ai-not-allowed-course-outline-statements (UNABLE_TO_VERIFY_LEAF_SIGNATURE) **failed 2 runs in a row**
 - R198 Royal Roads University: https://www.royalroads.ca/sites/default/files/2026-12/rru_ai_guidance_document_2026-12.pdf (HTTP 403) **failed 4 runs in a row**
+- R012 University of British Columbia: https://genai.ubc.ca/guidance/principles/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity"))
+- R154 University of British Columbia: https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity"))
+- R155 University of British Columbia: https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity"))
+- R156 University of British Columbia: https://academicintegrity.ubc.ca/genai/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity"))
 
 ## BLOCKED_BY_ROBOTS
 
@@ -57,20 +57,11 @@
 
 These pages changed and a quote in `data/tags.csv` is no longer on them word for word.
 
-- R012 University of British Columbia, *Disclosure of AI use*: “It is recommended to adhere to guides.library.ubc.ca/GenAI/cite for citing generative AI use.”
-- R012 University of British Columbia, *Review cycle*: “As such, these Principles will be regularly revisited, assessed, and maintained to ensure compliance with current and emerging regulatory standards and governme”
-- R012 University of British Columbia, *Environmental impact*: “PRINCIPLES FOR MITIGATING RISKS Generative AI Usage Content Ownership Security and Risk Management Social and Environmental Impact Generative AI Usage Understan”
-- R012 University of British Columbia, *Indigenous data sovereignty*: “Consult the UBC Equity & Inclusion Office and/or the Indigenous Guiding Network as required.”
 - R196 York University, *Detectors discouraged*: “Do not rely on AI-detection tools or percentage scores that claim to show whether writing was AI-generated . These tools can be unreliable and should not replac”
 - R196 York University, *Backed by formal policy*: “According to York’s Academic Conduct Policy , students are expected to follow all course and assignment instructions about the use of AI tools.”
-- R155 University of British Columbia, *Assessment or outcomes rethought*: “Consider GenAI assessments frameworks GenAI assessment frameworks provide you with strategies for revising and creating assignments and assessments.”
-- R155 University of British Columbia, *Syllabus language*: “Generative Artificial Intelligence Syllabus Language - UBC Centre for Teaching, Learning and Technology Search Centre for Teaching, Learning and Technology Home”
-- R155 University of British Columbia, *Program or discipline adaptation*: “The use of GenAI tools by students for their academic work at UBC is a course or program-level decision.”
-- R155 University of British Columbia, *Openly licensed*: “Except where otherwise noted, this website is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License .”
-- R156 University of British Columbia, *Detectors discouraged*: “Can or should instructors use AI detectors to detect the use of AI tools on assignments or assessments? The use of applications to detect AI-generated content i”
-- R156 University of British Columbia, *Backed by formal policy*: “Individual instructors must clarify expectations with their students in their syllabus according to updates to Senate Policies V-130 ( Vancouver ) and O-130 ( O”
-- R156 University of British Columbia, *Default rule*: “LT Vancouver and CTL Okanagan ) Can students use AI tools in their courses? Students may use GenAI in work submitted for courses or other academic requirements ”
 - R160 University of Guelph, *Assessment or outcomes rethought*: “How AI is used : Ultimately, how you incorporate student use of AI should be guided by course learning outcomes.”
 - R160 University of Guelph, *Disclosure of AI use*: “Articulate your expectations for each assessment as to how students should demonstrate their learning and acknowledge AI use.”
 - R160 University of Guelph, *Training or consultations*: “If you are unfamiliar with the current capabilities and limitations of AI tools consider attending an OTL workshop or reach out to otl@uoguelph.ca to schedule a”
 - R160 University of Guelph, *Syllabus language*: “Please use your course outline , CourseLink site, as well as in-class conversations to review and explain the expectations for using AI in your course ( Course ”
+
+*Corrected 2026-12-20 by Claude (not checked by a person): the four UBC pages above were a "Verify your browser" bot-check page, first logged as CHANGED. See history/corrections/ubc-bot-check-2026-12-20.md.*
