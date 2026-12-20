@@ -8,7 +8,7 @@ R006,Capilano University,https://cte.capilanou.ca/generative-ai/,,,,,Allowed,202
 R008,Kwantlen Polytechnic University,https://www.kpu.ca/generative-ai,,,,,Allowed,2026-12-20
 R010,Simon Fraser University,https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html,,,,,Allowed,2026-12-20
 R011,Thompson Rivers University,https://aieducation.trubox.ca/,,,,,Allowed,2026-12-20
-R012,University of British Columbia,https://genai.ubc.ca/guidance/principles/,,,,https://cdn.ubc.ca/clf/ref/terms,Allowed,2026-12-14
+R012,University of British Columbia,https://genai.ubc.ca/guidance/principles/,,,,https://www.ubc.ca/site/legal.html,Allowed,2026-12-20
 R013,University of Northern British Columbia,https://www.unbc.ca/provost/guidance-acceptability-using-generative-ai-coursework,,,,,Allowed,2026-12-20
 R014,University of the Fraser Valley,https://www.ufv.ca/teaching-and-learning/artificial-intelligence/,,,,https://www.ufv.ca/copyright/,Allowed,2026-12-20
 R015,University of Victoria,https://libguides.uvic.ca/AI_Tools,CC BY 4.0,http://creativecommons.org/licenses/by/4.0,,,Allowed,2026-12-20
@@ -148,9 +148,9 @@ R150,Université Laval,https://www.bibl.ulaval.ca/services/soutien-a-lapprentiss
 R151,University of Alberta,https://www.ualberta.ca/en/artificial-intelligence/artificial-intelligence-framework.html,,,© 2026,,Allowed,2026-12-20
 R152,University of Alberta,https://www.ualberta.ca/en/provost/policies-and-procedures/taskforce-on-artificial-intelligence-and-the-learning-environment.html,,,© 2026,,Allowed,2026-12-09
 R153,University of Alberta,https://guides.library.ualberta.ca/generative-ai/,CC BY-NC-SA 4.0,https://creativecommons.org/licenses/by-nc-sa/4.0,,,Allowed,2026-12-20
-R154,University of British Columbia,https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/,,,,https://cdn.ubc.ca/clf/ref/terms,Allowed,2026-12-14
-R155,University of British Columbia,https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/,CC BY-SA 4.0,http://creativecommons.org/licenses/by-sa/4.0,,https://cdn.ubc.ca/clf/ref/terms,Allowed,2026-12-14
-R156,University of British Columbia,https://academicintegrity.ubc.ca/genai/,,,,https://cdn.ubc.ca/clf/ref/terms,Allowed,2026-12-14
+R154,University of British Columbia,https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/,,,,https://www.ubc.ca/site/legal.html,Allowed,2026-12-20
+R155,University of British Columbia,https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/,,,,https://www.ubc.ca/site/legal.html,Allowed,2026-12-20
+R156,University of British Columbia,https://academicintegrity.ubc.ca/genai/,,,,https://www.ubc.ca/site/legal.html,Allowed,2026-12-20
 R157,University of Calgary,https://grad.ucalgary.ca/current-students/important-resources-and-supports/graduate-ai-guidelines,,,,,Allowed,2026-12-20
 R158,University of Calgary,https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources,,,,,Allowed,2026-12-20
 R159,University of Calgary,https://libguides.ucalgary.ca/GenAI,,,Copyright 2023,,Allowed,2026-12-20

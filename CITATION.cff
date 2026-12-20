@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
-title: "Canadian University AI Approaches"
+title: "Canadian University AI Monitor"
 abstract: >-
   What Canadian post-secondary institutions publish about generative AI in
   teaching and learning: institutions, documents, 16 yes/no tags with a quote

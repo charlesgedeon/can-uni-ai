@@ -66,8 +66,8 @@
   "title": "Our Approach to AI - Simon Fraser University",
   "finalUrl": "https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html",
   "checked": "2026-12-20",
-  "etag": "W/\"22756-6631045e65b0c-gzip\"",
-  "lastModified": "Sun, 20 Dec 2026 12:56:43 GMT",
+  "etag": "\"22755-6630fc5265dc8-gzip\"",
+  "lastModified": "Sun, 20 Dec 2026 12:20:43 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -91,21 +91,21 @@
   "finalUrl": "https://cte.capilanou.ca/generative-ai/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Thu, 10 Dec 2026 13:20:11 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:56:41 GMT",
   "fails": 0,
   "result": "OK"
  },
  "https://genai.ubc.ca/guidance/principles/": {
-  "hash": "c42ddf63ef55a57a",
-  "len": 11766,
-  "title": "Principles - Generative AI",
+  "hash": "347adf1882530842",
+  "len": 641,
+  "truncated": false,
+  "title": "Browser Verification | UBC Cybersecurity",
   "finalUrl": "https://genai.ubc.ca/guidance/principles/",
-  "checked": "2026-12-14",
+  "checked": "2026-12-20",
   "etag": "",
   "lastModified": "",
-  "fails": 1,
-  "result": "INCONCLUSIVE",
-  "lastFailure": "2026-12-20"
+  "fails": 0,
+  "result": "CHANGED"
  },
  "https://libguides.uvic.ca/AI_Tools": {
   "hash": "83791c4b4535f08a",
@@ -246,7 +246,7 @@
   "title": "Artificial Intelligence in Teaching and Learning — Centre for Excellence in Teaching and Learning",
   "finalUrl": "https://studio.smu.ca/ai-in-teaching-and-learning",
   "checked": "2026-12-20",
-  "etag": "W/\"53af6ec1cddc70822811c604b9a019a4--gzip\"",
+  "etag": "W/\"53af6ec1cddc70822811c604b9a019a4\"",
   "lastModified": "",
   "fails": 0,
   "result": "OK"
@@ -367,7 +367,7 @@
   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Sun, 20 Dec 2026 12:56:48 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:57:49 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -630,8 +630,8 @@
   "title": "Generative AI teaching guidelines | Centre for Teaching and Learning (CTL) - Concordia University",
   "finalUrl": "https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html",
   "checked": "2026-12-20",
-  "etag": "\"aec34b8b558fdd1:0\"",
-  "lastModified": "Sat, 19 Dec 2026 01:09:06 GMT",
+  "etag": "\"a43e271a5c8fdd1:0\"",
+  "lastModified": "Sat, 19 Dec 2026 01:56:02 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -666,7 +666,7 @@
   "finalUrl": "https://library.algomau.ca/ai-resources/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Sun, 20 Dec 2026 12:57:04 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:58:02 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -678,7 +678,7 @@
   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/using-generative-ai-responsibly/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Sun, 20 Dec 2026 12:56:50 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:57:50 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -733,7 +733,7 @@
   "finalUrl": "https://www.cbu.ca/about-cbu/artificial-intelligence-at-cape-breton-university/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Sun, 20 Dec 2026 12:57:05 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:58:03 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -757,7 +757,7 @@
   "finalUrl": "https://www.cbu.ca/current-students/student-services/writing-centre/chatgpt-and-generativeai/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Sun, 20 Dec 2026 12:57:07 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:58:04 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -769,7 +769,7 @@
   "finalUrl": "https://cte.capilanou.ca/generative-ai/guidelines-for-faculty/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Thu, 10 Dec 2026 13:20:14 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:56:44 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -781,7 +781,7 @@
   "finalUrl": "https://cte.capilanou.ca/student-resources/generative-ai-faq-for-students/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Thu, 10 Dec 2026 13:20:16 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:56:46 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -829,7 +829,7 @@
   "finalUrl": "https://cte.capilanou.ca/generative-ai/language-for-syllabi-and-course-sites/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Thu, 10 Dec 2026 13:20:19 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:56:48 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -864,8 +864,8 @@
   "title": "AI Engagement Framework | Office of the Provost and Vice-President, Academic - Concordia University",
   "finalUrl": "https://www.concordia.ca/provost/about/areas/ai-engagement-framework.html",
   "checked": "2026-12-20",
-  "etag": "\"40c82b4c738fdd1:0\"",
-  "lastModified": "Sat, 19 Dec 2026 04:42:05 GMT",
+  "etag": "\"3e646a356b8fdd1:0\"",
+  "lastModified": "Sat, 19 Dec 2026 03:44:11 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -1324,8 +1324,8 @@
   "title": "Using generative AI - Student Services - Simon Fraser University",
   "finalUrl": "https://www.sfu.ca/students/enrolment-services/academic-integrity/using-generative-ai.html",
   "checked": "2026-12-20",
-  "etag": "\"13f5c-66310359fa3a4-gzip\"",
-  "lastModified": "Sun, 20 Dec 2026 12:52:10 GMT",
+  "etag": "W/\"13f5c-6631049b0ac47-gzip\"",
+  "lastModified": "Sun, 20 Dec 2026 12:57:47 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -1726,16 +1726,16 @@
   "result": "OK"
  },
  "https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources": {
-  "hash": "530db56697a0affc",
-  "len": 19931,
+  "hash": "ddb1125fb80619c9",
+  "len": 19916,
   "truncated": false,
   "title": "AI Resources | Chancellor Cuthbertson Student Success Centre | University of Calgary",
   "finalUrl": "https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources",
   "checked": "2026-12-20",
-  "etag": "W/\"1796910374-gzip\"",
-  "lastModified": "Thu, 10 Dec 2026 13:46:14 GMT",
+  "etag": "W/\"1797771475-gzip\"",
+  "lastModified": "Sun, 20 Dec 2026 12:57:55 GMT",
   "fails": 0,
-  "result": "OK"
+  "result": "MINOR_EDIT"
  },
  "https://enseigner.ulaval.ca/system/files/public/numerique/intelligence-articielle/principes-directeurs.pdf": {
   "hash": "f0578ec2c0d4b41f",
@@ -2077,8 +2077,8 @@
   "title": "Principles of Use for Generative AI | Artificial Intelligence",
   "finalUrl": "https://www.uwindsor.ca/ai/308/uwindsor-guidance-generative-ai",
   "checked": "2026-12-20",
-  "etag": "\"1797771416-1\"",
-  "lastModified": "Sun, 20 Dec 2026 12:56:56 GMT",
+  "etag": "\"1797771463-1\"",
+  "lastModified": "Sun, 20 Dec 2026 12:57:43 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -2205,7 +2205,7 @@
   "finalUrl": "https://ctei.yorkvilleu.ca/resource/generative-ai-teaching-part-1/",
   "checked": "2026-12-20",
   "etag": "",
-  "lastModified": "Sun, 20 Dec 2026 12:57:13 GMT",
+  "lastModified": "Sun, 20 Dec 2026 12:58:11 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -2323,16 +2323,16 @@
   "result": "OK"
  },
  "https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/": {
-  "hash": "6cdcc63876e140d1",
-  "len": 20000,
-  "title": "Guidelines for all uses of GenAI in Teaching & Learning - Generative AI",
+  "hash": "347adf1882530842",
+  "len": 641,
+  "truncated": false,
+  "title": "Browser Verification | UBC Cybersecurity",
   "finalUrl": "https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/",
-  "checked": "2026-12-14",
+  "checked": "2026-12-20",
   "etag": "",
   "lastModified": "",
-  "fails": 1,
-  "result": "INCONCLUSIVE",
-  "lastFailure": "2026-12-20"
+  "fails": 0,
+  "result": "CHANGED"
  },
  "https://carleton.ca/ai/instructors/sample-syllabus-statements/": {
   "hash": "ae4cf9a00b9e7d17",
@@ -2395,28 +2395,28 @@
   "result": "OK"
  },
  "https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/": {
-  "hash": "f2bcac1ea261029f",
-  "len": 18557,
-  "title": "Generative Artificial Intelligence Syllabus Language - UBC Centre for Teaching, Learning and Technology",
+  "hash": "347adf1882530842",
+  "len": 641,
+  "truncated": false,
+  "title": "Browser Verification | UBC Cybersecurity",
   "finalUrl": "https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/",
-  "checked": "2026-12-14",
+  "checked": "2026-12-20",
   "etag": "",
   "lastModified": "",
-  "fails": 1,
-  "result": "INCONCLUSIVE",
-  "lastFailure": "2026-12-20"
+  "fails": 0,
+  "result": "CHANGED"
  },
  "https://academicintegrity.ubc.ca/genai/": {
-  "hash": "722fe64cf80bc5ef",
-  "len": 13267,
-  "title": "GenAI - Academic Integrity at UBC",
+  "hash": "347adf1882530842",
+  "len": 641,
+  "truncated": false,
+  "title": "Browser Verification | UBC Cybersecurity",
   "finalUrl": "https://academicintegrity.ubc.ca/genai/",
-  "checked": "2026-12-14",
+  "checked": "2026-12-20",
   "etag": "",
   "lastModified": "",
-  "fails": 1,
-  "result": "INCONCLUSIVE",
-  "lastFailure": "2026-12-20"
+  "fails": 0,
+  "result": "CHANGED"
  },
  "https://www.utsc.utoronto.ca/ctl/genai-students": {
   "hash": "a47d019ed66e55a9",
