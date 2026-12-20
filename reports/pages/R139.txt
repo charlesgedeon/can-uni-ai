@@ -1,7 +1,7 @@
 URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
 Final URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
 Title: À savoir - Intelligence artificielle générative - La boîte à outils at Université de Montréal
-Fetched: 2026-12-18
+Fetched: 2026-12-14
 
 À savoir - Intelligence artificielle générative - La boîte à outils at Université de Montréal
 Aller au contenu principal
@@ -13,29 +13,31 @@ Nouveaux outils IAg spécialisés en recherche documentaire
 Utiliser ce guide
 Formations en IAg
 Utilisation responsable
-Déclarer
+Explorer les outils spécialisés en recherche documentaire
 Explorer les outils
 Interroger l'IAg
 Évaluer une réponse générée par l'IA
+Citer, signaler, déclarer et documenter
 Votre bibliothécaire
 Simon Blais Longtin
 Contact: Courriel
 Nouveaux outils IAg spécialisés en recherche documentaire
 L’arrivée de nouveaux outils d’IAg spécialisés en recherche documentaire , sous licence institutionnelle, ouvre la voie à des usages responsables, à la fois performants et sécurisés. Ces environnements encadrés favorisent l’exploration et l’analyse de l’information tout en respectant la confidentialité des usagers et les droits d’auteur.
-Nouvelles formations autoguidées :
+Nouvelles formations autoguidées sur ces outils :
 Consensus : développer ses réflexes de recherche avec l'IAg
 LeapSpace : explorer la littérature avec l'IAg
 Undermind : la recherche documentaire approfondie avec l'IAg
-Rediffusion de l'événement Vers une recherche documentaire augmentée : nouveaux outils et services IAg de pointe aux bibliothèques UdeM (21 mai 2026).
-Pour accéder à ces outils et vous y familiariser, vous pouvez consulter la section « Explorer les outils » ou la liste A-Z .
+Rediffusion de l'événement Vers une recherche documentaire augmentée : nouveaux outils et services IAg de pointe aux bibliothèques UdeM (21 mai 2026)
+Pour accéder à ces outils et vous y familiariser, vous pouvez consulter la section > &laquo; Explorer les outils spécialisés en recherche documentaire &raquo; ou la liste A-Z .
 Utiliser ce guide
 Ce guide propose des repères pour une utilisation responsable des outils d’intelligence artificielle générative (IAg) en contexte académique.
-Pour explorer et découvrir l’IAg, commencez par l’un de nos 5 grands thèmes :
+Pour explorer et découvrir l’IAg, commencez par l’un de nos 6 grands thèmes :
 Utilisation responsable
-Citer, signaler, déclarer, documenter
+Explorer les outils spécialisés en recherche documentaire
 Explorer les outils
 Interroger l'IAg
-Évaluer les contenus générés
+Évaluer une réponse générée par l'IA
+Citer, signaler, déclarer, documenter
 Pour intégrer l’intelligence artificielle dans votre enseignement à l’UdeM, consultez le site du Centre de pédagogie universitaire de l’UdeM, Enseigner et apprendre avec l’IA .
 Pour éclaircir les questions entourant le droit d’auteur et l’intelligence artificielle générative, consultez le Guide sur le droit d’auteur et adopter de bonnes pratiques en matière de respect des droits des créateurs.
 Formations en IAg
@@ -122,7 +124,7 @@ Observatoire international sur les impacts sociétaux de l'IA et du numérique (
 Office québécois de la langue française, Une intelligence artificielle bien réelle : Les termes de l’IA
 Organisation des Nations unies pour l'éducation, la science et la culture (UNESCO), Glossaire de l'intelligence artificielle
 Réseau de compétences en intelligence artificielle (Suisse), Terminologie
-Dernière mise à jour: Dec 16, 2026 4:31 PM
+Dernière mise à jour: Dec 10, 2026 4:29 PM
 URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
 Imprimer la page
 Se connecter à LibApps

@@ -1,120 +1,94 @@
 URL: https://www.yorku.ca/unit/vpacad/academic-integrity/ai-technology-academic-integrity/
-Final URL: https://www.yorku.ca/unit/vpacad/academic-integrity/ai-use-academic-integrity/
-Title: AI Use and Academic Integrity - Academic Integrity
-Fetched: 2026-12-18
+Final URL: https://www.yorku.ca/unit/vpacad/academic-integrity/ai-technology-academic-integrity/
+Title: AI Technology & Academic Integrity - Academic Integrity
+Fetched: 2026-12-14
 
-Home &raquo; AI Use and Academic Integrity
-AI Use and Academic Integrity
+Home &raquo; AI Technology & Academic Integrity
+AI Technology & Academic Integrity
 Information for Students
-AI tools can offer valuable opportunities to support learning, but their use in academic work requires careful consideration. At York, expectations for AI use may vary across courses, disciplines and assessments. Understanding these expectations, recognizing the limitations of AI tools and taking responsibility for the work you submit are important aspects of maintaining academic integrity.
-This page provides practical guidance to help you make informed decisions about when and how to use AI, recognize potential risks and appropriately acknowledge and document its use in your academic work.
-Understanding AI Use in Academic Work
-AI use in academic work extends beyond interacting with generative AI (GenAI) chatbots. AI-enabled features are increasingly integrated into familiar digital tools, including word processors, search engines, translation tools, research platforms and specialized software.
-AI can support various aspects of academic work, including:
-Learning and studying: Explaining concepts, summarizing readings and generating practice questions.
-Research and idea development: Brainstorming, exploring topics, developing search strategies and identifying potential sources.
-Writing and communication: Drafting, editing, paraphrasing, translating and refining written content.
-Data analysis and problem-solving: Performing calculations, interpreting data, generating code and troubleshooting problems.
-Creative and multimedia work: Generating or modifying images, audio, video and presentations.
-It is important to recognize when AI is contributing to your academic work, whether through a standalone AI tool or a feature embedded within other software. Expectations for these uses may differ depending on the learning objectives and requirements of an assessment.
-Understanding Expectations for AI Use
-Under York University's Academic Conduct Policy and Procedures , students are expected to follow the instructions established for their academic work. Using AI when its use is restricted or failing to appropriately acknowledge or document its use may constitute a breach of academic conduct.
-Expectations for AI use may vary depending on the learning objectives, discipline and nature of an assessment. An instructor may permit AI for certain activities, restrict its use to particular stages of an assignment or prohibit its use altogether.
-Before using AI, review:
-Your course syllabus.
-Assessment instructions and grading criteria.
-Announcements and additional guidance provided by your instructor.
-Any applicable program, departmental or placement guidelines.
-Pay particular attention to which tools and uses are permitted and whether there are specific requirements for acknowledging, citing or documenting AI use. If expectations are unclear or AI use is not addressed in the instructions , seek clarification from your instructor or TA before proceeding. Do not assume that a use permitted in one assessment is acceptable in another.
-Questions to Ask Your Instructor or TA
-When seeking clarification, explain which AI tool or feature you would like to use and how you intend to use it. For example:
-Can I use AI to brainstorm ideas or develop an outline?
-Can I use AI to explain concepts or generate practice questions?
-Can I use AI to refine the wording or grammar of my own work?
-Can I use AI to summarize readings or translate text?
-Can I use AI to generate or troubleshoot code, perform calculations or analyze data?
-How should I acknowledge or document my use of AI?
-Making Informed Decisions About AI Use
-Even when AI use is permitted, it is important to consider how it contributes to your learning and academic work. Using AI effectively requires critical judgment, an awareness of its limitations and an understanding of your responsibilities as a student.
-Explore the topics below for practical guidance on using AI in ways that support your learning and maintain academic integrity.
-Using AI to Support Your Learning
-When permitted, AI can be a valuable learning tool. However, there is an important distinction between using AI to support your learning and relying on it to perform the thinking, problem-solving or skills development that are central to your education.
-Consider the following approaches when using AI:
-Use AI to deepen your understanding. Ask AI to explain unfamiliar concepts, provide alternative explanations or generate examples that help you engage with course material.
-Engage actively with the learning process. Attempt problems, develop your ideas or formulate your arguments before turning to AI for feedback or guidance.
-Use AI to practice and develop skills. Generate practice questions, test your understanding or explore different approaches to solving a problem rather than simply obtaining answers.
-Consider the purpose of an assessment. Reflect on the knowledge and skills an assessment is designed to develop or evaluate, and whether your intended use of AI supports or undermines those objectives.
-Monitor your reliance on AI. Consider whether you can independently explain concepts, apply your knowledge and perform the skills you are developing without AI assistance.
-A useful question to ask yourself is: Is my use of AI helping me develop my knowledge and skills, or is it replacing opportunities for me to learn?
-Evaluating AI-Generated Content
-AI-generated content can appear convincing, authoritative and well written, even when it contains errors. AI tools may produce inaccurate information, reinforce biases, fabricate sources or overlook important context. When incorporating AI-generated content into your academic work, it is important to critically evaluate its accuracy, relevance and reliability.
-When evaluating AI-generated content:
-Verify information independently. Check factual claims, quotations, calculations, code and interpretations against reliable sources and established disciplinary knowledge.
-Check references and citations. AI tools may generate references to publications that do not exist or inaccurately represent the findings of existing research. Locate and consult original sources before citing them.
-Recognize potential biases and omissions. Consider whether AI-generated content reflects particular assumptions, overlooks alternative perspectives or reinforces stereotypes.
-Assess relevance and depth. AI-generated responses may be overly general, oversimplify complex concepts or fail to address the specific requirements of your academic work.
-Exercise independent academic judgment. Decide what information is appropriate to incorporate, what requires further investigation and what should be rejected.
-Do not rely on AI-detection tools or percentage scores. These tools can produce unreliable results and cannot establish whether your use of AI complies with your instructor's requirements.
-Remember that you are responsible for the accuracy and integrity of the academic work you submit , including content generated or modified with AI assistance.
-Maintaining Ownership of Your Academic Work
-AI tools can contribute to academic work in ways that range from minor language refinements to substantial changes in content, reasoning and structure. Even when AI use is permitted, it is important to recognize how these contributions affect the extent to which the work reflects your own knowledge, ideas and abilities.
-When using AI in academic work:
-Maintain your intellectual contribution. Ensure that your work reflects your own ideas, analysis and reasoning to the extent expected for the assessment.
-Recognize the extent of AI assistance. There is a difference between receiving feedback on your own writing and having AI substantially rewrite your arguments or generate new content.
-Maintain your academic voice. When using AI to refine your writing, consider whether changes alter your intended meaning, perspective or level of contribution.
-Be prepared to explain your work. Ensure that you understand the concepts, arguments, methods and conclusions presented in your submission and can explain how you developed them.
-Represent your contributions accurately. Be transparent about the role AI played in developing your work, in accordance with your instructor's expectations.
-Remember that acknowledging AI use does not make an otherwise unauthorized use acceptable.
-Using AI in Group Work
-Using AI in collaborative academic work introduces additional considerations, as decisions about AI use may affect the contributions and academic responsibilities of other group members. Even when AI use is permitted, group members should communicate openly about how it will be used.
-When using AI in group work:
-Establish shared expectations. Discuss how AI may be used within the group, ensuring that these decisions align with your instructor's expectations.
-Communicate openly about AI use. Inform group members when and how you use AI to contribute to shared academic work.
-Respect the perspectives of others. Recognize that group members may have different levels of familiarity or comfort with AI tools. Discuss these differences and agree on an approach.
-Review AI-assisted contributions. Ensure that AI-generated or AI-modified content incorporated into the group's work is critically evaluated and understood by group members.
-Coordinate acknowledgement and documentation. Work together to ensure that AI use is accurately represented in the group's submission and that any documentation requirements are met.
-If concerns arise about AI use within your group that cannot be resolved through discussion, seek guidance from your instructor or TA before submitting the work.
-Protecting Privacy and Intellectual Property
-When entering information into AI tools, it is important to consider who owns that information, whether you have permission to share it and how it may be stored or used by the AI service provider. Depending on the tool and its settings, submitted content may be retained, processed or used to improve AI systems.
-When using AI tools:
-Protect personal and sensitive information. Avoid entering personal information about yourself or others, including student records, health information and confidential communications.
-Respect intellectual property. Do not assume that you have permission to upload lecture slides, recordings, readings, assessment questions or other course materials to AI platforms.
-Respect the academic work of others. Obtain appropriate permission before uploading another student's work, including contributions to group assignments.
-Understand how your information may be used. Familiarize yourself with the AI tool's privacy policies, data retention practices and available privacy settings.
-Use approved AI tools where required. If your course or program specifies a particular AI tool, follow the associated requirements for accessing the tool and sharing information.
-Before uploading content to an AI tool , consider whether you have the right to share it and whether doing so could compromise the privacy, confidentiality or intellectual property of others.
-Using AI in Professional and Research Settings
-Your academic experiences at York may extend beyond the classroom to include research, placements, internships, clinical experiences and community-based learning. In these settings, AI use may be subject to additional professional, ethical, legal and organizational requirements.
-When using AI in these settings:
-Understand applicable expectations. Familiarize yourself with any guidelines established by your program, research supervisor, placement organization or professional body.
-Maintain confidentiality. Protect confidential information, including client and patient records, research participant information, unpublished research data and proprietary workplace materials.
-Maintain research integrity. Ensure that AI use does not compromise the accuracy, authenticity or transparency of research methods, data, analysis and findings.
-Exercise professional judgment. Critically evaluate AI-generated recommendations, interpretations and decisions, particularly when they may affect other individuals or communities.
-Be transparent about AI use. Follow applicable requirements for disclosing and documenting AI assistance in research activities, professional reports and other work.
-Do not assume that AI use permitted in your coursework is also permitted in professional or research settings. Seek clarification from your supervisor, program or placement contact before using AI if expectations are unclear.
-Acknowledging, Citing and Documenting AI Use
-Being transparent about how AI contributes to your academic work is an important aspect of maintaining academic integrity. When AI use is permitted, your instructor may require you to acknowledge, cite or document your use of AI tools.
-Although these practices are related, they serve different purposes. Understanding the distinctions between them can help you accurately represent your academic contributions and meet the expectations for your assessments.
-Acknowledging AI Use
-Identifying the AI tools you used and explaining how and to what extent they contributed to your academic work.
-Citing AI Use
-Providing formal attribution for AI-generated content or assistance in accordance with a specified citation style or assessment requirement.
-Documenting AI Use
-Keeping records of your interactions with AI tools, including prompts, outputs and revisions, to demonstrate how AI contributed to the development of your work.
-Depending on the assessment, you may be required to use one or more of these approaches. Your instructor may also require you to complete an AI use declaration or provide a reflection on how AI contributed to your learning or academic work. Do not assume that citation or acknowledgement alone is sufficient to meet all documentation requirements.
-Guidance on Acknowledging and Documenting AI Use
-When acknowledging your use of AI, aim to provide a clear and accurate account of how AI contributed to your academic work. Depending on your instructor's requirements, consider including:
-The AI tool or feature you used.
-The purpose and extent of its use.
-How AI-generated content informed the development of your work.
-How you evaluated, revised or incorporated AI-generated content.
-To support this process, consider retaining relevant prompts, AI-generated outputs, drafts, version histories and notes that illustrate how your work developed. Keeping these records as you work can make it easier to accurately acknowledge AI assistance and meet any documentation requirements.
-York University Libraries Resources
-York University Libraries provides resources to help you appropriately cite AI-generated content and develop responsible practices for using AI in academic work.
-Artificial Intelligence: Citing & Academic Integrity – Explore resources, guidance and workshops on AI use and academic integrity.
-Citing and AI-Based Tools (SPARK) – Learn about citation practices for AI-generated content across different citation styles.
-Using Generative AI to Do Research – Explore guidance on using AI responsibly in academic research.
-Getting Help
-Navigating expectations for AI use in academic work can sometimes be challenging. If you are unsure whether or how you may use AI for a particular assessment, your instructor or TA should be your first point of contact.
-York also offers a range of resources and services to help you strengthen your academic skills, explore responsible approaches to AI use and better understand your academic integrity responsibilities.
-Visit Student Resource s to explore the supports available to you. For general questions about academic integrity, contact academicintegrity@yorku.ca .
+Generative artificial intelligence (GenAI) tools can support learning, but expectations for their use may vary across courses, instructors, and assignments. This page is designed to help you make informed choices about using AI in your academic work.
+According to York’s Academic Conduct Policy , students are expected to follow all course and assignment instructions about the use of AI tools. Using AI tools without proper citation, acknowledgement, or documentation, or using them when they are not permitted for an assessment, may be considered a breach of academic conduct.
+Because expectations for AI use can change, always review the most recent course and assignment instructions before using AI. The sections below provide practical guidance on how to check expectations, ask questions when expectations are unclear, manage common risks, and acknowledge or document your use of AI when needed.
+What counts as AI use in academic work?
+AI use means using an AI-based tool to help with any part of your academic work. In some courses or assignments, certain uses of AI may be allowed, while in others they may be limited or not permitted. This includes using AI to generate, revise, translate, summarize, analyze, code, create, or otherwise contribute to work for a course, assignment, test, exam, project, lab, presentation, discussion post, or other academic activity.
+This may include using AI to help with:
+writing, editing, summarizing, translating, or explaining ideas
+creating or changing images, audio, video, slides, or presentations
+writing or checking code
+analyzing data, doing calculations, or explaining results
+developing research ideas, search terms, source recommendations, citations, or bibliographies
+Before using any AI-based tool for academic work , check your course and assignment instructions. If you are unsure whether a tool counts as AI use or whether it is allowed for a specific assignment, ask your instructor or TA before using it.
+How do I know whether AI is allowed for my course or assignment?
+AI use may be permitted, restricted, or prohibited depending on the course and the specific work you are completing. Before using AI for coursework, check the instructions that apply to the specific course, assignment, or assessment.
+Start by reviewing:
+the course syllabus
+assignment instructions
+the rubric or grading criteria
+eClass announcements or messages from your instructor
+any department, program, or placement guidelines that apply
+Look for information about whether AI tools are permitted, restricted, or prohibited. Also check whether you are required to cite, acknowledge, document, or disclose your use of AI.
+Under the Academic Conduct Policy , using undocumented or unreferenced AI-generated content, or using AI when it is restricted, may constitute a breach of academic conduct.
+Expectations for AI tools may differ depending on whether they are used to support learning, practice skills, explore ideas, or complete work that will be submitted for grading.
+Some instructors may allow AI for certain purposes, restrict AI use to specific activities, or prohibit it for an assignment, test, exam, lab, placement, or other academic work.
+When AI use is permitted by an instructor , remember that it should support your learning rather than replace the work, thinking, or skills the assignment is designed to assess.
+If the instructions are unclear, seem to conflict, or do not mention AI, ask your instructor or TA before using it. Do not assume AI use is allowed because it is not mentioned.
+Questions to ask your instructor or TA
+When asking for help, be specific. Explain the course or assignment, the AI tool or feature you want to use, and how you plan to use it. For example, you might ask:
+“Can I use AI to brainstorm ideas or narrow my topic?”
+“Can I use AI to create an outline before I start writing?”
+“Can I use AI to explain a concept or help me study?”
+“Can I use AI to revise grammar, wording, or sentence structure in my own draft?”
+“Can I use AI to summarize readings, lecture notes, or research articles?”
+“Can I use AI to translate text or improve clarity if English is not my first language?”
+“Can I use AI to generate, debug, or explain code, calculations, or data analysis?”
+“Do I need to acknowledge, cite, declare, or document my AI use?”
+How should I acknowledge, cite, or document AI use?
+If AI use is permitted for your course or assignment , follow your instructor’s directions for acknowledging, citing, or documenting that use. Requirements may vary by course or assessment.
+Your instructor may ask you to do one or more of the following:
+cite the AI tool using a required citation style
+include a short acknowledgement explaining how you used AI
+complete an AI use declaration
+submit prompts , outputs , drafts , or revision notes
+explain how you reviewed, revised, or verified AI-generated content
+These terms are related, but they do not mean exactly the same thing:
+Acknowledging AI use means stating whether and how you used an AI tool.
+Citing AI use means formally referencing the tool according to a citation style or instructor requirement.
+Documenting AI use means keeping records of your process, such as prompts, outputs, drafts, notes, and revisions.
+Do not assume that citation alone is enough . If your instructor gives specific instructions for disclosure or documentation, follow those instructions. If you are unsure what is required, ask your instructor or TA before submitting your work.
+What risks should I consider before using AI?
+AI tools can be useful, but they are not always accurate, appropriate, or allowed. Before using AI for coursework, take a moment to think about what you are using it for, whether it is allowed, and whether the output will help you meet the expectations of the assignment. Thinking about these questions before you begin can help you avoid problems later.
+Some risks to consider include:
+Accuracy and quality : AI tools can produce information that is inaccurate, incomplete, biased, misleading, or too general for your assignment. These tools may also invent sources, quotations, cases, data, or citations, or explain course concepts in ways that are oversimplified or incorrect.
+Your own work and learning : AI tools may revise your work in ways that change your meaning, argument, voice, or level of contribution. Relying too much on AI can also interfere with your learning if it replaces the thinking, practice, or skills the assignment is designed to assess.
+Academic conduct : Using AI when it is not permitted, or using it in ways that do not follow course or assignment instructions, may count as unauthorized assistance. If AI use is allowed, you may still need to cite, acknowledge, document, or disclose how you used it.
+Group work : Using AI in group work can create problems if other group members do not know about it, do not agree to it, or if the use does not follow the assignment instructions.
+Privacy, confidentiality, and ownership : Entering personal, sensitive, unpublished, or third-party information into an AI tool can create privacy or confidentiality concerns. Uploading course materials, readings, images, data, or other content without permission may also raise copyright or intellectual property concerns.
+Before you submit
+Keep in mind that you are responsible for the work you submit, including any content created or changed with AI assistance. This means you should:
+Review AI-generated content carefully. Check facts, sources, calculations, quotations, code, and interpretations against appropriate course materials, scholarly sources, or other reliable references.
+Use the approved tool, if your course or program requires or recommends a specific AI tool. Follow any instructions about privacy, login, data, and permitted use.
+Check before using AI in placements, internships, clinical, community-based, workplace, or research settings. Ask your program, supervisor, or placement contact, as additional confidentiality, professional, ethical, or legal requirements may apply.
+Do not rely on AI-detection tools or percentage scores that claim to show whether writing was AI-generated . These tools can be unreliable and should not replace following your instructor’s directions, being transparent when required, and keeping records of your work.
+What records should I keep of my work?
+Keep records that show how your work developed , especially if AI use is permitted or if your instructor asks you to document your process. These records can help you explain what you did, show your own contribution, and meet any documentation requirements for the course or assignment.
+Depending on the course or assignment, useful records may include:
+assignment instructions and any AI-use directions
+research notes, outlines, planning notes, drafts, or version history, including saved drafts or document history in tools such as Word or Google Docs
+prompts entered into an AI tool and AI-generated outputs
+notes on how you reviewed, changed, or rejected AI-generated content
+sources you consulted to verify information
+citations, acknowledgements, AI-use declarations, or reflections on how AI contributed to your learning or final submission
+If your instructor requires a specific format , such as an AI-use declaration, prompt log, reflection, or draft history, ensure that you follow those instructions.
+Where can I get help if I am unsure?
+If you are unsure whether or how you may use AI for coursework , ask before using it. Check the instructions that apply to your course, assignment, or assessment, and ask your instructor or TA if anything is unclear. You can also connect with York supports and resources for help understanding expectations, strengthening your academic skills, and making informed choices about AI use.
+You can also use York supports and resources, such as:
+York’s academic integrity resources, including student resources and academic integrity modules .
+York University Libraries, including citation help , research support , and academic integrity workshops
+For more information about applying a particular citation style, review the Libraries' Citing Your Work guide or the SPARK Creating Bibliographies module.
+The Writing Centre for support with academic writing.
+Learning Skills Resources , including support for time management, studying, and academic skill development.
+Academic peer supports, such as Peer Tutoring, Peer Mentoring, Peer Advising, and Peer-Assisted Study Sessions, where available. Ask your instructors, TAs, or student association to find out how to get connected with peer tutors, or visit Learning Skills Resources .
+Graduate student resources, including the Academic Honesty Module and Other Graduate Student Resources .
+The ESL Open Learning Centre and/or ESL Student Advising for students seeking English-language support.
+Student Counselling, Health & Wellbeing if you’re feeling stressed or overburdened by the demands of academic life or other personal challenges.
+If you require more information on academic integrity, Faculty-specific information can be found on the Contact page . For general questions, please contact academicintegrity@yorku.ca .
