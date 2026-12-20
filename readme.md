@@ -1,4 +1,4 @@
-# canuniai.ca — Canadian University AI Approaches
+# canuniai.ca — Canadian University AI Monitor
 
 An experiment in using AI to understand AI policies and guidelines in education:
 what Canadian post-secondary institutions publish about generative AI, read and

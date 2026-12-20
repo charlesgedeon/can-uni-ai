@@ -1,6 +1,6 @@
 {
   "name": "canuniai",
-  "title": "Canadian University AI Approaches (canuniai.ca)",
+  "title": "Canadian University AI Monitor (canuniai.ca)",
   "description": "What Canadian post-secondary institutions publish about generative AI in teaching and learning: institutions, documents, 16 yes/no tags with quotes, and a weekly log of how the pages change. See readme.md and docs/pipeline.md. Quoted and copied institutional text is not covered by the licence; it stays under each institution's own terms (see LICENSE.md and data/source-terms.csv).",
   "homepage": "https://canuniai.ca",
   "profile": "tabular-data-package",

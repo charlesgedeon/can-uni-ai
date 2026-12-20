@@ -25,9 +25,10 @@ button,input{font:inherit;color:inherit}
 .top{background:var(--maroon);color:#fff}
 .top__in{max-width:1100px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
 .brand{font-family:var(--serif);font-size:22px;color:#fff;text-decoration:none;letter-spacing:-.01em}
+.brand:hover{color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .nav{display:flex;gap:26px;font-size:15px}
 .nav a{color:rgba(255,255,255,.82);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
-.nav a:hover{color:#fff}
+.nav a:hover{color:#fff;border-bottom-color:rgba(255,255,255,.45)}
 .nav a[aria-current=page]{color:#fff;border-bottom-color:rgba(255,255,255,.7)}
 
 main{display:block;min-height:70vh;outline:none}

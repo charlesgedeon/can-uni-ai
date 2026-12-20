@@ -11,7 +11,7 @@ licensed under the
 You may copy, share and adapt them for any purpose, including commercially,
 as long as you give credit. A suitable credit:
 
-> Gedeon, C. (2026). *Canadian University AI Approaches* [Data set]. canuniai.ca. https://canuniai.ca
+> Gedeon, C. (2026). *Canadian University AI Monitor* [Data set]. canuniai.ca. https://canuniai.ca
 
 `CITATION.cff` has the same in machine-readable form (GitHub shows it under
 "Cite this repository").
