@@ -14,7 +14,7 @@ see `docs/pipeline.md` for how. Column definitions are in
 | `milestones.csv` | change found before weekly checks began, worked out by hand from git history | a person |
 | `tag-proposals.csv` | tag a changed page seems to support, with a quote | Claude; quotes checked by code; Decision by a person |
 | `corrections.csv` | published summary later found wrong: the corrected summary, what was wrong, how it was checked, evidence | whoever made the correction (named in the row) |
-| `corrections/` | evidence for corrections, such as `truncation-recheck.md` | code (`tools/recheck-truncated-diffs.js`) |
+| `corrections/` | evidence for corrections: `truncation-recheck.md` (code, `tools/recheck-truncated-diffs.js`) and notes on records removed or fixed, such as `ubc-bot-check-2026-12-20.md` | code, or whoever made the correction (named in the file) |
 
 ## Things to know before using it
 

@@ -96,16 +96,16 @@
   "result": "OK"
  },
  "https://genai.ubc.ca/guidance/principles/": {
-  "hash": "347adf1882530842",
-  "len": 641,
-  "truncated": false,
-  "title": "Browser Verification | UBC Cybersecurity",
+  "hash": "c42ddf63ef55a57a",
+  "len": 11766,
+  "title": "Principles - Generative AI",
   "finalUrl": "https://genai.ubc.ca/guidance/principles/",
-  "checked": "2026-12-20",
+  "checked": "2026-12-14",
   "etag": "",
   "lastModified": "",
-  "fails": 0,
-  "result": "CHANGED"
+  "fails": 1,
+  "result": "INCONCLUSIVE",
+  "lastFailure": "2026-12-20"
  },
  "https://libguides.uvic.ca/AI_Tools": {
   "hash": "83791c4b4535f08a",
@@ -2323,16 +2323,16 @@
   "result": "OK"
  },
  "https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/": {
-  "hash": "347adf1882530842",
-  "len": 641,
-  "truncated": false,
-  "title": "Browser Verification | UBC Cybersecurity",
+  "hash": "6cdcc63876e140d1",
+  "len": 20000,
+  "title": "Guidelines for all uses of GenAI in Teaching & Learning - Generative AI",
   "finalUrl": "https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/",
-  "checked": "2026-12-20",
+  "checked": "2026-12-14",
   "etag": "",
   "lastModified": "",
-  "fails": 0,
-  "result": "CHANGED"
+  "fails": 1,
+  "result": "INCONCLUSIVE",
+  "lastFailure": "2026-12-20"
  },
  "https://carleton.ca/ai/instructors/sample-syllabus-statements/": {
   "hash": "ae4cf9a00b9e7d17",
@@ -2395,28 +2395,28 @@
   "result": "OK"
  },
  "https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/": {
-  "hash": "347adf1882530842",
-  "len": 641,
-  "truncated": false,
-  "title": "Browser Verification | UBC Cybersecurity",
+  "hash": "f2bcac1ea261029f",
+  "len": 18557,
+  "title": "Generative Artificial Intelligence Syllabus Language - UBC Centre for Teaching, Learning and Technology",
   "finalUrl": "https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/",
-  "checked": "2026-12-20",
+  "checked": "2026-12-14",
   "etag": "",
   "lastModified": "",
-  "fails": 0,
-  "result": "CHANGED"
+  "fails": 1,
+  "result": "INCONCLUSIVE",
+  "lastFailure": "2026-12-20"
  },
  "https://academicintegrity.ubc.ca/genai/": {
-  "hash": "347adf1882530842",
-  "len": 641,
-  "truncated": false,
-  "title": "Browser Verification | UBC Cybersecurity",
+  "hash": "722fe64cf80bc5ef",
+  "len": 13267,
+  "title": "GenAI - Academic Integrity at UBC",
   "finalUrl": "https://academicintegrity.ubc.ca/genai/",
-  "checked": "2026-12-20",
+  "checked": "2026-12-14",
   "etag": "",
   "lastModified": "",
-  "fails": 0,
-  "result": "CHANGED"
+  "fails": 1,
+  "result": "INCONCLUSIVE",
+  "lastFailure": "2026-12-20"
  },
  "https://www.utsc.utoronto.ca/ctl/genai-students": {
   "hash": "a47d019ed66e55a9",

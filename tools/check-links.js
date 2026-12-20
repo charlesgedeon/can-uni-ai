@@ -30,7 +30,8 @@
      SOFT_404           loads but is an error page, or under 500 characters with no
                         mention of AI (a stub or JS-only shell)
      DEAD               404/410, or the host no longer resolves
-     INCONCLUSIVE       403/429/5xx/timeout or a bot check (HTTP 202): check by hand
+     INCONCLUSIVE       403/429/5xx/timeout or a bot check (HTTP 202, or a short
+                        "verify your browser" page): check by hand
      BLOCKED_BY_ROBOTS  the site's robots.txt asks crawlers not to read it
 
    How "changed" is decided: both versions are split into lines, noise
@@ -66,6 +67,9 @@ const TERMS = path.join(L.ROOT, "data", "source-terms.csv");
 const TERMS_COLS = ["Resource ID", "Institution", "URL", "Licence", "Licence URL", "Copyright Notice", "Terms Page",
   "Robots.txt", "Terms Checked"];
 const NOT_FOUND = /page not found|404 error|page introuvable|page non trouv|cannot be found|n'existe pas|no longer available/i;
+/* A bot check served with HTTP 200 (UBC, 2026-12-18): short, and says so in
+   its title or first lines. Read as a page, it would look like everything removed. */
+const BOT_CHECK = /verify (that )?you('re| are) (a )?human|verify your browser|browser verification|checking (if the site connection is secure|your browser)|just a moment\.\.\.|enable javascript and cookies to continue|attention required|are you a robot|access denied|request unsuccessful/i;
 const MAX_TEXT = 2000000;      // safety cap only; see "Truncation" above
 const LEGACY_CAP = 20000;      // the cap before 2026-12-17
 const AI_WORDS = /\b(AI|IA|IAg|GenAI|ChatGPT)\b|artificial intelligence|intelligence artificielle|g[ée]n[ée]rative?/i;
@@ -185,6 +189,8 @@ function missingQuotes(tags, pageId, text) {
     else if (!p.ok) result = "INCONCLUSIVE";
     // 202 with (almost) nothing is a bot challenge, not a missing page: people see it fine.
     else if (p.status === 202 && len < 500) { result = "INCONCLUSIVE"; p.error = "bot check (HTTP 202)"; }
+    else if (len < 3000 && (BOT_CHECK.test(p.title) || BOT_CHECK.test(p.text.slice(0, 400)))) {
+      result = "INCONCLUSIVE"; p.error = `bot check (HTTP ${p.status}: "${p.title || p.text.slice(0, 60).trim()}")`; }
     else if (NOT_FOUND.test(p.title) || NOT_FOUND.test(p.text.slice(0, 400))) result = "SOFT_404";
     // Short is fine when it's about AI: some policies really are two sentences.
     else if (len < 500 && !AI_WORDS.test(p.text)) result = "SOFT_404";
