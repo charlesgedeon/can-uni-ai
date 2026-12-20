@@ -26,6 +26,8 @@ The task runs Mondays at about 13:10 UTC, two hours after the check.
    - Do not open the URLs; judge only the saved text in the briefs.
 4. Write all answers to `/tmp/review/answers.json` as one JSON list, one object
    per brief, with `change_id` plus the fields in INSTRUCTIONS.md.
+   Leave `Checked By` and `Checked On` empty. They are only for a person who
+   checked the source by hand.
 5. Record them: `python3 tools/review_changes.py --import /tmp/review/answers.json`.
    If it rejects any answer, fix that answer and import again.
 6. Check the data: `node tools/validate-data.js`. It must report 0 errors.
