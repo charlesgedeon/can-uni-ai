@@ -24,7 +24,7 @@ function setData(data) {
   const docs = {};
   (data.resources || []).filter(r => yes(r.Publish) && r.Institution).forEach(r => {
     (docs[fold(r.Institution)] ||= []).push({ id: r["Resource ID"] || "", t: docTitle(r["Resource Title"], r["Document Type"]),
-      u: r.URL, k: r["Document Type"], by: r["Issued By"], a: r.Audience, l: r.Language, f: r.Format,
+      u: r.URL, k: r["Document Type"], by: r["Issued By"], a: r.Audience, l: r.Language, f: r.Format, ck: (r["Checked By"] || "").trim(), ckd: (r["Checked On"] || "").trim(),
       lv: r.Level || "Institution", fac: r["Faculty or School"] || "", dep: r["Department or Program"] || "" });
   });
   INSTS = (data.institutions || []).filter(r => yes(r.Publish) && r.Institution).map(r => ({
@@ -79,6 +79,7 @@ function setHistory(h) {
     const w = wk(c.Detected), r = rev[c["Change ID"]], inst = BY_NAME[fold(c.Institution)];
     const x = { id: c["Change ID"], date: c.Detected, inst, name: inst ? inst.n : c.Institution, url: c.URL, diff: c["Diff File"] || "",
       doc: docOf[c["Resource ID"]], type: r ? r["Change Type"] : "", sum: r ? r.Summary : "", model: r ? r.Model : "",
+      checkedBy: r ? (r["Checked By"] || "").trim() : "", checkedOn: r ? (r["Checked On"] || "").trim() : "",
       fix: fix[c["Change ID"]] || null };
     if (c.Kind === "FIRST_SEEN") w.first.push(x);
     else if (c.Kind === "MINOR_EDIT" || (r && r.Substantive !== "Yes")) w.minor.push(x);
@@ -461,7 +462,8 @@ function resFilter(p) {
 function docCard(d, showInst) {
   const meta = [unitName(d) ? esc(unitName(d)) : esc((d.by || "").replace(" / Unattributed", "")),
     d.a ? `for ${esc(d.a.toLowerCase().split("; ").join(" and "))}` : "",
-    d.l && d.l !== "English" ? esc(d.l) : "", d.f === "PDF" ? "PDF" : ""].filter(Boolean).join(" · ");
+    d.l && d.l !== "English" ? esc(d.l) : "", d.f === "PDF" ? "PDF" : "",
+    d.ck ? `<span title="${esc(d.ck)} opened this document and confirmed it by hand${d.ckd ? " on " + esc(d.ckd) : ""}. Other entries were found and read by Claude.">Checked by ${esc(d.ck)}</span>` : ""].filter(Boolean).join(" · ");
   return `<div class="doccard doccard--res">
     <span class="doccard__k">${esc(d.k)}${showInst ? ` · <a href="index.html#${d.inst.s}">${esc(d.i)}</a>` : ""}</span>
     <a class="doccard__t" href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.t)}<span class="doccard__go" aria-hidden="true">↗</span></a>
@@ -586,6 +588,13 @@ function insight(id) {
    the milestones backdated from git history (history/milestones.csv). */
 const longDate = d => { const t = new Date(d + "T12:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-CA", { month: "long", day: "numeric", year: "numeric" }); };
 const GH = "https://github.com/charlesgedeon/can-uni-ai/blob/main/";
+/* Who did what, from the data: the script found it, Claude summarized it,
+   and a person checked it only when history/reviews.csv says so. */
+const modelName = m => /claude/i.test(m || "") ? "Claude" : (m || "AI");
+function provenance(x) {
+  const checked = x.checkedBy ? `Checked by ${esc(x.checkedBy)}${x.checkedOn ? ` on ${esc(longDate(x.checkedOn))}` : ""}` : "Not checked by a person";
+  return `Found by the weekly check script · Summary by ${esc(modelName(x.model))} · ${checked}`;
+}
 function changeItem(x) {
   const k = KIND_LABEL[x.type];
   return `<div class="chg">
@@ -593,7 +602,7 @@ function changeItem(x) {
     <p class="chg__s">${esc(x.fix ? x.fix["Corrected Summary"] : x.sum)} <span class="ai" title="Written by ${esc(x.model)} from the changed text. Check the exact wording below.">AI summary</span></p>
     ${x.fix ? correctionNote(x) : ""}
     ${x.diff ? `<details class="chg__d" data-diff="${esc(x.diff)}"><summary>What changed, word for word</summary><div class="diff"><p class="small">Loading…</p></div></details>` : ""}
-    <p class="chg__m"><a href="${esc(x.url)}" target="_blank" rel="noopener">Source page ↗</a></p></div>`;
+    <p class="chg__m">${provenance(x)} · <a href="${esc(x.url)}" target="_blank" rel="noopener" style="white-space:nowrap">Source page ↗</a></p></div>`;
 }
 /* A published summary that turned out wrong: say so, why, how it was checked, and keep the original words. */
 function correctionNote(x) {

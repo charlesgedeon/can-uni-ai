@@ -74,7 +74,7 @@ items.sort((a, b) => b.date.localeCompare(a.date));
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Canadian University AI: weekly updates</title>
+<title>Canadian University AI Monitor: weekly updates</title>
 <link>${SITE}updates.html</link>
 <atom:link href="${SITE}updates.xml" rel="self" type="application/rss+xml"/>
 <description>What changed in Canadian universities' public guidance on generative AI, week by week.</description>
