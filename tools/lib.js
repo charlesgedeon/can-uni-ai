@@ -278,7 +278,12 @@ function comparable(text) {
     .filter(l => l && !NOISE.some(re => re.test(l)));
 }
 
-/* Line diff (longest common subsequence). Returns the removed and added lines in order. */
+/* Line diff (longest common subsequence). Returns the removed and added lines in order.
+   ops.tailFrom is the index of the first op that comes after the last line the
+   two versions share. Ops from there on sit at the very end of the text, which
+   is the only place a cut-off (truncated) read can invent changes, so callers
+   comparing a truncated read can set them aside. When the huge-rewrite fallback
+   is used the order is lost, so every op counts as tail (tailFrom = 0). */
 function lineDiff(a, b) {
   let s = 0; while (s < a.length && s < b.length && a[s] === b[s]) s++;
   let e = 0; while (e < a.length - s && e < b.length - s && a[a.length - 1 - e] === b[b.length - 1 - e]) e++;
@@ -288,20 +293,23 @@ function lineDiff(a, b) {
     const sa = new Set(A), sb = new Set(B);
     A.forEach(l => { if (!sb.has(l)) ops.push(["-", l]); });
     B.forEach(l => { if (!sa.has(l)) ops.push(["+", l]); });
+    ops.tailFrom = e > 0 ? ops.length : 0;
     return ops;
   }
   const n = A.length, m = B.length, W = m + 1;
   const T = new Uint32Array((n + 1) * W);
   for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
     T[i * W + j] = A[i] === B[j] ? T[(i + 1) * W + j + 1] + 1 : Math.max(T[(i + 1) * W + j], T[i * W + j + 1]);
-  let i = 0, j = 0;
+  let i = 0, j = 0, tailFrom = 0;
   while (i < n && j < m) {
-    if (A[i] === B[j]) { i++; j++; }
+    if (A[i] === B[j]) { i++; j++; tailFrom = ops.length; }
     else if (T[(i + 1) * W + j] >= T[i * W + j + 1]) ops.push(["-", A[i++]]);
     else ops.push(["+", B[j++]]);
   }
   while (i < n) ops.push(["-", A[i++]]);
   while (j < m) ops.push(["+", B[j++]]);
+  // A shared line after the middle section (e > 0) means nothing here is at the very end.
+  ops.tailFrom = e > 0 ? ops.length : tailFrom;
   return ops;
 }
 
