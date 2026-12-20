@@ -59,6 +59,8 @@ const KIND_LABEL = { "New or changed rules": "Rules changed", "New guidance or a
   "New resources or links": "New resource", "Content removed": "Content removed", "Reorganized or reworded": "Reworded" };
 function setHistory(h) {
   const rev = Object.fromEntries((h.reviews || []).filter(r => r.Status === "ok").map(r => [r["Change ID"], r]));
+  // A correction replaces the summary shown, and the original stays visible beside it.
+  const fix = Object.fromEntries((h.corrections || []).filter(c => c["Change ID"]).map(c => [c["Change ID"], c]));
   const docOf = Object.fromEntries(DOCS.map(d => [d.id, d]));
   const runs = (h.runs || []).filter(r => r["Run Date"]).sort((a, b) => a["Run Date"].localeCompare(b["Run Date"]));
   const weeks = {};
@@ -69,7 +71,8 @@ function setHistory(h) {
     const w = wk(c.Detected), r = rev[c["Change ID"]], inst = BY_NAME[fold(c.Institution)];
     const x = { id: c["Change ID"], date: c.Detected, inst, name: inst ? inst.n : c.Institution, url: c.URL, diff: c["Diff File"] || "",
       doc: docOf[c["Resource ID"]], type: r ? r["Change Type"] : "", sum: r ? r.Summary : "", model: r ? r.Model : "",
-      checkedBy: r ? (r["Checked By"] || "").trim() : "", checkedOn: r ? (r["Checked On"] || "").trim() : "" };
+      checkedBy: r ? (r["Checked By"] || "").trim() : "", checkedOn: r ? (r["Checked On"] || "").trim() : "",
+      fix: fix[c["Change ID"]] || null };
     if (c.Kind === "FIRST_SEEN") w.first.push(x);
     else if (c.Kind === "MINOR_EDIT" || (r && r.Substantive !== "Yes")) w.minor.push(x);
     else if (!r) w.pending.push(x);
@@ -519,9 +522,17 @@ function changeItem(x) {
   const k = KIND_LABEL[x.type];
   return `<div class="chg">
     <p class="chg__i">${k ? `<span class="chg__k">${esc(k)}</span>` : ""}${x.inst ? `<a href="index.html#${x.inst.s}">${esc(x.name)}</a>` : esc(x.name)}${x.doc ? ` <span>· ${esc(x.doc.t)}</span>` : ""}</p>
-    <p class="chg__s">${esc(x.sum)} <span class="ai" title="Written by ${esc(x.model)} from the changed text. Check the exact wording below.">AI summary</span></p>
+    <p class="chg__s">${esc(x.fix ? x.fix["Corrected Summary"] : x.sum)} <span class="ai" title="Written by ${esc(x.model)} from the changed text. Check the exact wording below.">AI summary</span></p>
+    ${x.fix ? correctionNote(x) : ""}
     ${x.diff ? `<details class="chg__d" data-diff="${esc(x.diff)}"><summary>What changed, word for word</summary><div class="diff"><p class="small">Loading…</p></div></details>` : ""}
     <p class="chg__m">${provenance(x)} · <a href="${esc(x.url)}" target="_blank" rel="noopener" style="white-space:nowrap">Source page ↗</a></p></div>`;
+}
+/* A published summary that turned out wrong: say so, why, how it was checked, and keep the original words. */
+function correctionNote(x) {
+  const f = x.fix, ev = f.Evidence || "";
+  const evLink = ev ? ` <a href="${/^https?:/.test(ev) ? esc(ev) : GH + esc(ev)}" target="_blank" rel="noopener">Evidence</a>` : "";
+  return `<div class="chg__fix"><p><strong>Corrected ${esc(longDate(f.Corrected))}.</strong> ${esc(f["What Was Wrong"])} ${esc(f["How It Was Checked"])}${evLink}</p>
+    <p class="small">Correction written by ${esc(f["Corrected By"])}. Original summary, as first posted: <s>${esc(x.sum)}</s></p></div>`;
 }
 const names = xs => [...new Set(xs.map(x => x.name))].join(", ");
 function weekEntry(w) {
@@ -548,7 +559,7 @@ function updates() {
     <p class="lede" style="font-size:19px">What changed in Canadian universities' public guidance on generative AI, week by week. Every Monday a script re-reads all ${SITE.checked ? esc(SITE.checked.n) + " " : ""}source pages and notes what changed. Claude reads the changes and summarizes the ones that matter. The exact wording is always one click away.</p>
     <p class="small" style="margin-top:12px"><a href="updates.xml">Subscribe by RSS</a> · <a href="${SITE.newsletter}" target="_blank" rel="noopener">Newsletter</a> · <a href="${GH}history/README.md" target="_blank" rel="noopener">Full change log and data</a></p></div>
     ${all.map(x => x.h).join("") || `<p class="quiet">Nothing yet.</p>`}
-    <p class="small" style="margin-top:36px">A change's date is when the check noticed it, not when the university made it. Entries are not edited after they're posted. <a href="${SITE.contact}" target="_blank" rel="noopener">Suggest a correction</a></p></div>`;
+    <p class="small" style="margin-top:36px">A change's date is when the check noticed it, not when the university made it. Entries are not edited after they're posted, except for corrections, which are marked and keep the original wording. <a href="${SITE.contact}" target="_blank" rel="noopener">Suggest a correction</a></p></div>`;
 }
 /* Diffs load when opened: lines starting "-" were removed, "+" added. */
 function wireUpdates() {

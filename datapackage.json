@@ -1128,6 +1128,87 @@
       }
     },
     {
+      "name": "corrections",
+      "path": "history/corrections.csv",
+      "title": "Corrections to published summaries",
+      "description": "One row per published change summary found to be wrong. The original row in reviews.csv is never edited; the Updates page and RSS feed show the corrected summary with this note and the original wording. Who checked what is in How It Was Checked.",
+      "schema": {
+        "primaryKey": [
+          "Change ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "Change ID"
+            ],
+            "reference": {
+              "resource": "reviews",
+              "fields": [
+                "Change ID"
+              ]
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "Change ID",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Corrected",
+            "type": "string",
+            "description": "YYYY-MM-DD.",
+            "constraints": {
+              "required": true,
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          },
+          {
+            "name": "Corrected Summary",
+            "type": "string",
+            "description": "The summary as it should read.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "What Was Wrong",
+            "type": "string",
+            "description": "What the original summary got wrong, and why.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "How It Was Checked",
+            "type": "string",
+            "description": "How the correction was verified, and by whom.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "string",
+            "description": "Path in this repository (or URL) to the evidence."
+          },
+          {
+            "name": "Corrected By",
+            "type": "string",
+            "description": "Who wrote the correction.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ]
+      }
+    },
+    {
       "name": "link-check",
       "path": "reports/link-check.csv",
       "title": "Latest link check",
