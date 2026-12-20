@@ -30,6 +30,7 @@ const DATA = {
     changes: "history/changes.csv",
     reviews: "history/reviews.csv",
     milestones: "history/milestones.csv",
+    corrections: "history/corrections.csv",
     runs: "reports/runs.csv",
   },
 };

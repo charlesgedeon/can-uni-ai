@@ -259,6 +259,9 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .chg__k{display:inline-block;font-size:12px;font-weight:600;color:var(--maroon);background:var(--maroon-tint);border-radius:999px;padding:1px 10px;margin-right:8px;vertical-align:2px}
 .chg__s{font-family:var(--serif);font-size:18px;line-height:1.45;color:var(--ink-2)}
 .chg__m{font-size:14px;color:var(--muted)}
+.chg__fix{margin:6px 0 2px;padding:10px 14px;border-left:3px solid var(--maroon);background:var(--maroon-tint);font-size:15px;line-height:1.5;color:var(--ink-2)}
+.chg__fix p + p{margin-top:6px}
+.chg__fix s{color:var(--muted)}
 .chg__d summary{font-size:14px;color:var(--maroon);cursor:pointer;width:max-content}
 .ai{white-space:nowrap;font-family:var(--sans);font-size:12px;color:var(--muted);border:1px solid var(--line-strong);border-radius:4px;padding:0 5px;margin-left:2px;cursor:help}
 .diff{margin:8px 0 4px;border-left:3px solid var(--line-strong);padding:4px 0 4px 14px;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
