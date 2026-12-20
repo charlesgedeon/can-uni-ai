@@ -1,7 +1,7 @@
 URL: https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/
 Final URL: https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/
 Title: Generative Artificial Intelligence in Learning and Teaching at TMU - Centre for Excellence in Learning and Teaching - Toronto Metropolitan University (TMU)
-Fetched: 2026-12-14
+Fetched: 2026-12-20
 
 Generative Artificial Intelligence in Learning and Teaching at TMU
 Principles and Guidelines on Generative Artificial Intelligence in Learning and Teaching
@@ -160,4 +160,38 @@ Aims to help instructors:
 Comprehend the basics of prompt engineering
 Experiment with different prompting techniques and use cases
 Identify technical and legal limitations that could impact decisions to use Gemini
-(google doc) Assessment Strategies for Academic Integrity in the Age of G
+(google doc) Assessment Strategies for Academic Integrity in the Age of Generative AI (external link)
+Strategies for validating learning and securing assessments regardless of course policies on genAI
+(google doc) Ethical Considerations for Teaching with GenAI (external link)
+This guide focuses on outlining principles for teaching in an age of genAI that emphasize care for students and instructors
+Generative AI LibGuide
+Part of the library's Research Guide series with new information on Gemini citations, critically evaluating Gemini outputs, and an FAQ
+Upcoming Workshops and Events
+View upcoming workshops and events
+Previous Workshops and Events
+GenAI 101: Foundational Knowledge for Informed Decision Making (external link)
+Finding your GenAI Comfort Zone (external link)
+Advancing Relevant, Meaningful Learning Outcomes in the GenAI Era (external link)
+GenAI and Academic Integrity (external link)
+GenAI and Written Assignments (external link)
+(google doc) GenAI Workshop Digest 1 - Sept. 2024 (external link)
+(google doc) GenAI Workshop Digest 2 - Feb. 2025 (external link)
+Book a Consultation
+Watch GAI Lunch & Learn Videos
+Join the Artificial Intelligence Community of Practice
+(external link)
+In the news
+TorontoMet Today: TMU’s Leadership Task Force on Generative AI releases report
+TorontoMet Today: TMU researchers influence $2.4B government funding plan to maintain Canada’s AI advantage
+TorontoMet Today: What artificial intelligence means for higher education
+TorontoMet Today: Thinking about using ChatGPT as a student? Read these tips
+TorontoMet Today: In a world of AI generated content, what are students and professors to do?
+Quicklink resources
+Generative Artificial Intelligence Task Force Report
+CCS Google Gemini Help Centre
+Senate Learning and Teaching Committee
+Artificial Intelligence Frequently Asked Questions
+(google doc) ChatGPT/Generative Artificial Intelligence Resources (external link)
+(PDF file) Student Guide to Artificial Intelligence (external link)
+(google doc) GenAI Workshop Digest 1 - Sept. 2024 (external link)
+(google doc) GenAI Workshop Digest 2 - Feb. 2025 (external link)
