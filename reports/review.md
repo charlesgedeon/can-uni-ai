@@ -10,7 +10,7 @@
 
 ## Tags to consider
 
-Suggested by the AI reviewer; not checked by a person. Reply with the numbers to accept or reject (for example "accept 1 and 3, reject 2"). Each decision is then recorded in the Decision column of `history/tag-proposals.csv`; nobody needs to open the file.
+Suggested by the AI reviewer; not checked by a person. Charlie approves or declines each one by ticking its box in the checklist comment on the Weekly check issue (`tools/approvals.py`).
 
 1. **British Columbia Institute of Technology**, suggested tag *Training or consultations*. Page: https://www.bcit.ca/learning-teaching-centre/generative-ai/  
    Quote: “Here, you will find a curated collection of tools and links, teaching practice tips and advice from educators who are using GenAI in their classrooms, and links to relevant courses and upcoming workshops.”

@@ -415,9 +415,8 @@ def write_report(reviews, props, spent, waiting):
     verified = [p for p in props if p["Quote Found On Page"] == "Yes"]
     if verified:
         md += ["", "## Tags to consider", "",
-               "Suggested by the AI reviewer; not checked by a person. Reply with the numbers to accept "
-               "or reject (for example \"accept 1 and 3, reject 2\"). Each decision is then recorded in "
-               "the Decision column of `history/tag-proposals.csv`; nobody needs to open the file.", ""]
+               "Suggested by the AI reviewer; not checked by a person. Charlie approves or declines each one "
+               "by ticking its box in the checklist comment on the Weekly check issue (`tools/approvals.py`).", ""]
         md += [f"{i}. **{p['Institution']}**, suggested tag *{p['Tag']}*"
                f"{' (from sample wording)' if p['From A Sample'] else ''}. Page: {p['URL']}  \n"
                f"   Quote: “{p['Evidence (quote)']}”" for i, p in enumerate(verified, 1)]
