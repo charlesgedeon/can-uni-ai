@@ -8,8 +8,8 @@
   "librarydocs.vre3.upei.ca"
  ],
  "sitemaps": 8,
- "sitemapUrls": 1603,
- "crawled": 122,
+ "sitemapUrls": 1602,
+ "crawled": 119,
  "rawMatches": 3,
  "allMatchedUrls": [
   "https://libraryupei.ca/generative-ai",
@@ -17,6 +17,19 @@
   "https://www.upei.ca/artificial-intelligence-in-medicine"
  ],
  "candidates": [
+  {
+   "url": "https://libraryupei.ca/generative-ai",
+   "tier": "strong",
+   "source": "crawl",
+   "anchor": "✨ AI GUIDE",
+   "status": 200,
+   "finalUrl": "https://libraryupei.ca/generative-ai",
+   "kind": "html",
+   "title": "Generative AI - Resources | ROBERTSON LIBRARY",
+   "textLength": 2665,
+   "aiMentions": 40,
+   "text": "Generative AI - Resources | ROBERTSON LIBRARY\nSkip to main content\nBuilding Update\nRobertson Library will be closed from December 24th to January 3rd for the Holiday Break.\nGenerative AI and UPEI\nGenerative AI tools can support learning, research and other academic work, but using them well means understanding both their capabilities and their limitations. This guide brings together UPEI and external resources in order to help you understand generative AI in an academic context, and to help you make informed decisions about using these tools.\nUPEI resources\nStart with the UPEI Student AI Hub\nThe UPEI Student AI Hub answers common questions about using generative AI as a UPEI student.\nWhat is Gen AI? ( text version )\nWhat can Gen AI do for you?\nAm I going to get in trouble for using Gen AI?\nUsing Gen AI for coursework? Talk to your instructor first. Explain which tool you want to use and how you plan to use it so your instructor can decide whether that use is appropriate for the course.\nExternal guides and resources\nGenerative Artificial Intelligence Guide\nUniversity of Saskatchewan | Includes a glossary of AI-related terms .\nArtificial Intelligence Guide\nUniversity of Calgary\nGeneral Artificial Intelligence Guide\nHumber Polytechnic\nArtificial Intelligence Resources\nCaltech\nAI literacy\nBeing AI literate means having the knowledge, skills, and mindset to understand, evaluate, and use artificial intelligence tools effectively and responsibly without needing the technical expertise to design or program AI systems yourself. It involves a foundational grasp of how AI works, including concepts like algorithms, training data, and model limitations, so you can make informed decisions about its use.\nfrom University of Calgary Libraries AI Research Guides .\nExplore AI literacy:\nAI Literacy in Academia | University of Calgary\nEthical Considerations | University of Saskatchewan\nUsing Gen AI Critically | Humber Polytechnic\nAI Competency Framework for Students | UNESCO\nThe Importance of AI Literacy | University of Saskatchewan\nHow to Evaluate AI Tools with the ROBOT Test | The LibrAIry\nLearn More\nAcknowledging AI Use\nCitation styles, disclosure, keeping a clear record of your process.\nCopyright & Privacy\nQuestions to consider before entering information or uploading material.\nResearch Tools\nSelected AI-enabled tools available through or relevant to UPEI.\nPrompting\nPractical prompt patterns for refining topics and building database searches.\nNeed help evaluating an AI resource? Ask a librarian\nLanguage\nEnglish\nGenerative AI and UPEI HOME\nAcknowledging AI Use\nCopyright & Privacy\nResearch Tools\nPrompting\nHave questions? Ask a librarian"
+  },
   {
    "url": "https://www.upei.ca/artificial-intelligence-in-medicine",
    "tier": "weak",

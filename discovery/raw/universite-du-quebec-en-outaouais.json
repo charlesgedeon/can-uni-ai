@@ -7,9 +7,25 @@
   "uqo.libguides.com"
  ],
  "sitemaps": 4,
- "sitemapUrls": 4,
- "crawled": 116,
- "rawMatches": 0,
- "allMatchedUrls": [],
- "candidates": []
+ "sitemapUrls": 5,
+ "crawled": 119,
+ "rawMatches": 1,
+ "allMatchedUrls": [
+  "https://uqo.ca/node/176774"
+ ],
+ "candidates": [
+  {
+   "url": "https://uqo.ca/node/176774",
+   "tier": "weak",
+   "source": "crawl",
+   "anchor": "Stéphane Gagnon témoigne sur l'impact de l'IA devant un comité de la Chambre des communes Médias et Visibilité 15 Décemb",
+   "status": 200,
+   "finalUrl": "https://uqo.ca/nouvelles/176774",
+   "kind": "html",
+   "title": "Stéphane Gagnon témoigne sur l'impact de l'IA devant un comité de la Chambre des communes | Université du Québec en Outaouais",
+   "textLength": 1955,
+   "aiMentions": 7,
+   "text": "Médias\nMédias\nDemande médias\nArchives de nouvelles et événements\nAccueil\nStéphane Gagnon témoigne sur l'impact de l'IA devant un comité de la Chambre des communes\nStéphane Gagnon témoigne sur l'impact de l'IA devant un comité de la Chambre des communes\nLe Comité permanent des langues officielles de la Chambre des communes du Canada a reçu Stéphane Gagnon, professeur en Gestion des technologies d'affaires (GTA) au Département des sciences administratives à l'UQO.\nLors de sa réunion du lundi 7 décembre 2026, le Comité avait le mandat d'étudier les répercussions de l’intelligence artificielle sur les langues officielles . Il explorait entre autres comment l'IA facilitera l'apprentissage des deux langues officielles au Canada, ainsi que les priorités politiques du Gouvernement du Canada pour assurer le développement égal du français et de l'anglais au pays.\nDans son témoignage, et en réponse aux questions des membres du Comité, le professeur Gagnon a souligné l'importance des stratégies ouvertes pour le développement de Grands modèles de langage, les GLM (Large Language Models, LLM).\nIl a aussi souligné l'urgence de mettre en place des systèmes de réutilisation des corpus d'entraînement libres de droits, ainsi que le développement de formations et méthodes d'adoption de l'IA souveraine et éthique par toutes les organisations au Canada. Il a enfin mentionné plusieurs exemples d'organisations au Québec ayant avancé de nombreuses innovations, que ce soit pour la souveraineté numérique ou un écosystème ouvert de données liées à l'IA.\nLa séance du Comité peut être écoutée en ligne sur le portail de la Chambre des communes du Canada. Le témoignage du professeur Gagnon est diffusé à 12:02 de la vidéo.\nLes plus récentes publications du professeur Gagnon sont disponibles sur son site web, et le résumé des travaux de son équipe de recherche est publié sur le site du Laboratoire d’applications sur la désinformation .\nLe 15 décembre 2026"
+  }
+ ]
 }

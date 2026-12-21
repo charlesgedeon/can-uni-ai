@@ -8,8 +8,8 @@
   "learningcommons.nscad.ca"
  ],
  "sitemaps": 8,
- "sitemapUrls": 575,
- "crawled": 78,
+ "sitemapUrls": 574,
+ "crawled": 77,
  "rawMatches": 4,
  "allMatchedUrls": [
   "https://library.nscad.ca/AI",
@@ -56,19 +56,6 @@
    "textLength": 2340,
    "aiMentions": 17,
    "text": "Countermeasures - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)\nSkip to Main Content\nGo!\nAdvanced Search\nCourse Reserves\nMy Library Account\nSearch this Guide\nSearch\nGenerative Artificial Intellegence (AI) Launchpad: Countermeasures\nHome\nGetting Started\nCountermeasures\nNews and Developments\nAI-free Google search\n&udm=14 This link opens in a new window\nAI-free Google search\nHow I made Google's \"Web\" view my default search This link opens in a new window\nNightshade: Data Poisoning\nNightshade App This link opens in a new window\nFrom the website: \"Nightshade [is] a tool that turns any image into a data sample that is unsuitable for model training. More precisely, Nightshade transforms images into \"poison\" samples, so that models training on them without consent will see their models learn unpredictable behaviors that deviate from expected norms, e.g. a prompt that asks for an image of a cow flying in space might instead get an image of a handbag floating in space.\"\nGlaze: Protection from AI\nGlaze App This link opens in a new window\ndefense against style mimicry\nViews on AI Counter Measures\nThe AI lab waging a guerrilla war over exploitative AI This link opens in a new window\nHeikkiläarchive, M. (2023, November 13) MIT Technology Review.\nAnti-DreamBooth: Protecting users from personalized text-to-image synthesis This link opens in a new window\nVan Le, T., Phung, H., Nguyen, T. H., Dao, Q., Tran, N., & Tran, A. (2023). (arXiv:2303.15433). arXiv. https:/doi.org/10.48550/arXiv.2303.15433\nHow to detect and mitigate AI data poisoning This link opens in a new window\nAshley Altus, Updated Jaly 23, 2024\nIBM Watsonx: Data poisoning risk for AI This link opens in a new window\nUpdated: Sept. 26, 2024\nPoisoning Attacks Against Machine Learning: Can Machine Learning Be Trustworthy? This link opens in a new window\nA. Oprea, A. Singhal and A. Vassilev, (2022). Computer, 55(11), pp. 94-99, doi: 10.1109/MC.2022.3190787.\nThis new data poisoning tool lets artists fight back against generative AI This link opens in a new window\nHeikkiläarchive, M. (2023, October 23) MIT Technology Review.\n<< Previous: Getting Started\nNext: News and Developments >>\nLast Updated: Jul 8, 2025 6:08 AM\nURL: https://library.nscad.ca/AI\nPrint Page\nLogin to LibApps\nReport a problem"
-  },
-  {
-   "url": "https://library.nscad.ca/AI/developments",
-   "tier": "strong",
-   "source": "crawl",
-   "anchor": "News and Developments",
-   "status": 200,
-   "finalUrl": "https://library.nscad.ca/AI/developments",
-   "kind": "html",
-   "title": "News and Developments - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)",
-   "textLength": 1862,
-   "aiMentions": 20,
-   "text": "News and Developments - Generative Artificial Intellegence (AI) Launchpad - NSCAD Library at Nova Scotia College of Art and Design (NSCAD)\nSkip to Main Content\nGo!\nAdvanced Search\nCourse Reserves\nMy Library Account\nSearch this Guide\nSearch\nGenerative Artificial Intellegence (AI) Launchpad: News and Developments\nHome\nGetting Started\nCountermeasures\nNews and Developments\nAI-Da the Painting AI Robot\nAI-Da the Robot Homepage This link opens in a new window\nTed Talks on AI\nTED Talks: Artificial intelligence This link opens in a new window\nTED Talks AI page at TED.com\nGoogle News RSS Feed: Artificial Intelligence & Art\nLoading ...\nCopyright and Terms of Use\nThe Conversation: Ten things you should know about Instagram’s terms of use This link opens in a new window\nPosted: September 12, 2018 7.22am\nEuropean Innovation Council and SMEs Executive Agency: Artificial intelligence and copyright: use of generative AI tools to develop new content This link opens in a new window\nPosted: July 16, 2024\nHarvard Business Review: Generative AI Has an Intellectual Property Problem This link opens in a new window\nAppel, G., Neelbauer, J., & Schweidel, D. A. (2023, April 7)\nSnopes: Why Opting Out of Meta's Use of Facebook, Instagram Posts for AI Training Isn't Easy This link opens in a new window\nUpdated: June 17, 2024\nUS Federal Trade Commission: AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive This link opens in a new window\nStaff in the Office of Technology and The Division of Privacy and Identity Protection. (February 13, 2024)\nThe Verge: The New York Times prohibits using its content to train AI models This link opens in a new window\nPosted: Aug 14, 2023, 7:26 AM ADT\n<< Previous: Countermeasures\nLast Updated: Jul 8, 2025 6:08 AM\nURL: https://library.nscad.ca/AI\nPrint Page\nLogin to LibApps\nReport a problem"
   }
  ]
 }
