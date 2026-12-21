@@ -85,16 +85,18 @@ weekly check commits its report every week, which keeps it switched on.
 ## Getting the weekly update by email
 
 Every run rewrites the description of the open **Weekly check** issue with
-the full report. In weeks when something is **new**, the workflow also
-posts a short comment on that issue that @mentions you, and GitHub emails
-it. The comment leads with a one-line summary, then what changed (the AI
-summary, or line counts if there was no review), pages that newly broke or
-moved, and tags to consider, with links to the diffs and the full report.
-Quiet weeks, and problems you already heard about, send nothing.
-`tools/weekly-email.js` decides; run it locally to see this week's email.
+the full report, without notifying anyone. About two hours later the
+scheduled review task (`tools/weekly-review-task.md`) posts one comment that
+@mentions Charlie: a checklist written by `tools/approvals.py`. It has one box
+per tag suggestion and per link that newly broke or moved, and a final
+**Done** box. Pages the check could not read (sites that block automated
+visitors, time out or disallow robots) are only counted, never offered as
+fixes. When Charlie ticks **Done**, `.github/workflows/weekly-approvals.yml`
+applies the ticked items, records each decision, merges the week's review
+pull request and replies with what it changed. Weeks with nothing to decide
+and no review send nothing.
 
-Who gets mentioned: the repository variable `NOTIFY` (GitHub logins,
-space-separated), or the repository owner if it's blank.
+Who gets mentioned: `charlesgedeon`, the repository owner.
 
 To get only these emails from GitHub:
 

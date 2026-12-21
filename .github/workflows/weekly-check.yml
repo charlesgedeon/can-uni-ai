@@ -6,9 +6,10 @@ name: Weekly check
 #            changed (no LLM, no secrets, read-only token)
 #   review   sends only the changed pages to Claude for a summary and tag
 #            proposals (has the API key, read-only token, skipped without a key)
-#   publish  commits the results, updates the "Weekly check" issue, and posts
-#            a comment that @mentions you (so GitHub emails it) only in weeks
-#            with something new (write token, never sees the API key)
+#   publish  commits the results and updates the "Weekly check" issue
+#            description, without notifying anyone (write token, never sees
+#            the API key). The weekly notification is the approval checklist
+#            posted later by the scheduled review task.
 #
 # The only file in data/ it writes is data/source-terms.csv (what each source
 # says about reuse). It never edits the hand-made data or the live site.
@@ -127,6 +128,9 @@ jobs:
           name: review
           path: .
       - name: Commit results
+        # Branch test runs keep their results as artifacts only, so they don't
+        # add a second check to the history (and to the fail counts) each week.
+        if: ${{ github.ref_name == github.event.repository.default_branch }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
@@ -144,8 +148,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          NOTIFY: ${{ vars.NOTIFY }}   # GitHub logins to email; blank = the repository owner
-          OWNER: ${{ github.repository_owner }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           sha=$(git rev-parse HEAD)
@@ -162,9 +164,6 @@ jobs:
             gh issue edit "$n" -R "$REPO" --body-file /tmp/body.md
             url="https://github.com/$REPO/issues/$n"
           fi
-          # The email: a comment that @mentions NOTIFY, only when something is new
-          # this week (see tools/weekly-email.js). Quiet weeks send nothing.
-          NOTIFY="${NOTIFY:-$OWNER}" SHA="$sha" ISSUE_URL="$url" node tools/weekly-email.js /tmp/email.md
-          if [ -s /tmp/email.md ]; then
-            gh issue comment "$url" --body-file /tmp/email.md
-          fi
+          # No comment and no @mention here. The one weekly notification is the
+          # checklist comment that the scheduled review task posts two hours later
+          # (tools/approvals.py, tools/weekly-review-task.md).
