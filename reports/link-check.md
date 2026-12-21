@@ -8,8 +8,8 @@
 - **CHANGED**: 0
 - **INCONCLUSIVE**: 12
 - **BLOCKED_BY_ROBOTS**: 4
-- **MINOR_EDIT**: 1
-- **OK**: 178
+- **MINOR_EDIT**: 0
+- **OK**: 179
 
 **Needs a look: 15** (dead, stub, moved or changed pages, and pages that failed two runs in a row).
 
@@ -21,18 +21,18 @@
 
 ## INCONCLUSIVE
 
-- R005 University of Lethbridge: https://www.ulethbridge.ca/teachingcentre/ai-resources (UNABLE_TO_VERIFY_LEAF_SIGNATURE) **failed 3 runs in a row**
-- R007 Emily Carr University of Art + Design: https://ecuad.ca/university-policies/generative-artificial-intelligence/ (HTTP 403) **failed 5 runs in a row**
-- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403) **failed 11 runs in a row**
-- R012 University of British Columbia: https://genai.ubc.ca/guidance/principles/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity")) **failed 2 runs in a row**
-- R018 University of Winnipeg: https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html (bot check (HTTP 202)) **failed 9 runs in a row**
-- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403) **failed 11 runs in a row**
-- R154 University of British Columbia: https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity")) **failed 2 runs in a row**
-- R155 University of British Columbia: https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity")) **failed 2 runs in a row**
-- R156 University of British Columbia: https://academicintegrity.ubc.ca/genai/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity")) **failed 2 runs in a row**
-- R163 University of Lethbridge: https://www.ulethbridge.ca/teachingcentre/communicating-ai-expectations-students (UNABLE_TO_VERIFY_LEAF_SIGNATURE) **failed 3 runs in a row**
-- R164 University of Lethbridge: https://www.ulethbridge.ca/teachingcentre/ai-not-allowed-course-outline-statements (UNABLE_TO_VERIFY_LEAF_SIGNATURE) **failed 3 runs in a row**
-- R198 Royal Roads University: https://www.royalroads.ca/sites/default/files/2026-12/rru_ai_guidance_document_2026-12.pdf (HTTP 403) **failed 5 runs in a row**
+- R005 University of Lethbridge: https://www.ulethbridge.ca/teachingcentre/ai-resources (UNABLE_TO_VERIFY_LEAF_SIGNATURE) **failed 4 runs in a row**
+- R007 Emily Carr University of Art + Design: https://ecuad.ca/university-policies/generative-artificial-intelligence/ (HTTP 403) **failed 6 runs in a row**
+- R009 Royal Roads University: https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial (HTTP 403) **failed 12 runs in a row**
+- R012 University of British Columbia: https://genai.ubc.ca/guidance/principles/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity")) **failed 3 runs in a row**
+- R018 University of Winnipeg: https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html (bot check (HTTP 202)) **failed 10 runs in a row**
+- R028 St. Francis Xavier University: https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus (HTTP 403) **failed 12 runs in a row**
+- R154 University of British Columbia: https://genai.ubc.ca/guidance/teaching-learning-guidelines/guidelines-for-all-uses-of-genai-in-teaching-learning/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity")) **failed 3 runs in a row**
+- R155 University of British Columbia: https://ctlt.ubc.ca/resources/teaching/course-syllabus/developing-generative-ai-syllabus/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity")) **failed 3 runs in a row**
+- R156 University of British Columbia: https://academicintegrity.ubc.ca/genai/ (bot check (HTTP 200: "Browser Verification | UBC Cybersecurity")) **failed 3 runs in a row**
+- R163 University of Lethbridge: https://www.ulethbridge.ca/teachingcentre/communicating-ai-expectations-students (UNABLE_TO_VERIFY_LEAF_SIGNATURE) **failed 4 runs in a row**
+- R164 University of Lethbridge: https://www.ulethbridge.ca/teachingcentre/ai-not-allowed-course-outline-statements (UNABLE_TO_VERIFY_LEAF_SIGNATURE) **failed 4 runs in a row**
+- R198 Royal Roads University: https://www.royalroads.ca/sites/default/files/2026-12/rru_ai_guidance_document_2026-12.pdf (HTTP 403) **failed 6 runs in a row**
 
 ## BLOCKED_BY_ROBOTS
 
@@ -40,7 +40,3 @@
 - R121 Simon Fraser University: https://www.sfu.ca/content/dam/sfu/main/SFU-Learning-and-Teaching-with-AI-Guidelines-Nov2025.pdf (robots.txt disallows this path; nothing fetched)
 - R123 Simon Fraser University: https://www.sfu.ca/content/dam/sfu/main/SFU-AI-Syllabus-Statement-Examples.pdf (robots.txt disallows this path; nothing fetched)
 - R189 Vancouver Island University: https://gov.viu.ca/sites/default/files/viu-statement-on-genai-11-27-23.pdf (robots.txt disallows this path; nothing fetched)
-
-## MINOR_EDIT
-
-- R158 University of Calgary: https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources (0 lines removed, 1 added (0.1% of text)) · [diff](../history/diffs/2026-12-21/R158.diff)

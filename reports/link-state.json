@@ -30,7 +30,7 @@
   "title": "Generative Artificial Intelligence - MacEwan University",
   "finalUrl": "https://www.macewan.ca/about-macewan/teaching/resources/generative-ai/",
   "checked": "2026-12-21",
-  "etag": "W/\"6b28f8c0-9134\"",
+  "etag": "\"6b28f8c0-9134\"",
   "lastModified": "Mon, 21 Dec 2026 10:00:32 GMT",
   "fails": 0,
   "result": "OK"
@@ -43,7 +43,7 @@
   "checked": "2026-12-10",
   "etag": "W/\"1796908810\"",
   "lastModified": "Thu, 10 Dec 2026 13:20:10 GMT",
-  "fails": 3,
+  "fails": 4,
   "result": "INCONCLUSIVE",
   "lastFailure": "2026-12-21"
  },
@@ -54,8 +54,8 @@
   "title": "Generative AI at KPU | Kwantlen Polytechnic University",
   "finalUrl": "https://www.kpu.ca/generative-ai",
   "checked": "2026-12-21",
-  "etag": "W/\"1797528292\"",
-  "lastModified": "Thu, 17 Dec 2026 17:24:52 GMT",
+  "etag": "W/\"1797867065\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:05 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -66,8 +66,8 @@
   "title": "Our Approach to AI - Simon Fraser University",
   "finalUrl": "https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/our-approach-to-ai.html",
   "checked": "2026-12-21",
-  "etag": "\"22756-6632155dcd2b4-gzip\"",
-  "lastModified": "Mon, 21 Dec 2026 09:18:05 GMT",
+  "etag": "\"22756-6632658bb4d6a-gzip\"",
+  "lastModified": "Mon, 21 Dec 2026 15:16:48 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -103,7 +103,7 @@
   "checked": "2026-12-14",
   "etag": "",
   "lastModified": "",
-  "fails": 2,
+  "fails": 3,
   "result": "INCONCLUSIVE",
   "lastFailure": "2026-12-21"
  },
@@ -342,8 +342,8 @@
   "title": "Generative Artificial Intelligence in Teaching and Learning – MacPherson Institute",
   "finalUrl": "https://mi.mcmaster.ca/generative-artificial-intelligence-in-teaching-and-learning/",
   "checked": "2026-12-21",
-  "etag": "\"64bd-66322a743726c\"",
-  "lastModified": "Mon, 21 Dec 2026 10:52:26 GMT",
+  "etag": "\"64ba-66325bb5cb0d2\"",
+  "lastModified": "Mon, 21 Dec 2026 14:32:48 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -367,7 +367,7 @@
   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/faculty-resources-on-academic-integrity/guidelines-for-the-responsible-use-of-generative-ai-in-teaching-and-learning/",
   "checked": "2026-12-21",
   "etag": "",
-  "lastModified": "Mon, 21 Dec 2026 11:07:02 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:14 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -390,8 +390,8 @@
   "title": "Generative AI for Instructors | Artificial Intelligence",
   "finalUrl": "https://www.uwindsor.ca/ai/303/generative-ai-faculty",
   "checked": "2026-12-21",
-  "etag": "\"1797851229-1\"",
-  "lastModified": "Mon, 21 Dec 2026 11:07:09 GMT",
+  "etag": "\"1797867079-1\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:19 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -463,7 +463,7 @@
   "finalUrl": "https://www.uottawa.ca/faculty-medicine/graduate-postdoctoral/research-writing-guidelines/policy-ai-llm-usage",
   "checked": "2026-12-21",
   "etag": "",
-  "lastModified": "Fri, 18 Dec 2026 21:46:39 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:18 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -474,8 +474,8 @@
   "title": "Guidance for Faculty - AI at Trent - Trent University",
   "finalUrl": "https://www.trentu.ca/ai-trent/ai-guidance/guidance-faculty",
   "checked": "2026-12-21",
-  "etag": "\"1797851226-gzip\"",
-  "lastModified": "Mon, 21 Dec 2026 11:07:06 GMT",
+  "etag": "\"1797867077-gzip\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:17 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -486,7 +486,7 @@
   "title": "Using generative AI in teaching and learning | Teaching and Learning Knowledge Base",
   "finalUrl": "https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning",
   "checked": "2026-12-21",
-  "etag": "\"0eb3a8ed7c2ebc6bc4028180a7949ce1\"",
+  "etag": "W/\"a5ec893bc50490de297a4705047329db\"",
   "lastModified": "",
   "fails": 0,
   "result": "OK"
@@ -630,8 +630,8 @@
   "title": "Generative AI teaching guidelines | Centre for Teaching and Learning (CTL) - Concordia University",
   "finalUrl": "https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html",
   "checked": "2026-12-21",
-  "etag": "\"7d5aa2b41e91dd1:0\"",
-  "lastModified": "Mon, 21 Dec 2026 07:41:35 GMT",
+  "etag": "W/\"135153546091dd1:0\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:20 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -666,7 +666,7 @@
   "finalUrl": "https://library.algomau.ca/ai-resources/",
   "checked": "2026-12-21",
   "etag": "",
-  "lastModified": "Mon, 21 Dec 2026 11:07:31 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:29 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -678,7 +678,7 @@
   "finalUrl": "https://algomau.ca/academics/academic-integrity-office/academic-integrity-for-students/using-generative-ai-responsibly/",
   "checked": "2026-12-21",
   "etag": "",
-  "lastModified": "Mon, 21 Dec 2026 11:07:04 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:15 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -733,7 +733,7 @@
   "finalUrl": "https://www.cbu.ca/about-cbu/artificial-intelligence-at-cape-breton-university/",
   "checked": "2026-12-21",
   "etag": "",
-  "lastModified": "Mon, 21 Dec 2026 11:07:23 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:30 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -757,7 +757,7 @@
   "finalUrl": "https://www.cbu.ca/current-students/student-services/writing-centre/chatgpt-and-generativeai/",
   "checked": "2026-12-21",
   "etag": "",
-  "lastModified": "Mon, 21 Dec 2026 11:07:25 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:32 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -864,8 +864,8 @@
   "title": "AI Engagement Framework | Office of the Provost and Vice-President, Academic - Concordia University",
   "finalUrl": "https://www.concordia.ca/provost/about/areas/ai-engagement-framework.html",
   "checked": "2026-12-21",
-  "etag": "\"2dc819c72891dd1:0\"",
-  "lastModified": "Mon, 21 Dec 2026 08:53:41 GMT",
+  "etag": "W/\"4af459556091dd1:0\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:22 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -925,7 +925,7 @@
   "finalUrl": "https://inrs.ca/les-etudes/services-ressources-etudiants/utilisation-responsable-de-lintelligence-artificielle/",
   "checked": "2026-12-21",
   "etag": "",
-  "lastModified": "Mon, 21 Dec 2026 03:17:48 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:31 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -959,8 +959,8 @@
   "title": "GenAI Student Guide | Kwantlen Polytechnic University",
   "finalUrl": "https://www.kpu.ca/generative-ai/student-guide",
   "checked": "2026-12-21",
-  "etag": "W/\"1797539470\"",
-  "lastModified": "Thu, 17 Dec 2026 20:31:10 GMT",
+  "etag": "W/\"1797867068\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:08 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -995,8 +995,8 @@
   "title": "ChatGPT & Other AI Tools | Lakehead University",
   "finalUrl": "https://www.lakeheadu.ca/students/student-life/student-conduct/academic-integrity/chatgpt-ai-tools",
   "checked": "2026-12-21",
-  "etag": "W/\"1797815094-0\"",
-  "lastModified": "Mon, 21 Dec 2026 01:04:54 GMT",
+  "etag": "W/\"1797867091-0\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:31 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -1067,8 +1067,8 @@
   "title": "AI Guidelines | IT Services - McGill University",
   "finalUrl": "https://www.mcgill.ca/it/ai/ai-guidelines",
   "checked": "2026-12-21",
-  "etag": "\"1797831841-1\"",
-  "lastModified": "Mon, 21 Dec 2026 05:44:01 GMT",
+  "etag": "\"1797862287-1\"",
+  "lastModified": "Mon, 21 Dec 2026 14:11:27 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -1079,8 +1079,8 @@
   "title": "McGill Libraries Statement on Artificial Intelligence (AI) | Libraries - McGill University",
   "finalUrl": "https://www.mcgill.ca/libraries/about/policies-and-notices/statement-ai",
   "checked": "2026-12-21",
-  "etag": "W/\"1797656914\"",
-  "lastModified": "Sat, 19 Dec 2026 05:08:34 GMT",
+  "etag": "W/\"1797867094\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:34 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -1324,8 +1324,8 @@
   "title": "Using generative AI - Student Services - Simon Fraser University",
   "finalUrl": "https://www.sfu.ca/students/enrolment-services/academic-integrity/using-generative-ai.html",
   "checked": "2026-12-21",
-  "etag": "W/\"13f5c-66322db470655-gzip\"",
-  "lastModified": "Mon, 21 Dec 2026 11:06:59 GMT",
+  "etag": "W/\"13f5c-663268c2e1668-gzip\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:12 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -1446,8 +1446,8 @@
   "title": "Guidance for Students - AI at Trent - Trent University",
   "finalUrl": "https://www.trentu.ca/ai-trent/ai-guidance/guidance-students",
   "checked": "2026-12-21",
-  "etag": "\"1797851229-gzip\"",
-  "lastModified": "Mon, 21 Dec 2026 11:07:09 GMT",
+  "etag": "\"1797867079-gzip\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:19 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -1482,8 +1482,8 @@
   "title": "Trent Generative Artificial Intelligence Guidelines - Trent Teaching Commons - Trent University",
   "finalUrl": "https://www.trentu.ca/teaching/teaching-resources/artificial-intelligence-higher-education/trent-generative-artificial",
   "checked": "2026-12-21",
-  "etag": "\"1797851231-gzip\"",
-  "lastModified": "Mon, 21 Dec 2026 11:07:11 GMT",
+  "etag": "\"1797867081-gzip\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:21 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -1735,7 +1735,7 @@
   "etag": "W/\"1797771475-gzip\"",
   "lastModified": "Sun, 20 Dec 2026 12:57:55 GMT",
   "fails": 0,
-  "result": "MINOR_EDIT"
+  "result": "OK"
  },
  "https://enseigner.ulaval.ca/system/files/public/numerique/intelligence-articielle/principes-directeurs.pdf": {
   "hash": "f0578ec2c0d4b41f",
@@ -1804,7 +1804,7 @@
   "checked": "2026-12-10",
   "etag": "W/\"1796908812\"",
   "lastModified": "Thu, 10 Dec 2026 13:20:12 GMT",
-  "fails": 3,
+  "fails": 4,
   "result": "INCONCLUSIVE",
   "lastFailure": "2026-12-21"
  },
@@ -1816,7 +1816,7 @@
   "checked": "2026-12-10",
   "etag": "W/\"1796908815\"",
   "lastModified": "Thu, 10 Dec 2026 13:20:15 GMT",
-  "fails": 3,
+  "fails": 4,
   "result": "INCONCLUSIVE",
   "lastFailure": "2026-12-21"
  },
@@ -1886,7 +1886,7 @@
   "title": "AI Guidelines | UNB",
   "finalUrl": "https://www.unb.ca/gradstudies/current/resources/regulations-and-guidelines/ai-guidelines.html",
   "checked": "2026-12-21",
-  "etag": "\"f43f-651b6d1c9cff3\"",
+  "etag": "\"f43f-651b6d1cbf6b7\"",
   "lastModified": "Wed, 13 May 2026 18:05:05 GMT",
   "fails": 0,
   "result": "OK"
@@ -1935,7 +1935,7 @@
   "finalUrl": "https://www.uottawa.ca/about-us/artificial-intelligence/ai-tools-resources",
   "checked": "2026-12-21",
   "etag": "",
-  "lastModified": "Fri, 18 Dec 2026 20:51:56 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:20 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -2077,8 +2077,8 @@
   "title": "Principles of Use for Generative AI | Artificial Intelligence",
   "finalUrl": "https://www.uwindsor.ca/ai/308/uwindsor-guidance-generative-ai",
   "checked": "2026-12-21",
-  "etag": "\"1797851231-1\"",
-  "lastModified": "Mon, 21 Dec 2026 11:07:11 GMT",
+  "etag": "\"1797867081-1\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:21 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -2090,7 +2090,7 @@
   "finalUrl": "https://saea-tlss.uottawa.ca/en/course-design/artificial-intelligence-ai",
   "checked": "2026-12-21",
   "etag": "\"8c281999a86540274f1b91c17340edfb\"",
-  "lastModified": "Mon, 21 Dec 2026 11:07:36 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:39 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -2101,8 +2101,8 @@
   "title": "Generative AI for Students | Artificial Intelligence",
   "finalUrl": "https://www.uwindsor.ca/ai/305/generative-ai-students",
   "checked": "2026-12-21",
-  "etag": "\"1797851265-1\"",
-  "lastModified": "Mon, 21 Dec 2026 11:07:45 GMT",
+  "etag": "\"1797867083-1\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:23 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -2156,8 +2156,8 @@
   "title": "For Students - Generative AI in Teaching & Learning",
   "finalUrl": "https://www.yorku.ca/teachingandlearning/gen-ai/for-students/",
   "checked": "2026-12-21",
-  "etag": "\"7cb6e306b8d40c645a86ec2095b21b48\"",
-  "lastModified": "Mon, 21 Dec 2026 11:07:15 GMT",
+  "etag": "\"24aaa9e56fc9eb48d14d1eda1d2b4853\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:25 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -2192,8 +2192,8 @@
   "title": "AI Use and Academic Integrity - Academic Integrity",
   "finalUrl": "https://www.yorku.ca/unit/vpacad/academic-integrity/ai-use-academic-integrity/",
   "checked": "2026-12-21",
-  "etag": "\"068a733ed4c5197f571cb9fb73bd72d5\"",
-  "lastModified": "Mon, 21 Dec 2026 11:07:19 GMT",
+  "etag": "\"beac529848f7f51ae30e5b88870fc57f\"",
+  "lastModified": "Mon, 21 Dec 2026 15:31:29 GMT",
   "fails": 0,
   "result": "REDIRECTED"
  },
@@ -2205,7 +2205,7 @@
   "finalUrl": "https://ctei.yorkvilleu.ca/resource/generative-ai-teaching-part-1/",
   "checked": "2026-12-21",
   "etag": "",
-  "lastModified": "Mon, 21 Dec 2026 11:07:37 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:31:39 GMT",
   "fails": 0,
   "result": "OK"
  },
@@ -2275,19 +2275,19 @@
   "result": "INCONCLUSIVE"
  },
  "https://www.royalroads.ca/about/academics/centre-teaching-educational-technologies/teaching-resources/generative-artificial": {
-  "fails": 11,
+  "fails": 12,
   "lastFailure": "2026-12-21",
   "lastResult": "INCONCLUSIVE",
   "result": "INCONCLUSIVE"
  },
  "https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html": {
-  "fails": 9,
+  "fails": 10,
   "lastFailure": "2026-12-21",
   "lastResult": "SOFT_404",
   "result": "INCONCLUSIVE"
  },
  "https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus": {
-  "fails": 11,
+  "fails": 12,
   "lastFailure": "2026-12-21",
   "lastResult": "INCONCLUSIVE",
   "result": "INCONCLUSIVE"
@@ -2330,7 +2330,7 @@
   "checked": "2026-12-14",
   "etag": "",
   "lastModified": "",
-  "fails": 2,
+  "fails": 3,
   "result": "INCONCLUSIVE",
   "lastFailure": "2026-12-21"
  },
@@ -2402,7 +2402,7 @@
   "checked": "2026-12-14",
   "etag": "",
   "lastModified": "",
-  "fails": 2,
+  "fails": 3,
   "result": "INCONCLUSIVE",
   "lastFailure": "2026-12-21"
  },
@@ -2414,7 +2414,7 @@
   "checked": "2026-12-14",
   "etag": "",
   "lastModified": "",
-  "fails": 2,
+  "fails": 3,
   "result": "INCONCLUSIVE",
   "lastFailure": "2026-12-21"
  },
@@ -2448,12 +2448,12 @@
   "result": "OK"
  },
  "https://ecuad.ca/university-policies/generative-artificial-intelligence/": {
-  "fails": 5,
+  "fails": 6,
   "lastFailure": "2026-12-21",
   "result": "INCONCLUSIVE"
  },
  "https://www.royalroads.ca/sites/default/files/2026-12/rru_ai_guidance_document_2026-12.pdf": {
-  "fails": 5,
+  "fails": 6,
   "lastFailure": "2026-12-21",
   "result": "INCONCLUSIVE"
  }
