@@ -78,7 +78,7 @@ if (problems.length) {
 }
 if (tags.length) {
   md += `\n**Tags to consider**\n` + tags.map(p => `- **${p.Institution}**, ${p.Tag}: “${p["Evidence (quote)"].slice(0, 140)}${p["Evidence (quote)"].length > 140 ? "…" : ""}”`).join("\n") +
-    `\n\nAccept or reject them in [tag-proposals.csv](${blob("history/tag-proposals.csv")}).\n`;
+    `\n\nTo approve or decline them, tick their boxes in the checklist comment on the Weekly check issue. Decisions are recorded in [tag-proposals.csv](${blob("history/tag-proposals.csv")}).\n`;
 }
 md += `\n${[ISSUE_URL && `[Full report](${ISSUE_URL})`, RUN_URL && `[Run log](${RUN_URL})`].filter(Boolean).join(" · ")}\n`;
 

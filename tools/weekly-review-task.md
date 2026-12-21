@@ -36,16 +36,30 @@ The task runs Mondays at about 13:10 UTC, two hours after the check.
    change any other file. Push the branch.
 8. Open a pull request into `main` titled `Weekly AI review, <date>`, with
    `reports/review.md` as its body.
-9. If `reports/review.md` lists any "Changes that matter" or "Tags to
-   consider", comment on the open issue labelled `weekly-check` (the "Weekly
-   check" issue). Start with `@charlesgedeon` and one sentence such as
-   "The AI review of this week's changes is ready: 2 changes matter and 3 tags
-   are worth a look." Then the two sections from `reports/review.md`, then the
-   pull request link. Skip the comment if both sections are empty.
+9. Post Charlie's checklist, the one place where Charlie approves things.
+   Decide which tracked links need fixing: a page that moved, now shows
+   something else, or went behind a sign-in. For each, either find the new
+   public address (search the institution's site; quote what you found in the
+   pull request) and offer `--relink`, or offer `--hide` if there is no public
+   copy. Then run
+   `python3 tools/approvals.py comment --pr <number> [--hide R160 "reason"] [--relink R160 <url> "reason"]`
+   and post its output, unchanged, as a comment on the open issue labelled
+   `weekly-check`. Post it even with no items: its
+   "Done" box is how the review gets published.
+   Each item is one checkbox, written in the third person and labelled as
+   Claude's. Ticking approves it; leaving it unticked declines it. Nothing
+   happens until Charlie ticks the last box, "Done", so a box ticked by
+   mistake can simply be unticked first. Then
+   `.github/workflows/weekly-approvals.yml` records every decision in
+   `history/tag-proposals.csv`, applies the ticked items to `data/`, merges
+   the pull request and replies on the issue with what it changed.
+   Do not ask Charlie to review the pull request or open a CSV.
 
 ## Rules
 
-- Never edit `data/*.csv`. Tags reach the data only when a person accepts a
-  proposal (Decision column in `history/tag-proposals.csv`).
-- Never merge the pull request.
+- Never edit `data/*.csv` and never merge the pull request yourself. Both
+  happen only in the weekly-approvals workflow, after Charlie ticks "Done".
+- A mistake found after "Done" is fixed by offering the reverse change as a box
+  in the next week's checklist (for example `--relink` back to the old URL),
+  and noting it in the pull request.
 - Review at most 30 changes per run (the export already stops there).
