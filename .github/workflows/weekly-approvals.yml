@@ -102,43 +102,39 @@ jobs:
             what="applied the boxes Charlie ticked and merged pull request #$PR."
           fi
           echo "$what" > "$RUNNER_TEMP/what.txt"
-      - name: Post pack, snapshot, release and reply
+      - name: Snapshot, release and reply
         if: steps.pr.outputs.skip != '1'
         run: |
           # Everything below happens on main, after the review is published.
           git fetch -q origin main && git checkout -q -B main origin/main
-          npm install --no-save --silent playwright@1.63.0 && npx playwright install --with-deps chromium >/dev/null
-          node tools/post-pack.js | tee "$RUNNER_TEMP/pack.log"
           # A push made with this token doesn't start other workflows, so
           # rebuild what the snapshot workflow would.
           node tools/build-snapshot.js && node tools/build-feed.js
-          git add posts assets/data-snapshot.js updates.xml
+          git add assets/data-snapshot.js updates.xml
           if ! git diff --cached --quiet; then
-            git commit -q -m "Post pack and data snapshot after Charlie's approvals (automatic)"
+            git commit -q -m "Rebuild data snapshot after Charlie's approvals (automatic)"
             for i in 1 2 3; do git pull --rebase -q && git push -q origin main && break; sleep 5; done
           fi
           sha=$(git rev-parse HEAD)
-          date=$(sed -n 's#^Wrote posts/\([0-9-]*\)/pack.md#\1#p' "$RUNNER_TEMP/pack.log" | head -1)
           {
             echo "Automatic: the weekly-approvals workflow $(cat "$RUNNER_TEMP/what.txt")"
             echo
             cat "$RUNNER_TEMP/applied.md"
-            if [ -n "$date" ]; then
-              echo
-              echo "**Post pack for Charlie**, prepared by Claude's script from the approved items only (facts, numbers, quotes and sources; no post text):"
-              echo
-              echo "![Card](https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$sha/posts/$date/card.png)"
-              echo
-              echo "[Card image](https://github.com/$GITHUB_REPOSITORY/raw/$sha/posts/$date/card.png) · [Facts, numbers, quotes and sources](https://github.com/$GITHUB_REPOSITORY/blob/$sha/posts/$date/pack.md)"
-            fi
           } > "$RUNNER_TEMP/reply.md"
           gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/comments" -F body=@"$RUNNER_TEMP/reply.md" >/dev/null
           # The weekly release: from the bot account, saying it is automatic.
-          if [ -n "$date" ] && ! gh api "repos/$GITHUB_REPOSITORY/releases/tags/week-$date" >/dev/null 2>&1; then
+          date=$(sed -n 's/^# AI review of changed pages, //p' reports/review.md)
+          if [ -n "$PR" ] && [ -n "$date" ] && ! gh api "repos/$GITHUB_REPOSITORY/releases/tags/week-$date" >/dev/null 2>&1; then
             {
-              echo "Automatic release by the weekly-approvals workflow, made when Charlie ticked Done on the weekly checklist. Summaries are Claude's and were not checked by a person."
+              echo "Automatic release by the weekly-approvals workflow, made when Charlie ticked Done on the weekly checklist. Summaries and tag suggestions are Claude's and were not checked by a person; Charlie approved the tags and link fixes listed under \"Applied\"."
               echo
-              sed -e '1,/^## Numbers/{/^## Numbers/!d}' -e '/^!\[Card\]/d' "posts/$date/pack.md"
+              echo "## Applied"
+              echo
+              cat "$RUNNER_TEMP/applied.md"
+              echo
+              sed -n '/^## Changes that matter/,/^## Tags to consider/{/^## Tags to consider/!p}' reports/review.md
+              echo
+              echo "Review pull request: #$PR. Every change: https://canuniai.ca/updates.html"
             } > "$RUNNER_TEMP/release.md"
             gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name="week-$date" -f target_commitish="$sha" \
               -f name="Weekly check, $date" -F body=@"$RUNNER_TEMP/release.md" >/dev/null

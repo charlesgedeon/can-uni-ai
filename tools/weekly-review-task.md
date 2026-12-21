@@ -59,11 +59,8 @@ The task runs Mondays at about 13:10 UTC, two hours after the check.
    `history/tag-proposals.csv`, applies the ticked items to `data/`, merges
    the pull request and replies on the issue with what it changed.
    Do not ask Charlie to review the pull request or open a CSV.
-   After Done, the same workflow makes the week's post pack
-   (`tools/post-pack.js`: card image plus facts, numbers, quotes and sources
-   from approved items only), commits it to `posts/<date>/`, links it in its
-   reply on the issue and publishes the bot-labelled weekly release. You do
-   not make the pack, and nobody but Charlie writes post text.
+   After Done, the same workflow rebuilds the data snapshot and publishes the
+   bot-labelled weekly release.
 
 ## Rules
 

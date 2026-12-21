@@ -13,12 +13,10 @@ flowchart TD
     D["4. One checklist on the Weekly check issue<br/>(one @mention to Charlie)<br/>a box per tag and per broken or moved link, then Done"]
     E{"5. Charlie ticks boxes,<br/>then Done"}
     F["6. Apply and publish<br/>(weekly-approvals workflow)<br/>records every yes and no, updates the data, merges the review"]
-    G["7. Post pack<br/>(code)<br/>card image plus facts, numbers, quotes and sources;<br/>no post text"]
-    H["8. Weekly release<br/>(bot account, labelled automatic)"]
-    I["9. Charlie writes and posts;<br/>analytics logged by hand"]
+    H["7. Weekly release<br/>(bot account, labelled automatic)"]
     A --> B --> C --> D --> E
-    E -- "Done ticked" --> F --> G --> H --> I
-    E -- "box left unticked" --> X["Declined: recorded as Reject,<br/>never reaches the site or the post"]
+    E -- "Done ticked" --> F --> H
+    E -- "box left unticked" --> X["Declined: recorded as Reject,<br/>never reaches the site"]
 ```
 
 ## The steps
@@ -31,9 +29,7 @@ flowchart TD
 | 4. Checklist | `tools/approvals.py comment`, posted by the AI review task | One comment on the Weekly check issue, the only notification of the week. One box per tag suggestion and per link that newly broke (hide the page) or moved (point to the new address). Pages the check could not read are only counted. | The comment itself, which keeps its edit history |
 | 5. Approval | Charlie | Ticks a box to approve an item; leaves it unticked to decline. Nothing happens until **Done** is ticked, so a box ticked by mistake can be unticked first. | Who ticked is checked by the workflow (it runs only for the repository owner) |
 | 6. Apply and publish | `.github/workflows/weekly-approvals.yml` | Records each decision (`Accept` or `Reject`, with a link to the comment) in `history/tag-proposals.csv`, adds accepted tags to `data/tags.csv`, applies ticked link fixes to `data/resources.csv`, validates the data, merges the review pull request and replies on the issue with what changed. A tick is recorded as approval, never as "Checked By". | `history/tag-proposals.csv` (Decision, Decision Note), git history, the reply comment |
-| 7. Post pack | `tools/post-pack.js`, run by the same workflow | From approved items only: a 1080 × 1080 card image and a list of the facts, numbers, quotes and source links behind it. It never writes post text: Charlie writes the post. | `posts/<date>/card.png`, `posts/<date>/pack.md`, linked in the reply comment |
-| 8. Weekly release | The same workflow, as `github-actions[bot]` | A GitHub release named "Weekly check, <date>" whose first line says it is automatic, with the week's numbers, changes and sources. | Releases page, tag `week-<date>` |
-| 9. Post and analytics | Charlie | Charlie writes and publishes the post. LinkedIn analytics exports are logged by hand in the project's analytics folder (outside this repository). | Outside this repository |
+| 7. Weekly release | The same workflow, as `github-actions[bot]` | Rebuilds the data snapshot, then publishes a GitHub release named "Weekly check, <date>" whose first line says it is automatic, listing what was applied and the changes that matter. | Releases page, tag `week-<date>` |
 
 ## Mistakes and corrections
 
