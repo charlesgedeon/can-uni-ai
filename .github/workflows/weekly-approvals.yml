@@ -45,7 +45,13 @@ jobs:
       - name: Find the pull request
         id: pr
         run: |
-          pr=$(printf '%s' "$BODY" | grep -o '<!-- weekly-approvals pr=[0-9]*' | head -1 | grep -o '[0-9]*$')
+          pr=$(printf '%s' "$BODY" | grep -o '<!-- weekly-approvals pr=[0-9]*' | head -1 | grep -o '[0-9]*$' || true)
+          if [ -z "$pr" ]; then
+            # A week with link fixes but no review pull request: apply straight to main.
+            echo "number=" >> "$GITHUB_OUTPUT"
+            echo "ref=${{ github.event.repository.default_branch }}" >> "$GITHUB_OUTPUT"
+            echo "merged=none" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           state=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$pr" --jq '.state + " " + (.merged|tostring) + " " + .head.ref + " " + .head.repo.full_name')
           read -r st merged ref repo <<<"$state"
           if [ "$repo" != "$GITHUB_REPOSITORY" ] || { [ "$st" != "open" ] && [ "$merged" != "true" ]; }; then
@@ -86,7 +92,9 @@ jobs:
             git commit -m "Apply Charlie's approvals from the Weekly check issue (automatic)" -m "$COMMENT_URL"
             git push origin "HEAD:$REF"
           fi
-          if [ "$MERGED" = "true" ]; then
+          if [ "$MERGED" = "none" ]; then
+            what="applied the boxes Charlie ticked to main."
+          elif [ "$MERGED" = "true" ]; then
             what="applied the boxes Charlie ticked to main (pull request #$PR was already merged)."
           else
             gh api -X PUT "repos/$GITHUB_REPOSITORY/pulls/$PR/merge" -f merge_method=squash \
