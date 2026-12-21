@@ -78,7 +78,7 @@ if (problems.length) {
 }
 if (tags.length) {
   md += `\n**Tags to consider**\n` + tags.map(p => `- **${p.Institution}**, ${p.Tag}: “${p["Evidence (quote)"].slice(0, 140)}${p["Evidence (quote)"].length > 140 ? "…" : ""}”`).join("\n") +
-    `\n\nAccept or reject them in [tag-proposals.csv](${blob("history/tag-proposals.csv")}).\n`;
+    `\n\nTo accept or reject them, reply with their numbers on the AI review comment in the Weekly check issue. They are recorded in [tag-proposals.csv](${blob("history/tag-proposals.csv")}).\n`;
 }
 md += `\n${[ISSUE_URL && `[Full report](${ISSUE_URL})`, RUN_URL && `[Run log](${RUN_URL})`].filter(Boolean).join(" · ")}\n`;
 

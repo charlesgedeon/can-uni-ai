@@ -10,8 +10,11 @@
 
 ## Tags to consider
 
-Accept or reject each in `history/tag-proposals.csv` (Decision column).
+Suggested by the AI reviewer; not checked by a person. Reply with the numbers to accept or reject (for example "accept 1 and 3, reject 2"). Each decision is then recorded in the Decision column of `history/tag-proposals.csv`; nobody needs to open the file.
 
-- British Columbia Institute of Technology, *Training or consultations*: “Here, you will find a curated collection of tools and links, teaching practice tips and advice from educators who are using GenAI in their classrooms, and links to relevant courses and upcoming worksh”
-- McMaster University, *Students or community consulted*: “were drafted in December 2026 and are being shared with McMaster community for input. More formal communication and opportunities for engagement will follow throughout January.”
-- York University, *AI literacy support for students*: “Artificial Intelligence: Citing & Academic Integrity – Explore resources, guidance and workshops on AI use and academic integrity.”
+1. **British Columbia Institute of Technology**, suggested tag *Training or consultations*. Page: https://www.bcit.ca/learning-teaching-centre/generative-ai/  
+   Quote: “Here, you will find a curated collection of tools and links, teaching practice tips and advice from educators who are using GenAI in their classrooms, and links to relevant courses and upcoming workshops.”
+2. **McMaster University**, suggested tag *Students or community consulted*. Page: https://provost.mcmaster.ca/generative-artificial-intelligence-2/  
+   Quote: “were drafted in December 2026 and are being shared with McMaster community for input. More formal communication and opportunities for engagement will follow throughout January.”
+3. **York University**, suggested tag *AI literacy support for students*. Page: https://www.yorku.ca/unit/vpacad/academic-integrity/ai-use-academic-integrity/  
+   Quote: “Artificial Intelligence: Citing & Academic Integrity – Explore resources, guidance and workshops on AI use and academic integrity.”
