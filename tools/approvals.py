@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""One checklist for everything in a weekly review that needs Charlie's yes or no.
+
+  comment  Writes the checklist comment for the Weekly check issue: one box per
+           open tag proposal, one per link to fix, and a last "Done" box.
+             python3 tools/approvals.py comment --pr 30 \
+               [--hide R160 "reason"] [--relink R160 https://new.url "reason"]
+
+  apply    Reads the comment body after Charlie ticked "Done" and applies it:
+           ticked tags are recorded as Accept in history/tag-proposals.csv and
+           added to data/tags.csv; unticked tags are recorded as Reject; ticked
+           link fixes change data/resources.csv. Every decision note says that
+           Charlie ticked (or did not tick) the box, with a link to the comment.
+             python3 tools/approvals.py apply --body comment.md --url <comment url>
+
+The .github/workflows/weekly-approvals.yml workflow runs `apply` when Charlie
+(and only Charlie) ticks "Done", then merges the weekly pull request.
+Ticking a box approves an item. It does not mean Charlie checked the source, so
+`Checked By` stays empty.
+"""
+import argparse, csv, datetime, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PROPOSALS = os.path.join(ROOT, "history", "tag-proposals.csv")
+TAGS = os.path.join(ROOT, "data", "tags.csv")
+RESOURCES = os.path.join(ROOT, "data", "resources.csv")
+REPORT = os.path.join(ROOT, "reports", "review.md")
+MARK = "<!-- weekly-approvals"
+REPO = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "charlesgedeon/can-uni-ai")
+ITEM = re.compile(r"^- \[( |x|X)\] .*<!-- (tag|hide|relink|done)(?::(.*?))? -->\s*$")
+
+
+def read_csv(path):
+    with open(path, newline="", encoding="utf-8") as f:
+        r = csv.DictReader(f)
+        return r.fieldnames, list(r)
+
+
+def write_csv(path, cols, rows):
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def open_proposals():
+    _, rows = read_csv(PROPOSALS)
+    return [p for p in rows if p["Quote Found On Page"] == "Yes" and not p["Decision"].strip()]
+
+
+def changes_that_matter():
+    if not os.path.exists(REPORT):
+        return []
+    text = open(REPORT, encoding="utf-8").read()
+    m = re.search(r"## Changes that matter\n\n(.*?)(\n## |\Z)", text, re.S)
+    return [l for l in m.group(1).splitlines() if l.startswith("- ")] if m else []
+
+
+def comment(a):
+    _, res = read_csv(RESOURCES)
+    title = {r["Resource ID"]: (r["Institution"], r["Resource Title"], r["URL"]) for r in res}
+    lines, n = [], 0
+    props = open_proposals()
+    if props:
+        lines += ["", "**Tags.** A ticked tag is added to the site with the quote as its evidence."]
+        for p in props:
+            n += 1
+            sample = " (sample wording for instructors)" if p["From A Sample"] == "Yes" else ""
+            lines.append(f"- [ ] **{p['Institution']}**: add the tag *{p['Tag']}*{sample}. "
+                         f"[Page]({p['URL']}) says: “{p['Evidence (quote)']}” "
+                         f"<!-- tag:{p['Change ID']}|{p['Tag']} -->")
+    fixes = [("hide", rid, None, why) for rid, why in a.hide] + \
+            [("relink", rid, url, why) for rid, url, why in a.relink]
+    if fixes:
+        lines += ["", "**Links.** A ticked fix changes the directory."]
+        for kind, rid, url, why in fixes:
+            if rid not in title:
+                sys.exit(f"unknown resource {rid}")
+            inst, name, old = title[rid]
+            n += 1
+            if kind == "hide":
+                lines.append(f"- [ ] **{inst}**: hide “{name}” from the site. {why} <!-- hide:{rid} -->")
+            else:
+                lines.append(f"- [ ] **{inst}**: point “{name}” to {url} instead of {old}. {why} "
+                             f"<!-- relink:{rid}|{url} -->")
+    matter = changes_that_matter()
+    head = [f"{MARK} pr={a.pr} -->",
+            f"@charlesgedeon The automatic weekly review (written by Claude, not checked by a person) "
+            + (f"has {n} item{'s' if n != 1 else ''} for Charlie to approve or not. "
+               "Tick a box to approve it; leave it unticked to say no. Nothing happens until the last box "
+               "is ticked, so a box ticked by mistake can simply be unticked. Then the ticked items are "
+               "applied and this week's review is published automatically."
+               if n else "has nothing for Charlie to decide. Tick the box below to publish it.")]
+    tail = ["", "**Finish.**",
+            f"- [ ] Done: apply the ticked items and publish this week's review "
+            f"(merges [pull request {a.pr}]({REPO}/pull/{a.pr})) <!-- done -->"]
+    if matter:
+        tail += ["", "<details><summary>For information: what changed this week</summary>", "", *matter, "", "</details>"]
+    tail += ["", "---", "_Generated by [Claude Code](https://claude.ai/code)_"]
+    print("\n".join(head + lines + tail))
+
+
+def parse(body):
+    items = []
+    for line in body.splitlines():
+        m = ITEM.match(line.strip())
+        if m:
+            items.append((m.group(1).lower() == "x", m.group(2), m.group(3) or ""))
+    return items
+
+
+def apply(a):
+    body = open(a.body, encoding="utf-8").read()
+    if MARK not in body:
+        sys.exit("not a weekly approvals comment")
+    items = parse(body)
+    if not any(k == "done" and on for on, k, _ in items):
+        sys.exit("Done is not ticked; nothing applied")
+    today = datetime.date.today().isoformat()
+    pcols, props = read_csv(PROPOSALS)
+    tcols, tags = read_csv(TAGS)
+    rcols, res = read_csv(RESOURCES)
+    group = {t["Tag"]: t["Group"] for t in tags}
+    done = []
+    for on, kind, arg in items:
+        if kind == "tag":
+            cid, tag = arg.split("|", 1)
+            p = next((p for p in props if p["Change ID"] == cid and p["Tag"] == tag), None)
+            if not p or p["Decision"].strip():
+                continue
+            p["Decision"] = "Accept" if on else "Reject"
+            p["Decision Note"] = (f"Charlie {'ticked' if on else 'did not tick'} the box on the Weekly check "
+                                  f"issue ({a.url}), {today}. Applied by the weekly-approvals workflow.")
+            if on:
+                row = {"Institution": p["Institution"], "Group": group.get(tag, ""), "Tag": tag,
+                             "Value": "Yes", "Page ID": p["Resource ID"], "URL": p["URL"],
+                             "Evidence (quote)": p["Evidence (quote)"], "Checked": p["Proposed"],
+                             "Source": "Sample statement" if p["From A Sample"] == "Yes" else "",
+                             "Sample from": ""}
+                # The institution may already have a "Not found" row for this tag: replace it.
+                old = next((t for t in tags if t["Institution"] == p["Institution"] and t["Tag"] == tag), None)
+                if old:
+                    old.update(row)
+                else:
+                    tags.append(row)
+            done.append(f"{'Added' if on else 'Declined'} *{tag}* for {p['Institution']}")
+        elif kind in ("hide", "relink") and on:
+            rid, _, url = arg.partition("|")
+            r = next((r for r in res if r["Resource ID"] == rid), None)
+            if not r:
+                continue
+            if kind == "hide":
+                r["Publish"] = "No"
+                done.append(f"Hid {rid} ({r['Institution']}, “{r['Resource Title']}”)")
+            else:
+                done.append(f"Pointed {rid} ({r['Institution']}) to {url}")
+                r["URL"] = url
+    write_csv(PROPOSALS, pcols, props)
+    write_csv(TAGS, tcols, tags)
+    write_csv(RESOURCES, rcols, res)
+    print("\n".join(f"- {d}" for d in done) or "- Nothing to change.")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    c = sub.add_parser("comment")
+    c.add_argument("--pr", required=True)
+    c.add_argument("--hide", nargs=2, action="append", default=[], metavar=("RID", "REASON"))
+    c.add_argument("--relink", nargs=3, action="append", default=[], metavar=("RID", "URL", "REASON"))
+    p = sub.add_parser("apply")
+    p.add_argument("--body", required=True)
+    p.add_argument("--url", required=True)
+    a = ap.parse_args()
+    comment(a) if a.cmd == "comment" else apply(a)
+
+
+if __name__ == "__main__":
+    main()
