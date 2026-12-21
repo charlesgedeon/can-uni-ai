@@ -93,7 +93,9 @@ per tag suggestion and per link that newly broke or moved, and a final
 visitors, time out or disallow robots) are only counted, never offered as
 fixes. When Charlie ticks **Done**, `.github/workflows/weekly-approvals.yml`
 applies the ticked items, records each decision, merges the week's review
-pull request and replies with what it changed. Weeks with nothing to decide
+pull request, builds the post pack (`tools/post-pack.js`, into `posts/`),
+publishes a weekly release from the bot account and replies with what it
+changed and links to the pack. The whole loop is drawn in `WORKFLOW.md`. Weeks with nothing to decide
 and no review send nothing.
 
 Who gets mentioned: `charlesgedeon`, the repository owner.
