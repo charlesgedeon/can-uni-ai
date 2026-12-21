@@ -1,26 +1,17 @@
-# AI review of changed pages, 2026-12-14
+# AI review of changed pages, 2026-12-21
 
-6 changes reviewed (3 substantive), 12 tags proposed, Reviewed by claude (scheduled session).
+5 changes reviewed (3 substantive), 3 tags proposed, Reviewed by claude (scheduled session).
 
 ## Changes that matter
 
-- **Nipissing University** (R034, first read, official guidance or principles): A Senate-approved guide for instructors on generative AI in teaching, written by the Teaching and Learning Committee. It leaves AI use to each instructor, asks them to state their rules on the syllabus, advises against AI detectors and says instructors should not submit student work to AI tools for grading.
-- **Western University** (R045, first read, official guidance or principles): Western's five principles for using generative AI (integrity, privacy, accountability, inclusion, transparency), with tables on which tools may be used for which kinds of data and tasks. It requires AI use to be disclosed and bars personal information from public AI tools.
-- **Toronto Metropolitan University** (R038, new resources or links, official guidance or principles): The resource list now links to TMU's Generative AI Leadership Task Force report, which proposes institutional principles and a framework for local guidelines. Links to the Ethical Considerations guide and the library's Generative AI LibGuide were removed; the guidelines themselves did not change.
+- **McMaster University** (R103, new guidance or advice, other): McMaster now says revised AI guidelines were drafted in December 2026 and are being shared with the community for input, with more engagement in January and a feedback form. Instructors and students can comment on the draft; the boxes linking to tools, the AI Advisory Committee, academic integrity and privacy pages were removed from this page.
+- **University of Guelph** (R160, content removed, other): The tracked address no longer shows Guelph's provisional recommendations memo for instructors (September 2026); it now shows the Office of Teaching and Learning's new homepage, which says detailed resources moved to a SharePoint hub that needs a University of Guelph sign-on. The AI guidance is no longer publicly readable at this address, so the link likely needs updating.
+- **York University** (R196, reorganized or reworded, official guidance or principles): York rewrote its student page on AI and academic integrity, adding sections on using AI to support learning, keeping ownership of one's work, group work, privacy and research or placement settings. The line telling students not to assume AI is allowed when instructions are silent was replaced by advice to ask the instructor, and the list of campus supports was shortened to a link.
 
 ## Tags to consider
 
 Accept or reject each in `history/tag-proposals.csv` (Decision column).
 
-- Nipissing University, *Named committee*: “This document was created by the Teaching and Learning Committee.”
-- Nipissing University, *Backed by formal policy*: “Approved by Senate on June 26, 2023.”
-- Nipissing University, *Detectors discouraged*: “Therefore, the use of generative AI “detectors” is not recommended.”
-- Nipissing University, *Disclosure of AI use*: “A student who uses AI technology to complete coursework for evaluation, without acknowledging its use, will have committed academic misconduct”
-- Nipissing University, *Syllabus language* (sample wording): ““Submitting or presenting course work created by or modified by Artificial Intelligence as your own is a form of plagiarism and constitutes academic misconduct””
-- Nipissing University, *Assessment or outcomes rethought*: “Use interactive short oral assessments/presentations.”
-- Nipissing University, *Training or consultations*: “Instructors are encouraged to consult with other instructors and Teaching Hub staff on ways to incorporate generative AI into your teaching and/or how to restructure your assessments.”
-- Western University, *Named committee*: “You are using another AI tool and your use of that tool has been reviewed through the University’s Technology Risk Assessment Committee (TRAC) process .”
-- Simon Fraser University, *Students or community consulted*: “Tara Hashemi Undergraduate Student”
-- Toronto Metropolitan University, *Backed by formal policy*: “GenAI tools must be used in a manner that is consistent with Policy 60: Academic Integrity”
-- St. Francis Xavier University, *AI literacy support for students*: “This guide is designed for self-directed learning. You are welcome to learn this at your own pace and take breaks in between sections.”
-- York University, *Backed by formal policy*: “According to York’s Academic Conduct Policy , students are expected to follow all course and assignment instructions about the use of AI tools.”
+- British Columbia Institute of Technology, *Training or consultations*: “Here, you will find a curated collection of tools and links, teaching practice tips and advice from educators who are using GenAI in their classrooms, and links to relevant courses and upcoming worksh”
+- McMaster University, *Students or community consulted*: “were drafted in December 2026 and are being shared with McMaster community for input. More formal communication and opportunities for engagement will follow throughout January.”
+- York University, *AI literacy support for students*: “Artificial Intelligence: Citing & Academic Integrity – Explore resources, guidance and workshops on AI use and academic integrity.”
