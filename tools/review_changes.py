@@ -60,7 +60,8 @@ PRICES = {"claude-opus-5-5": (4.0, 20.0), "claude-sonnet-5-5": (2.0, 10.0), "cla
 REVIEW_KINDS = {"CHANGED", "FIRST_SEEN"}
 
 REVIEW_COLS = ["Change ID", "Reviewed", "Resource ID", "Institution", "Model", "Status", "Substantive",
-               "Change Type", "Page Voice", "Summary", "Input Tokens", "Output Tokens", "Cost (USD)"]
+               "Change Type", "Page Voice", "Summary", "Input Tokens", "Output Tokens", "Cost (USD)",
+               "Checked By", "Checked On"]  # filled only when a person checked the source by hand
 PROPOSAL_COLS = ["Change ID", "Proposed", "Institution", "Resource ID", "URL", "Tag", "Evidence (quote)",
                  "From A Sample", "Quote Found On Page", "Model", "Decision", "Decision Note"]
 
@@ -414,9 +415,11 @@ def write_report(reviews, props, spent, waiting):
     verified = [p for p in props if p["Quote Found On Page"] == "Yes"]
     if verified:
         md += ["", "## Tags to consider", "",
-               "Accept or reject each in `history/tag-proposals.csv` (Decision column).", ""]
-        md += [f"- {p['Institution']}, *{p['Tag']}*{' (sample wording)' if p['From A Sample'] else ''}: "
-               f"“{p['Evidence (quote)'][:200]}”" for p in verified]
+               "Suggested by the AI reviewer; not checked by a person. Charlie approves or declines each one "
+               "by ticking its box in the checklist comment on the Weekly check issue (`tools/approvals.py`).", ""]
+        md += [f"{i}. **{p['Institution']}**, suggested tag *{p['Tag']}*"
+               f"{' (from sample wording)' if p['From A Sample'] else ''}. Page: {p['URL']}  \n"
+               f"   Quote: “{p['Evidence (quote)']}”" for i, p in enumerate(verified, 1)]
     bad = [r for r in reviews if r["Status"] in ("error", "refused")]
     if bad:
         md += ["", "## Not reviewed", ""] + [f"- {r['Change ID']}: {r['Status']} ({r['Summary']})" for r in bad]

@@ -1,4 +1,4 @@
-# canuniai.ca — Canadian University AI Approaches
+# canuniai.ca — Canadian University AI Monitor
 
 An experiment in using AI to understand AI policies and guidelines in education:
 what Canadian post-secondary institutions publish about generative AI, read and
@@ -72,6 +72,9 @@ it by hand, run that command and commit `assets/data-snapshot.js`.
 ---
 
 ## Scanning for new and changed pages
+
+The weekly loop, from the Monday check to Charlie's approval and the weekly
+release, is drawn and explained step by step in [`WORKFLOW.md`](WORKFLOW.md).
 
 The full design, costs, security and a debugging guide are in
 [`docs/pipeline.md`](docs/pipeline.md). In short: plain code checks every

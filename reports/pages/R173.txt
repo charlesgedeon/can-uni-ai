@@ -1,7 +1,7 @@
 URL: https://sites.google.com/view/instructional-resources/spotlights/guidance-on-gen-ai
 Final URL: https://sites.google.com/view/instructional-resources/spotlights/guidance-on-gen-ai
 Title: Guidance on Gen AI
-Fetched: 2026-12-10
+Fetched: 2026-12-21
 
 Guidance on Gen AI
 Search this site
@@ -104,4 +104,25 @@ You don’t have to be an expert to start using generative AI. But you should bu
 Generative AI tools are not fact-finding machines. Make sure to check the accuracy of any information you obtain from them, like with other sources.
 You are responsible for the quality and honesty of your work. Remember to focus on developing your knowledge and skills. Your goal is to enhance your learning, not to bypass it.
 The university's academic integrity rules apply to generative AI-assisted work. Make sure you are honest and transparent about the processes you use to complete your coursework.
-Privacy and Internet safety rules still apply. In keeping with UPEI's commitment to priv
+Privacy and Internet safety rules still apply. In keeping with UPEI's commitment to privacy, you may not put anyone else's personal or private information into a generative AI tool (including other students' or faculty members' personal information). You should also be cautious about putting your own personal or private information into one.
+Gen AI Essentials
+Gen AI Essentials is a micro-course intended as an introduction for course instructors to Gen AI technology and its interaction with students and instructors. The micro-course is part of the Academic Instructional Skills Program and is about 2-4 hours worth of material. The course is free and available to anyone with a UPEI account. Use this link to enroll in the course .
+What is Gen AI Student Hub
+The Student AI Hub is a resource developed by UPEI's Generative AI Taskforce (GAIT). This resource seeks to inform students about some of the basics of using Generative AI and the responsibilities that come with it. Instructors are encouraged to review this hub and communicate their own expectations with students regarding the use of Gen AI in their courses.
+Guidance on Use of Gen AI - Government of Canada
+A resource developed to guide use and policy development in federal institutions. Course instructors may find this beneficial example of authentic expectations students may encounter if working with the federal government.
+Prompt Engineering for ChatGPT - OpenAI
+A guide on strategies for tailoring your AI instructions to refine its outputs. Better prompts may result in more accurate productions and more efficient use of AI tools. These strategies may provide ideas on new ways to use these tools.
+Designing AI Integrated Assignments - Carleton
+A resource from Carleton University that provides some introductory suggestions for preparing AI integrated assignments including guiding questions, encouraging metacognition, and ethical concerns.
+More Resources
+Balancing Human and AI Interaction - The University of British Columbia
+Bloom's Taxonomy Revisited - Oregan State University
+How to Lead a Discovery Conversation about Contract Cheating - The Taylor Institute
+Assessing your Assignments for Gen AI - Carleton College
+Google Sites
+Report abuse
+Page details
+Page updated
+Google Sites
+Report abuse

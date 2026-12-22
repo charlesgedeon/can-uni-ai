@@ -1,7 +1,7 @@
 URL: https://plagiat-integrite.teluq.ca/etudier-ere-ia/
 Final URL: https://plagiat-integrite.teluq.ca/etudier-ere-ia/
 Title: Étudier à l’ère de l’IA – Parlons intégrité… et plagiat
-Fetched: 2026-12-10
+Fetched: 2026-12-21
 
 IA générative
 Avantages
@@ -131,4 +131,333 @@ Règlement disciplinaire sur l’intégrité intellectuelle
 « Utiliser totalement ou partiellement, de façon littérale ou déguisée, un texte, un tableau, une image, un exposé, un enregistrement ou toute autre création, généré par un système d’intelligence artificielle, à moins d’autorisation écrite par la personne professeure ou si cela est prévu dans les consignes, à l’occasion d’une activité d’évaluation. »
 Dit autrement, toute utilisation non déclarée ou non autorisée d’un outil d’IA générative pour réaliser une activité d’évaluation notée est considérée comme une infraction liée aux études et pourrait nuire à votre parcours universitaire.
 Ne supposez pas que tous les outils d’IA générative sont autorisés. En cas de doute, consultez les consignes de votre cours et n’hésitez pas à vous référer à la personne responsable de votre encadrement .
-Si le recours aux outils d’IA générative n’est pas expressément interdit, assurez-vous de respecter les conditions d’utilisation en vigueur à l’Université TÉLUQ en consultant l’ énoncé institutionnel sur l’utilisation de l’intellig
+Si le recours aux outils d’IA générative n’est pas expressément interdit, assurez-vous de respecter les conditions d’utilisation en vigueur à l’Université TÉLUQ en consultant l’ énoncé institutionnel sur l’utilisation de l’intelligence artificielle générative dans les activités d’évaluation des cours .
+Comment rédiger des requêtes de qualité?
+Qu’est-ce qu’une requête (ou prompt )?
+Le mot prompt est sur toutes les lèvres depuis la diffusion de ChatGPT.
+Une requête est une phrase ou un court paragraphe qui décrit une tâche à effectuer par un outil d’intelligence artificielle générative . Selon les outils utilisés, cette requête peut être écrite ou orale.
+Une requête de qualité guidera l’outil vers un résultat pertinent alors qu’une instruction confuse générera des réponses vagues. En effet, la pertinence des réponses que vous obtiendrez dépendra toujours de la requête que vous avez entrée.
+Comment puis-je formuler une requête de qualité?
+Vous l’avez probablement déjà réalisé : formuler une demande à un outil d’intelligence artificielle générative, ce n’est pas comme interroger votre moteur de recherche préféré. Taper des mots-clés en y ajoutant, peut-être, des guillemets ou quelques opérateurs de recherche (tels que ET, OU, SAUF) constitue le principe élémentaire à connaître pour vos recherches d’information sur Internet.
+Or, il vous faudra apprendre comment fonctionne un outil d’intelligence artificielle générative afin de générer de l’information de qualité. Pour ce faire, nous vous proposons une méthode de questionnement en 5 étapes à l’aide de l’acronyme ACTIF .
+A
+A, pour Action, c’est-à-dire la tâche que vous souhaitez que l’intelligence artificielle génère pour vous.
+C
+C, pour Contexte; vous devez détailler votre situation.
+T
+T, pour Ton, c’est le style de la réponse.
+I
+I, pour Identité, c’est-à-dire le rôle que vous voulez que l’outil prenne.
+F
+F, pour Format, c’est-à-dire comment vous souhaitez obtenir l’information.
+Selon vos besoins, vous n’avez pas à inclure ces 5 éléments ou à les placer dans cet ordre. Vous pouvez également y aller par essai et erreur.
+Voici un exemple concret.
+I
+(Identité)
+J’étudie à l’université.
+C
+(Contexte)
+Dans mon cours de 1 er cycle en sciences de l’administration, j’ai de la difficulté à comprendre certains concepts.
+A
+(Action)
+Explique-moi les concepts de ségrégation horizontale et verticale à l’aide d’exemples.
+T
+(Ton)
+Sois concret pour les exemples.
+F
+(Format)
+Pose-moi trois questions pour simuler une évaluation.
+Pourquoi est-ce important d’apprendre à rédiger des requêtes de qualité?
+Certains pensent qu’on devrait éviter de mettre autant d’accent sur la maîtrise de l’art de la requête puisque les outils d’IA générative n’iront qu’en s’améliorant. D’autres misent déjà sur l’idée que dialoguer avec un outil d’IA générative est une compétence incontournable à développer .
+Traduire sa demande en mots compréhensibles par l’intelligence artificielle se fait par essais et erreurs, tant pour la personne novice que celle qui est plus expérimentée. Ainsi, il convient :
+de faire preuve de curiosité en expérimentant différentes formulations;
+de répéter les stratégies qui fonctionnent;
+de mettre de côté les usages qui ne vous donnent pas satisfaction.
+Apprendre à rédiger des requêtes de qualité apporte des réponses plus pertinentes. En effet, si vous formulez des requêtes sur lesquelles vous avez mis peu d’effort, vous obtiendrez des résultats de mauvaise qualité. À l’inverse, si vous vous entrainez à affiner vos requêtes, vous obtiendrez des réponses plus précises qui accroitront votre efficacité et votre productivité.
+Quelles stratégies puis-je mettre en place pour rédiger des requêtes de qualité?
+Les outils d’IA générative ont l’apparence de moteur de recherche, mais ils n’en sont pas : ils créent des contenus basés sur les séquences de mots contenus dans les textes sur lesquels ils ont été entrainés. Ainsi, leur réponse à votre question constitue leur meilleure prédiction statistique .
+Voici quelques conseils pour améliorer vos requêtes et ainsi exploiter le potentiel des outils d’IA générative.
+Conseils
+À privilégier
+À éviter
+Avant même de formuler votre requête, questionnez-vous sur l’usage que vous voulez en faire.
+Utilisez les outils d’IA générative pour :
+générer du texte;
+produire des résumés;
+formuler des réponses à des questions factuelles.
+Ils sont performants pour ces tâches.
+Évitez d’utiliser les outils d’IA générative pour :
+prendre des décisions;
+faire des prévisions;
+remplacer le jugement humain;
+comprendre les relations humaines ou les émotions.
+Ce sont des usages pour lesquels ces outils ne sont pas appropriés.
+Formulez une première requête pour « faire parler » l’IA générative
+Demandez à l’outil d’IA générative ce qu’il connait d’un sujet afin de partir de ces prémisses pour continuer votre dialogue.
+Cela vous évitera : 1) de lui fournir des contenus qui sont soumis aux droits d’auteur; 2) de décrire longuement le contexte.
+Abstenez-vous de copier votre travail, le matériel de votre cours ou les questions de votre évaluation dans un outil d’IA générative pour détailler votre demande.
+Ces contenus sont protégés par les droits d’auteurs.
+Poursuivez votre dialogue en employant un langage naturel
+Commencez vos requêtes par des verbes susceptibles de produire de bons résultats : améliore, analyse, argumente, code, corrige, crée, définis, donne-moi une rétroaction, écris, exclus, explique, inclus, justifie, liste, reformule, résume, rectifie, réorganise, révise, structure, suggère, traduis.
+Évitez le vocabulaire vague pour décrire la tâche demandée.
+Soignez votre requête.
+Profitez de la rédaction de votre requête pour définir ce que vous voulez réellement savoir. Des attentes claires permettront de structurer votre requête… et votre pensée! Ainsi, détaillez bien votre contexte. Employez les majuscules et les signes de ponctuation correctement (. , ; : « ?). Vous pouvez aussi numéroter vos contraintes ou vos exigences.
+Évitez les phrases ambiguës, les formulations confuses, les énoncés incomplets ou les doubles sens.
+En consultant les résultats, soyez exigeant
+Un outil d’IA générative suit le fil de la discussion précédente. Affinez votre question. Réorientez votre demande. Vérifiez la réponse. Plus vos instructions seront bien définies et votre sens critique aiguisé, plus la réponse sera adaptée à vos exigences.
+Évitez de vous contenter de la première réponse générée.
+Comment utiliser l’IA de manière éthique pendant mon projet d’études?
+Dans quelles situations convient-il d’utiliser un outil d’intelligence artificielle générative comme aide à l’apprentissage?
+Un outil d’intelligence artificielle générative peut vous soutenir dans votre expérience d’apprentissage dans plusieurs situations : pour organiser efficacement votre temps de travail, pour planifier votre rédaction, pour réviser un travail que vous avez rédigé ou encore pour vous préparer à un examen.
+Voyons ces exemples tour à tour.
+L’organisation de mon temps de travail
+La conciliation famille, études, travail peut s’avérer un défi. Avez-vous pensé à utiliser un outil d’intelligence artificielle générative pour faciliter la gestion de vos périodes d’étude, de lecture et de rédaction? Par exemple, il peut dresser une liste complète des tâches nécessaires à la rédaction d’un travail noté ou encore fournir un horaire de lecture ou d’étude selon vos disponibilités. Sans compter qu’il peut vous donner des pistes de réflexion à mettre en place pour optimiser votre temps. Enfin, il peut vous aider à résumer les notes que vous avez prises lors de votre lecture active.
+La planification de ma rédaction
+Le syndrome de la page blanche, vous connaissez? De la même manière que vous utilisez Internet, un outil d’intelligence artificielle générative peut vous aider à comprendre différents points de vue, idées et perspective s. Utilisez-le pour vous donner un point de départ sur les points à considérer et délimiter votre sujet. Demandez-lui de vous assister au moment d’esquisser le plan de votre rédaction ou de structurer vos idées principales . Pour approfondir vos connaissances sur de nouveaux sujets, posez-lui des questions dont les réponses sont basées sur des éléments qui peuvent être librement trouvés sur Internet. Il peut vous donner des suggestions générales pour rédiger un bon travail universitaire.
+La révision d’un texte que j’ai rédigé
+Vous avez terminé votre rédaction? Pensez à demander à l’outil d’intelligence artificielle générative de relever les points d’amélioration dans la grammaire et la structure de votre texte ou encore dans votre style . Puis, passez à l’action en vous questionnant sur la manière dont vous pourriez les intégrer. Demandez-lui de vous fournir une rétroaction. Quels sont vos points forts? Quels sont les passages à peaufiner? Quelles idées devraient être appuyées sur la littérature? Quels sous-titres et marqueurs de relation pourraient être ajoutés pour que la lecture soit fluide? Demandez-lui ce que vous devriez réviser avant de déposer votre travail. Décidez ensuite si et comment vous apporterez les modifications suggérées.
+Prenez note que certains outils d’intelligence artificielle générative conservent le texte que vous leur soumettez, ce qui peut avoir des implications pour la confidentialité de votre travail.
+La préparation pour un examen
+La préparation d’un examen débute rarement la veille de celui-ci. C’est un processus qui dure… 15 semaines! Profitez d’abord de l’expertise de la personne responsable de votre encadrement . En complément, vous pouvez demander à l’intelligence artificielle générative de vous aider à comprendre les notions complexes et de vous conseiller sur différentes stratégies de prises de notes afin de trouver celle qui vous convient. Si vous rencontrez des concepts difficiles, pensez à lui demander de vous les vulgariser et de vous donner des exemples d’applications dans des situations réelles. Demandez-lui de générer des questions de révision pour vous préparer à l’examen final.
+Dans quelles situations vaut-il mieux éviter l’utilisation d’un outil d’intelligence artificielle générative?
+En fait, la ligne rouge à ne pas franchir est simple : un outil d’intelligence artificielle générative ne doit pas être utilisé comme substitut à la pensée .
+Évitez de demander à un outil d’intelligence artificielle générative de rédiger pour vous, car cela empêcherait l’évaluation de vos compétences.
+Ainsi, copier-coller (que ce soit une phrase ou un paragraphe) et reporter le tout dans votre texte, reformuler légèrement, traduire sans citer… constituent des interventions qui sont, de toute évidence, considérées comme du plagiat.
+Ne présentez jamais le contenu généré comme le vôtre. Non seulement vous serez passible de sanctions prévues dans le cadre du règlement disciplinaire sur l’intégrité intellectuelle, mais aussi vous ne développerez pas les compétences nécessaires pour travailler dans votre futur domaine d’expertise.
+Comment dialoguer avec une IA générative afin d’organiser mon temps de travail?
+Bien gérer sa charge de travail à l’université permet de répartir efficacement votre temps et d’accomplir vos tâches avec brio dans le délai imparti. Des conseils judicieux sont d’ailleurs proposés à cet effet dans la section Gérer son temps sur le site MaRéussite (un accès étudiant est requis pour y accéder).
+L’IA générative peut vous soutenir dans la gestion de votre temps. Voici des exemples de requêtes dont vous pourriez vous inspirer.
+Exemple de formulation pour commencer votre requête :
+A
+Contexte
+T
+I
+F
+Je suis un cours universitaire [précisez le cours ou le domaine d’études].
+Je veux pousser ma réflexion en faisant un travail noté qui [spécifiez le thème].
+Pour orchestrer les différentes étapes d’un travail noté :
+Action
+C
+T
+I
+Format
+Comment devrais-je m’y prendre pour rédiger ce travail?
+Divise les tâches les plus importantes en étapes.
+Crée-moi une liste de tâches.
+Énumère les questions précises que je dois me poser pour chacune d’elles.
+Pour prioriser vos tâches et optimiser votre temps :
+Action
+Contexte
+T
+I
+Format
+La nature de mon travail est [précisez].
+1) Dresse une liste complète des tâches nécessaires pour la rédaction de chaque section de mon travail.
+2) Inscris le degré de priorité, le niveau de difficulté et la durée estimée pour chaque tâche.
+Présente-moi le tout sous forme de tableau.
+Pour obtenir un emploi du temps à personnaliser :
+Action
+Contexte
+T
+I
+Format
+Mon travail est à remettre [précisez l’échéance].
+Je souhaite planifier des périodes de travail [détaillez la durée].
+Propose-moi un horaire avec ces contraintes.
+Je peux étudier [détaillez les plages horaires disponibles].
+Organise ma liste de tâches en fonction de mes disponibilités.
+Pour obtenir des conseils :
+A
+C
+T
+Identité
+Format
+J’étudie à l’université à temps [plein… partiel…]. Je dois concilier mon temps d’étude avec [travail… famille…].
+Donne-moi des trucs pour [gérer mon stress, planifier mon travail, concilier mon projet d’études, ma famille et mon travail, optimiser mon temps, respecter les échéanciers, éviter la procrastination…].
+Comment dialoguer avec une IA générative afin de planifier la rédaction de mon travail noté?
+Planifier chacune des étapes d’un travail noté permet de réduire votre stress et d’augmenter vos chances de réussite. Des conseils judicieux sont d’ailleurs proposés à cet effet dans la section Maîtriser les étapes de réalisation d’un travail sur le site MaRéussite (un accès étudiant est requis pour y accéder).
+L’IA générative peut également vous soutenir dans cette étape importante, sur laquelle repose toute la démonstration de vos connaissances. Voici des exemples de requêtes dont vous pourriez vous inspirer.
+Exemple de formulation pour commencer votre requête :
+A
+Contexte
+T
+I
+F
+Dans mon cours universitaire, je dois produire un travail sur [spécifiez le sujet].
+Ce travail vise à [reformulez les objectifs].
+Les consignes sont [résumez les exigences du professeur].
+Pour explorer les possibilités et jongler avec les idées :
+Action
+C
+Ton
+I
+Format
+Quels sont les thèmes ou les sujets incontournables sur lesquels je pourrais concentrer mes recherches?
+Donne-moi des exemples concrets.
+Précise, pour chacun d’eux, pourquoi ce sujet est formateur pour moi et les compétences qu’il me permet de développer.
+Pour structurer votre travail :
+Action
+Contexte
+T
+I
+Format
+Voici mes idées principales [détaillez].
+Commente leur originalité et leur pertinence.
+Fais-moi des recommandations sur la meilleure structure à adopter pour ce travail.
+Présente-moi le tout sous forme de plan.
+Pour obtenir des conseils :
+Action
+C
+T
+Identité
+F
+J’étudie à l’université.
+Aide-moi à améliorer mes rédactions.
+Quelle est la différence entre [un essai, un rapport, un article scientifique, un texte argumentatif…]? Quels sont les éléments méthodologiques essentiels à tenir compte pour [rédiger une bonne introduction/conclusion, rédiger un travail universitaire rigoureux, développer une thèse solide, trouver des sources fiables et pertinentes, citer correctement mes références…]?
+Comment dialoguer avec une IA générative afin de réviser un texte rédigé?
+Prendre un temps de recul pour peaufiner son texte avant de le remettre contribue à améliorer la qualité et la clarté de celui-ci. Des conseils judicieux sont d’ailleurs proposés à cet effet dans la section Maîtriser les étapes de réalisation d’un travail sur le site MaRéussite (un accès étudiant est requis pour y accéder).
+L’IA générative peut également vous assister dans cette étape importante en vous proposant des pistes de bonification. Voici des exemples de requêtes dont vous pourriez vous inspirer.
+Mise en garde : Lorsque vous utilisez un outil d’IA générative pour corriger votre texte, analysez les suggestions qu’il vous propose et appliquez celles qui vous conviennent en paraphrasant plutôt qu’en copiant-collant des passages entiers dans votre texte.
+Exemple de formulation pour commencer votre requête :
+A
+Contexte
+T
+I
+F
+J’ai rédigé ce paragraphe dans le cadre de mon cours universitaire : [copiez-collez le paragraphe entre guillemets].
+Pour enrichir votre production :
+Action
+Contexte
+T
+I
+Format
+Donne-moi une rétroaction pour cette section de mon travail.
+Fais ressortir mes points forts.
+Pose-moi deux questions qui me permettront d’aller plus loin.
+Indique-moi les passages qui devraient être appuyés sur la littérature.
+Pour vous assurer de la clarté de votre travail :
+Action
+Contexte
+T
+Identité
+Format
+Agis en tant que lecteur non expert du domaine.
+Parcours mon texte.
+Précise les passages qui manquent de clarté.
+Précise lorsque le lien entre les idées n’est pas évident.
+Propose-moi des marqueurs de relation et des sous-titres afin que mon lecteur puisse suivre aisément l’enchainement de mes idées.
+Comment dialoguer avec une IA générative afin d’étudier en vue de mon examen?
+Une révision efficace des concepts essentiels avant un examen est garante de votre performance académique, mais aussi professionnelle. Des conseils judicieux sont d’ailleurs proposés à cet effet dans la section Me préparer à un examen sur le site MaRéussite (un accès étudiant est requis pour y accéder).
+L’IA générative peut également vous soutenir lors de vos périodes de révision et ainsi alléger votre stress. Voici des exemples de requêtes dont vous pourriez vous inspirer.
+Mise en garde : Prenez note que l’IA générative ne remplace pas le soutien offert par la personne responsable de votre encadrement. En cas de doute, n’hésitez pas à interagir avec elle.
+Exemple de formulation pour commencer votre requête :
+A
+Contexte
+T
+I
+F
+Je m’apprête à passer l’examen final de mon cours universitaire [indiquez le titre].
+L’examen porte sur [énoncez les thèmes ou résumez la table des matières de votre manuel].
+Pour valider votre compréhension :
+Action
+Contexte
+T
+I
+F
+Mon manuel explique le concept de [énoncez]. Je ne comprends pas bien.
+Peux-tu [définir… expliquer autrement… vulgariser… donner des exemples, des applications courantes…]?
+Pour organiser vos notes :
+Action
+Contexte
+T
+I
+Format
+Voici les notes que j’ai prises au fil de mes lectures.
+Aide-moi à les organiser en un tout cohérent.
+Fais-moi un texte synthèse.
+Propose-moi un regroupement thématique.
+Crée pour moi des fiches de révision. Propose-les-moi une à une en me dévoilant la réponse lorsque je serai prêt.
+Pour vous entrainer :
+Action
+Contexte
+T
+I
+F
+Les objectifs de mon cours universitaire sont [reformulez].
+Quels sont les concepts clés à maitriser?
+Quelles sont les difficultés sur lesquelles je dois m’attarder?
+Action
+Contexte
+T
+I
+Format
+Génère-moi des questions de révision pour me préparer à mon examen final.
+Pose-moi une question à développement à la fois et donne-moi une rétroaction sur ma réponse.
+Pose-moi 10 questions à choix de réponses en me laissant le temps d’y réfléchir avant de me donner la bonne réponse.
+Pour obtenir des conseils :
+Action
+Contexte
+T
+I
+F
+Quelles requêtes puis-je te demander pour m’aider à me préparer ou à m’entrainer en vue de mon examen universitaire final?
+Comment développer mon jugement critique envers les contenus générés par une IA et citer son utilisation correctement?
+Pourquoi dois-je faire preuve de jugement critique en utilisant un outil d’intelligence artificielle générative?
+Les grands modèles de langage ne sont pas responsables des textes qu’ils produisent.
+Vous, en tant qu’humain, oui.
+Et en votre qualité d’auteur, vous devez examiner le contenu généré avant de l’utiliser et de le citer adéquatement si vous choisissez de l’utiliser. Dans votre projet d’études, vous serez responsable de toute erreur, omission ou hallucination provenant des textes générés par un outil d’intelligence artificielle.
+Rappelez-vous que vous ne dialoguez pas avec un être humain, mais avec un outil capable de combiner les mots selon des probabilités statistiques sans en saisir le véritable sens. Tout comme vous le faites lorsque vous utilisez votre moteur de recherche préféré, exercez votre vigilance lorsque vous prenez connaissance des contenus générés par l’intelligence artificielle.
+N’accordez pas une confiance exagérée à l’intelligence artificielle générative. Votre jugement critique est irremplaçable pour évaluer les contenus générés, car un grand modèle de langage énoncera des vérités de manière aussi convaincante que des faussetés.
+Enfin, rappelez-vous que votre jugement critique doit accompagner toutes les étapes de votre questionnement :
+Au début , avec vos requêtes, quand vous interrogez un modèle de langage. Formulez vos requêtes en décrivant l’action, le contexte, le ton, l’identité et le format afin de faire converger l’outil vers des réponses qui seront adaptées à vos besoins… tout en évitant d’entrer des données personnelles ou protégées par les droits d’auteur.
+À la sortie , quand vous analysez le résultat de manière critique de façon à l’améliorer et à le rendre pertinent à votre contexte d’utilisation.
+Que dois-je évaluer de manière critique exactement?
+Bien que cela puisse représenter un défi, observez la pertinence et l’exactitude des informations . Sont-elles en cohérence avec vos lectures et avec les contenus de vos cours?
+Observez également la fiabilité . Les informations sont-elles vérifiables? Si l’outil que vous employez cite les sources utilisées, vérifiez si elles sont crédibles. Croisez les informations en les comparant à des sources actuelles couvrant le même sujet, comme des articles scientifiques et des textes rédigés par des spécialistes du domaine.
+Dans le même ordre d’idées, observez aussi la cohérence et la logique . Les contenus sont-ils en adéquation avec les concepts et les notions étudiés? Les arguments sont-ils solides et exprimés clairement? Notez-vous des contradictions ou des hallucinations?
+Observez enfin la neutralité et l’objectivité . Des biais reliés à la culture et à la langue sont inévitables et sont présents dans les données d’entrainement des grands modèles de langage. Les informations générées sont-elles exemptes de préjugés et de stéréotypes? Votre thème est-il délicat ou sujet à la controverse?
+Faire preuve de perspicacité, penser de manière critique, trouver le meilleur compromis, évaluer une solution sont, en fait, des compétences humaines que les modèles de langage ont du mal à reproduire.
+Profitez de votre projet d’études pour développer votre pensée critique et votre voix d’auteur.
+Comment documenter l’utilisation des outils d’IA générative dans mes travaux universitaires?
+Si vous avez recours à un modèle de langage pour générer du texte ou encore un générateur d’images par IA, mentionnez-le clairement. Ne pas le faire compromet l’intégrité de votre production.
+Voici quelques conseils d’usage :
+Assurez-vous que vos productions sont le résultat de votre propre réflexion , analyse et critique et qu’elles représentent les efforts relatifs à votre travail intellectuel.
+Citez toute l’aide fournie par les outils d’IA générative dans votre texte et votre liste de références. Réservez une section dans laquelle vous incluez les outils que vous avez utilisés et les raisons pour lesquelles vous l’avez fait. Précisez les étapes de votre travail dans lesquelles ils ont été utilisés (exploration, rédaction, révision, etc.).
+Indiquez clairement les parties de votre travail qui ont été rédigées à l’aide d’un outil d’IA générative.
+Énumérez les requêtes utilisées pour dialoguer avec l’IA générative et expliquez comment vous avez évalué et amélioré la qualité des réponses générées par cet outil.
+Gardez en tête que, même si le texte généré par un outil d’IA semble plausible, son style et son ton sont si caractéristiques qu’ils ne passeront pas inaperçus pour l’œil averti de la personne qui vous corrige.
+Comment citer correctement le recours à un outil d’IA générative dans mes travaux universitaires?
+L’Université TÉLUQ reconnaît l’IA générative comme faisant partie intégrante de son environnement. Si votre professeure ou professeur n’a pas expressément interdit le recours aux outils d’IA générative, l’utilisation de ces outils est permise dans les activités d’évaluation des cours à l’exception des examens télésurveillés, des examens sous surveillance Zoom et des évaluations orales synchrones enregistrées. Cette utilisation doit être éthique, intègre et responsable.
+Vous devez respecter les conditions suivantes :
+Citer l’IA générative dans votre texte et votre section des références. Consultez la section Intelligence artificielle générative de la page Exemples par types de documents du site web de la Bibliothèque pour prendre connaissance de la méthode préconisée.
+Documenter les requêtes utilisées pour dialoguer avec l’IA générative et les réponses générées.
+Quels sont les enjeux socioécologiques de l’IA générative?
+Quels sont les enjeux environnementaux de l’IA?
+Contrairement à ce que l’on peut penser, l’IA générative n’a rien d’immatériel. Elle est soutenue par une infrastructure gourmande en électricité, en eau et en matériaux critiques, avec une forte empreinte environnementale.
+L’IA générative, très dépendante des centres de données, augmentera drastiquement la demande énergétique mondiale. Déjà, en 2021, le numérique représentait entre 3 % et 4 % des émissions de gaz à effet de serre planétaires (Ferreboeuf et al. , 2021). En 2028, l’énergie utilisée pour l’IA générative pourrait équivaloir à plus de 20 % de l’énergie consommée par les ménages aux États-Unis (O’Donnell et Crowhart, 2025).
+De plus, les centres de données utilisent de grandes quantités d’eau pour refroidir les serveurs : en 2022, Google a affirmé que ses centres de données consommaient en moyenne 2 millions de litres d’eau par jour (Hölzle, 2022).
+L’extraction des matériaux utilisés pour la fabrication des serveurs, des puces et des équipements numériques entraine la pollution des sols et de l’eau, en plus d’avoir des impacts sur la biodiversité et sur la santé des populations locales.
+Pour résumer, si la tendance actuelle se poursuit, les impacts environnementaux du numérique devraient continuer à croitre, selon une étude de l’ADEME et de l’Arcep (2025) .
+Quels sont les enjeux sociaux de l’IA générative?
+Le développement et l’utilisation de l’IA générative amènent de multiples enjeux sociaux, notamment :
+Transformation du marché de l’emploi;
+Atteintes aux droits de la personne (atteinte à la vie privée, discriminations, atteinte à la liberté d’expression, surveillance de masse);
+Risque de désinformation et manipulation de l’opinion;
+Sécurité et cyberattaque;
+Impact sur la créativité;
+Dépendance technologique;
+Accessibilité inégale à la technologie (Hulin, 2024).
+Si l’on se concentre sur les deux premiers enjeux nommés :
+Même si l’IA générative ne produira pas la disparition de la majorité des emplois sur la planète, elle pourrait déqualifier ou automatiser certaines tâches, ce qui contribuera à une standardisation et à une précarisation plus grande du travail de manière générale.
+Plusieurs entreprises profitent de l’IA générative pour augmenter les attentes et la productivité sur les lieux de travail, contribuant à des environnements de travail sous pression et à une hausse des risques psychosociaux (p. ex., épisodes de stress intense). L’IA générative encourage aussi une sous-traitance à la chaine ou de nombreux travailleurs du clic sont embauchés en dessous du salaire minimum pour effectuer des tâches de vérification ou de surveillance. Le tout contribue à de nouvelles formes de colonialisme qui passent par le contrôle des flux de données.
+Comment diminuer mon impact?
+À l’échelle individuelle, une seule requête sur un système d’IA générative pourrait consommer jusqu’à 30 fois plus d’énergie qu’une requête sur un moteur de recherche traditionnel (Luccioni, 2024). Pour diminuer les impacts socioécologiques de l’IA dans votre quotidien :
+Limitez votre utilisation de l’IA;
+Utilisez les moteurs de recherche plutôt que l’IA générative. Si le moteur de recherche produit un texte généré par l’IA, ajouter « -ia » à la fin de votre requête pour enlever ce texte;
+Privilégiez une IA spécifique (traduction, orthographe, production de texte) plutôt qu’une IA générative (ex. : DeepL, WordReference pour la traduction);
+Évitez l’utilisation de l’IA générative pour générer des images ou des vidéos.
+Pour en savoir plus sur les impacts et les bonnes pratiques, consultez le guide pour des études à distance plus responsables de l’Université TÉLUQ. Vous pouvez également consulter le site compar:IA afin d’estimer l’impact environnemental de vos requêtes.
+Qu’est-ce que l’Université TÉLUQ fait pour le numérique responsable?
+Pour faire face à ces enjeux d’empreinte écologique et sociale, l’Université TÉLUQ valorise les principes généraux du numérique responsable. Le numérique responsable se définit comme la réduction des impacts environnementaux, sociaux et économiques du numérique, tout en maximisant leurs bienfaits pour l’environnement et pour la société.
+Reconnaissant que le numérique responsable est un enjeu actuel au cœur de la vie universitaire, l’Université TÉLUQ l’intègre dans tous les axes du plan d’action de développement durable 2025-2028. Par exemple, elle sensibilise personnes employées et étudiantes sur les enjeux environnementaux du numérique et souhaite réduire l’empreinte environnementale des cours.
+Pour en savoir plus sur les initiatives en numérique responsable à l’Université TÉLUQ, nous vous invitons à consulter la page web de l’Université concernant le développement durable .

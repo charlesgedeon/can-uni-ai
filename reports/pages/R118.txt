@@ -1,7 +1,7 @@
 URL: https://libguides.royalroads.ca/chatgpt
 Final URL: https://libguides.royalroads.ca/chatgpt
 Title: What is generative AI, such as ChatGPT? - Writing with generative AI - LibGuides at Royal Roads University
-Fetched: 2026-12-10
+Fetched: 2026-12-21
 
 What is generative AI, such as ChatGPT? - Writing with generative AI - LibGuides at Royal Roads University
 Skip to Main Content
@@ -29,7 +29,7 @@ Image by pencil parker from Pixabay
 What is generative AI according to Copilot?
 See below for the prompts we used to generate responses from Copilot. We've used accordion formatting to collapse the initial responses to the prompts, but if you'd like to read them, click on the arrows to expand the sections. Please note that the tool we used to create this resource doesn't allow for hanging indents, so that formatting is missing from the reference.
 Next: You're a RRU student; what do you need to know about generative AI? >>
-Last Updated: Nov 23, 2026 11:48 AM
+Last Updated: Dec 16, 2026 9:49 AM
 URL: https://libguides.royalroads.ca/chatgpt
 Print Page
 Login to LibApps

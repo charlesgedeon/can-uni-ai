@@ -6,9 +6,10 @@ name: Weekly check
 #            changed (no LLM, no secrets, read-only token)
 #   review   sends only the changed pages to Claude for a summary and tag
 #            proposals (has the API key, read-only token, skipped without a key)
-#   publish  commits the results, updates the "Weekly check" issue, and posts
-#            a comment that @mentions you (so GitHub emails it) only in weeks
-#            with something new (write token, never sees the API key)
+#   publish  commits the results and updates the "Weekly check" issue
+#            description, without notifying anyone (write token, never sees
+#            the API key). The weekly notification is the approval checklist
+#            posted later by the scheduled review task.
 #
 # The only file in data/ it writes is data/source-terms.csv (what each source
 # says about reuse). It never edits the hand-made data or the live site.
@@ -43,10 +44,10 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Install pdftotext
@@ -56,7 +57,7 @@ jobs:
           ONLY: ${{ inputs.only }}
         run: |
           if [ -n "$ONLY" ]; then node tools/check-links.js --only "$ONLY"; else node tools/check-links.js; fi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: check
           path: |
@@ -73,14 +74,14 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: check
           path: .
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install --quiet "anthropic==2.18.0"
@@ -96,7 +97,7 @@ jobs:
           [ -z "$REVIEW_MAX" ] && unset REVIEW_MAX
           [ -z "$REVIEW_MAX_USD" ] && unset REVIEW_MAX_USD
           python3 tools/review_changes.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: review
           path: |
@@ -115,22 +116,29 @@ jobs:
       contents: write
       issues: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
         with:
           name: check
           path: .
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         if: ${{ needs.review.result == 'success' }}
         continue-on-error: true
         with:
           name: review
           path: .
       - name: Commit results
+        # Branch test runs keep their results as artifacts only, so they don't
+        # add a second check to the history (and to the fail counts) each week.
+        if: ${{ github.ref_name == github.event.repository.default_branch }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add reports history data/source-terms.csv
+          # Refresh what the site paints first and the RSS feed, since a commit
+          # made with this token doesn't start the snapshot workflow.
+          node tools/build-snapshot.js
+          node tools/build-feed.js
+          git add reports history data/source-terms.csv assets/data-snapshot.js updates.xml
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -q -m "Weekly check $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
@@ -140,8 +148,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          NOTIFY: ${{ vars.NOTIFY }}   # GitHub logins to email; blank = the repository owner
-          OWNER: ${{ github.repository_owner }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           sha=$(git rev-parse HEAD)
@@ -158,9 +164,6 @@ jobs:
             gh issue edit "$n" -R "$REPO" --body-file /tmp/body.md
             url="https://github.com/$REPO/issues/$n"
           fi
-          # The email: a comment that @mentions NOTIFY, only when something is new
-          # this week (see tools/weekly-email.js). Quiet weeks send nothing.
-          NOTIFY="${NOTIFY:-$OWNER}" SHA="$sha" ISSUE_URL="$url" node tools/weekly-email.js /tmp/email.md
-          if [ -s /tmp/email.md ]; then
-            gh issue comment "$url" --body-file /tmp/email.md
-          fi
+          # No comment and no @mention here. The one weekly notification is the
+          # checklist comment that the scheduled review task posts two hours later
+          # (tools/approvals.py, tools/weekly-review-task.md).

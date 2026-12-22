@@ -1,0 +1,141 @@
+name: Weekly approvals
+
+# Charlie approves the weekly review in one place: the checklist comment on the
+# "Weekly check" issue (written by tools/approvals.py). When Charlie ticks its
+# last box, "Done", this workflow:
+#   1. records each tag as accepted (ticked) or declined (unticked) in
+#      history/tag-proposals.csv, with a link to the comment,
+#   2. adds the accepted tags to data/tags.csv and applies ticked link fixes
+#      to data/resources.csv,
+#   3. checks the data, commits to the review's pull request and merges it,
+#   4. replies on the issue with what it changed.
+# It runs only when the person who ticked the box is the repository owner.
+# Ticking means Charlie approved the item, not that Charlie checked the source,
+# so "Checked By" is never filled here.
+
+on:
+  issue_comment:
+    types: [edited]
+
+permissions: {}
+
+concurrency:
+  group: weekly-approvals
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: >-
+      !github.event.issue.pull_request &&
+      github.event.sender.login == github.repository_owner &&
+      contains(github.event.comment.body, '<!-- weekly-approvals pr=') &&
+      contains(github.event.comment.body, '- [x] Done')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BODY: ${{ github.event.comment.body }}
+      COMMENT_URL: ${{ github.event.comment.html_url }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - name: Find the pull request
+        id: pr
+        run: |
+          pr=$(printf '%s' "$BODY" | grep -o '<!-- weekly-approvals pr=[0-9]*' | head -1 | grep -o '[0-9]*$' || true)
+          if [ -z "$pr" ]; then
+            # A week with link fixes but no review pull request: apply straight to main.
+            echo "number=" >> "$GITHUB_OUTPUT"
+            echo "ref=${{ github.event.repository.default_branch }}" >> "$GITHUB_OUTPUT"
+            echo "merged=none" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          state=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$pr" --jq '.state + " " + (.merged|tostring) + " " + .head.ref + " " + .head.repo.full_name')
+          read -r st merged ref repo <<<"$state"
+          if [ "$repo" != "$GITHUB_REPOSITORY" ] || { [ "$st" != "open" ] && [ "$merged" != "true" ]; }; then
+            echo "Pull request $pr was closed without merging or is not in this repository; nothing to do."
+            echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # Already merged (for example by hand): apply the ticked items straight to main.
+          if [ "$merged" = "true" ]; then ref="${{ github.event.repository.default_branch }}"; fi
+          echo "number=$pr" >> "$GITHUB_OUTPUT"
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+          echo "merged=$merged" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        if: steps.pr.outputs.skip != '1'
+        with:
+          ref: ${{ steps.pr.outputs.ref }}
+      - uses: actions/setup-node@v4
+        if: steps.pr.outputs.skip != '1'
+        with:
+          node-version: 22
+      - name: Apply the ticked items
+        if: steps.pr.outputs.skip != '1'
+        run: |
+          printf '%s' "$BODY" > "$RUNNER_TEMP/comment.md"
+          python3 tools/approvals.py apply --body "$RUNNER_TEMP/comment.md" --url "$COMMENT_URL" > "$RUNNER_TEMP/applied.md"
+          cat "$RUNNER_TEMP/applied.md"
+          node tools/validate-data.js
+      - name: Commit, merge and reply
+        if: steps.pr.outputs.skip != '1'
+        env:
+          PR: ${{ steps.pr.outputs.number }}
+          REF: ${{ steps.pr.outputs.ref }}
+          MERGED: ${{ steps.pr.outputs.merged }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/tags.csv data/resources.csv history/tag-proposals.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Apply Charlie's approvals from the Weekly check issue (automatic)" -m "$COMMENT_URL"
+            git push origin "HEAD:$REF"
+          fi
+          if [ "$MERGED" = "none" ]; then
+            what="applied the boxes Charlie ticked to main."
+          elif [ "$MERGED" = "true" ]; then
+            what="applied the boxes Charlie ticked to main (pull request #$PR was already merged)."
+          else
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/pulls/$PR/merge" -f merge_method=squash \
+              -f commit_title="Weekly review approved by Charlie (#$PR)" >/dev/null
+            what="applied the boxes Charlie ticked and merged pull request #$PR."
+          fi
+          echo "$what" > "$RUNNER_TEMP/what.txt"
+      - name: Snapshot, release and reply
+        if: steps.pr.outputs.skip != '1'
+        run: |
+          # Everything below happens on main, after the review is published.
+          git fetch -q origin main && git checkout -q -B main origin/main
+          # A push made with this token doesn't start other workflows, so
+          # rebuild what the snapshot workflow would.
+          node tools/build-snapshot.js && node tools/build-feed.js
+          git add assets/data-snapshot.js updates.xml
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Rebuild data snapshot after Charlie's approvals (automatic)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q origin main && break; sleep 5; done
+          fi
+          sha=$(git rev-parse HEAD)
+          {
+            echo "Automatic: the weekly-approvals workflow $(cat "$RUNNER_TEMP/what.txt")"
+            echo
+            cat "$RUNNER_TEMP/applied.md"
+          } > "$RUNNER_TEMP/reply.md"
+          gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/comments" -F body=@"$RUNNER_TEMP/reply.md" >/dev/null
+          # The weekly release: from the bot account, saying it is automatic.
+          date=$(sed -n 's/^# AI review of changed pages, //p' reports/review.md)
+          if [ -n "$PR" ] && [ -n "$date" ] && ! gh api "repos/$GITHUB_REPOSITORY/releases/tags/week-$date" >/dev/null 2>&1; then
+            {
+              echo "Automatic release by the weekly-approvals workflow, made when Charlie ticked Done on the weekly checklist. Summaries and tag suggestions are Claude's and were not checked by a person; Charlie approved the tags and link fixes listed under \"Applied\"."
+              echo
+              echo "## Applied"
+              echo
+              cat "$RUNNER_TEMP/applied.md"
+              echo
+              sed -n '/^## Changes that matter/,/^## Tags to consider/{/^## Tags to consider/!p}' reports/review.md
+              echo
+              echo "Review pull request: #$PR. Every change: https://canuniai.ca/updates.html"
+            } > "$RUNNER_TEMP/release.md"
+            gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name="week-$date" -f target_commitish="$sha" \
+              -f name="Weekly check, $date" -F body=@"$RUNNER_TEMP/release.md" >/dev/null
+          fi

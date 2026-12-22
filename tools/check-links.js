@@ -30,13 +30,25 @@
      SOFT_404           loads but is an error page, or under 500 characters with no
                         mention of AI (a stub or JS-only shell)
      DEAD               404/410, or the host no longer resolves
-     INCONCLUSIVE       403/429/5xx/timeout or a bot check (HTTP 202): check by hand
+     INCONCLUSIVE       403/429/5xx/timeout or a bot check (HTTP 202, or a short
+                        "verify your browser" page): check by hand
      BLOCKED_BY_ROBOTS  the site's robots.txt asks crawlers not to read it
 
    How "changed" is decided: both versions are split into lines, noise
    such as "Last updated" lines, copyright footers and cookie banners is
    dropped (see NOISE in lib.js), and the remaining lines are diffed.
    No differing lines means unchanged, whatever the raw hash says.
+
+   Truncation: the saved text is capped at MAX_TEXT characters, a safety
+   limit far above any real policy page. Until 2026-12-17 the cap was
+   20,000 characters, and a page that grew near the cut pushed its last
+   lines past it, which the diff then reported as removed (TMU, 2026-12-14).
+   Now, when either version was cut off: its last line is ignored (it may be
+   a partial line), lines removed after the last line both versions share
+   are not reported if the new read was cut, and lines added there are not
+   reported if the old read was cut. The diff file and the Note say how
+   many lines were set aside. Baselines saved under the old cap (exactly
+   20,000 characters, no "truncated" flag in link-state.json) count as cut.
 
    A failed read never overwrites the saved text or the baseline, so one
    bad week doesn't create a false "changed" the week after.
@@ -55,7 +67,11 @@ const TERMS = path.join(L.ROOT, "data", "source-terms.csv");
 const TERMS_COLS = ["Resource ID", "Institution", "URL", "Licence", "Licence URL", "Copyright Notice", "Terms Page",
   "Robots.txt", "Terms Checked"];
 const NOT_FOUND = /page not found|404 error|page introuvable|page non trouv|cannot be found|n'existe pas|no longer available/i;
-const MAX_TEXT = 20000;
+/* A bot check served with HTTP 200 (UBC, 2026-12-18): short, and says so in
+   its title or first lines. Read as a page, it would look like everything removed. */
+const BOT_CHECK = /verify (that )?you('re| are) (a )?human|verify your browser|browser verification|checking (if the site connection is secure|your browser)|just a moment\.\.\.|enable javascript and cookies to continue|attention required|are you a robot|access denied|request unsuccessful/i;
+const MAX_TEXT = 2000000;      // safety cap only; see "Truncation" above
+const LEGACY_CAP = 20000;      // the cap before 2026-12-17
 const AI_WORDS = /\b(AI|IA|IAg|GenAI|ChatGPT)\b|artificial intelligence|intelligence artificielle|g[ée]n[ée]rative?/i;
 
 const CHANGE_COLS = ["Change ID", "Detected", "Resource ID", "Institution", "URL", "Final URL", "Kind",
@@ -173,6 +189,8 @@ function missingQuotes(tags, pageId, text) {
     else if (!p.ok) result = "INCONCLUSIVE";
     // 202 with (almost) nothing is a bot challenge, not a missing page: people see it fine.
     else if (p.status === 202 && len < 500) { result = "INCONCLUSIVE"; p.error = "bot check (HTTP 202)"; }
+    else if (len < 3000 && (BOT_CHECK.test(p.title) || BOT_CHECK.test(p.text.slice(0, 400)))) {
+      result = "INCONCLUSIVE"; p.error = `bot check (HTTP ${p.status}: "${p.title || p.text.slice(0, 60).trim()}")`; }
     else if (NOT_FOUND.test(p.title) || NOT_FOUND.test(p.text.slice(0, 400))) result = "SOFT_404";
     // Short is fine when it's about AI: some policies really are two sentences.
     else if (len < 500 && !AI_WORDS.test(p.text)) result = "SOFT_404";
@@ -181,17 +199,29 @@ function missingQuotes(tags, pageId, text) {
 
     const usable = result === "OK" || result === "REDIRECTED";
     const text = p.text.slice(0, MAX_TEXT);
+    const newCut = p.status === 304 ? !!before.truncated : p.text.length > MAX_TEXT;
+    const oldCut = savedText != null && (before.truncated === true ||
+      (before.truncated === undefined && savedText.length >= LEGACY_CAP));
     const h = L.hash(L.comparable(text).join("\n"));
 
     if (usable && savedText != null && p.status !== 304) {
-      const ops = L.lineDiff(L.comparable(savedText), L.comparable(text));
+      // A cut-off read may end mid-line, so its last line is not compared.
+      const lines = (t, cut) => { const ls = L.comparable(t); return cut ? ls.slice(0, -1) : ls; };
+      const all = L.lineDiff(lines(savedText, oldCut), lines(text, newCut));
+      // Past the last shared line, a cut-off read can't say what is or isn't there.
+      const ops = all.filter(([op], i) => i < all.tailFrom || !((op === "-" && newCut) || (op === "+" && oldCut)));
+      const setAside = all.length - ops.length;
+      const cutNote = oldCut || newCut ? `${oldCut && newCut ? "Both reads were" : oldCut ? "The previous read was" : "This read was"} ` +
+        "cut off" +
+        (setAside ? `; ${setAside} line${setAside === 1 ? "" : "s"} at the end of the text set aside as unknown` : "") : "";
+      if (cutNote) note = cutNote;
       if (ops.length) {
         const touched = ops.reduce((n, [, l]) => n + l.length, 0);
         const pct = Math.round(1000 * touched / Math.max(savedText.length, 1)) / 10;
         const removed = ops.filter(o => o[0] === "-").length, added = ops.length - removed;
         const kind = ops.length <= 3 && pct < 2 ? "MINOR_EDIT" : "CHANGED";
         if (result === "OK") result = kind;
-        note = `${removed} lines removed, ${added} added (${pct}% of text)`;
+        note = `${removed} lines removed, ${added} added (${pct}% of text)` + (cutNote ? `; ${cutNote[0].toLowerCase()}${cutNote.slice(1)}` : "");
         const cid = changeId(id);
         const diffRel = `history/diffs/${today}/${cid.slice(11)}.diff`;
         if (!dry) {
@@ -199,14 +229,16 @@ function missingQuotes(tags, pageId, text) {
           fs.writeFileSync(path.join(L.ROOT, diffRel),
             `Resource: ${id}\nInstitution: ${row.Institution}\nURL: ${row.URL}\nFinal URL: ${p.finalUrl}\n` +
             `Previous check: ${before.checked || "unknown"}\nThis check: ${today}\n` +
-            `Lines starting "-" were removed, "+" were added. Noise lines (dates, footers) are ignored.\n\n` +
+            `Lines starting "-" were removed, "+" were added. Noise lines (dates, footers) are ignored.\n` +
+            (cutNote ? `Truncation: ${cutNote}. Changes at the end of a cut-off read are not listed, because ` +
+              `the lines may still be on the page past the cut.\n` : "") + `\n` +
             ops.map(([op, l]) => `${op} ${l}`).join("\n") + "\n");
         }
         changes.push({ "Change ID": cid, Detected: today, "Resource ID": id, Institution: row.Institution,
           URL: row.URL, "Final URL": p.finalUrl, Kind: kind, "Lines Removed": removed, "Lines Added": added,
           "Percent Changed": pct, "Old Length": savedText.length, "New Length": text.length,
           "Old Hash": L.hash(L.comparable(savedText).join("\n")), "New Hash": h, "Diff File": diffRel });
-        missingQuotes(tags, id, text).forEach(t => quoteChecks.push({ id, inst: row.Institution, tag: t.Tag, quote: t["Evidence (quote)"] }));
+        if (!newCut) missingQuotes(tags, id, text).forEach(t => quoteChecks.push({ id, inst: row.Institution, tag: t.Tag, quote: t["Evidence (quote)"] }));
       }
     } else if (usable && savedText == null) {
       note = "first read";
@@ -226,10 +258,11 @@ function missingQuotes(tags, pageId, text) {
     // Only a good read moves the baseline. Failures just count up.
     const fails = usable ? 0 : (before.fails || 0) + 1;
     if (usable) {
-      state[row.URL] = { hash: h, len: text.length, title: p.title, finalUrl: p.finalUrl, checked: today,
+      state[row.URL] = { hash: h, len: text.length, truncated: newCut, title: p.title, finalUrl: p.finalUrl, checked: today,
                          etag: p.etag || before.etag || "", lastModified: p.lastModified || before.lastModified || "", fails: 0, result };
       if (!dry && p.status !== 304) fs.writeFileSync(file,
-        `URL: ${row.URL}\nFinal URL: ${p.finalUrl}\nTitle: ${p.title}\nFetched: ${today}\n\n${text}\n`);
+        `URL: ${row.URL}\nFinal URL: ${p.finalUrl}\nTitle: ${p.title}\nFetched: ${today}\n` +
+        (newCut ? `Truncated: first ${MAX_TEXT} of ${p.text.length} characters\n` : "") + `\n${text}\n`);
     } else {
       state[row.URL] = { ...before, fails, lastFailure: today, result };
     }

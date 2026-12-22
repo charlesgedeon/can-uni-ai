@@ -1,7 +1,7 @@
 URL: https://www.bcit.ca/learning-teaching-centre/generative-ai/
 Final URL: https://www.bcit.ca/learning-teaching-centre/generative-ai/
 Title: Generative AI – BCIT
-Fetched: 2026-12-10
+Fetched: 2026-12-21
 
 Teaching & Learning Unit
 Generative AI
@@ -68,23 +68,6 @@ Teaching Squares
 Fostering Learning Online (FLO)
 Educational Technology Training
 Lesson Study
-Remotely Piloted Aircraft Systems (RPAS) About the RPAS Hub
-RPAS Hub in the News
-Internal Research & Instruction Antarctica Expedition
-Explore LiDAR 3D Models of Campus
-Monitoring Construction Progress
-Optimizing Aircraft Inspections with RPAS
-Report on RPAS Education in Canada
-Mapping Invasive Species with RPAS
-Ecological Assessments
-RPAS Guides: Image Acquisition & Processing
-Industry Collaboration Salmon Habitat Protection
-Search and Rescue: Real‑Time Image Detection
-Drones and Disaster Day First Response
-RPAS Modeling Construction and Engineering
-Courses & Training
-RPAS Hub Team
-RPAS Safety at BCIT
 Student Resources
 Contact the Teaching & Learning Unit
 Staff Directory
