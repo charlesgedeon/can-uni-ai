@@ -34,7 +34,7 @@ decides what goes on the site.**
 | **Does this change matter?** | **LLM** | Telling a new rule from a reworded sentence takes judgment. |
 | **Which tags does the page now support?** | **LLM**, quote verified by code | Reading for meaning in English and French. |
 | **Policy, guidance or sample wording?** | **LLM** | The distinction behind the "From a sample only" label. |
-| **What changed, in a sentence** | **LLM** | For the weekly issue, the site, or LinkedIn. |
+| **What changed, in a sentence** | **LLM** | For the weekly issue and the site. |
 | Accepting a tag onto the site | A person | The model proposes; it never edits `data/`. |
 
 On a typical week a handful of the ~200 pages change, so the model reads
@@ -93,7 +93,8 @@ per tag suggestion and per link that newly broke or moved, and a final
 visitors, time out or disallow robots) are only counted, never offered as
 fixes. When Charlie ticks **Done**, `.github/workflows/weekly-approvals.yml`
 applies the ticked items, records each decision, merges the week's review
-pull request and replies with what it changed. Weeks with nothing to decide
+pull request, publishes a weekly release from the bot account and replies
+with what it changed. The whole loop is drawn in `WORKFLOW.md`. Weeks with nothing to decide
 and no review send nothing.
 
 Who gets mentioned: `charlesgedeon`, the repository owner.

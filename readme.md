@@ -63,6 +63,9 @@ it by hand, run that command and commit `assets/data-snapshot.js`.
 
 ## Scanning for new and changed pages
 
+The weekly loop, from the Monday check to Charlie's approval and the weekly
+release, is drawn and explained step by step in [`WORKFLOW.md`](WORKFLOW.md).
+
 The full design, costs, security and a debugging guide are in
 [`docs/pipeline.md`](docs/pipeline.md). In short: plain code checks every
 page weekly, an LLM reads only the pages that changed, and a person decides

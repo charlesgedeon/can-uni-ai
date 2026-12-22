@@ -86,7 +86,7 @@ jobs:
           MERGED: ${{ steps.pr.outputs.merged }}
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add data/tags.csv data/resources.csv history/tag-proposals.csv
           if ! git diff --cached --quiet; then
             git commit -m "Apply Charlie's approvals from the Weekly check issue (automatic)" -m "$COMMENT_URL"
@@ -101,9 +101,41 @@ jobs:
               -f commit_title="Weekly review approved by Charlie (#$PR)" >/dev/null
             what="applied the boxes Charlie ticked and merged pull request #$PR."
           fi
+          echo "$what" > "$RUNNER_TEMP/what.txt"
+      - name: Snapshot, release and reply
+        if: steps.pr.outputs.skip != '1'
+        run: |
+          # Everything below happens on main, after the review is published.
+          git fetch -q origin main && git checkout -q -B main origin/main
+          # A push made with this token doesn't start other workflows, so
+          # rebuild what the snapshot workflow would.
+          node tools/build-snapshot.js && node tools/build-feed.js
+          git add assets/data-snapshot.js updates.xml
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Rebuild data snapshot after Charlie's approvals (automatic)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q origin main && break; sleep 5; done
+          fi
+          sha=$(git rev-parse HEAD)
           {
-            echo "Automatic: the weekly-approvals workflow $what"
+            echo "Automatic: the weekly-approvals workflow $(cat "$RUNNER_TEMP/what.txt")"
             echo
             cat "$RUNNER_TEMP/applied.md"
           } > "$RUNNER_TEMP/reply.md"
           gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/comments" -F body=@"$RUNNER_TEMP/reply.md" >/dev/null
+          # The weekly release: from the bot account, saying it is automatic.
+          date=$(sed -n 's/^# AI review of changed pages, //p' reports/review.md)
+          if [ -n "$PR" ] && [ -n "$date" ] && ! gh api "repos/$GITHUB_REPOSITORY/releases/tags/week-$date" >/dev/null 2>&1; then
+            {
+              echo "Automatic release by the weekly-approvals workflow, made when Charlie ticked Done on the weekly checklist. Summaries and tag suggestions are Claude's and were not checked by a person; Charlie approved the tags and link fixes listed under \"Applied\"."
+              echo
+              echo "## Applied"
+              echo
+              cat "$RUNNER_TEMP/applied.md"
+              echo
+              sed -n '/^## Changes that matter/,/^## Tags to consider/{/^## Tags to consider/!p}' reports/review.md
+              echo
+              echo "Review pull request: #$PR. Every change: https://canuniai.ca/updates.html"
+            } > "$RUNNER_TEMP/release.md"
+            gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name="week-$date" -f target_commitish="$sha" \
+              -f name="Weekly check, $date" -F body=@"$RUNNER_TEMP/release.md" >/dev/null
+          fi
