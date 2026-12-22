@@ -135,7 +135,10 @@ jobs:
               sed -n '/^## Changes that matter/,/^## Tags to consider/{/^## Tags to consider/!p}' reports/review.md
               echo
               echo "Review pull request: #$PR. Every change: https://canuniai.ca/updates.html"
+              echo
+              echo "Attached: can-uni-ai-data-$date.zip, the dataset as of this release (data/, history/ with diffs, datapackage.json, CITATION.cff, LICENSE.md). CC BY 4.0; quotes stay under each institution's terms (data/source-terms.csv)."
             } > "$RUNNER_TEMP/release.md"
-            gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name="week-$date" -f target_commitish="$sha" \
-              -f name="Weekly check, $date" -F body=@"$RUNNER_TEMP/release.md" >/dev/null
+            zip -qr "$RUNNER_TEMP/can-uni-ai-data-$date.zip" data history datapackage.json CITATION.cff LICENSE.md
+            gh release create "week-$date" "$RUNNER_TEMP/can-uni-ai-data-$date.zip" -R "$GITHUB_REPOSITORY" \
+              --target "$sha" --title "Weekly check, $date" --notes-file "$RUNNER_TEMP/release.md"
           fi

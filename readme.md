@@ -22,8 +22,7 @@ robots.txt, identifies itself, and reads each page about once a week.
 
 ## Following changes
 
-In weeks when an institution's AI guidance changes in a way that matters,
-a bot publishes a [GitHub Release](https://github.com/charlesgedeon/can-uni-ai/releases)
+Each week, after Charlie approves the weekly review, a bot publishes a [GitHub Release](https://github.com/charlesgedeon/can-uni-ai/releases)
 with what changed and a zip of the dataset. To follow along, click
 **Watch ▸ Custom ▸ Releases** on this page, or add
 `https://github.com/charlesgedeon/can-uni-ai/releases.atom` to a feed reader.
