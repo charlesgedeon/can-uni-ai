@@ -20,6 +20,14 @@ the licence it states (if any), its copyright line, a link to its terms page,
 and whether its robots.txt allows automated reading. The scanner respects
 robots.txt, identifies itself, and reads each page about once a week.
 
+## Following changes
+
+After Charlie approves the weekly review, a bot publishes a
+[GitHub release](https://github.com/charlesgedeon/can-uni-ai/releases) listing
+what changed, with summaries by Claude. To follow along, click
+**Watch ▸ Custom ▸ Releases** on the repository page, or add
+`https://github.com/charlesgedeon/can-uni-ai/releases.atom` to a feed reader.
+
 ---
 
 ## Editing the data
