@@ -206,7 +206,16 @@ const PLAIN = {
   "Named committee": "Name a committee or working group",
   "Default rule": "Say what applies when the syllabus is silent",
   "Review cycle": "Commit to reviewing it on a schedule",
+  "Openly licensed": "Share it under an open licence",
+  "Environmental impact": "Mention environmental impact",
+  "Indigenous data sovereignty": "Mention Indigenous knowledge or data",
 };
+/* The one name visitors see for a tag, everywhere on the site. */
+const label = name => PLAIN[name] || name;
+/* Tags whose name already is the whole definition, so the page doesn't say it twice. */
+const SELF = new Set(["Student-facing guidance", "Detectors discouraged", "Program or discipline adaptation", "Named committee",
+  "Default rule", "Environmental impact", "Indigenous data sovereignty"]);
+const detail = t => SELF.has(t.name) ? "" : `Counted when a page ${t.def}.`;
 const weekday = d => new Date(d + "T12:00:00").toLocaleDateString("en-CA", { weekday: "long", month: "long", day: "numeric" });
 /* The state of the monitor: what the last check read and found, and when the next one runs. */
 function status() {
@@ -249,12 +258,13 @@ function home() {
       <p class="key"><span><i class="k st"></i>${stu.size} say students or the community helped shape it</span><span><i class="k on"></i>${total - stu.size} publish guidance but don't say so</span><span><i class="k"></i>${INSTS.length - total} with none found</span></p>
     </section>
     <section class="block">
-      <div class="block__h"><h2>What the guidance covers</h2><span class="small">Out of ${total}</span></div>
+      <div class="block__h"><h2>What the guidance covers</h2><a href="about.html#looks-for">What counts</a></div>
+      <p class="small" style="margin-top:12px">Institutions, out of the ${total} that publish guidance.</p>
       <div class="topics">${CORE.map(d => `<section class="q">
         <h3>${esc(d.q)}</h3>
         <div class="trows">${d.tags.map(t => ({ t, n: count(t.name) })).sort((a, b) => b.n - a.n).map(({ t, n }) => `
           <a class="trow" href="${link({ dim: d.id, tag: t.name })}">
-            <span class="trow__txt">${esc(PLAIN[t.name] || t.name)}</span>
+            <span class="trow__txt">${esc(label(t.name))}</span>
             <span class="trow__bar" aria-hidden="true"><span style="width:${(n / total * 100).toFixed(1)}%"></span></span>
             <span class="trow__n">${n}</span>
           </a>`).join("")}
@@ -281,7 +291,7 @@ function wireSearch(input, drop) {
     const q = input.value.trim();
     drop.innerHTML =
       (r.us.length ? `<div class="drop__h">Universities</div>` + r.us.map(i => `<a role="option" href="${U(i)}">${esc(i.n)}<span>${esc(i.p)}</span></a>`).join("") : "") +
-      (r.ts.length ? `<div class="drop__h">Topics</div>` + r.ts.map(t => { const d = findTag(t.name).dim; return `<a role="option" href="${link({ dim: d.id, tag: t.name })}">${esc(t.name)}<span>${esc(d.label)}</span></a>`; }).join("") : "") +
+      (r.ts.length ? `<div class="drop__h">Topics</div>` + r.ts.map(t => { const d = findTag(t.name).dim; return `<a role="option" href="${link({ dim: d.id, tag: t.name })}">${esc(label(t.name))}<span>${esc(d.label)}</span></a>`; }).join("") : "") +
       `<div class="drop__all"><a role="option" href="${link({ q })}">Search everything for “${esc(q)}”</a></div>`;
     drop.hidden = false; input.setAttribute("aria-expanded", "true"); active = -1;
   };
@@ -306,11 +316,9 @@ function browse(p) {
   const dim = DIMS.find(d => d.id === p.dim);
   const tag = dim && p.tag ? dim.tags.find(t => t.name === p.tag) : null;
   const q = (p.q || "").trim();
-  const help = p.help === "1";
   const pills = DIMS.map(d => `<button class="pill" data-dim="${d.id}" aria-pressed="${d === dim}">${esc(d.label)}</button>`).join("");
   const tagBtns = dim ? `<div class="tags"><h3 style="font-size:22px">${esc(dim.label)}</h3><p class="small" style="margin:2px 0 8px">${esc(dim.q)}</p>${
-    dim.tags.map(t => `<button class="textbtn" data-tag="${esc(t.name)}" aria-pressed="${t === tag}">${esc(t.name)}<small>${count(t.name)}</small></button>`).join("")}</div>` : "";
-  const helpBox = help ? `<div class="help">${DIMS.map(d => `<h3>${esc(d.label)}</h3><p class="small" style="margin:-2px 0 8px">${esc(d.q)}</p>${d.tags.map(t => `<p><strong>${esc(t.name)}</strong>: a page ${esc(t.def)}.</p>`).join("")}`).join("")}</div>` : "";
+    dim.tags.map(t => `<button class="textbtn" data-tag="${esc(t.name)}" aria-pressed="${t === tag}">${esc(label(t.name))}<small>${count(t.name)}</small></button>`).join("")}</div>` : "";
 
   let body;
   if (tag) {
@@ -318,8 +326,8 @@ function browse(p) {
     const seen = new Set(); const one = all.filter(e => !seen.has(e.i) && seen.add(e.i));
     const shown = p.all ? one : one.slice(0, 8);
     body = `<div style="margin-top:28px">
-      <h2 style="font-size:30px">${esc(tag.name)}</h2>
-      <p class="small" style="font-size:15px;margin-top:6px">${one.length} of the ${PUBLISHED.length} institutions with guidance. Counted when a page ${esc(tag.def)}.</p>
+      <h2 style="font-size:30px">${esc(label(tag.name))}</h2>
+      <p class="small" style="font-size:15px;margin-top:6px">${one.length} of the ${PUBLISHED.length} institutions with guidance. ${esc(detail(tag))}</p>
       ${shown.map(e => `<div class="ev"><a class="ev__who" href="${U(BY_NAME[fold(e.i)])}">${esc(e.i)}</a>${quoteHTML(e)}<a class="small" href="${esc(e.u)}" target="_blank" rel="noopener">Source ↗</a></div>`).join("")}
       ${one.length > shown.length ? `<div class="ev"><button class="textbtn" data-all>Show all ${one.length}</button></div>` : ""}
       <p class="small" style="border-top:1px solid var(--line);padding-top:16px">Not found on the pages read for the other ${PUBLISHED.length - one.length}.</p>
@@ -339,7 +347,7 @@ function browse(p) {
       ${off.length ? `<h2 class="sect2">No public guidance found</h2><p class="offlist">${off.map(i => `<a href="${U(i)}">${esc(i.n)}</a>`).join(", ")}</p>` : ""}
       ${list.length > shown.length ? `<div class="row"><button class="textbtn" data-all>Show all ${list.length}</button></div>` : ""}
       ${quoteHits.length ? `<h2 style="font-size:26px;margin-top:40px">Quotes mentioning “${esc(q)}”</h2>
-        ${quoteHits.slice(0, 6).map(e => `<div class="ev"><span class="small">${esc(e.t)}</span><a class="ev__who" href="${U(BY_NAME[fold(e.i)])}">${esc(e.i)}</a>${quoteHTML(e)}</div>`).join("")}
+        ${quoteHits.slice(0, 6).map(e => `<div class="ev"><span class="small">${esc(label(e.t))}</span><a class="ev__who" href="${U(BY_NAME[fold(e.i)])}">${esc(e.i)}</a>${quoteHTML(e)}</div>`).join("")}
         ${quoteHits.length > 6 ? `<p class="small">and ${quoteHits.length - 6} more</p>` : ""}` : ""}`;
   }
   return `<div class="col col--wide">
@@ -348,8 +356,8 @@ function browse(p) {
     </div>
     <div class="search"><label for="bq" style="position:absolute;left:-9999px">Search institutions and quotes</label>
       <input id="bq" type="search" autocomplete="off" value="${esc(q)}" placeholder="A university, a city, or a word like “syllabus”"></div>
-    <div class="pills">${pills}<button class="textbtn" data-help style="margin-left:6px;font-size:15px">${help ? "Hide definitions" : "Definitions"}</button></div>
-    ${helpBox}${tagBtns}${body}
+    <div class="pills">${pills}<a href="about.html#looks-for" style="margin-left:6px;font-size:15px">What these mean</a></div>
+    ${tagBtns}${body}
   </div>`;
 }
 
@@ -362,9 +370,9 @@ function university(i) {
       const e = evFor(i.n, t.name).sort((a, b) => a.q.length - b.q.length)[0];
       e ? found.push([t, e]) : missing.push(t);
     });
-    return `<section class="u-q"><h2>${esc(d.q)}</h2><div class="checks">${found.map(([t, e]) => `<details class="check"><summary>${esc(PLAIN[t.name] || t.name)}</summary>
+    return `<section class="u-q"><h2>${esc(d.q)}</h2><div class="checks">${found.map(([t, e]) => `<details class="check"><summary>${esc(label(t.name))}</summary>
         <div class="check__body">${quoteHTML(e)}<p class="small"><a href="${esc(e.u)}" target="_blank" rel="noopener">Source ↗</a> <a href="${link({ dim: d.id, tag: t.name })}">Who else does this</a></p></div></details>`).join("")}
-      ${missing.length ? `<p class="missing">Not found: ${missing.map(t => esc((PLAIN[t.name] || t.name).replace(/^./, c => c.toLowerCase()))).join("; ")}</p>` : ""}</div></section>`;
+      ${missing.length ? `<p class="missing">Not found: ${missing.map(t => esc((label(t.name)).replace(/^./, c => c.toLowerCase()))).join("; ")}</p>` : ""}</div></section>`;
   }).join("");
   const extras = DIMS[4].tags.filter(t => evFor(i.n, t.name).length);
   const mine = CHANGES.filter(x => x.name === i.n);
@@ -376,7 +384,7 @@ function university(i) {
     </div>
     ${mine.length ? `<section class="u-q"><h2>Changes</h2>${logRows(mine, false)}</section>` : ""}
     ${tagged ? qs : `<section class="u-q"><p class="lede" style="font-size:19px">No public guidance on generative AI found. <a href="${SITE.contact}" target="_blank" rel="noopener">Know of some?</a></p></section>`}
-    ${extras.length ? `<p class="small" style="padding:18px 0;border-top:1px solid var(--line)">Also: ${extras.map(t => `<a href="${link({ dim: "more", tag: t.name })}">${esc(t.name.toLowerCase().replace("indigenous", "Indigenous"))}</a>`).join(", ")}</p>` : ""}
+    ${extras.length ? `<p class="small" style="padding:18px 0;border-top:1px solid var(--line)">Also: ${extras.map(t => `<a href="${link({ dim: "more", tag: t.name })}">${esc(label(t.name).replace(/^./, c => c.toLowerCase()))}</a>`).join(", ")}</p>` : ""}
     ${i.d.length ? `<section class="docsec"><h2>Documents</h2>${docRows(i.d, d => [d.k, (d.by || "").replace(/^.* \/ Unattributed$/, "")])}</section>` : ""}
   </div>`;
 }
@@ -568,6 +576,13 @@ function wireUpdates() {
 function about() {
   return `<div class="col"><div class="page-h"><h1>About</h1>
     <p class="lede">A plain record of what Canadian universities publish about generative AI in teaching, so that teaching and learning centres can see what peers are doing and stop reinventing documents that already exist three provinces over.</p></div>
+    <section class="sec" id="looks-for"><h2>What the monitor looks for</h2>
+      <p>The monitor follows the public pages of ${INSTS.length} Canadian universities and similar institutions. Each one is read for the same 16 things, grouped under questions that teaching and learning centres often ask. An item counts only when the institution's own page says it, and the site shows the sentence and a link. The number is how many institutions it was found at, and the smaller line says what a page has to do to count.</p>
+      ${DIMS.map(d => `<h3>${esc(d.q)}</h3><ul class="looks">${d.tags.map(t => `<li><a href="${link({ dim: d.id, tag: t.name })}">${esc(label(t.name))}</a><b>${count(t.name)}</b>${detail(t) ? `<span>${esc(t.def.replace(/^./, c => c.toUpperCase()))}</span>` : ""}</li>`).join("")}</ul>`).join("")}
+      <p><strong>"Not found" is not "no".</strong> It means the pages that were read don't say so. The institution may cover it in an internal document, behind a sign-in, or on a page the monitor hasn't found.</p>
+      <p>Nothing is scored or ranked. Finding more items doesn't make one university's guidance better than another's.</p>
+      <p>The weekly check is separate: it looks for any change in a page's wording, whether or not it concerns these 16 things.</p>
+    </section>
     <section class="sec" id="how"><h2>How this is made</h2>
       <p>This is an experiment in using AI to understand AI policies and guidelines in education. Charlie Gedeon runs it alone, with a lot of help from software and from Claude, an AI model made by Anthropic. The site aims to make clear at all times which parts a script did, which parts Claude wrote, and which parts Charlie checked by hand. This page, like most of the text on the site, was written by Claude.</p>
       <table class="who"><thead><tr><th scope="col">Who</th><th scope="col">What they do</th></tr></thead><tbody>
@@ -577,8 +592,6 @@ function about() {
       </tbody></table>
       <p>Expect mistakes. That's why every Yes carries a quote and a link, so you can check it yourself in one click, and <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">tell Charlie</a> when it's wrong.</p>
       <p>Anything published automatically, like the weekly release notes on <a href="https://github.com/charlesgedeon/can-uni-ai/releases" target="_blank" rel="noopener">GitHub</a>, is posted by a bot account and says so at the top. Only text Charlie typed by hand is written as "I", and it carries Charlie's name.</p>
-      <p>The site is organized around four questions that teaching and learning centres ask most. A tag shows <strong>Yes</strong> only when an institution's own public page says so. Otherwise it shows <strong>Not found</strong>, which means it wasn't found on the pages that were read, not that the institution doesn't do it. Nothing is scored or ranked.</p>
-      <details><summary>The 16 tags and what counts as Yes</summary>${DIMS.map(d => `<p style="margin:14px 0 0;font-weight:600">${esc(d.label)}</p><p class="small" style="margin:0 0 4px">${esc(d.q)}</p>${d.tags.map(t => `<p style="font-size:15px">${esc(t.name)}: yes when a page ${esc(t.def)}.</p>`).join("")}`).join("")}</details>
       <details><summary>Frameworks the tags draw on</summary><p style="font-size:15px;margin-top:8px">Québec's 2025 ministry guide; B.C.'s draft model principles (2025); HEQCO's recommendations for Ontario universities (2025); Ho et al. (2026) on Canadian polytechnics and U15 universities; the Russell Group principles (2023); TEQSA (2024); the AI Assessment Scale (Perkins, Roe and Furze, 2024); Suchikova and Omelchuk (2026); Li et al. (2026); Chan (2023).</p></details>
       <details><summary>The technical details</summary><p style="font-size:15px;margin-top:8px">The full pipeline, including where AI is used and where it isn't, is written up in <a href="https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/pipeline.md" target="_blank" rel="noopener">docs/pipeline.md</a>. The data and every change are open on <a href="https://github.com/charlesgedeon/can-uni-ai/tree/main/data" target="_blank" rel="noopener">GitHub</a>.</p></details>
     </section>
@@ -602,10 +615,9 @@ function wire(section, p) {
   if (section === "updates") return wireUpdates();
   if (section !== "browse") return;
   const go = next => { route.keepScroll = true; const clean = Object.fromEntries(Object.entries(next).filter(([, v]) => v)); location.hash = link(clean).replace(/^[^#]*#/, ""); };
-  document.querySelectorAll("[data-dim]").forEach(b => b.onclick = () => go({ dim: p.dim === b.dataset.dim ? "" : b.dataset.dim, help: p.help }));
-  document.querySelectorAll("[data-tag]").forEach(b => b.onclick = () => go({ dim: p.dim, tag: b.dataset.tag, help: p.help }));
+  document.querySelectorAll("[data-dim]").forEach(b => b.onclick = () => go({ dim: p.dim === b.dataset.dim ? "" : b.dataset.dim }));
+  document.querySelectorAll("[data-tag]").forEach(b => b.onclick = () => go({ dim: p.dim, tag: b.dataset.tag }));
   const all = $("[data-all]"); if (all) all.onclick = () => go({ ...p, all: "1" });
-  $("[data-help]").onclick = () => go({ ...p, help: p.help === "1" ? "" : "1" });
   const bq = $("#bq"); let t;
   bq.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { go({ q: bq.value.trim() }); setTimeout(() => { const el = $("#bq"); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }, 0); }, 250); });
 }
