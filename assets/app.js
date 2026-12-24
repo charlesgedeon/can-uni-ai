@@ -212,6 +212,19 @@ const PLAIN = {
 };
 /* The one name visitors see for a tag, everywhere on the site. */
 const label = name => PLAIN[name] || name;
+/* Shorter still, for the list on About, where the group name gives the context. */
+const SHORT = {
+  "Student-facing guidance": "guidance written for them", "Students or community consulted": "a say in shaping it",
+  "AI literacy support for students": "AI literacy support",
+  "Assessment or outcomes rethought": "redesigning assessment", "Disclosure of AI use": "disclosing AI use",
+  "Detectors discouraged": "advice against AI detectors",
+  "Training or consultations": "training or consultations", "Syllabus language": "syllabus wording",
+  "Program or discipline adaptation": "room for programs to set their own rules",
+  "Backed by formal policy": "senate or board policy", "Named committee": "a named committee",
+  "Default rule": "what applies when the syllabus is silent", "Review cycle": "a review schedule",
+  "Openly licensed": "open licences", "Environmental impact": "environmental impact",
+  "Indigenous data sovereignty": "Indigenous knowledge and data",
+};
 /* Tags whose name already is the whole definition, so the page doesn't say it twice. */
 const SELF = new Set(["Student-facing guidance", "Detectors discouraged", "Program or discipline adaptation", "Named committee",
   "Default rule", "Environmental impact", "Indigenous data sovereignty"]);
@@ -577,29 +590,24 @@ function about() {
   return `<div class="col"><div class="page-h"><h1>About</h1>
     <p class="lede">A plain record of what Canadian universities publish about generative AI in teaching, so that teaching and learning centres can see what peers are doing and stop reinventing documents that already exist three provinces over.</p></div>
     <section class="sec" id="looks-for"><h2>What the monitor looks for</h2>
-      <p>The monitor follows the public pages of ${INSTS.length} Canadian universities and similar institutions. Each one is read for the same 16 things, grouped under questions that teaching and learning centres often ask. An item counts only when the institution's own page says it, and the site shows the sentence and a link. The number is how many institutions it was found at, and the smaller line says what a page has to do to count.</p>
-      ${DIMS.map(d => `<h3>${esc(d.q)}</h3><ul class="looks">${d.tags.map(t => `<li><a href="${link({ dim: d.id, tag: t.name })}">${esc(label(t.name))}</a><b>${count(t.name)}</b>${detail(t) ? `<span>${esc(t.def.replace(/^./, c => c.toUpperCase()))}</span>` : ""}</li>`).join("")}</ul>`).join("")}
-      <p><strong>"Not found" is not "no".</strong> It means the pages that were read don't say so. The institution may cover it in an internal document, behind a sign-in, or on a page the monitor hasn't found.</p>
-      <p>Nothing is scored or ranked. Finding more items doesn't make one university's guidance better than another's.</p>
-      <p>The weekly check is separate: it looks for any change in a page's wording, whether or not it concerns these 16 things.</p>
+      <p>Each of the ${INSTS.length} institutions' public pages is read for the same 16 things. One counts only when the page itself says it. Open any of them for the exact test and every university's wording.</p>
+      <dl class="looks">${DIMS.map(d => `<dt>${esc(d.id === "more" ? "Also" : d.label)}</dt><dd>${d.tags.map(t => `<a href="${link({ dim: d.id, tag: t.name })}">${esc(SHORT[t.name])}</a>`).join(", ")}</dd>`).join("")}</dl>
+      <p>"Not found" means the pages that were read don't say so. It may still be covered in an internal document. Nothing is scored or ranked.</p>
     </section>
     <section class="sec" id="how"><h2>How this is made</h2>
-      <p>This is an experiment in using AI to understand AI policies and guidelines in education. Charlie Gedeon runs it alone, with a lot of help from software and from Claude, an AI model made by Anthropic. The site aims to make clear at all times which parts a script did, which parts Claude wrote, and which parts Charlie checked by hand. This page, like most of the text on the site, was written by Claude.</p>
-      <table class="who"><thead><tr><th scope="col">Who</th><th scope="col">What they do</th></tr></thead><tbody>
-        <tr><th scope="row">Scripts</th><td>Every Monday, plain code fetches every page in the directory and notes which ones changed. Once a month it checks every link and looks for new pages at all ${INSTS.length} institutions, including the ones with nothing published. No AI is involved in this part.</td></tr>
-        <tr><th scope="row">Claude (AI)</th><td>Finds pages, reads them, proposes tags, pulls out the quotes, and writes the short summaries of what changed on the <a href="updates.html">Updates</a> page. Code then checks that every quote appears word for word on the page, and drops any that don't.</td></tr>
-        <tr><th scope="row">Charlie</th><td>Sets the questions and decides what counts. Claude's weekly work arrives as a proposal, and nothing goes live until Charlie approves it. Charlie spot-checks, but doesn't open every source. Anything Charlie checked by hand says "checked by Charlie". Everything else on the site has not been checked by a person.</td></tr>
+      <p>This is an experiment in using AI to understand AI policies and guidelines in education. Charlie Gedeon runs it alone, with software and Claude, an AI model made by Anthropic. Claude wrote most of the text on the site, including most of this page.</p>
+            <table class="who"><thead><tr><th scope="col">Who</th><th scope="col">What they do</th></tr></thead><tbody>
+        <tr><th scope="row">Scripts</th><td>Read every page each Monday and note what changed or broke. Look for new pages each month. No AI is involved.</td></tr>
+        <tr><th scope="row">Claude (AI)</th><td>Finds and reads pages, proposes tags with quotes, and writes the headlines and summaries on <a href="updates.html">Updates</a>. Code drops any quote that isn't word for word on the page.</td></tr>
+        <tr><th scope="row">Charlie</th><td>Sets the questions, decides what counts and approves tags before they go live. Charlie spot-checks but doesn't open every source. Anything Charlie checked by hand says "checked by Charlie". Assume the rest has not been checked by a person.</td></tr>
       </tbody></table>
-      <p>Expect mistakes. That's why every Yes carries a quote and a link, so you can check it yourself in one click, and <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">tell Charlie</a> when it's wrong.</p>
-      <p>Anything published automatically, like the weekly release notes on <a href="https://github.com/charlesgedeon/can-uni-ai/releases" target="_blank" rel="noopener">GitHub</a>, is posted by a bot account and says so at the top. Only text Charlie typed by hand is written as "I", and it carries Charlie's name.</p>
+      <p>Expect mistakes. Every item has a quote and a link so you can check it, and <a href="${SITE.contact}" target="_blank" rel="noopener">corrections and missing documents</a> are welcome.</p>
       <details><summary>Frameworks the tags draw on</summary><p style="font-size:15px;margin-top:8px">Québec's 2025 ministry guide; B.C.'s draft model principles (2025); HEQCO's recommendations for Ontario universities (2025); Ho et al. (2026) on Canadian polytechnics and U15 universities; the Russell Group principles (2023); TEQSA (2024); the AI Assessment Scale (Perkins, Roe and Furze, 2024); Suchikova and Omelchuk (2026); Li et al. (2026); Chan (2023).</p></details>
       <details><summary>The technical details</summary><p style="font-size:15px;margin-top:8px">The full pipeline, including where AI is used and where it isn't, is written up in <a href="https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/pipeline.md" target="_blank" rel="noopener">docs/pipeline.md</a>. The data and every change are open on <a href="https://github.com/charlesgedeon/can-uni-ai/tree/main/data" target="_blank" rel="noopener">GitHub</a>.</p></details>
     </section>
-    <section class="sec"><h2>Help keep it accurate</h2><p>A missing document, a dead link, a tag you'd read differently: all of it helps. <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">Send it to Charlie</a> and it will be folded in.</p></section>
     <section class="sec"><h2>Use and cite the data</h2>
       <p>The data is free to reuse with credit, under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Quotes from university pages stay under each university's own terms.</p>
       <p>Cite it as: Gedeon, C. (Ed.). <em>Campus AI Monitor</em>. campusaimonitor.ca. Accessed ${esc(longDate(new Date().toLocaleDateString("en-CA")))}.</p>
-      <p>Documents are collected and tagged with AI and automation, under Charlie Gedeon's direction. See <a href="#how">How this is made</a>.</p>
       <p>This site was previously called the Canadian University AI Monitor, at canuniai.ca.</p></section>
     <section class="sec" style="border-bottom:1px solid var(--line)"><h2>Who's behind it</h2>
       <p>I'm Charlie Gedeon, a university instructor and instructional and UX designer. I build tools that help people learn together. I made this because I kept being asked "what is everyone else doing?" and kept not having a good answer.</p>

@@ -243,13 +243,10 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 
 /* About: the 16 things */
 .sec{scroll-margin-top:20px}
-.sec h3{font-size:21px;margin-top:14px}
-.looks{list-style:none;margin:0;padding:0}
-.looks li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 20px;padding:10px 0;border-top:1px solid var(--line)}
-.looks a{color:var(--ink);text-decoration:none}
-.looks a:hover{color:var(--maroon);text-decoration:underline}
-.looks b{font-weight:600;font-variant-numeric:tabular-nums}
-.looks span{font-size:15px;color:var(--muted)}
+.looks{display:grid;grid-template-columns:9.5em minmax(0,1fr);margin:4px 0}
+.looks dt,.looks dd{margin:0;padding:10px 0;border-top:1px solid var(--line)}
+.looks dt{font-weight:600}
+@media (max-width:640px){.looks{grid-template-columns:1fr}.looks dd{border-top:0;padding-top:0}}
 
 /* updates: date on the left, what changed on the right */
 .yr{font-size:14px;font-weight:600;color:var(--muted);padding:26px 0 8px;border-bottom:2px solid var(--ink)}
