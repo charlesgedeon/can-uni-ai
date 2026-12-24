@@ -1,6 +1,6 @@
 # How the weekly update works
 
-This page explains, step by step, how canuniai.ca stays current: what runs
+This page explains, step by step, how campusaimonitor.ca stays current: what runs
 each week, who or what does each step, where the evidence for each step is
 kept, and what a person approves. Written by Claude for the project; Charlie
 decides what is published.

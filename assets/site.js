@@ -39,7 +39,7 @@ const DATA = {
    Site-wide text. Edit here rather than in each HTML file.
    ------------------------------------------------------------------ */
 const SITE = {
-  title:    "Canadian University AI Monitor",
+  title:    "Campus AI Monitor",
   tagline:  "An experiment in using AI to understand AI policies and guidelines in education.",
   author:   "Charlie Gedeon",
   authorUrl:"https://charliegedeon.com",

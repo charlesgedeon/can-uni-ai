@@ -1,5 +1,5 @@
 /* ==================================================================
-   app.js — pages for canuniai.ca: Home, Browse all, University
+   app.js — pages for campusaimonitor.ca: Home, Browse all, University
    (index.html), Resources (resources.html), Insights (insights.html),
    Updates (updates.html) and About (about.html).
 
@@ -601,8 +601,9 @@ function about() {
     <section class="sec"><h2>Help keep it accurate</h2><p>A missing document, a dead link, a tag you'd read differently: all of it helps. <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">Send it to Charlie</a> and it will be folded in.</p></section>
     <section class="sec"><h2>Use and cite the data</h2>
       <p>The data is free to reuse with credit, under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Quotes from university pages stay under each university's own terms.</p>
-      <p>Cite it as: Gedeon, C. (Ed.). <em>Canadian University AI Monitor</em>. canuniai.ca. Accessed ${esc(longDate(new Date().toLocaleDateString("en-CA")))}.</p>
-      <p>Documents are collected and tagged with AI and automation, under Charlie Gedeon's direction. See <a href="#how">How this is made</a>.</p></section>
+      <p>Cite it as: Gedeon, C. (Ed.). <em>Campus AI Monitor</em>. campusaimonitor.ca. Accessed ${esc(longDate(new Date().toLocaleDateString("en-CA")))}.</p>
+      <p>Documents are collected and tagged with AI and automation, under Charlie Gedeon's direction. See <a href="#how">How this is made</a>.</p>
+      <p>This site was previously called the Canadian University AI Monitor, at canuniai.ca.</p></section>
     <section class="sec" style="border-bottom:1px solid var(--line)"><h2>Who's behind it</h2>
       <p>I'm Charlie Gedeon, a university instructor and instructional and UX designer. I build tools that help people learn together. I made this because I kept being asked "what is everyone else doing?" and kept not having a good answer.</p>
       <p>I give talks and workshops on AI and learning. <a href="${SITE.contact}" target="_blank" rel="noopener">Get in touch</a>.</p>

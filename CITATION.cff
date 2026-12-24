@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
-title: "Canadian University AI Monitor"
+title: "Campus AI Monitor"
 abstract: >-
   What Canadian post-secondary institutions publish about generative AI in
   teaching and learning: institutions, documents, 16 yes/no tags with a quote
@@ -11,7 +11,7 @@ abstract: >-
 authors:
   - family-names: Gedeon
     given-names: Charlie
-url: "https://canuniai.ca"
+url: "https://campusaimonitor.ca"
 repository-code: "https://github.com/charlesgedeon/can-uni-ai"
 license: CC-BY-4.0
 keywords:

@@ -11,10 +11,10 @@ licensed under the
 You may copy, share and adapt them for any purpose, including commercially,
 as long as you give credit. A suitable credit:
 
-> Gedeon, C. (Ed.). *Canadian University AI Monitor*. canuniai.ca. Accessed [date]. https://canuniai.ca
+> Gedeon, C. (Ed.). *Campus AI Monitor*. campusaimonitor.ca. Accessed [date]. https://campusaimonitor.ca
 
 Documents are collected and tagged with AI and automation, under Charlie
-Gedeon's direction. The [About page](https://canuniai.ca/about.html) says how.
+Gedeon's direction. The [About page](https://campusaimonitor.ca/about.html) says how.
 
 `CITATION.cff` has the citation in machine-readable form (GitHub shows it under
 "Cite this repository"). That format has no field for the editor of a dataset,

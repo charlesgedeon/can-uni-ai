@@ -120,7 +120,7 @@ def quote_on_page(quote, page):
 # ---------------------------------------------------------------- prompt
 def system_prompt(tags):
     tag_lines = "\n".join(f"- {name}: the page {definition}." for name, definition in tags)
-    return f"""You review changes to Canadian post-secondary institutions' web pages about generative AI in teaching and learning, for a public research directory (canuniai.ca).
+    return f"""You review changes to Canadian post-secondary institutions' web pages about generative AI in teaching and learning, for a public research directory (campusaimonitor.ca).
 
 For each page you get the institution, the URL, the lines that were removed and added since the last check, and the full current page text. Decide:
 

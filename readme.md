@@ -1,4 +1,6 @@
-# canuniai.ca — Canadian University AI Monitor
+# campusaimonitor.ca — Campus AI Monitor
+
+Formerly the *Canadian University AI Monitor* at canuniai.ca.
 
 An experiment in using AI to understand AI policies and guidelines in education:
 what Canadian post-secondary institutions publish about generative AI, read and
@@ -220,7 +222,7 @@ favicon.ico          ← keep your existing one
 ```
 
 GitHub Pages ▸ Settings ▸ Pages ▸ deploy from `main` / root. For the custom
-domain, add a `CNAME` file containing `canuniai.ca`.
+domain, add a `CNAME` file containing `campusaimonitor.ca`.
 
 ---
 
