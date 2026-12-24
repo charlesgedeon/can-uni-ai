@@ -8,7 +8,7 @@ const { execFileSync } = require("child_process");
 const os = require("os");
 
 const ROOT = path.join(__dirname, "..");
-const UA = "Mozilla/5.0 (compatible; canuniai-scan/1.0; +https://canuniai.ca/about.html)";
+const UA = "Mozilla/5.0 (compatible; canuniai-scan/1.0; +https://campusaimonitor.ca/about.html)";
 
 /* ---------- CSV ---------- */
 function parseCsv(text) {

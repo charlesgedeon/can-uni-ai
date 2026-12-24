@@ -1,6 +1,6 @@
 # The scanning pipeline
 
-How canuniai.ca keeps up with what institutions publish, cheaply and in the
+How campusaimonitor.ca keeps up with what institutions publish, cheaply and in the
 open. The short version: **plain code does the fetching and the change
 detection every week; an LLM only reads the few pages that changed; a person
 decides what goes on the site.**

@@ -1,5 +1,5 @@
 /* ==================================================================
-   app.js — pages for canuniai.ca: Home, Browse all, University
+   app.js — pages for campusaimonitor.ca: Home, Browse all, University
    (index.html), Resources (resources.html), Insights (insights.html),
    Updates (updates.html) and About (about.html).
 
@@ -182,7 +182,7 @@ function route() {
   const nav = section === "university" ? "browse" : section;
   document.querySelectorAll("[data-nav]").forEach(a => a.dataset.nav === nav ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   wire(section, params);
-  if (section === "updates" && location.hash && !route.keepScroll) { document.getElementById(location.hash.slice(1))?.scrollIntoView(); route.keepScroll = false; return; }
+  if ((section === "updates" || section === "about") && location.hash && !route.keepScroll) { document.getElementById(location.hash.slice(1))?.scrollIntoView(); route.keepScroll = false; return; }
   if (!route.keepScroll) window.scrollTo(0, 0);
   route.keepScroll = false;
 }
@@ -557,7 +557,8 @@ function updates() {
     .sort((a, b) => b.d.localeCompare(a.d));
   return `<div class="col"><div class="page-h"><h1>Updates</h1>
     <p class="lede" style="font-size:19px">What changed in Canadian universities' public guidance on generative AI, week by week. Every Monday a script re-reads all ${SITE.checked ? esc(SITE.checked.n) + " " : ""}source pages and notes what changed. Claude reads the changes and summarizes the ones that matter. The exact wording is always one click away.</p>
-    <p class="small" style="margin-top:12px"><a href="updates.xml">Subscribe by RSS</a> · <a href="${SITE.newsletter}" target="_blank" rel="noopener">Newsletter</a> · <a href="${GH}history/README.md" target="_blank" rel="noopener">Full change log and data</a></p></div>
+    <p class="small" style="margin-top:12px"><a href="updates.xml">Subscribe by RSS</a> · <a href="${GH}history/README.md" target="_blank" rel="noopener">Full change log and data</a></p>
+    <p class="small" style="margin-top:6px">Charlie also writes a newsletter about learning, design and AI, separate from these updates. <a href="${SITE.newsletter}" target="_blank" rel="noopener">Sign up</a></p></div>
     ${all.map(x => x.h).join("") || `<p class="quiet">Nothing yet.</p>`}
     <p class="small" style="margin-top:36px">A change's date is when the check noticed it, not when the university made it. Entries are not edited after they're posted, except for corrections, which are marked and keep the original wording. <a href="${SITE.contact}" target="_blank" rel="noopener">Suggest a correction</a></p></div>`;
 }
@@ -583,7 +584,7 @@ function wireUpdates() {
 function about() {
   return `<div class="col"><div class="page-h"><h1>About</h1>
     <p class="lede">A plain record of what Canadian universities publish about generative AI in teaching, so that teaching and learning centres can see what peers are doing and stop reinventing documents that already exist three provinces over.</p></div>
-    <section class="sec"><h2>How this is made</h2>
+    <section class="sec" id="how"><h2>How this is made</h2>
       <p>This is an experiment in using AI to understand AI policies and guidelines in education. Charlie Gedeon runs it alone, with a lot of help from software and from Claude, an AI model made by Anthropic. The site aims to make clear at all times which parts a script did, which parts Claude wrote, and which parts Charlie checked by hand. This page, like most of the text on the site, was written by Claude.</p>
       <table class="who"><thead><tr><th scope="col">Who</th><th scope="col">What they do</th></tr></thead><tbody>
         <tr><th scope="row">Scripts</th><td>Every Monday, plain code fetches every page in the directory and notes which ones changed. Once a month it checks every link and looks for new pages at all ${INSTS.length} institutions, including the ones with nothing published. No AI is involved in this part.</td></tr>
@@ -598,8 +599,14 @@ function about() {
       <details><summary>The technical details</summary><p style="font-size:15px;margin-top:8px">The full pipeline, including where AI is used and where it isn't, is written up in <a href="https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/pipeline.md" target="_blank" rel="noopener">docs/pipeline.md</a>. The data and every change are open on <a href="https://github.com/charlesgedeon/can-uni-ai/tree/main/data" target="_blank" rel="noopener">GitHub</a>.</p></details>
     </section>
     <section class="sec"><h2>Help keep it accurate</h2><p>A missing document, a dead link, a tag you'd read differently: all of it helps. <a href="https://charliegedeon.com/contact/" target="_blank" rel="noopener">Send it to Charlie</a> and it will be folded in.</p></section>
+    <section class="sec"><h2>Use and cite the data</h2>
+      <p>The data is free to reuse with credit, under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Quotes from university pages stay under each university's own terms.</p>
+      <p>Cite it as: Gedeon, C. (Ed.). <em>Campus AI Monitor</em>. campusaimonitor.ca. Accessed ${esc(longDate(new Date().toLocaleDateString("en-CA")))}.</p>
+      <p>Documents are collected and tagged with AI and automation, under Charlie Gedeon's direction. See <a href="#how">How this is made</a>.</p>
+      <p>This site was previously called the Canadian University AI Monitor, at canuniai.ca.</p></section>
     <section class="sec" style="border-bottom:1px solid var(--line)"><h2>Who's behind it</h2>
       <p>I'm Charlie Gedeon, a university instructor and instructional and UX designer. I build tools that help people learn together. I made this because I kept being asked "what is everyone else doing?" and kept not having a good answer.</p>
+      <p>I give talks and workshops on AI and learning. <a href="${SITE.contact}" target="_blank" rel="noopener">Get in touch</a>.</p>
       <p style="font-size:15px"><a href="https://charliegedeon.com" target="_blank" rel="noopener">My work</a> · <a href="https://www.youtube.com/watch?v=m8WomdCLBqE" target="_blank" rel="noopener">TEDx talk</a> · <a href="https://www.linkedin.com/in/charlesgedeon/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://charliegedeon.com/newsletter/" target="_blank" rel="noopener">Newsletter</a></p>
     </section></div>`;
 }

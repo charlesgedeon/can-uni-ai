@@ -134,7 +134,7 @@ jobs:
               echo
               sed -n '/^## Changes that matter/,/^## Tags to consider/{/^## Tags to consider/!p}' reports/review.md
               echo
-              echo "Review pull request: #$PR. Every change: https://canuniai.ca/updates.html"
+              echo "Review pull request: #$PR. Every change: https://campusaimonitor.ca/updates.html"
             } > "$RUNNER_TEMP/release.md"
             gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name="week-$date" -f target_commitish="$sha" \
               -f name="Weekly check, $date" -F body=@"$RUNNER_TEMP/release.md" >/dev/null
