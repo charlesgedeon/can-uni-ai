@@ -59,10 +59,10 @@ for (const tab of TABS) {
    Only the columns the pages read, to keep the snapshot small. */
 const HISTORY = {
   changes:    ["history/changes.csv",    ["Change ID", "Detected", "Resource ID", "Institution", "URL", "Kind", "Diff File"]],
-  reviews:    ["history/reviews.csv",    ["Change ID", "Model", "Status", "Substantive", "Change Type", "Summary", "Checked By", "Checked On"]],
+  reviews:    ["history/reviews.csv",    ["Change ID", "Model", "Status", "Substantive", "Change Type", "Headline", "Line Removed", "Line Added", "Summary", "Checked By", "Checked On"]],
   milestones: ["history/milestones.csv", null],
   corrections: ["history/corrections.csv", null],
-  runs:       ["reports/runs.csv",       ["Run Date", "Checked"]],
+  runs:       ["reports/runs.csv",       ["Run Date", "Checked", "SOFT_404", "DEAD", "INCONCLUSIVE", "BLOCKED_BY_ROBOTS"]],
 };
 snapshot.history = {};
 for (const [key, [rel, keep]] of Object.entries(HISTORY)) {

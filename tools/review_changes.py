@@ -60,7 +60,7 @@ PRICES = {"claude-opus-5-5": (4.0, 20.0), "claude-sonnet-5-5": (2.0, 10.0), "cla
 REVIEW_KINDS = {"CHANGED", "FIRST_SEEN"}
 
 REVIEW_COLS = ["Change ID", "Reviewed", "Resource ID", "Institution", "Model", "Status", "Substantive",
-               "Change Type", "Page Voice", "Summary", "Input Tokens", "Output Tokens", "Cost (USD)",
+               "Change Type", "Page Voice", "Headline", "Line Removed", "Line Added", "Summary", "Input Tokens", "Output Tokens", "Cost (USD)",
                "Checked By", "Checked On"]  # filled only when a person checked the source by hand
 PROPOSAL_COLS = ["Change ID", "Proposed", "Institution", "Resource ID", "URL", "Tag", "Evidence (quote)",
                  "From A Sample", "Quote Found On Page", "Model", "Decision", "Decision Note"]
@@ -117,6 +117,15 @@ def quote_on_page(quote, page):
     return bool(q) and q in fold(page)
 
 
+def line_in_diff(line, diff, sign):
+    """Is this wording really in the lines the diff marks "-" or "+"? Ignores spacing and
+    invisible characters, which scraped pages are full of."""
+    def norm(s):
+        return re.sub(r"\s+([,.;:?!)])", r"\1", re.sub(r"\s+", " ", fold(re.sub("[\u200b\u200c\u200d\u2060\ufeff]", "", s)))).strip()
+    want = norm(line)
+    return bool(want) and any(want in norm(l[2:]) for l in diff.splitlines() if l.startswith(sign + " "))
+
+
 # ---------------------------------------------------------------- prompt
 def system_prompt(tags):
     tag_lines = "\n".join(f"- {name}: the page {definition}." for name, definition in tags)
@@ -127,8 +136,10 @@ For each page you get the institution, the URL, the lines that were removed and 
 1. substantive: true if the change alters what the institution says, requires, offers or recommends about AI. False for navigation, layout, dates, typo fixes, reworded sentences with the same meaning, or link changes to unrelated pages.
 2. change_type: the best fit from the list in the schema. Use "First read" when there is no previous version.
 3. page_voice: who is speaking and how. "Official policy or regulation" only for formally approved rules (senate, board, academic regulation). "Sample statements or templates" when the text is wording offered for instructors to adapt (syllabus statements, course outline language), not the institution speaking in its own voice.
-4. summary: one or two plain sentences on what changed and why it matters to an instructor or student. For a first read, what the page is. No hype.
-5. tags: which of these tags the CURRENT page text supports. Each needs a short quote copied exactly, character for character, from the page text (one or two sentences, under 300 characters). Only include a tag when the page itself clearly says it. Set from_sample to true when the supporting quote is sample wording for instructors to adapt rather than the institution's own statement.
+4. headline: what changed, in under 90 characters, for a list where the institution's name is already shown beside it. Sentence case, no full stop, no institution name at the start. Say the fact ("Turnitin's AI detector goes off on January 1, 2027"), not that something was updated.
+5. line_removed and line_added: the one sentence (or part of one) from the "-" lines and the one from the "+" lines that best show the change, copied exactly, under 250 characters each. They are shown as the evidence under the headline. Leave either empty when nothing suitable was removed or added.
+6. summary: one or two plain sentences on what changed and why it matters to an instructor or student. For a first read, what the page is. No hype.
+7. tags: which of these tags the CURRENT page text supports. Each needs a short quote copied exactly, character for character, from the page text (one or two sentences, under 300 characters). Only include a tag when the page itself clearly says it. Set from_sample to true when the supporting quote is sample wording for instructors to adapt rather than the institution's own statement.
 
 Tags:
 {tag_lines}
@@ -143,6 +154,9 @@ def schema(tag_names):
             "substantive": {"type": "boolean"},
             "change_type": {"type": "string", "enum": CHANGE_TYPES},
             "page_voice": {"type": "string", "enum": PAGE_VOICES},
+            "headline": {"type": "string"},
+            "line_removed": {"type": "string"},
+            "line_added": {"type": "string"},
             "summary": {"type": "string"},
             "tags": {
                 "type": "array",
@@ -158,7 +172,7 @@ def schema(tag_names):
                 },
             },
         },
-        "required": ["substantive", "change_type", "page_voice", "summary", "tags"],
+        "required": ["substantive", "change_type", "page_voice", "headline", "line_removed", "line_added", "summary", "tags"],
         "additionalProperties": False,
     }
 
@@ -361,9 +375,18 @@ def import_answers(a, todo, tag_names, reviews):
 def record(out, change, page, base, current, new_reviews, new_props):
     """Turn one answer into a review row and tag proposals, checking every quote against the page."""
     rid = change["Resource ID"]
+    diff = read_diff(change)
+    lines = {}
+    for key, sign in (("line_removed", "-"), ("line_added", "+")):
+        text = (out.get(key) or "").strip()
+        if text and not line_in_diff(text, diff, sign):
+            print(f"  dropped {key} for {change['Change ID']}: not found in the diff")
+            text = ""
+        lines[key] = text
     new_reviews.append({**base, "Status": "ok", "Substantive": "Yes" if out["substantive"] else "No",
                         "Change Type": out["change_type"], "Page Voice": out["page_voice"],
-                        "Summary": out["summary"].strip()})
+                        "Headline": out["headline"].strip().rstrip("."), "Line Removed": lines["line_removed"],
+                        "Line Added": lines["line_added"], "Summary": out["summary"].strip()})
     for t in out["tags"]:
         if (change["Institution"], t["tag"]) in current:
             continue  # already tagged Yes, or already proposed
@@ -389,6 +412,10 @@ def check_answer(out, tag_names):
         return f"page_voice must be one of {PAGE_VOICES}"
     if not isinstance(out.get("summary"), str) or not out["summary"].strip():
         return "summary is missing"
+    if not isinstance(out.get("headline"), str) or not 0 < len(out["headline"].strip()) <= 90:
+        return "headline must be 1 to 90 characters"
+    if not all(isinstance(out.get(k), str) for k in ("line_removed", "line_added")):
+        return "line_removed and line_added must be text (empty is fine)"
     if not isinstance(out.get("tags"), list):
         return "tags must be a list"
     for t in out["tags"]:
