@@ -11,10 +11,14 @@ licensed under the
 You may copy, share and adapt them for any purpose, including commercially,
 as long as you give credit. A suitable credit:
 
-> Gedeon, C. (2026). *Canadian University AI Monitor* [Data set]. canuniai.ca. https://canuniai.ca
+> Gedeon, C. (Ed.). *Canadian University AI Monitor*. canuniai.ca. Accessed [date]. https://canuniai.ca
 
-`CITATION.cff` has the same in machine-readable form (GitHub shows it under
-"Cite this repository").
+Documents are collected and tagged with AI and automation, under Charlie
+Gedeon's direction. The [About page](https://canuniai.ca/about.html) says how.
+
+`CITATION.cff` has the citation in machine-readable form (GitHub shows it under
+"Cite this repository"). That format has no field for the editor of a dataset,
+so it lists Charlie under `authors`.
 
 ## What this licence does not cover: the institutions' own words
 

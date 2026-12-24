@@ -6,6 +6,8 @@ abstract: >-
   What Canadian post-secondary institutions publish about generative AI in
   teaching and learning: institutions, documents, 16 yes/no tags with a quote
   and a link for every Yes, and a weekly log of how those pages change.
+  Documents are collected and tagged with AI and automation, under Charlie
+  Gedeon's direction.
 authors:
   - family-names: Gedeon
     given-names: Charlie
