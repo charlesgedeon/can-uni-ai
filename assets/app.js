@@ -558,7 +558,7 @@ function updates() {
   return `<div class="col"><div class="page-h"><h1>Updates</h1>
     <p class="lede" style="font-size:19px">What changed in Canadian universities' public guidance on generative AI, week by week. Every Monday a script re-reads all ${SITE.checked ? esc(SITE.checked.n) + " " : ""}source pages and notes what changed. Claude reads the changes and summarizes the ones that matter. The exact wording is always one click away.</p>
     <p class="small" style="margin-top:12px"><a href="updates.xml">Subscribe by RSS</a> · <a href="${GH}history/README.md" target="_blank" rel="noopener">Full change log and data</a></p>
-    <p class="small" style="margin-top:6px">Charlie writes about this work in a personal newsletter, separate from these updates. <a href="${SITE.newsletter}" target="_blank" rel="noopener">Sign up</a></p></div>
+    <p class="small" style="margin-top:6px">Charlie also writes a newsletter about learning, design and AI, separate from these updates. <a href="${SITE.newsletter}" target="_blank" rel="noopener">Sign up</a></p></div>
     ${all.map(x => x.h).join("") || `<p class="quiet">Nothing yet.</p>`}
     <p class="small" style="margin-top:36px">A change's date is when the check noticed it, not when the university made it. Entries are not edited after they're posted, except for corrections, which are marked and keep the original wording. <a href="${SITE.contact}" target="_blank" rel="noopener">Suggest a correction</a></p></div>`;
 }
