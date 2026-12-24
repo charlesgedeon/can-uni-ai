@@ -143,15 +143,10 @@ function reportJoinProblems(data) {
 function setSourceNote(source, date, hint) {
   const el = document.getElementById("source-note");
   if (!el) return;
-  const label = source === "live"
-    ? "Latest data"
-    : `Cached copy${date ? " from " + fmtDate(date) : ""}`;
-  /* SITE.checked is set by app.js from reports/runs.csv: when the weekly
-     check last read every source page. */
+  /* SITE.checked is set by app.js from reports/runs.csv: the last weekly check. */
   const c = SITE.checked;
-  const checked = c ? ` · ${esc(c.n)} source pages checked ${esc(fmtDate(c.date + "T12:00:00"))} · <a href="updates.html">Updates</a>` : "";
-  el.innerHTML =
-    `<span class="src__dot src__dot--${source}"></span><span>${esc(label)}${checked}</span>`;
+  el.textContent = [c ? `Last check ${fmtDate(c.date + "T12:00:00")}: ${c.read} of ${c.n} pages read.` : "",
+    source === "live" ? "" : `Showing a saved copy${date ? " from " + fmtDate(date) : ""}.`].filter(Boolean).join(" ");
   if (hint) el.title = hint;
 }
 
