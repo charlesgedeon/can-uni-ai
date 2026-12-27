@@ -1,0 +1,52 @@
+URL: https://www.uottawa.ca/about-us/artificial-intelligence/environmental-impact
+Final URL: https://www.uottawa.ca/about-us/artificial-intelligence/environmental-impact
+Title: Environmental impact | About us
+Fetched: 2026-12-27
+
+home About us
+Artificial Intelligence Hub
+Environmental impact
+As artificial intelligence continues to revolutionize industries and daily life, it's crucial to examine the hidden environmental costs—especially the carbon footprint of large language models (LLMs).
+How we lead AI
+How We Lead AI
+AI Advisory Working Group
+AI Roadmap
+AI at uOttawa
+Teaching & Learning
+Research
+Medical research
+Information Technology
+Library
+Professional development
+Impact of AI
+Costs of AI
+Ethical impact
+Environmental impact
+AI programs & courses
+AI tools
+AI literacy
+Policies & Guidelines
+Cybersecurity AI Guidelines
+Usage of Copilot
+AI usage Guidelines (employees only - PDF, 392 Ko)
+Academic Integrity for students
+AI News & Events
+News
+Events
+High energy, high cost
+Training and operating LLMs require immense computational power, often relying on energy-intensive data centers. This energy consumption translates into a significant carbon footprint, contributing to global greenhouse gas emissions. However, these environmental costs are externalized —they’re not reflected in the operational expenses of AI platforms, nor are they treated as the responsibility of the companies that profit from them.
+Public cost, private profit
+While the environmental burden is shared by the public , the benefits of AI are increasingly privatized . The high cost of energy and infrastructure have led to a shift away from open-source, publicly accessible AI models toward subscription-based, corporate-controlled platforms . This commodification of AI not only limits access but also concentrates profits in the hands of a few, while the environmental consequences are borne by all.
+A legacy across time
+The carbon footprint of AI spans three critical phases :
+Design and Development : Training models consume vast resources, often requiring weeks of computation on powerful hardware.
+Operationalization : Every query or interaction with an AI model draws energy, contributing to ongoing emissions.
+Future Legacy : As models grow larger and more complex, their long-term environmental impact becomes a legacy issue—one that future generations will inherit.
+Toward sustainable AI
+To mitigate these impacts, we must advocate for:
+Transparent reporting of energy usage and emissions by AI companies.
+Investment in green computing and renewable energy sources.
+Support for open-source AI that prioritizes accessibility and sustainability.
+AI has the potential to solve some of the world’s biggest challenges—but only if we ensure that its development is aligned with the health of our planet.
+Considerations of Large Language Models (LLMs)
+“Some Harm Considerations of Large Language Models (LLMs)” by Rebecca Sweetman is licensed under CC BY-NC-SA 4.0 International.
