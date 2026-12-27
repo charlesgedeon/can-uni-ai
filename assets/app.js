@@ -119,10 +119,10 @@ const DIMS = [
     ["Syllabus language", "requires a syllabus statement or gives sample wording"],
     ["Program or discipline adaptation", "invites programs or departments to set their own rules"] ] },
   { id: "structure", label: "Structure", q: "Is there a shared structure, or is each course on its own?", tags: [
-    ["Backed by formal policy", "is required by a senate or board policy"],
+    ["Backed by formal policy", "is backed by a formal university policy, or a senate or board decision"],
     ["Named committee", "names a committee or working group"],
     ["Default rule", "says what applies when the syllabus is silent"],
-    ["Review cycle", "commits to a review date or regular revision"] ] },
+    ["Review cycle", "says it will be reviewed or updated"] ] },
   { id: "more", label: "More", q: "Other things people look for", tags: [
     ["Openly licensed", "carries a Creative Commons licence, so you can reuse it"],
     ["Environmental impact", "mentions environmental cost"],
@@ -202,10 +202,10 @@ const PLAIN = {
   "Training or consultations": "Offer instructors training or consultations",
   "Syllabus language": "Require or offer syllabus wording",
   "Program or discipline adaptation": "Let programs set their own rules",
-  "Backed by formal policy": "Back it with a senate or board policy",
+  "Backed by formal policy": "Back it with a formal policy",
   "Named committee": "Name a committee or working group",
   "Default rule": "Say what applies when the syllabus is silent",
-  "Review cycle": "Commit to reviewing it on a schedule",
+  "Review cycle": "Say it will be kept up to date",
   "Openly licensed": "Share it under an open licence",
   "Environmental impact": "Mention environmental impact",
   "Indigenous data sovereignty": "Mention Indigenous knowledge or data",
@@ -220,8 +220,8 @@ const SHORT = {
   "Detectors discouraged": "advice against AI detectors",
   "Training or consultations": "training or consultations", "Syllabus language": "syllabus wording",
   "Program or discipline adaptation": "room for programs to set their own rules",
-  "Backed by formal policy": "senate or board policy", "Named committee": "a named committee",
-  "Default rule": "what applies when the syllabus is silent", "Review cycle": "a review schedule",
+  "Backed by formal policy": "formal policy", "Named committee": "a named committee",
+  "Default rule": "what applies when the syllabus is silent", "Review cycle": "keeping it up to date",
   "Openly licensed": "open licences", "Environmental impact": "environmental impact",
   "Indigenous data sovereignty": "Indigenous knowledge and data",
 };
@@ -601,7 +601,7 @@ function about() {
         <tr><th scope="row">Claude (AI)</th><td>Finds and reads pages, proposes tags with quotes, and writes the headlines and summaries on <a href="updates.html">Updates</a>. Code drops any quote that isn't word for word on the page.</td></tr>
         <tr><th scope="row">Charlie</th><td>Sets the questions, decides what counts and approves tags before they go live. Charlie spot-checks but doesn't open every source. Anything Charlie checked by hand says "checked by Charlie". Assume the rest has not been checked by a person.</td></tr>
       </tbody></table>
-      <p>Expect mistakes. Every item has a quote and a link so you can check it, and <a href="${SITE.contact}" target="_blank" rel="noopener">corrections and missing documents</a> are welcome.</p>
+      <p>Expect mistakes. Every item has a link so you can check it, and all but one kind have a quote: "guidance written for students" is decided by who the document is for. <a href="${SITE.contact}" target="_blank" rel="noopener">Corrections and missing documents</a> are welcome.</p>
       <details><summary>Frameworks the tags draw on</summary><p style="font-size:15px;margin-top:8px">Québec's 2025 ministry guide; B.C.'s draft model principles (2025); HEQCO's recommendations for Ontario universities (2025); Ho et al. (2026) on Canadian polytechnics and U15 universities; the Russell Group principles (2023); TEQSA (2024); the AI Assessment Scale (Perkins, Roe and Furze, 2024); Suchikova and Omelchuk (2026); Li et al. (2026); Chan (2023).</p></details>
       <details><summary>The technical details</summary><p style="font-size:15px;margin-top:8px">The full pipeline, including where AI is used and where it isn't, is written up in <a href="https://github.com/charlesgedeon/can-uni-ai/blob/main/docs/pipeline.md" target="_blank" rel="noopener">docs/pipeline.md</a>. The data and every change are open on <a href="https://github.com/charlesgedeon/can-uni-ai/tree/main/data" target="_blank" rel="noopener">GitHub</a>.</p></details>
     </section>
