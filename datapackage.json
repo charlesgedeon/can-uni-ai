@@ -1224,6 +1224,84 @@
       }
     },
     {
+      "name": "emails",
+      "path": "history/emails.csv",
+      "title": "Weekly emails",
+      "description": "One row per weekly email created in Kit by tools/weekly-email.js. It holds no subscriber data.",
+      "schema": {
+        "primaryKey": [
+          "Email ID"
+        ],
+        "fields": [
+          {
+            "name": "Email ID",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Created",
+            "type": "string",
+            "description": "YYYY-MM-DD.",
+            "constraints": {
+              "required": true,
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          },
+          {
+            "name": "Mode",
+            "type": "string",
+            "description": "draft = saved in Kit for a person to send; send = scheduled automatically.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "draft",
+                "send"
+              ]
+            }
+          },
+          {
+            "name": "Reviewed Through",
+            "type": "string",
+            "description": "The latest review date the email covers. YYYY-MM-DD.",
+            "constraints": {
+              "required": true,
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          },
+          {
+            "name": "Subject",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Change IDs",
+            "type": "string",
+            "description": "Changes listed, separated by spaces."
+          },
+          {
+            "name": "Correction IDs",
+            "type": "string",
+            "description": "Changes whose correction the email included, separated by spaces."
+          },
+          {
+            "name": "Kit Broadcast ID",
+            "type": "string",
+            "description": "",
+            "constraints": {
+              "required": true
+            }
+          }
+        ]
+      }
+    },
+    {
       "name": "link-check",
       "path": "reports/link-check.csv",
       "title": "Latest link check",
