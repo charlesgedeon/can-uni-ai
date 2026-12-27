@@ -1,0 +1,39 @@
+name: Read pages for a data review
+
+# Opens the pages listed in corroboration/pages.csv on the universities' own
+# sites and saves their text with the date. Only runs on claude/** branches.
+# Nothing here edits data/*.csv or the site.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["corroboration/pages.csv", "corroboration/read-pages.js", ".github/workflows/corroboration.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: corroboration-${{ github.ref }}
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Install pdftotext
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: node corroboration/read-pages.js
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add corroboration/pages corroboration/read-log.csv 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Read pages for the data review $(date -u +%F) (automatic)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
