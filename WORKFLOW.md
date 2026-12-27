@@ -31,6 +31,17 @@ flowchart TD
 | 6. Apply and publish | `.github/workflows/weekly-approvals.yml` | Records each decision (`Accept` or `Reject`, with a link to the comment) in `history/tag-proposals.csv`, adds accepted tags to `data/tags.csv`, applies ticked link fixes to `data/resources.csv`, validates the data, merges the review pull request and replies on the issue with what changed. A tick is recorded as approval, never as "Checked By". | `history/tag-proposals.csv` (Decision, Decision Note), git history, the reply comment |
 | 7. Weekly release | The same workflow, as `github-actions[bot]` | Rebuilds the data snapshot, then publishes a GitHub release named "Weekly check, <date>" whose first line says it is automatic, listing what was applied and the changes that matter. | Releases page, tag `week-<date>` |
 
+## Larger data reviews
+
+When many changes come at once (new pages, or a recheck of existing tags), they are
+listed one per row in `corroboration/changes-<date>.csv`, each with its source, quote
+and the date the quote was confirmed on the university's page. The checklist then has
+one box per group instead of one per item, and works the same way: nothing is applied
+until **Done** is ticked, and each row records the decision. Pages found through other
+projects are leads only, and are added only after this project has read them on the
+university's own site. `data/provenance.csv` shows who found each document and tag,
+when it was last scanned and when its quote was last confirmed.
+
 ## Mistakes and corrections
 
 - Before **Done**: untick the box.

@@ -35,7 +35,7 @@ const today = new Date().toISOString().slice(0, 10);
     } catch (e) { result = String(e).slice(0, 120); }
     const text = p.text || "";
     if (!result) result = p.ok && text.length > 200
-      ? (/browser verification|just a moment|verify you are human/i.test(p.title + text.slice(0, 500)) ? "Bot check" : "OK")
+      ? (/browser verification|just a moment|verify you are human|not a bot!|limited access during the holiday closure/i.test(p.title + text.slice(0, 500)) ? "Robot check or closure notice" : "OK")
       : (p.error || "HTTP " + p.status + (p.ok ? ", almost no text" : ""));
     if (result === "OK") fs.writeFileSync(file,
       `URL: ${row.URL}\nFinal URL: ${p.finalUrl}\nTitle: ${p.title}\nFetched: ${today}\n\n${text}\n`);

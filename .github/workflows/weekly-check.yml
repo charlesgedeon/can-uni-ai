@@ -138,7 +138,9 @@ jobs:
           # made with this token doesn't start the snapshot workflow.
           node tools/build-snapshot.js
           node tools/build-feed.js
-          git add reports history data/source-terms.csv assets/data-snapshot.js updates.xml
+          # Refresh when each document and quote was last seen on its page.
+          python3 tools/provenance.py
+          git add reports history data/source-terms.csv data/provenance.csv assets/data-snapshot.js updates.xml
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -q -m "Weekly check $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
