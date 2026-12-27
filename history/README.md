@@ -36,8 +36,8 @@ see `docs/pipeline.md` for how. Column definitions are in
   `tag-proposals.csv` record which model answered. Use the diff when it
   matters. Only tags a person accepted reach `data/tags.csv`.
 - **`Checked By` / `Checked On` in `reviews.csv` mean a person opened the
-  source and confirmed the summary.** They stay empty otherwise, and the site
-  then says "Not checked by a person". Merging the weekly review PR approves
+  source and confirmed the summary.** They stay empty otherwise, and the site's
+  footer says entries are unchecked unless marked. Merging the weekly review PR approves
   the batch to go live; it does not fill these columns.
 - **Corrections are added, never edited in.** A wrong summary keeps its
   row in `reviews.csv`; `corrections.csv` holds the fix, and the Updates
@@ -62,9 +62,10 @@ see `docs/pipeline.md` for how. Column definitions are in
 ## On the site
 
 `updates.html` shows this history week by week: changes a review called
-substantive are listed with their AI summary and the diff, small edits
+substantive are listed with a headline, the key wording that
+changed (`Line Removed`, `Line Added`, checked by code against the diff), the
+AI summary and the diff; small edits
 are counted, and `milestones.csv` fills in what came before 2026-12-09.
-The homepage shows a one-line link when the latest week has a listed
-change. `updates.xml` is the RSS feed, built by `tools/build-feed.js`.
+The homepage lists the six latest changes and the state of the last check. `updates.xml` is the RSS feed, built by `tools/build-feed.js`.
 The reviews dated 2026-12-10 were written by Claude in a Claude Code
 session, before the API key was set up; their Model column says so.

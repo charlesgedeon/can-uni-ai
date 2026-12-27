@@ -906,6 +906,21 @@
             }
           },
           {
+              "name": "Headline",
+              "type": "string",
+              "description": "What changed, in under 90 characters, written by the model. Shown on the site."
+            },
+            {
+              "name": "Line Removed",
+              "type": "string",
+              "description": "Wording copied from the diff's removed lines that best shows the change. Checked by code against the diff."
+            },
+            {
+              "name": "Line Added",
+              "type": "string",
+              "description": "Wording copied from the diff's added lines that best shows the change. Checked by code against the diff."
+            },
+            {
             "name": "Summary",
             "type": "string",
             "description": "One or two sentences."
