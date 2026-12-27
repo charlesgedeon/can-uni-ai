@@ -1,0 +1,58 @@
+URL: https://libguides.macewan.ca/ai/ethical/enviro_impact
+Final URL: https://libguides.macewan.ca/ai/ethical/enviro_impact
+Title: Environmental Impacts - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Fetched: 2026-12-27
+
+Environmental Impacts - Artificial Intelligence - Student Guide - Subject Guides at MacEwan University Library
+Skip to Main Content
+MacEwan University Library
+Subject Guides
+Artificial Intelligence - Student Guide
+Environmental Impacts
+Artificial Intelligence - Student Guide
+Profiles
+Home
+***Unboxing AI Winter 2027 Workshop Series***
+AI Basics
+Ethical and Legal Considerations
+Academic Integrity
+Accessibility
+Bias
+Cognitive Impacts
+Copyright
+Environmental Impacts
+Indigenous Knowledge
+Labour
+Privacy
+Reliability and Accuracy
+Generative AI Tools
+Effective AI Use
+Disclosing AI Use and Citing AI Tools
+Toggle Dropdown
+Citing AI Tools in APA
+Citing AI Tools in Chicago
+Citing AI Tools in MLA
+Assessing Generative AI Outputs and Tools
+AI Literacy & Critical AI Literacy
+Toggle Dropdown
+Critical AI Literacy
+Anthropomorphism and AI Hype
+Critical AI Subcollection
+Turning Off Generative AI Features
+Small, Local, and Open-Weight Models
+AI Agents & Agentic AI
+Environmental Impacts
+Building, training, and using GenAI models requires the use of a significant amount of energy and contributes carbon emissions. It also consumes a lot of water for cooling.
+Researchers and companies are exploring ways to make GenAI more sustainable, but it is still important to consider whether your use of AI is worth the environmental impact and to use GenAI tools as efficiently as you can. One way of using AI tools more efficiently can be to consider if every task requires the use of a commercial AI chatbot, or if you can use a less energy-intensive alternative like a small, local, or open-weight model for your task.
+Environmental Impacts Further Learning Resources
+Canada's Responsible Data Centre Development Principles (Government of Canada, 2026) [online resource]
+CLEER Dashboard (Sustainable AI Group, 2026) [online resource]
+Environmental Cost of Artificial Intelligence: Carbon, Water, and Land Footprints (United Nations University Institute for Water, Environment, and Health, 2026) [report]
+Environmental Impacts of Artificial Intelligence (Ithaka S + R, 2026) [libguide]
+The Environmental Impacts of AI -- Primer (Luccioni et al., 2024) [report]
+What Uses More? (Ippolito, 2025) [online resource]
+Credit
+Using Generative AI , by Deakin University Library is licensed under a CC-BY-NC 4.0 licence. Using Generative AI by University of Alberta Library is licensed under a CC-BY-NC 4.0 licence.
+Last Updated: Dec 18, 2026 1:20 PM | Print Page
+Licensed under CC BY-NC | Details and Exceptions
+Login to LibApps

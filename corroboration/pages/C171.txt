@@ -1,0 +1,64 @@
+URL: https://libguides.royalroads.ca/chatgpt/environment
+Final URL: https://libguides.royalroads.ca/chatgpt/environment
+Title: Environmental concerns - Writing with generative AI - LibGuides at Royal Roads University
+Fetched: 2026-12-27
+
+Environmental concerns - Writing with generative AI - LibGuides at Royal Roads University
+Skip to Main Content
+Search this Guide
+Search
+Writing with generative AI: Environmental concerns
+Learn some basics about writing with generative AI
+What is generative AI, such as ChatGPT?
+You're a RRU student; what do you need to know about generative AI?
+Risks to using generative AI
+Intellectual property concerns
+Environmental concerns
+What are the environmental impacts of using generative AI?
+How to cite generative AI tools in APA Style
+Generative AI FAQs
+Related resources
+As Use of A.I. Soars, So Does the Energy and Water It Requires This link opens in a new window
+Data Centres in the U.S. Put Out More Carbon Emissions in a Year Than Denmark, Says Harvard Study This link opens in a new window
+Explained: Generative AI's environmental impact This link opens in a new window
+How Much Water Do AI Data Centres Actually Use? This link opens in a new window
+Making AI Less "Thirsty": Uncovering and Addressing the Secret Water Footprint of AI Models This link opens in a new window
+Get help from the Writing Centre
+Search WriteAnswers for FAQs on your topic:
+Can't find what you need?
+RRU community members can use the button below to send your questions directly to the Writing Centre. We'll send you a private reply as soon as we can (typically within one business day of receiving the message).
+What are the environmental impacts of using generative AI?
+In response to the prompt "What are the environmental impacts of generative AI? Present in easy to understand language, include sources and use the APA Style 7th ed rules to cite resources", Microsoft Copilot in Edge generated the following information:
+Environmental Impacts of Generative AI
+Generative AI systems, such as ChatGPT, require large amounts of computing power to train and operate. While these technologies can provide significant benefits, they also have environmental costs.
+Energy Use and Greenhouse Gas Emissions
+Training and running generative AI models requires thousands of powerful computer processors operating in large data centres. These facilities consume substantial amounts of electricity. If that electricity comes from fossil fuels, AI use can contribute to greenhouse gas emissions that drive climate change (International Energy Agency [IEA], 2024; United Nations Environment Programme [UNEP], 2024).
+Water Consumption
+Data centres generate heat and often require water-based cooling systems to prevent equipment from overheating. As AI use grows, so does the demand for water in some regions. Researchers estimate that training and using large AI models can consume significant quantities of freshwater, particularly in areas where water resources are already under pressure (Li et al., 2023).
+Electronic Waste
+The specialized hardware used for AI, including graphics processing units (GPUs) and other advanced computer chips, has a limited lifespan. As equipment becomes outdated and is replaced, electronic waste (e-waste) increases. Improper disposal of electronic devices can contribute to pollution and environmental harm (UNEP, 2024).
+Resource Extraction
+Manufacturing AI hardware requires minerals such as lithium, cobalt, and rare earth elements. Mining and processing these materials can affect local ecosystems, consume water, and contribute to pollution. As demand for AI infrastructure grows, so does demand for these resources (UNEP, 2024).
+Balancing Environmental Costs and Benefits
+Generative AI may also support environmental sustainability when used effectively. For example, AI can help optimize energy use, improve transportation efficiency, support climate research, and reduce waste in various industries. However, these benefits must be weighed against the environmental costs of building and operating AI systems (IEA, 2024).
+References
+International Energy Agency. (2024). Electricity 2024: Analysis and forecast to 2026 . https://www.iea.org/reports/electricity-2024
+Li, P., Yang, J., Islam, M. A., & Ren, S. (2023). Making AI less “thirsty”: Uncovering and addressing the secret water footprint of AI models . arXiv. https://doi.org/10.48550/arXiv.2304.03271
+United Nations Environment Programme. (2024). AI has an environmental problem. Here’s what the world can do about that . https://www.unep.org/news-and-stories/story/ai-has-environmental-problem-heres-what-world-can-do-about-it (Microsoft, 2026)
+For more information, please see the "Related Resources" box on this page.
+Image retrieved from Pixabay
+Reference
+Microsoft. (2026) . What are the environmental impacts of generative AI? [Generative AI chat]. Copilot in Microsoft Edge. https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiMDFmMTg4ODEtMmI5My00NjA4L
+TlmYTItNTlkMjVhMzE4ZDU4IiwiY29udmVyc2F0aW9uSWQiOiIxOGRmMmEzMC1mMDU4LTQ3YTItOG
+M2Ny04MTlkMWQ0MzQ0M2IifQ%3D%3D
+<< Previous: Intellectual property concerns
+Next: How to cite generative AI tools in APA Style >>
+Last Updated: Dec 16, 2026 9:49 AM
+URL: https://libguides.royalroads.ca/chatgpt
+Print Page
+Login to LibApps
+Report a problem
+Give us feedback
+Ask the Library
+|
+Ask the Writing Centre

@@ -1,0 +1,38 @@
+URL: https://ai.usask.ca/responsible-use/principles.php
+Final URL: https://ai.usask.ca/responsible-use/principles.php
+Title: AI principles - Artificial Intelligence at USask | University of Saskatchewan
+Fetched: 2026-12-27
+
+AI principles - Artificial Intelligence at USask | University of Saskatchewan
+Artificial intelligence principles
+On this page
+Ethical and responsible use
+Literacy
+Tool use
+Change and innovation
+Top
+The University of Saskatchewan has developed principles that articulate its approach to how artificial intelligence (AI) is understood, evaluated, and used across the university.
+These principles provide a foundation for AI-related guidance and establish shared expectations for responsible AI use. They inform institutional policy and practices related to AI across educational practice, research integrity, and administrative operations.
+Together, they support a consistent approach to how AI is evaluated, how risks such as bias, accuracy, and data protection are managed, and how expectations are applied across different roles and types of work at the university.
+Ethical and responsible use
+These principles define the responsibilities that guide how AI is used across the university.
+Accountable. The intentional choices and actions of humans lead our AI use implementation and management. Humans are accountable for content they create with AI. Our administrative, educational, and research uses of AI emphasize the enhancement of human well-being and dignity and aim to support and enhance human capabilities.
+Inclusive. We respect diverse local and Indigenous knowledges in our use of AI by drawing on individuals with varied cultural, disciplinary, and experiential backgrounds to inform our understanding and shape our approach. We emphasize authentic collaboration amongst individuals with diverse perspectives in decision-making related to AI infrastructure and use.
+Equitable. Because AI can produce content that is inaccurate and reflects bias inherent in its training data, USask users of AI take deliberate action to limit the amplification and/or reinforcement of social and academic inequalities in their use of content produced by AI.
+Responsible. We strive to uphold equity and human rights in AI infrastructure decision making. We aim to uphold USask’s responsibilities in ecological stewardship in the ways we procure, build, and maintain AI infrastructure.
+Literacy
+These principles reflect the importance of understanding how AI works and how it should be used.
+Literate. We provide support for AI literacy development ensuring faculty, staff and students have opportunity for effective and ongoing preparation to use AI ethically and appropriately in teaching and learning, research, and administration. USask users of AI have a responsibility to engage in learning about responsible, ethical and appropriate use in their context.
+Accessible. AI applications that USask provides, endorses, and supports (e.g., to produce text and images, to provide tutorial supports, to process applications, etc.) are deployed in ways that facilitate equitable access for faculty, staff and student users. We identify and implement AI applications that all faculty, staff, and students can easily use.
+Tool use
+These principles guide how AI tools are selected, used, and evaluated.
+Transparent. When USask uses AI applications, we will be transparent about its use and assess its alignment with the principles
+Compliant. We use AI in ways that comply with USask policy, practices and legal requirements and the terms of use of the applications. AI applications that we build will be trained on reliable, relevant, and ethically sourced data.
+Secure. AI use at USask will uphold rigorous privacy and security standards. We ensure steadfast compliance with legal and ethical frameworks in the AI applications USask provides, endorses and supports.
+Change and innovation
+These principles recognize that AI use will continue to evolve and require ongoing evaluation and adaptation.
+Innovative. All members of the USask community strive for responsible use of AI applications to enhance learning and discovery. We recognize that innovation in the use of AI involves making space for experimentation fueled by creativity and curiosity and that there will be innovations, challenges, and mistakes along the way. Errors and insights that result from experimentation will be used as opportunities for growth.
+Evolving. The journey of AI integration is a continuous learning process requiring patience and open-mindedness. We actively seek feedback from members of the USask community as part of monitoring and evaluating the effectiveness and impact of the use of AI related to institutional priorities and the changing landscape of AI technology. We evolve these principles and guidelines and our use based on the outcomes.
+Full USask AI principles and guidelines
+Explore the complete principles, guidelines, and implementation framework.
+Read the full USask AI principles

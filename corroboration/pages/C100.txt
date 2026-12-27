@@ -1,0 +1,123 @@
+URL: https://researchcentres.wlu.ca/teaching-and-learning/gen-ai/understanding-generative-ai-tools.html
+Final URL: https://researchcentres.wlu.ca/teaching-and-learning/gen-ai/understanding-generative-ai-tools.html
+Title: Understanding Generative AI Tools | Guide to Teaching, Learning and Assessment | Wilfrid Laurier University
+Fetched: 2026-12-27
+
+Teaching Excellence and Innovation
+Generative AI in Teaching
+Understanding Generative AI Tools
+Understanding Generative AI Tools
+Generative AI is becoming deeply integrated in all aspects of our lives, and universities are key institutions for teaching how to use generative AI responsibly and critically. At Laurier, we support faculty members in critically considering the adoption of generative AI in their courses where it aligns with how the technology is changing the way in which the world interacts with the discipline/subject matter.
+These resources are meant as a beginning to conversations about the rapidly evolving potential impacts on higher education that generative AI is having. These are suggestions to support integration of generative AI into your assessments and classroom activities.
+Laurier faculty and staff should explore more institutional resources to support their thinking and use of generative AI tools . This page provides additional guidance regarding research, conducting meetings, and university policies related to generative AI.
+Exploring TEI’s Generative AI Resources at your own P.A.C.E.
+Whether you’re an AI enthusiast or newly curious about implications for education, the pathways through our resources are designed to support the diverse demands of instructors’ schedules, engagement preferences, and distinct classroom environments. Explore the role of AI and its impact on your teaching at a P.A.C.E. that suits you:
+P – Peer-led learning & collaboration : Engage in dynamic discussions with colleagues, raising questions, sharing insights, experiences, and innovative AI applications in the classroom. These peer interactions and hands-on sessions offer a space for practical engagement and critical conversations to support each other and to build our collective understandings. Keep an eye out for upcoming events and workshops open to all Laurier faculty .
+A - Accessing resources : Dive into this guide’s curated collection of self-paced materials, including articles, videos, informative links, instructor guidelines, and sample syllabus statements tailored for the Laurier community, to deepen your understanding of AI in education.
+C - Content streaming : Catch up on insightful webinars and recordings at your convenience , gaining valuable perspectives on AI implementation strategies, and hear from Laurier colleagues about their approaches, enriching your toolkit for integrating AI into courses.
+E - Engaging with Educational Developers : Reach out to Educational Developers on the TEI team . Connect directly for one-on-one consultations to think through challenges, seek personalized support to adapt assessments for AI, and consider activities and approaches aligned with individual teaching contexts.
+Curious about AI’s place in education but unsure where to start? We invite you to navigate through our resources at your own P.A.C.E. and hope they guide you to areas that capture your interest and help you in your exploration of how AI can enhance, challenge, or transform your teaching practice.
+Guidelines for Instructors
+Course instructors at Laurier may determine for themselves, in the context of their program and course learning objectives as well as substantive content, whether/how they wish to use Generative AI tools in course assignments or class activities. However, all instructors will need to respond to the reality that some students are using these tools and that this may pose challenges for academic integrity norms and policies. If course components are not adapted accordingly, course learning outcomes may not be achieved. Familiarizing oneself with the ways in which generative AI tools operate can help instructors shape or mitigate use through authentic course assessment and activities .
+Additional policies and guidelines related to topics like research or meetings are available in Laurier's Connect resources for faculty and staff.
+Course Syllabus
+Authorized and/or unauthorized uses of generative AI need to be clearly outlined in the course syllabus and/or in any course assessment instruction sheets. See sample course syllabi statements that define acceptable use of generative AI in your course .
+Best practices for addressing the use of generative AI in a particular course include open and clear communication with students about instructor expectations.
+Compliance with Applicable Policy
+As per Senate Policy 9.5: External Information Technology and Cloud Services , approval through a Privacy and Security Impact Assessment (PSIA) is required before using any software tool with Type 2 or Type 3 data. From a teaching perspective, Type 2 and Type 3 data include any combination of data through which an individual student can be identified. Do not upload, nor require students to upload, students’ names, contact information, or Laurier or other identifiers, and be cautious about demographic or similar types of information that could be used to identify a student.
+Please note that assignments and work authored by a student represent the student’s intellectual property. Under no circumstances should instructors submit it to any AI tool or third-party software system unless it is approved via the University PSIA process.
+In addition, faculty should note that there is not yet clear legal guidance on how proprietary information may be used with AI tools and, as a general rule, copyrighted materials should not be submitted to any generative AI tool in which your input is retained in the tool for training of the system.
+Academic Integrity
+The unapproved and/or unacknowledged use of generative AI is a form of academic misconduct as per Senate Policy 12.2: Academic Misconduct .
+Suspected incidents of academic misconduct must be handled through the Senate Policy 12.2 and associated procedures, during which the relevant administrator assesses the evidence and assigns the penalty. Please note that instructors cannot forego the academic misconduct procedures and independently assign penalties for the suspected unauthorized use of generative AI.
+Laurier does not endorse any generative AI detection tools and outputs from these tools will not be accepted as evidence of academic misconduct. These tools are neither accurate nor reliable in detecting AI-generated content.
+Generative AI tools will sometimes include directly plagiarized materials in generated content. Students who submit generated content with plagiarized text have engaged in academic misconduct.
+This recorded panel discussion provides insights into how instructors might consciously design courses to take generative AI use into consideration ; updates on university guidelines surrounding generative AI; and examples of how faculty are using generative AI in their courses to demonstrate its potential and weaknesses. More information about academic integrity in generative AI is available in the Academic Integrity section of this guide.
+Explore generative AI guidelines for students
+Grading
+Please see Use of Generative Artificial Intelligence Tools for Grading .
+Acknowledgement and Citation
+If students use generative AI to generate content which is then either paraphrased or directly quoted in their writing, they must cite and reference this output. The Laurier Library has created a guide to citing generative AI for students .
+If students use generative AI in any other way in the process of completing an assessment, they must acknowledge how they have used generative AI by adding a declaration to the end of the assessment. If your assessment requires the use of generative AI and a student does not use it, they must declare that they didn’t use it. Sample statements for students to acknowledge the use of generative AI can be found below.
+Supporting your Teaching
+Generative AI tools can be used as an aid to develop grading rubrics and generate test questions and example solutions.
+Generative AI tools can support the creation of lesson plans, assessment descriptions, and customized learning materials aligned with course content and learning outcomes, such as simulations, practice exercises, unique case studies or marketing briefs.
+AI generated outputs can be used as an assessment opportunity in which students critically evaluate and apply course concepts in relation to these outputs. This helps students learn analytical skills and recognize the limitations of generative AI tools.
+Explore more potential uses for generative AI tools in this guide.
+The resources in this guide will support instructors in exploring generative AI tools for teaching, including sections on assessment design , sample assessment adaptations the incorporate or mitigate the use of generative AI , and more! Additional policies and guidelines related to topics like research or meetings are available in Laurier's Connect resources for faculty and staff.
+Back to Top
+Sample Course Syllabi Statements
+Sample #1: The use of generative AI is not permitted in this course. Using generative AI to aid in or fully complete your coursework will be considered academic misconduct and Senate Policy 12.2 Student Code of Conduct: Academic Misconduct will be applied.
+Sample #2: The use of generative AI is permitted in specific components of this course. Review the course outline/assignment specifications closely to determine where you are permitted to use generative AI. It is your responsibility, as the student, to be clear on when, where, and how the use of generative AI is permitted. In all submissions in which you use generative AI, you must cite its usage . Failing to cite the use of generative AI is academic misconduct. In all other aspects of your work, the use of generative AI will be considered academic misconduct and Senate Policy 12.2 Student Code of Conduct: Academic Misconduct will be applied.
+Sample #3: The use of generative AI is permitted in this course. In all submissions in which you use generative AI, you must cite its usage . Failing to cite the use of generative AI is a form of academic misconduct and Senate Policy 12.2 Student Code of Conduct: Academic Misconduct will be applied.
+Back to Top
+Gen AI Resources for Students
+Laurier's Gen AI Student Resource Hub provides students with learning resources, policies and guidelines to help them make informed decisions about if, when, and how to use gen AI in their learning. The better equipped students are to think about gen AI, the better able they'll be to use gen AI appropriately.
+Acknowledgment Statement for Students with Examples
+Sample Statement
+I acknowledge the use of [insert AI system(s) and link] to [specific use of generative artificial intelligence]. The prompts used include [list of prompts].
+The output from these prompts was used to [explain use].
+Example #1
+I acknowledge the use of ChatGPT (https://chat.openai.com/) to generate materials for background research and self-study in the drafting of this assessment.
+I entered the following prompts on [insert date] : Insert prompt.
+Example #2
+The output from the generative artificial intelligence was adapted and modified for the final response. I acknowledge the use of ChatGPT (https://chat.openai.com/) to generate materials that were included within my final assessment in modified form.
+I entered the following prompts on [insert date] : Insert prompt.
+Example #3
+I acknowledge the use of ChatGPT (https://chat.openai.com/) to refine the academic language and accuracy of my own work. On [insert date] I submitted my entire essay [link to original document here] with the instruction to “Improve the academic tone and accuracy of language, including grammatical structures, punctuation and vocabulary”. The output [ link to output] was then modified further to better represent my own tone and style of writing.
+If generative AI is permitted or required but not used
+No content generated by generative AI has been used in this assessment.
+Back to Top
+Overview of Generative AI with Mark Humphries
+This introduction will help faculty explore the current state of generative AI , featuring hands on demonstrations of what tools like ChatGPT can do in teaching contexts. Whether it’s your first step into generative AI, or if you’re looking for new ways of using and considering these tools, this video will help spark new ideas.
+Curated Resources
+Evolving Resources and Other Guides
+AI Pedagogy Project | An interactive collection of materials to support educators | Harvard University
+One Useful Thing | Ethan Mollick's Substack about the implications of AI in Teaching & Research
+Marcus on AI | Gary Marus’s Substack providing a critical voice on AI
+HESA AI Observatory | Higher Education Strategy Associates (HESA) Repository of News and Research on AI in Higher Education
+Bloom's Taxonomy Revisited for AI | A revision of Bloom’s Taxonomy in the age of generative AI from the University of Oregon
+Articles and Insights
+AI-generated Misinformation: 3 Teachable Skills to Help Address It | The Conversation (October 2023)
+Reducing AI Anxiety Starts by Talking with Students | Faculty Focus (October 2023)
+AI Amplifies the Tough Question: What is Higher Education Really for? | Teaching in Higher Education (November 2023)
+The Case for Slow-Walking Our Use of Generative AI | The Chronicle of Higher Education (February 2024)
+Artificial Intelligence Needs to be Trained on Culturally Diverse Datasets to Avoid Bias | The Conversation (February 2024)
+When It Comes to Critical Thinking, AI Flunks the Test | The Chronicle of Higher Education (March 2024)
+I'm a Student. You Have No Idea How Much We're Using ChatGPT | The Chronicle of Higher Education (May 2023)
+How Universities Can Prepare Graduates for an AI-driven World | Higher Ed Dive (March 2024)
+Student Perspectives on the Use of Generative Artificial Intelligence Technologies in Higher Education | International Journal for Educational Integrity (February 2024)
+5 Touch Points Students Should Consider About AI | Inside Higher Education (September 2023)
+Let’s Get Real: Does Using AI Aid Learning? | The Teaching Professor (April 2024)
+Laurier Resources
+Institutional Statement and Principles of use of Generative Artificial Intelligence | Provost & Vice-President: Academic
+Generative AI Guidelines for Students | Academic Integrity
+Guide to citing Generative AI | Laurier Library
+Laurier’s Academic Misconduct Policy (Policy 12.2)
+Procedures for Student Code of Conduct: Academic Misconduct
+Golden Guide to Academic Integrity for students , including resources for research
+Back to Top | Next Section
+On this Page
+Exploring Generative AI Resources at Your Own P.A.C.E.
+Considering Generative AI in Teaching
+Guidelines for Instructors
+Sample Course Syllabi Statements
+Gen AI Resources for Students
+Acknowledgement Statements for Students
+Overview of Generative AI with Mark Humphries
+Curated Resources
+Other Topics
+Understanding Generative AI Tools
+Academic Integrity
+Exploring the Potential for Teaching
+Gen AI Resources for Students
+Laurier Frequently Asked Questions
+Section Table of Contents
+Other Topics
+Understanding Generative AI Tools
+Academic Integrity
+Exploring the Potential for Teaching
+Gen AI Resources for Students
+Laurier Frequently Asked Questions
+Section Table of Contents
+Unknown Spif - $key

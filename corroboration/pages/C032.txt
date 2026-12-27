@@ -1,0 +1,154 @@
+URL: https://www.vptl.utoronto.ca/teaching-initiatives/generative-artificial-intelligence-faq/
+Final URL: https://www.vptl.utoronto.ca/teaching-initiatives/generative-artificial-intelligence-faq/
+Title: Generative Artificial Intelligence in the Classroom: FAQs - Office of the Vice-Provost, Teaching & Learning
+Fetched: 2026-12-27
+
+Generative Artificial Intelligence in the Classroom: FAQs
+Office of the Vice-Provost, Teaching & Learning
+Teaching Initiatives
+Generative Artificial Intelligence in the Classroom: FAQs
+Experiential Learning
+Costs of Education Materials
+Provostial Review of Academic Advising Supports
+Digital Learning
+Generative Artificial Intelligence in the Classroom: FAQs
+Updated October 2026
+The latest generation of Artificial Intelligence (AI) systems is impacting teaching and learning in many ways, presenting both opportunities and challenges for our course instructors and students as they engage in learning. At the University of Toronto, we remain committed to providing students with transformative learning experiences and to supporting instructors as they adapt their pedagogy in response to this emerging technology.
+The University’s AI landing site provides a space for U of T community members and the public to find academic and research opportunities at the University, information on technologies currently in use, institutional guidelines and policies, and updates on new artificial intelligence activities across the University. This site also shares the report produced by the AI Task Force in 2025, identifying the recommendations and strategies for the University. Additionally, a curated set of examples of how use of generative AI tools has been limited or integrated into courses, can be found through CTSI’s U of T Teaching Examples page .
+Visit U of T’s AI Landing Site
+AI Tools Available at U of T: The AI Kitchen
+The AI Kitchen offers access to secure AI tools, data and expertise to support teaching, learning, research and administration at U of T. Visit the AI Kitchen website for up-to-date information about what tools are available, how to gain access (e.g., whether paid or free), and where to get support.
+Tools in the AI Kitchen are vetted by the University and better protect the privacy and security of users due to strong data, IP, privacy and contract terms. The prompts and other materials that a user provides are not used to train the LLM or shared with third parties. However, like other generative AI tools, these systems may provide information that is not correct (“hallucinations”), and it is up to each individual user to determine if the results are acceptable.
+For teaching and learning specific use cases, refer to CTSI’s Generative AI Tools page .
+For AI-powered tools for literature searching and research, see the University of Toronto Libraries’ AI Academic Search Engines resource .
+Visit the AI Kitchen
+Syllabus Statements
+Last updated November 2026 : The University recommends that you include a statement on your syllabus that informs students about your expectations with respect to the use of AI. Please view the Sample Syllabus Language Regarding Use of Generative AI in Courses , on the CTSI website.
+Visit the CTSI Website
+If you are an instructor who is interested in using generative AI with students or to develop course materials, review the FAQ below for considerations.
+Frequently Asked Questions
+Understanding Generative AI
+What is generative AI and what can it do?
+Updated: October 2026
+Many multimodal generative AI (GenAI) systems have become available, including ChatGPT (from OpenAI), Gemini (from Google), Claude (from Anthropic), Copilot (from Microsoft), Cursor and others.
+These AI large language models (LLMs) use predictive technology to create or revise products of all kinds, including essays, computer code, images, lesson plans, poems, reports, and letters. They also summarize text, respond to questions, and increasingly, can use tools to perform actions autonomously. The products that the tools create are generally of good quality, although they can have inaccuracies. We encourage you to try these systems to test their capabilities and limitations.
+Is generative AI accurate and reliable?
+Updated: October 2026
+Large Language Models are trained to predict the next word in a sentence, given a prompt, any uploaded material or material from a web search (if enabled), and the text that has already been written. Early attempts at addressing this task (such as the next-word prediction on a smartphone keyboard) were only coherent within a few words, but as the sentence continued, these earlier systems quickly digressed. A major innovation of models such as GPT is their ability to pay attention to words and phrases which were written much earlier in the text, allowing them to maintain context for much longer and, in a sense, remember the topic of conversation. This capacity is combined with a training phase that involves looking at billions of pages of text. As a result, models like ChatGPT, Gemini, Claude, and their underlying foundational models are good at predicting what words are most likely to come next in a sentence, which results in generally coherent text.
+Now the technology has progressed to the point where the “deep research” modes in Gemini and ChatGPT can produce coherent papers that are more than 5 pages long, with verifiable links to sources of information. The more “context” the user provides in the form of a fulsome prompt, documents, notes, images, weblinks and so on, the more likely the resulting work will be coherent, on point, and mostly accurate.
+However, one area where generative AI tools sometimes struggle is in stating facts or quotations accurately. This means that these tools sometimes generate claims that sound real, but to an expert are clearly wrong. These errors can be subtle and nuanced, or blatantly obvious.
+The best way to become familiar with the capabilities and limitations of the tools is to try them. Their capabilities continue to grow, so we recommend continuing to engage with the tools to keep your knowledge of their abilities current.
+What are the ethical considerations regarding the use of generative AI systems?
+Updated: October 2026
+This is a threshold question that instructors may want to consider. Mainstream media has been covering this issue extensively, and alternate viewpoints are widely available. There is also a growing body of research literature on this topic.
+Given that generative AI systems are trained on materials that are available online, it is possible that they will repeat and amplify biases present online. OpenAI and other companies have invested substantial effort into addressing this problem, but biases remain inherent in these types of systems. You may also want to familiarize yourself regarding questions about the way the technology was developed and trained (e.g., who were the people who trained it? Whose work was it trained on?), the way we use the responses it provides, and the long-term impacts of these technologies on the world. There are also concerns about the environmental impacts of these technologies, given the amount of electricity required (especially for model training) and the water that is used for cooling the data centres needed to train and run these systems. Even as the technology evolves to become more energy efficient, the absolute volume of use is rising globally.
+Generative AI at U of T
+Which generative AI tools are recommended for use at U of T?
+Updated: October 2026
+Refer to AI Tools Available at U of T: The AI Kitchen
+How can I explore generative AI tools and their capabilities?
+Updated: October 2026
+Instructors are welcome and encouraged to test publicly available free versions of ChatGPT, Gemini, Claude, Cursor, Semantic Scholar, Perplexity and other tools, as long as you do not put sensitive information (i.e., above Level 1 ) into these unprotected systems. You can also test AI tools to assess their capability, for instance to see how they respond to the assignments used in your courses, the way in which they improve the readability and grammar of a paragraph, or the way they provide answers to typical questions students may have about course concepts. Experimentation is also useful to assess the limitations of the tools.
+However, confidential information ( Level 2 and above) should never be entered into unprotected AI tools. Content entered into public, unprotected tools may become part of the tool’s training. The protected tools available through the University’s AI Kitchen keep user’s prompts and other information private and secure.
+What copyright considerations exist related to generative AI?
+Updated: June 2025
+There remains significant legal uncertainty concerning the use of generative AI tools in regard to copyright. The best source of current information is the U of T Libraries webpage, Generative AI tools and Copyright Considerations .
+This is an evolving area, and our understanding will develop as new policies, regulations, and case law becomes settled. Some of the concerns surrounding generative AI and copyright include:
+Input: The legality of the content used to train AI models is unknown in some cases. There are a number of lawsuits originating from the US that allege the development of Generative AI tools infringed on copyright and it remains unclear if and how the fair use doctrine can or will be applied. In Canada, there also remains uncertainty regarding the extent to which existing exceptions in the copyright framework, such as fair dealing, apply to this activity.
+Output: Authorship and ownership of works created by AI is unclear. Traditionally, Canadian law has indicated that an author must be a natural person (human) who exercises skill and judgement in the creation of a work. As there are likely to be varying degrees of human input in generated content, it is unclear in Canada how it will be determined who the appropriate author and owner of works are. More recently, the US Copyright Office has published a multi-part report on Copyright and Artificial Intelligence .
+What guidance can I expect from the University at an institutional level?
+Updated: October 2026
+In May 2024, a U of T Artificial Intelligence Task Force was established to develop a vision and strategy to guide the University’s AI activities, and to guide the integration of AI within our teaching, learning, and administrative processes and frameworks, ensuring alignment with our core values and mission. The Task Force and its working groups prepared reports and developed recommendations for the U of T community. Information and updates about the Task Force are available on the U of T Artificial Intelligence site, which also contains resources for students, faculty, research, available tools, and other guides and protocols for AI use at U of T.
+What other institutional or divisional guidelines exist?
+Updated: October 2026
+There is a proliferation of teaching and learning resources available for instructors and students related to Generative AI. To find out more, visit the following websites:
+CTSI: Teaching and Generative AI at U of T
+DLI: GenAI Literacy Course Modules
+UTSC: Using GenAI: Faculty
+UTM: Building AI Literacy
+A&S: Assessment Design and Generative AI ; Generative AI Policies and Resources
+School of Graduate Studies: Guidance on the Appropriate Use of Generative Artificial Intelligence in Graduate Theses
+Libraries: GenAI tools and Copyright Considerations ; Framework for AI Literacy ; AI Academic Search Engines
+Centre for Research & Innovation Support (CRIS): GenAI Considerations in Academic Research
+Centre for Learning Strategy Support (CLSS): AI and Your Learning (student-facing)
+Information Security: Use artificial intelligence intelligently
+Planning Your Course
+What should I include in my syllabus about the use of generative AI?
+Updated: October 2026
+The University recommends that you include a statement on your syllabus that informs students about your expectations with respect to the use of AI. We have created sample statements for instructors to include in course syllabi and course assignments to help shape the message to students about what AI technology is, or is not, allowed. These statements may be used for both graduate and undergraduate level courses. Note: Some units and divisions may have also developed guidelines for their instructors.
+If you have included syllabus statements in previous offerings of the course, be aware that GenAI technology is advancing very rapidly, and the current state-of-the-art may be more sophisticated compared to when the course was last offered. Check that your syllabus statements still seem appropriate in light of current capabilities, as well as emerging norms or practices within your division or unit, and the needs of your students.
+You may also want to include a statement to the effect that students may be asked to explain their work at a meeting with the instructor. While you can call a student in for such a discussion whether you include a statement to this effect on your syllabus, or not, reiterating this on the syllabus may help remind students that they are responsible for the work they submit for credit.
+View the CTSI webpage, Sample Syllabus Language Regarding Use of Generative AI in Courses , to view sample syllabus statements.
+Can I use generative AI tools for pedagogical purposes in my classroom?
+Updated: October 2026
+Yes. Refer to CTSI’s Teaching and Generative AI site for pedagogical guidance, including examples from U of T instructors of how AI has been both “designed in” and “designed out” of their courses, and an overview of University-supported tools for teaching and learning .
+Given the state of AI technology, and specifically large language models, traditional assignments may no longer be effective for assessing student learning. If you have been teaching during the last three years, this may already be obvious. Also, increasingly, students in many fields are expected to have some understanding of how to work with AI as they move into the next stage of their career and education. For these reasons, we recommend rethinking assignments if they are no longer working for the classes you teach. The Teaching and Learning Centres can help you with this process, as can your colleagues who are experimenting with new ways to approach teaching and assessment.
+Can I use generative AI tools outside of U of T’s AI Kitchen, including ones that I am developing myself or that my students suggest we use?
+Updated: October 2026
+Refer to CTSI’s Generative AI Tools page for key considerations regarding use of AI tools outside of the AI Kitchen.
+Designing Assessments
+Are students permitted to use AI tools to complete assessments?
+Updated: October 2026
+The University expects students to complete assignments on their own, without any outside assistance, unless otherwise specified. However, for the purposes of transparency and clarity for students, instructors are strongly encouraged to specify what tools may be used, if any, in completing assessments in their courses. Written assignment instructions should indicate what types of tools are permitted; vague references to not using ‘the internet’ will generally not suffice.
+If you are permitting, or even encouraging, students to use generative AI tools for developing their assignments, be explicit about this on the syllabus. Consider what tools and what use is acceptable. Can students use it for critiquing their work? For editing? For creating an outline? For summarizing sources? For searching the literature? You may also want to ask students to reflect on how they used the tools to improve their writing/learning process.
+The University has created sample language that instructors may include in their course syllabi to clarify for students if the use of generative AI tools for completing course work is acceptable, or not, and why. We also encourage instructors to include information on assignment instructions to explicitly indicate whether the use of generative AI is acceptable or not.
+If an instructor indicates that use of AI tools is not permitted on an assessment, and a student is later found to have used such a tool in a manner that was not permitted, the instructor should meet with the student as the first step of a process under the Code of Behaviour on Academic Matters .
+View the CTSI webpage, Sample Syllabus Language Regarding Use of Generative AI in Courses , to view sample syllabus statements.
+How can I prevent students from using generative AI on my assignments?
+Updated: October 2026
+Talk to students about your expectations for generative AI use, and any limitations you have established in your course policies. Describe how you understand the impact of generative AI on particular learning outcomes and, if you have set limits, your rationale for setting limitations on its use. Let students know clearly, both verbally and in assignment instructions, what tools may or may not be used to complete the assignment. Advise students of the limitations of the technology, and its propensity to generate sometimes erroneous and/or sub-par content. You might also show students what AI produces when responding to an assignment prompt, and how it differs from your expectations of quality work.
+Increasingly, prevention and detection of AI use may not be feasible. It is important that instructors consider how students may use AI tools to ensure that assessments continue to provide meaningful checkpoints on student learning.
+Visit the Centre for Teaching Support & Innovation’s webpage, Teaching and Generative AI , for course and assessment design considerations, including examples from U of T instructors of how AI has been both “designed in” and “designed out” of their courses
+Would the University classify use of generative AI systems as an academic offence?
+Updated: October 2026
+Beyond use of GenAI tools as a general learning aid (see “Are students permitted to use AI tools as a learning aid?”), if an instructor specified that no outside assistance was permitted on an assignment, the University would typically consider a student’s use of generative AI to be use of an “unauthorized aid” under the Code of Behaviour on Academic Matters . Instructors should keep in mind that students might receive a range of instructions across different courses about what constitutes appropriate use of AI within each course. We therefore encourage all instructors to be very transparent and clear as to whether, and in what ways, use of AI is permitted on any given assessment.
+View the CTSI webpage, Sample Syllabus Language Regarding Use of Generative AI in Courses , to view sample syllabus statements.
+How can I tell if a student used a generative AI system on my assignment? Can I or should I use an AI-detection program?
+Updated: October 2026
+The University does not support the use of AI-detection software programs on student work. None of these software programs have been found to be sufficiently reliable, and they are known to incorrectly flag instances of AI use in human-written content. Detection tools often use metrics like sentence complexity, vocabulary richness, and syntactic variety to estimate whether text was likely written by a human or AI. If writing is too simple or too uniform, or unusually polished with a lack of variation, it may cause a detector to flag the work as AI-generated. Though detectors are becoming more reliable at detecting purely AI-generated text from a single LLM, they are far less reliable when the output has passed through multiple LLMs, “humanizer” bots, or is a combination of LLM and human writing.
+In addition, sharing your students’ work (i.e., their intellectual property) with these software programs without their permission also raises a range of privacy and ethical concerns.
+However, instructors are encouraged to continue to use their traditional methods for detection of potential academic misconduct, including meeting with a student to discuss their work in person, using short in-person assessments that ask students to expand on the ideas in their out-of-class assignments, and so on.
+If a student is permitted to use generative AI on my assignment, how should they cite it?
+Reviewed: October 2026
+Students and faculty can refer to the U of T Libraries Citation Guide for Artificial Intelligence Generative Tools , which provides guidance on how to cite generative AI use in MLA, APA and Chicago Style.
+Can generative AI systems respond to multiple-choice or short answer questions?
+Reviewed: October 2026
+Yes. If you use multiple-choice quizzes/tests, assume that generative AI systems will be able to answer the questions unless they pertain to the specifics of a classroom discussion, the content of which cannot be found on the internet. Some instructors may wish to test the capability of generative AI systems by using their multiple-choice/short answer assessments as prompts, and reviewing responses from a variety of tools (e.g., ChatGPT, Microsoft Copilot, Gemini, Perplexity, Poe Assistant, etc.).
+Are there guidelines for the use of generative AI for graduate students writing theses?
+Reviewed: October 2026
+The School of Graduate Studies (SGS) has posted Guidance on the Appropriate Use of Generative Artificial Intelligence in Graduate Theses which will be of interest to graduate students, supervisors, supervisory committee members, Graduate Chairs and Graduate Units.
+Student Use of Generative AI
+What are some of the generative AI tools my students might be using?
+Updated: October 2026
+There is a growing number of tools. ChatGPT, Google Gemini, and Claude are just a few of the popular conversational AI tools that allow students to interact with large language models (LLMs). In addition, there are a large number of tools specifically designed for coding, such as Cursor and Github Copilot. LLMs can also be downloaded and used on personal computers, e.g., LLaMa.
+Other text, image, video or code generation or editing capabilities might be embedded within other software or systems (e.g. Grammarly, Google AI overviews, photo editing software, AI literature search tools , etc.). Users may not even be aware that they are interacting with generative AI when using these embedded capabilities.
+It is also worth noting that there are a variety of products (online and mobile apps) that have popped up which use GPT, Gemini or other AI models and require paid subscriptions. Some add additional features such as editing tools and templates. However, there are others that do nothing more than the free version but are meant to fool people into paying for a service that is currently free.
+Are students permitted to use AI tools as a learning aid?
+Updated: October 2026
+Undergraduate and graduate students may use GenAI tools as learning aids, for example, to summarize information or test their understanding of a topic. These tools should be used in a manner similar to consulting library books, online sources, peers, or a tutor. Such uses are generally acceptable even if an instructor has stated that AI tools are not otherwise permitted in the course. These uses typically do not need to be cited or disclosed.
+However, if students use information from GenAI tools that would normally require citation (e.g., quoting, paraphrasing, or reproducing text or ideas), they must cite their use according to guidelines provided by U of T Libraries or as directed by their instructor. Students should be aware of the limitations of GenAI tools, including the potential for generating inaccurate or biased information, and must adhere to copyright and intellectual property guidelines .
+Can students use generative AI to generate study and learning aids derived from course materials?
+Updated: October 2026
+Students may use AI tools to generate learning aids (e.g., quizzes, flashcards, summaries) as long as they comply with copyright and intellectual property guidelines .
+As a general rule, students should not upload course materials into GenAI systems, because some AI tools use uploaded materials to train their models. Students may violate copyright laws if they submit materials to third-party tools without owning the IP or copyright. Course materials developed by instructors (e.g., syllabus, lecture notes, slides) are their intellectual property, and course texts (e.g., textbooks, readings) are likely copyrighted.
+However, students can use the institutionally-approved version of Microsoft Copilot or other tools in the AI Kitchen to generate study and learning aids, because of the data protection offered through these tools .
+Consider sharing the Centre for Learning Strategy Support’s (CLSS) AI and Your Learning page with your students, which provides resources on how to use AI responsibly and effectively in course work.
+How can I help students develop AI literacy?
+Updated: October 2026
+We encourage you to consider making use of the modules on AI literacy for students that were developed by Digital Learning Innovation, Information Technology Services: Open Educational Resources for AI literacy . These modules, which were developed in collaboration with faculty at U of T, can be customized or used as-is. They are designed to be used in a Quercus course website, or downloaded for use in PowerPoint or Word documents.
+Using AI as an Instructor
+As an instructor, can I use generative AI to generate content for my courses?
+Reviewed: October 2026
+GenAI tools may assist instructors in developing or updating course materials.
+Instructors who make substantive use of these tools are encouraged to acknowledge this in their syllabus, or course documents, similar to how they would acknowledge materials borrowed or adapted from a colleague. This serves as a model for students regarding the expected use of GenAI tools.
+Note that copyright ownership of outputs produced by generative AI is currently unsettled in law. Instructors considering using these tools should:
+Understand that while they can create content with these tools, they may not own or hold copyright over the generated works.
+Avoid inputting confidential information or intellectual property they do not have rights to use (e.g., student work or questions without permission). If entered into an unprotected tool, the content may become part of the tool’s training set. If entered into a protected tool, such as the U of T Microsoft Copilot or ChatGPT Edu tools, professional etiquette dictates asking permission from the owner before using the content in this way.
+Review each tool’s terms of service, which govern the use and ownership of inputs and outputs. Note that if the tool is not licensed by the University, these terms can change without notice.
+For more information, refer to U of T Libraries’ Generative AI tools and Copyright Considerations .
+Can I use generative AI tools to assess (i.e., grade) student work?
+Updated: June 18, 2025
+Please note that the instructor is ultimately responsible for ensuring the grade accurately reflects the quality of the student’s work, regardless of the tools used. The University asks that you not submit student work to any third-party software system for grading, or any other purpose, unless the software is approved by the University. A completed assignment, or any student work, is the student’s intellectual property (IP), and should be treated with care.
+The University currently has several licensed software tools available for facilitating grading, such as SpeedGrader and Crowdmark. These systems safeguard the student’s IP while also supporting the grading process. In the future these types of systems may include AI-powered grading assistance. If instructors use generative AI to support them in providing formative feedback, instructors are responsible for structuring and reviewing the feedback provided to ensure that it follows effective practices for high-quality formative feedback by providing feedback that is timely, constructive, and appropriate in volume.
+TAs must consult with the course instructor before using generative AI to assess or provide feedback on student work.
+This is an area that is evolving quickly, and divisions at the University may be considering new rules as practices and tools emerge. Therefore, we recommend that you talk with your Chair, Director, or the appropriate Vice Dean before implementing AI into your grading processes.

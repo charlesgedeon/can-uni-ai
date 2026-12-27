@@ -1,0 +1,76 @@
+URL: https://www.uvic.ca/research-innovation/strategic-initiatives/gen-ai-in-research/index.php
+Final URL: https://www.uvic.ca/research-innovation/strategic-initiatives/gen-ai-in-research/index.php
+Title: AI at VPRI - University of Victoria
+Fetched: 2026-12-27
+
+Home
+Research & innovation
+Strategic initiatives
+AI and research at UVic
+AI and research at UVic
+Current initiatives and support
+Resources
+Guidelines for using generative AI in research
+Authorship & accountability
+Transparency
+Data security & confidentiality
+Avoiding harm
+Embracing curiosity & change
+Statements & Guidelines
+Microsoft 365 Copilot
+Feedback
+AI is having a transformative impact on research across many disciplines. The Office of the Vice-President of Research and Innovation (VPRI) is here to support UVic faculty and researchers as they explore the potential of these new tools while appropriately assessing and managing their risks.
+Current initiatives and support
+AI Pathfinders
+The AI Pathfinders are a small group of UVic researchers appointed by the Associate Vice-President Research to help the university respond to the fast-moving changes AI is bringing to research. They run sessions to help researchers use AI responsibly and effectively, watch for emerging risks and opportunities, and advise university leaders. With a mandate to anticipate future trends and impacts, the Pathfinders help ensure that UVic's approach to AI stays proactive and coherent across research and teaching.
+Members
+VPRI is grateful to the following individuals for contributing their expertise to this group:
+Falk Herwig , Professor of Physics and Astronomy and Director of the Astronomy Research Centre
+Michael Litchfield , Director of the Business Law Clinic, Faculty of Law, and Director of the AI Risk and Regulation Lab
+Sam Liu , Associate Professor, School of Exercise Science, Physical and Health Education
+Regan Mandryk , Professor, Department of Computer Science and Canada Research Chair in Digital Games and Immersive Social Technologies
+Homayoun Najjaran , Professor, Department of Mechanical Engineering and Director of the Advanced Control and Intelligent Systems Lab.
+Margaret-Anne Storey , Professor, Department of Computer Science and Canada Research Chair in Human and Social Aspects of Software Engineering.
+Belaid Moa , Adjunct Faculty & Senior Advanced Research Computing Specialist, University Systems
+New members are welcome, please email Fraser Hof.
+AI Fridays
+AI Fridays are a recurring, cross-disciplinary forum where UVic researchers share real experiences using AI in their work. Sessions are informal, practitioner-led, and open to all disciplines and career stages — from first-time users to advanced practitioners. Come ready to share whatever weird workflow has been working for you, absorb a few fresh ideas from the group, and embrace the fact that we’re all just figuring this out as we go.
+Search the Libraries event calander for the lastest session details
+Resources
+AI Tools for Research
+Interested in finding out what tools might be able to accelerate your research? Check out our registry of Ai tools for research , updated weekly.
+UVic LibGuides
+Scholarly Use of AI tools
+Prompt Engineering for GenAI - Beginner-Level Course
+Prompt Design for Beginners
+Workshops & Seminars
+Generative AI Workshop Pathway
+Generative AI for Student Research
+Media Practice Workshop - Authority in the Age of Al-Generated Images
+Guidelines for using generative AI in research
+UVic's guidelines for the use of generative AI in research were developed in consultation with researchers and technology experts across campus. UVic also endorses the Tri-agency Guidelines on the use of AI in research grant proposals .
+Authorship & accountability
+A work’s human author(s) or creators remain fully accountable for its contents , regardless of whether that content was generated in whole or in part though generative AI technologies. Many tools based on generative AI are prone to ‘hallucinate’, i.e. to fabricate or invent untrue facts or sources, or misattribute statements to real sources. It is entirely incumbent on the researchers using these tools to ensure the validity, accuracy, and truthfulness of their work, regardless of the tools or resources used in its development. This principle applies to all research works and documents, from project proposals and grant applications to finished manuscripts and everything in between.
+Transparency
+Researchers should embrace full transparency when it comes to communicating the role of these technologies in their work. Such transparency is in accordance with the norms of scientific reproducibility, rigour, and openness. It is the responsibility of all authors to review, understand, and adhere to the specific requirements of academic publishers, editorial boards, and journals in this regard, and OVPRI and UVic Libraries will support researchers in this requirement. Some referencing styles like MLA and Chicago have developed initial recommendations as to how to appropriately cite generative AI tools , but citation standards are evolving. It is incumbent on researchers to ensure they are following the most recent guidance. Best practices require full transparency about what tool or tools have been used, and when and how they have been used. Researchers should also disclose known limitations or biases associated with such tools. Finally, researchers should consider the transparency of generative AI tools themselves, including their openness about their training data and methods, before adopting them in their work.
+Data security & confidentiality
+Researchers are responsible for understanding the full implications of these tools for data security and confidentiality . Material uploaded into generative AI tools may not have adequate privacy protections and in some cases may be used for other purposes, including the training of new models. With few exceptions, this means that no personal information or private or confidential research data should be uploaded into these tools . Doing so may violate UVic’s Protection of Privacy Policy or the UVic Information Security Policy . Due to such concerns, the Tri-agency Guidelines on the use of artificial intelligence in the development and review of research grant proposals prohibit the use generative AI tools in the evaluation of grant proposals. Reviewers should confer with Tri-agency staff if they have questions. Within UVic, researchers are encouraged to contact UVic Systems or OVPRI with questions about the security implications for specific tools. Access to tools deemed high risk may be restricted on UVic devices (see UVic’s statement on restricting the use of DeepSeek ). Researchers should also be aware that uploading published material, including their own publications, to generative AI tools may be found to infringe on copyright protections, though the current legal framework governing such cases in Canada is unclear.
+Avoiding harm
+The use of generative AI can introduce significant risks. Therefore, before integrating such tools into their work, researchers are encouraged to thoroughly and systematically assess these risks. One such risk is the introduction of bias. Many AI tools are prone to systemic biases arising from their underlying data. Such biases must not be allowed to further reinforce and entrench themselves through the uncritical adoption of these tools. Judgements about research quality and impact, or the suitability of research candidates for any position, remain best left to an appropriate selection of peers. The use of generative AI tools is inappropriate in the context of most research assessment . Generative AI may also pose unique risks in the context of Indigenous research given a lack of attention to other knowledge systems and world views. The use of AI in research also carries significant resource and environmental impacts. Researchers are encouraged to be mindful of this as they explore potential advantages and disadvantages of these tools for supporting their research and avoid frivolous or excessive use.
+Embracing curiosity & change
+The risks and limitations of generative AI are real and they warrant care. But their potential to spark and accelerate discovery is also real. UVic and OVPRI are committed to supporting researchers as they explore these opportunities . Additional education and training opportunities will be developed by UVic Libraries, University Systems, and other campus partners. New information and resources related to using AI tools for research will be provided as they become available. Generative AI tools developed specifically to support research will be assessed and evaluated, and institutional subscriptions to such tools will be investigated. OVPRI will also sponsor a series of open dialogues in the coming months to encourage interdisciplinary exploration of the issues and implications for research arising from these tools. In the spirit of UVic’s Strategic Plan and X̣əčiŋəɫn̓əw̓əl | XEĆIṈEȽNEUEL , we must be bold enough to embrace a culture of change and transformation while building on a foundation of responsibility and trust.
+Statements & Guidelines
+Related UVic statements and guidelines
+UVic’s Generative Artificial Intelligence (GenAI) Position Statement
+UVic Statement on Restricting the use of DeepSeek
+Other resources
+Indigenous AI
+COPE position statement
+European Commission: Living guidelines on the responsible use of generative AI in research
+Canadian Centre for Cyber Security on Generative AI Risks
+Microsoft 365 Copilot
+Faculty and researchers should consider the advantages of using Microsoft Copilot relative to other generative AI tools in situations where there may be concerns about data security. Microsoft 365 Enterprise Copilot has been approved for use by the UVic Privacy Office and safeguards user data by adhering to stringent privacy and security standards. While logged into your UVic M365 account, it ensures that any information you input, retrieve, or generate remains within UVic’s Microsoft 365 service boundary, aligning with existing commitments such as the General Data Protection Regulation (GDPR) and the European Union (EU) Data Boundary. Copilot accesses only the data you have permission to view, utilizing Microsoft Graph to provide relevant responses without using your data to train its foundational large language models. Additionally, it employs multiple protections to block harmful content and detect protected material. For more information, see: Data, Privacy, and Security for Microsoft 365 Copilot
+Researchers who wish to use other AI services are encouraged to engage the UVic Privacy Office to ensure they meet all regulatory requirements.
+Feedback
+We welcome feedback on Ai at UVic from the UVic research community. Please share any suggestions you have using the form below.
+Feedback form

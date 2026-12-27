@@ -1,0 +1,73 @@
+URL: https://guides.biblio.polymtl.ca/ia/base
+Final URL: https://guides.biblio.polymtl.ca/ia/base
+Title: Notions de base - Intelligence artificielle générative en milieu universitaire - Guides (français) at Polytechnique Montréal
+Fetched: 2026-12-27
+
+Notions de base - Intelligence artificielle générative en milieu universitaire - Guides (français) at Polytechnique Montréal
+Aller au contenu principal
+Rechercher dans ce guide
+Rechercher
+Intelligence artificielle générative en milieu universitaire
+Vous trouverez dans ce guide des ressources de base sur le sujet de l'intelligence artificielle
+Accueil
+Notions de base
+Outils
+Usages et bonnes pratiques
+Utilisations pédagogiques
+Limites et enjeux
+Éthique et intégrité académique
+Livres et autres ressources
+Tout savoir de l'IA générative en 17 minutes !
+Henrik Kniberg, janvier 2024.
+(Traduction automatique via : Paramètres de la vidéo YouTube > Sous-titres : anglais > Traduire automatiquement > Choisir la langue)
+Taxonomie de l'IA
+Principes généraux
+Les grands modèles de langage (Large Language Model - LLM ) sont un type de programme d'intelligence artificielle, dite générative , basé sur des techniques d' apprentissage automatique . C'est cette technologie qui a permis le développement d' agents conversationnels , comme ChatGPT.
+Ce sont des outils qui sont programmés pour produire des textes, des images, des sons à partir de commandes textuelles, en langage naturel . Entrainés à partir de millions de données textuelles, ils ont "appris" à reconnaitre des liens sémantiques et des schémas linguistiques qui leur permettent de "prédire" ou de "deviner" du contenu sur un modèle probabiliste .
+Autrement dit, il est important de savoir que ces outils ...
+... ne sont PAS des systèmes d'information , et ne sont donc pas conçus pour chercher et obtenir de l'information factuelle : préférez encore votre moteur de recherche habituel pour cela .
+... ne sont PAS performants pour mener des recherches bibliographiques pour un travail académique : préférez encore les bases de données bibliographiques proposées par la Bibliothèque et Google Scholar pour cela .
+... ne sont PAS en mesure de fournir des conseils avisés et sécuritaires dans les domaines de la santé, des finances ou de la justice, notamment.
+Mais alors ces outils ont-ils une utilité en contexte académique ?
+Si oui, quelle est-elle ? Et comment en faire le meilleur usage ?
+L'IA générative, et notamment les agents conversationnels peuvent être très utiles, lorsqu'il s'agit de faire des choses créatives avec du texte (par opposition à de la recherche d'informations factuelles).
+Plus précisément, voici une liste non exhaustive de types d' usages courants :
+&bull; Générer des idées . Par exemple, trouver des idées de sujets d'étude dans un domaine, suggérer des mots-clés sur un sujet donné, etc.;
+&bull; Se faire une première idée d'un sujet ;
+&bull; Résumer des informations, un texte ;
+&bull; Expliquer simplement une notion ;
+&bull; Aider à l' analyse d'un texte ;
+&bull; Définir des termes non compris ;
+&bull; Aider à l'écriture : faire une ébauche de texte, corriger la langue, traduire, etc.;
+&bull; Suggérer une méthodologie, une organisation ou structuration des idées ;
+&bull; Aider à écrire ou déboguer du code informatique, etc.
+NOUVEAU !
+Novembre 2025 : L'ordre des Ingénieur du Québec diffuse des lignes directrices pour l'IA et la pratique du génie : GUIDE DE PRATIQUE PROFESSIONNELLE
+Pour aller plus loin ...
+Exploration rapide de l'IAG
+"Concordia et McGill ont donc préparé neuf courts micromodules en ligne qui forment le projet GenAI Quickstart: Foundations for Faculty . Les micromodules présentent des sujets, des questions et des cas d’utilisation courants adaptés aux besoins et aux préoccupations des personnes enseignantes" ( source ).
+Une intelligence artificielle bien réelle : les termes de l'IA (OQLF) : vocabulaire bilingue de 85 concepts liés à l’intelligence artificielle.
+Dernière mise à jour: Dec 15, 2026 1:45 PM
+URL: https://guides.biblio.polymtl.ca/ia
+Imprimer
+Se connecter à LibApps
+Sujets: Aide à la rédaction
+Éducation
+Génie logiciel
+Sciences et génie
+Sauf indications contraires, le contenu de ce guide créé par la Bibliothèque de Polytechnique Montréal est sous licence CC BY 4.0
+Suivez la Bibliothèque sur...
+
+2500, chemin de Polytechnique
+Montréal (Québec)
+H3T 1J4
+(514) 340-4711
+Suivez-nous!
+
+
+
+
+Faire un don
+Lire cette page sur votre appareil mobile
+Posez une question
+à notre équipe

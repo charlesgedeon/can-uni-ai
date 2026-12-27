@@ -1,0 +1,86 @@
+URL: https://www.enseigner.ulaval.ca/numerique-et-ia/intelligence-artificielle/ia-ressources-et-outils/modalites-dutilisation-de-lia-dans-les-evaluations
+Final URL: https://www.enseigner.ulaval.ca/numerique-et-ia/intelligence-artificielle/ia-ressources-et-outils/modalites-dutilisation-de-lia-dans-les-evaluations
+Title: Modalités d'utilisation de l’IA dans les évaluations | Enseigner | Université Laval
+Fetched: 2026-12-27
+
+Enseigner
+Numérique et IA
+Intelligence artificielle
+IA - Ressources et outils
+Modalités d'utilisation de l’IA dans les évaluations
+Comment déterminer un niveau d'autorisation?
+Pour vous aider à déterminer un niveau d’autorisation d’utilisation de l’IA dans vos évaluations et les modalités d’utilisation envisagées, des exemples de précisions et de restrictions vous sont fournis pour chaque niveau d'autorisation.
+Attention: Il est possible qu’une position concernant l'utilisation de l'IA ait déjà été adoptée au sein de votre faculté ou de votre unité. Nous vous invitons à vérifier le tout et à en tenir compte au moment de choisir un niveau d’autorisation, afin d’assurer un message cohérent et clair dans votre site de cours.
+Niveaux d'autorisation
+Tout ouvrir
+Tout fermer
+À déterminer
+Il est possible qu’une position concernant l'utilisation de l'IA ait déjà été adoptée au sein de votre faculté ou de votre unité. Nous vous invitons à vérifier le tout et à en tenir compte au moment de choisir un niveau d’autorisation, le cas échéant, afin d’assurer un message cohérent et clair dans votre site de cours.
+Il est possible que votre position concernant les modalités d’utilisation de systèmes d’IA dans les évaluations ne soit pas encore définitive au moment de publier le plan de cours. Vous pourriez souhaiter en discuter avec le groupe lors de la première séance de cours ou attendre quelques semaines pour ajuster votre position. Si les modalités d’utilisation de l’IA seront explicitées ultérieurement, nous vous encourageons à communiquer cette information dans le plan de cours, à l’expliquer aux personnes étudiantes et à indiquer à quel moment des précisions leur seront communiquées.
+Voici quelques exemples de précisions que vous pourriez ajouter dans les consignes de vos évaluations lorsque vous n’avez pas encore déterminé les modalités d’utilisation des systèmes d’IA dans celles-ci:
+«Les modalités d’utilisation de systèmes d’IA seront précisées lors de la première séance de cours.»
+«Les modalités d’utilisation de systèmes d’IA seront précisées 4 semaines avant la remise de l’évaluation intitulée Projet final.»
+Non autorisée
+Si vous n’autorisez pas l’utilisation de systèmes d’IA, nous vous encourageons à préciser les raisons qui expliquent cette position. Par ailleurs, ce niveau d’autorisation est principalement applicable lors d’évaluations en présence.
+Voici des exemples de précisions, que vous pouvez ajuster à votre contexte:
+«L’utilisation de systèmes d’IA n’est pas autorisée dans cette évaluation, car elle nuirait à l’évaluation de votre réelle atteinte des objectifs du cours.»
+«Votre compréhension des fondements théoriques de la discipline étant nécessaire pour les prochaines activités d’apprentissage du cours, cette évaluation doit se faire sans aide extérieure (incluant les systèmes d’IA), afin de pouvoir la valider adéquatement.»
+Autorisée avec restrictions
+Ce niveau d’autorisation exige de déterminer clairement les précisions et les restrictions à fournir dans les consignes. Plus ces informations sont claires et détaillées, plus les étudiantes et les étudiants sont en mesure de les respecter ou de vous questionner à ce sujet si un doute subsiste. Le risque d’infractions relatives aux études en vertu du Règlement disciplinaire à l’intention des personnes étudiantes de l’Université Laval , notamment l’aide non autorisée ou le plagiat, est ainsi diminué.
+À noter que plusieurs restrictions pourraient être présentes pour une même évaluation.
+Les restrictions à l’utilisation de systèmes d’IA peuvent concerner plusieurs éléments: les types d’usage permis ou les étapes du travail où ces systèmes sont permis, les fonctionnalités permises ou des précisions concernant les systèmes d’IA permis, les limitations concernant la génération de contenu, etc.
+Types d’usages permis ou étapes du travail où les systèmes d’IA sont permis
+Matériel de préparation à l’évaluation (fiches d’étude, guide de révision, questions préparatoires, etc.)
+Exécution de l’évaluation (examen, questionnaire, présentation, etc.)
+Idéation/tempête d’idées (choix d’un sujet, formulation d’une question de recherche, préparation du plan du travail, etc.)
+Recension d’informations (sources, articles, données, etc.)
+Analyse des informations (comparaison des données, traduction, etc.)
+Soutien à la rédaction (cohérence textuelle, transitions, etc.)
+Soutien à la révision (grammaticale, syntaxique, stylistique, etc.)
+Mise en forme (textuelle, graphiques, images, diagrammes, etc.)
+Choix des systèmes ou fonctionnalités d’IA
+Liste des systèmes d’IA permis (ex : Copilot, Gemini, Elicit, etc.)
+Liste des logiciels avec fonctionnalités d’IA permis (ex : Antidote avec IA)
+Types d’utilisation de contenus générés
+Utilisation telle quelle de contenus textuels générés (si pertinent en fonction de la nature du travail demandé)
+Utilisation d’images, de schémas ou de tableaux générés
+Utilisation de contenus paraphrasés seulement (et non de contenus textuels tels quels)
+Autorisée sans restrictions
+Cette modalité d’utilisation est la plus ouverte et la plus libre. L’appel à la responsabilité et à l’imputabilité des personnes étudiantes est particulièrement important si vous choisissez ce niveau. Pour plus d’informations concernant les points de vigilance à communiquer, consultez la section Autres pratiques pédagogiques à considérer .
+Par ailleurs, lorsque l’utilisation de l’IA est autorisée sans restriction, il est particulièrement important de chercher à limiter le risque de fracture numérique, tant du point de vue des inégalités d'accès aux SIA, des inégalités de compétences dans leur utilisation et des inégalités dans les bénéfices tirés de leur usage, le tout afin d’assurer l’équité du processus d’évaluation.
+Obligatoire
+Dans ce cas de figure, l’utilisation de systèmes d’IA fait partie intégrante de l’évaluation. Il est alors souhaitable de préciser les raisons pour lesquelles l’utilisation de systèmes d’IA est obligatoire, en lien avec les objectifs du cours. Des restrictions peuvent aussi être apportées quant aux utilisations obligatoires (pour des exemples et des pistes de réflexion à ce sujet, consultez la section Utilisation autorisée avec restrictions ).
+Par ailleurs, lorsque l’utilisation de l’IA est obligatoire, il est particulièrement important de chercher à limiter le risque de fracture numérique, tant du point de vue des inégalités d'accès aux SIA, des inégalités de compétences dans leur utilisation et des inégalités dans les bénéfices tirés de leur usage, le tout afin d’assurer l’équité du processus d’évaluation.
+Ressources suggérées
+AI Syllabus Policy Statement (En anglais seulement)
+La professeure Torrey Trust propose une liste d’exemples d’utilisations autorisées et non autorisées de systèmes d’IA dans ses cours. Chacune des utilisations autorisées est accompagnée d’une justification de cette autorisation et de points de vigilance. Les utilisations non autorisées sont elles aussi assorties d’une justification.
+Generative AI Sample Assessment (En anglais seulement)
+L’Université McMaster (Ontario) propose une banque d’activités d’évaluation de niveau universitaire, dans des disciplines variées, intégrant l’utilisation (obligatoire ou non) de systèmes d’IA. Des exemples de grilles d’évaluation, avec ou sans critères spécifiques à l’utilisation de l’IA, sont aussi parfois présents. .
+Pourquoi déterminer les modalités d’utilisation de l’IA?
+Le fait de préciser au plan de cours les modalités d’utilisation des systèmes d’IA est en cohérence avec les Principes directeurs concernant l’intelligence artificielle dans l’enseignement et l’apprentissage , notamment avec le principe 4, Intégrité et transparence.
+Par ailleurs, le Règlement des études stipule que le plan de formation (communément appelé plan de cours) doit contenir une mention relative aux modalités d’utilisation d’outils d’intelligence artificielle.
+Communiquer clairement et précisément les modalités d’utilisation de l’IA dans les évaluations encourage les comportements de l’ordre de l’intégrité intellectuelle et permet de réduire le risque d’infractions relatives aux études.
+Autres pratiques pédagogiques à considérer
+Tout ouvrir
+Tout fermer
+Compréhension de l'IA
+Pour déterminer les modalités d’utilisation de systèmes d’intelligence artificielle (IA) dans vos cours, il importe d’avoir une compréhension suffisante du fonctionnement de ces systèmes. En fonction de votre niveau de connaissance à ce sujet, nous vous encourageons à:
+profiter des activités de formation offertes à l'Université Laval
+consulter cette page et visionner cette capsule pour en savoir plus sur l'IA générative.
+Ressources à proposer aux étudiantes et étudiants
+Lorsque l’utilisation de systèmes d’IA est autorisée ou obligatoire, il importe aussi de considérer le fait que les personnes étudiantes n’ont pas toutes le même niveau de compréhension ou d’aisance avec les systèmes d’IA. Dans cet optique, voici des ressources intéressantes à leur proposer.
+Par ailleurs, nous suggérons de fournir aux personnes étudiantes la procédure de création de compte et de connexion lorsqu'un outil spécifique est exigé dans les consignes d’une évaluation
+Peu importe les modalités d’utilisation de systèmes d’IA dans les évaluations de votre cours, certains conseils à l’attention de la communauté étudiante proposés sur la page L’IA générative dans les études peuvent aussi être rappelés dans le plan de cours.
+Citation et déclaration
+Lorsque l’utilisation de systèmes d’IA est autorisée, il importe de préciser aux personnes étudiantes quelles sont vos exigences en termes de citation ou de déclaration, par exemple:
+Déclaration obligatoire des utilisations faites de l’IA dans l’avant-propos, en annexe, au fil du texte ou durant la présentation orale.
+Document présentant les requêtes utilisées et identifiant les contenus générés (remis en annexe, par exemple).
+Utilisation d’un modèle spécifique de citation (ex: APA).
+Ajout obligatoire d’une IAgraphie en fin de travail (voir à ce sujet la proposition du Bureau du droit d’auteur ).
+Validation des contenus
+Dans tous les cas où l’utilisation de systèmes d’IA est autorisée ou obligatoire, nous vous invitons à inclure dans vos consignes et précisions un appel à la responsabilité des étudiantes et des étudiants lorsqu’elles et ils utilisent des contenus générés (texte, images, etc.). Cet appel à la responsabilité pourrait être rédigé ainsi:
+La responsabilité des contenus générés par l’IA et intégrés dans un travail (validité des informations, responsabilité légale et éthique) revient systématiquement à la personne utilisatrice. Celle-ci doit être en mesure de valider les contenus générés et de les corriger, le cas échéant, puisqu’elle seule en est imputable, les systèmes d’IA n’ayant pas de personnalité juridique. […] À noter que produire des données, des faits ou des informations inventées constitue une infraction au Règlement disciplinaire à l’intention des personnes étudiantes de l’Université Laval .
+Tenue d’un journal de bord
+En fonction du type d’évaluation (dissertation, projet de recherche, rapport de laboratoire, etc.), il peut être intéressant de suggérer aux personnes étudiantes de documenter leur utilisation de systèmes d’IA, en insistant sur l’importance de toujours être en mesure de justifier cette utilisation. Cela leur permet aussi de garantir la traçabilité des contenus de leur production.
+La Faculté des études supérieures et postdoctorales propose un modèle de journal de bord dont les personnes étudiantes peuvent s’inspirer.
+Dernière mise à jour: 2026-08-14
