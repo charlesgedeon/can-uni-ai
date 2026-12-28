@@ -1,7 +1,7 @@
 URL: https://www.polymtl.ca/siag/ajuster-les-evaluations-pour-tenir-compte-des-siag
 Final URL: https://www.polymtl.ca/siag/ajuster-les-evaluations-pour-tenir-compte-des-siag
 Title: Ajuster les évaluations pour tenir compte des SIAG | Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques
-Fetched: 2026-12-27
+Fetched: 2026-12-28
 
 Testez vos questions d’examen et tâches d’évaluations dans les SIAG. Par exemple, testez une question à choix multiple, une question à développement, testez une question d’examen de synthèse, demandez-lui de vous fournir un résumé d’un article et une critique de cet article, demandez-lui de créer du code, de rédiger un rapport, de créer un tableau de données formatées, etc.
 Demandez à l’outil de vous suggérer des idées pour vos questions d’examen, des réponses à ces questions d’examen.

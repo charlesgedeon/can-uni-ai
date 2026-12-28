@@ -1,7 +1,7 @@
 URL: https://www.ucalgary.ca/legal-services/access-information-privacy/protection-privacy/use-ai-and-automated-systems
 Final URL: https://www.ucalgary.ca/legal-services/access-information-privacy/protection-privacy/use-ai-and-automated-systems
 Title: Use of AI and Automated Systems | University Legal Services | University of Calgary
-Fetched: 2026-12-27
+Fetched: 2026-12-28
 
 Use of AI and Automated Systems
 UCalgary's Information Security Classification Standard establishes the requirements for the acceptable use of automated systems (including artificial intelligence tools and other automated software systems) where personal information is input to generate content or make decisions, recommendations or predictions. It is important that automated systems/AI tools are used ethically and in accordance with UCalgary's institutional policies and ethical guidelines.

@@ -1,0 +1,67 @@
+URL: https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning
+Final URL: https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning
+Title: Using generative AI in teaching and learning | Teaching and Learning Knowledge Base
+Fetched: 2026-12-28
+
+Breadcrumbs
+Course planning
+On this Page
+Using generative AI in teaching and learning
+No McGill policies or guidelines require or recommend that instructors use generative AI (gen AI). Teaching and Academic Programs (TAP) provides resources and support to instructors who seek to integrate gen AI into their teaching practices and to instructors who wish to think through the implications of gen AI for teaching and learning. Any use or non-use of gen AI should align with course learning outcomes.
+Read more about McGill’s recommendations for the use of generative AI (select “Generative AI recommendations” tab) (presented by the Subcommittee on Teaching and Learning AI Working Group and approved by the Academic Policy Committee).
+Consult examples of how McGill instructors have incorporated statements on the use of gen AI in their course outlines .
+What is generative AI?
+Generative AI (gen AI) is a type of artificial intelligence that uses machine learning to create new media including text, images, audio, and video.
+Gen AI tools are built upon large language models ( LLM ) that have been trained on enormous sets of information (“corpora”) and are designed to respond to a user’s prompts with well-structured output. They are focused on predictive text (i.e., the most likely word to follow a previous word) and can generate media based on patterns or styles in existing datasets. Though gen AI tools are constantly improving, it is important to critically examine the tools’ output .
+Microsoft Copilot is an AI tool integrated into Microsoft Edge (and accessible from other browsers) and is included as an Office 365 app. A secure version of Microsoft Copilot has been approved for use at McGill. Read more about using Copilot at McGill.
+Back to top
+How can generative AI be used in teaching and learning?
+Instructors’ use of gen AI tools in preparation for teaching and in the classroom can take any number of forms. For example, instructors can use gen AI to:
+identify whether any required information is missing from their course outline, based on a comparison to the course outline template and guide
+summarize common learning outcomes from similar courses at other universities (for example, if teaching a course for the first time), and consider this information when developing learning outcomes for their course
+draft a lesson plan, given specific learning outcomes
+draft a slide deck (or images or other presentation materials) and then review it for accuracy and refine it as needed
+create sample texts for students to analyze
+generate sample practice questions
+design assessment tasks that are aligned with course learning outcomes
+draft a rubric for an assessment task, based on the assessment task description and the course learning outcomes.
+Some instructors may be interested in using gen AI in their assessment process . Giving the gen AI tool a prompt that is structured using the CRISPE framework [1] can lead to more relevant and useful responses. One version of the framework [2] includes elements of context, role, instructions, style, parameters, and evaluation.
+Strategies also exist for students to use gen AI tools specifically to support their learning . For example, tools can be used to brainstorm ideas, create images to support assignments such as presentations, transfer handwritten notes into computerized text, and summarize documents.
+Back to top
+Reflection questions
+Here are a few reflection questions that instructors can consider when making decisions about gen AI in teaching and learning:
+What pedagogical purpose would gen AI serve in my course, if any, and how would its use support students in achieving the course learning outcomes? Based on my response, with my course learning outcomes in mind, which teaching and learning activities will students and I…
+do without AI?
+do with some AI involvement?
+delegate to AI, and then validate the output? [3]
+How might using gen AI support or interfere with the learning processes I want students to engage in?
+Have I communicated my expectations about gen AI use to students in the course outline and/or in myCourses? Have I explained the rationale behind those expectations?
+What questions can I anticipate from students about the extent to which gen AI is used or permitted in this course? How will I respond?
+How might my decisions about gen AI use affect different students differently, including in terms of equity, accessibility, and access to technology?
+How will I continue to center people in the learning process, fostering relationship-rich classrooms and reaffirming our collective humanity amidst rapid technological changes?
+Learn more:
+6 Tenets of postplagiarism: Writing in the age of artificial intelligence (Teaching and Leadership)
+AI literacy series and generative AI resources for instructors
+AI-generated content in the classroom: Considerations for course design (Illinois State University)
+Artificial Intelligence (UNESCO)
+Better prompting with Copilot - handout
+Bloom’s taxonomy revisited with AI  (Oregon State University)
+Generative AI perspectives and practices from McGill instructors across disciplines  (podcast series)
+McGill Library guide on artificial intelligence (McGill Library)
+Teaching consultations (one-on-one meeting with a TAP staff member)
+Teaching with AI: A practical guide to a new era of human learning (Bowen & Watson, 2024)
+The science of learning meets AI: A practical faculty guide to purposeful integration, student engagement, and ethical practice (Ludwig & Zakrajsek, 2026)
+What is generative AI? (McKinsey)
+Back to top
+References
+[1] Nigh, M. (2024). ChatGPT3 prompt engineering . [GitHub README, archived fork]. GitHub.
+[2] Tech and Trends (2026). The C.R.I.S.P.E. framework: A structured prompt method for better AI outputs . Medium .
+[3] Creasey, T. (2026). The Prosci AI integration framework .
+Back to top
+McGill University is on land which has served and continues to serve as a site of meeting and exchange amongst Indigenous peoples, including the Haudenosaunee and Anishinabeg nations. Teaching and Academic Programs acknowledges and thanks the diverse Indigenous peoples whose footsteps mark this territory on which peoples of the world now gather. This land acknowledgment is shared as a starting point to provide context for further learning and action.
+McLennan Library Building 3415 McTavish Street Suite MS-12 (ground level), Montreal, Quebec H3A 0C8 | mcgill.ca/tap
+Pagination
+Previous Page
+Consult discipline-specific Indigenous resources
+Next Page
+AI literacy and critical thinking

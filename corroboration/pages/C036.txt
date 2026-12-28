@@ -1,7 +1,7 @@
 URL: https://uwaterloo.ca/current-graduate-students/academics/governing-rules-and-regulations/generative-artificial-intelligence-genai-guidance-graduate
 Final URL: https://uwaterloo.ca/current-graduate-students/academics/governing-rules-and-regulations/generative-artificial-intelligence-genai-guidance-graduate
 Title: Generative artificial intelligence (GenAI) guidance for graduate students and supervisors | Current Graduate Students | University of Waterloo
-Fetched: 2026-12-27
+Fetched: 2026-12-28
 
 Generative artificial intelligence (GenAI) guidance for graduate students and supervisors
 Generative artificial intelligence (GenAI) uses algorithms and large language models (LLMs) or other methods to generate text, images, music, or code that resembles the work of a human. GenAI can be a useful learning tool in graduate research and writing, when used to help develop thoughts and ideas on thesis topics and data analysis, as well as drafting, generating, debugging, and documenting code. GenAI can also help with accessibility by supporting students with disabilities through assistive writing tools.

@@ -1,7 +1,7 @@
 URL: https://www.polymtl.ca/siag/personnes-etudiantes
 Final URL: https://www.polymtl.ca/siag/personnes-etudiantes
 Title: Personnes étudiantes | Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques
-Fetched: 2026-12-27
+Fetched: 2026-12-28
 
 Le guide Intelligence artificielle en milieu universitaire sur les systèmes d'intelligence artificielle générative a été réalisé en partenariat avec le Service de la bibliothèque, le Bureau d'appui et d'innovation pédagogique de Polytechnique Montréal (BAIP) ainsi que le Comité du CONSAC (Conseil académique).
 Il vous propose d'étudier les différentes facettes et les principaux enjeux de l'intelligence artificielle générative, principalement en milieu universitaire.

@@ -1,7 +1,7 @@
 URL: https://www.mun.ca/cio/it-services/artificial-intelligence/guidance-for-genai-usage-/
 Final URL: https://www.mun.ca/cio/it-services/artificial-intelligence/guidance-for-genai-usage-/
 Title: Guidance for GenAI Usage | Office of the Chief Information Officer | Memorial University of Newfoundland
-Fetched: 2026-12-27
+Fetched: 2026-12-28
 
 Artificial intelligence (AI) offers significant opportunities to enhance administrative processes and create efficiencies in the way we work. The innovative use of generative AI can better support the mission and business operations of the university. Members of the Memorial community should consider security, privacy, risk, responsibility and ethics in the use of AI. This guidance aims to provide a framework for the responsible and ethical use of AI. Important tips to remember include:
 AI is a powerful technology that can transform the way we work.
