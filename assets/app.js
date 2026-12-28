@@ -32,9 +32,11 @@ function setData(data) {
     .sort((a, b) => fold(a.n).localeCompare(fold(b.n)));
   BY_NAME = Object.fromEntries(INSTS.map(i => [fold(i.n), i]));
   BY_SLUG = Object.fromEntries(INSTS.map(i => [i.s, i]));
+  const placeKey = r => [r.Institution, r.Tag, r.URL].join("|");
+  const places = Object.fromEntries((data.places || []).map(r => [placeKey(r), r.Where]));
   EV = (data.tags || []).filter(r => /^yes$/i.test(r.Value || "") && BY_NAME[fold(r.Institution)])
     .map(r => ({ i: BY_NAME[fold(r.Institution)].n, t: r.Tag, q: clip(r["Evidence (quote)"] || ""), u: r.URL,
-      sm: /sample/i.test(r.Source || ""), from: r["Sample from"] || "" }));
+      sm: /sample/i.test(r.Source || ""), from: r["Sample from"] || "", at: places[placeKey(r)] || "" }));
   TAGGED = new Set((data.tags || []).map(r => BY_NAME[fold(r.Institution)]?.n).filter(Boolean));
   PUBLISHED = INSTS.filter(i => i.d.length || TAGGED.has(i.n));
   const marks = {};
@@ -103,6 +105,8 @@ const dayMonthYear = d => { const t = new Date(d + "T12:00:00"); return isNaN(t)
    tags.csv marks it in Source, and Sample from says who published it. */
 const quoteHTML = e => `<p class="quote">“${esc(e.q)}”</p>`
   + (e.sm ? `<p class="small">Sample wording for course outlines${e.from ? `, from ${esc(e.from)}` : ""}. Not a university rule.</p>` : "");
+/* The source link, and which tab or accordion to open when the quote sits in one. */
+const sourceHTML = e => `<a href="${esc(e.u)}" target="_blank" rel="noopener">Source ↗</a>${e.at ? ` <span>${esc(e.at.replace(/^./, c => c.toUpperCase()))}</span>` : ""}`;
 const clip = q => { q = q.trim(); return q.length > 320 ? q.slice(0, 320).replace(/\s+\S*$/, "") + "…" : q; };
 
 const DIMS = [
@@ -341,7 +345,7 @@ function browse(p) {
     body = `<div style="margin-top:28px">
       <h2 style="font-size:30px">${esc(label(tag.name))}</h2>
       <p class="small" style="font-size:15px;margin-top:6px">${one.length} of the ${PUBLISHED.length} institutions with guidance. ${esc(detail(tag))}</p>
-      ${shown.map(e => `<div class="ev"><a class="ev__who" href="${U(BY_NAME[fold(e.i)])}">${esc(e.i)}</a>${quoteHTML(e)}<a class="small" href="${esc(e.u)}" target="_blank" rel="noopener">Source ↗</a></div>`).join("")}
+      ${shown.map(e => `<div class="ev"><a class="ev__who" href="${U(BY_NAME[fold(e.i)])}">${esc(e.i)}</a>${quoteHTML(e)}<p class="small">${sourceHTML(e)}</p></div>`).join("")}
       ${one.length > shown.length ? `<div class="ev"><button class="textbtn" data-all>Show all ${one.length}</button></div>` : ""}
       <p class="small" style="border-top:1px solid var(--line);padding-top:16px">Not found on the pages read for the other ${PUBLISHED.length - one.length}.</p>
     </div>`;
@@ -384,7 +388,7 @@ function university(i) {
       e ? found.push([t, e]) : missing.push(t);
     });
     return `<section class="u-q"><h2>${esc(d.q)}</h2><div class="checks">${found.map(([t, e]) => `<details class="check"><summary>${esc(label(t.name))}</summary>
-        <div class="check__body">${quoteHTML(e)}<p class="small"><a href="${esc(e.u)}" target="_blank" rel="noopener">Source ↗</a> <a href="${link({ dim: d.id, tag: t.name })}">Who else does this</a></p></div></details>`).join("")}
+        <div class="check__body">${quoteHTML(e)}<p class="small">${sourceHTML(e)} <a href="${link({ dim: d.id, tag: t.name })}">Who else does this</a></p></div></details>`).join("")}
       ${missing.length ? `<p class="missing">Not found: ${missing.map(t => esc((label(t.name)).replace(/^./, c => c.toLowerCase()))).join("; ")}</p>` : ""}</div></section>`;
   }).join("");
   const extras = DIMS[4].tags.filter(t => evFor(i.n, t.name).length);

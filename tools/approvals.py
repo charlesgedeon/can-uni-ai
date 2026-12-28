@@ -18,7 +18,7 @@ The .github/workflows/weekly-approvals.yml workflow runs `apply` when Charlie
 Ticking a box approves an item. It does not mean Charlie checked the source, so
 `Checked By` stays empty.
 """
-import argparse, csv, datetime, os, re, sys
+import argparse, csv, datetime, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROPOSALS = os.path.join(ROOT, "history", "tag-proposals.csv")
@@ -46,6 +46,21 @@ def write_csv(path, cols, rows):
 def open_proposals():
     _, rows = read_csv(PROPOSALS)
     return [p for p in rows if p["Quote Found On Page"] == "Yes" and not p["Decision"].strip()]
+
+
+def places(props):
+    """For each quote, a sentence saying where on its page to look, or "". See tools/sections.js."""
+    ask = json.dumps([{"id": p["Resource ID"], "quote": p["Evidence (quote)"]} for p in props])
+    try:
+        out = subprocess.run(["node", os.path.join(ROOT, "tools", "sections.js")], input=ask,
+                             capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        return [" ".join(filter(None, [
+                    f"**Where:** {w['hidden']}" + (f", below the heading “{w['heading']}”" if w["heading"] else "") + "."
+                    if w["hidden"] else f"**Where:** below the heading “{w['heading']}”." if w["heading"] else ""]))
+                for w in json.loads(out)]
+    except (OSError, subprocess.CalledProcessError, ValueError) as e:  # a missing hint must not stop the checklist
+        print(f"Could not look up tabs and accordions: {e}", file=sys.stderr)
+        return [""] * len(props)
 
 
 def changes_that_matter():
@@ -87,11 +102,12 @@ def comment(a):
     props = open_proposals()
     if props:
         lines += ["", "**Tags.** A ticked tag is added to the site with the quote as its evidence."]
-        for p in props:
+        for p, where in zip(props, places(props)):
             n += 1
             sample = " (sample wording for instructors)" if p["From A Sample"] == "Yes" else ""
             lines.append(f"- [ ] **{p['Institution']}**: add the tag *{p['Tag']}*{sample}. "
                          f"[Page]({p['URL']}) says: “{p['Evidence (quote)']}” "
+                         + (where + " " if where else "") +
                          f"<!-- tag:{p['Change ID']}|{p['Tag']} -->")
     fixes = [("hide", rid, None, why) for rid, why in a.hide] + \
             [("relink", rid, url, why) for rid, url, why in a.relink]

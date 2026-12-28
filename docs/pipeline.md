@@ -117,6 +117,7 @@ To get only these emails from GitHub:
 | `reports/runs.csv` | One row per run: duration, counts, code version. The first place to look when something seems off. | Appended |
 | `reports/link-state.json` | Per URL: hash, ETag, failures in a row. The scanner's memory. | Replaced |
 | `reports/pages/R001.txt` | The page text as last read successfully. | Replaced (history in git) |
+| `reports/page-sections.json` | Per page: its headings and its closed tabs and accordions, so the checklist and the site can say where a quote is (`tools/sections.js`). | Updated per page |
 | `data/source-terms.csv` | Per source: the licence it states, its copyright line, its terms page, and whether robots.txt allows reading it. | Updated per page |
 | `history/changes.csv` | Every detected change, ever. | Appended |
 | `history/diffs/<date>/R001.diff` | Lines removed (`-`) and added (`+`). | New file per change |

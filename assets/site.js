@@ -113,6 +113,7 @@ async function loadData(render) {
       }),
     ]);
     const live = Object.fromEntries(DATA.tabs.map((t, i) => [t, tabs[i]]));
+    live.places = snap.places;   // worked out when the snapshot is built
     live.history = hist ? Object.fromEntries(keys.map((k, i) => [k, hist[i]])) : snap.history;
     render(live, { source: "live" });
     setSourceNote("live");
