@@ -17,3 +17,15 @@
   `Checked On` = the date in `history/reviews.csv` for that change, or in
   `data/resources.csv` for that document. Never fill these from a merge or
   approval alone. Charlie never has to click or toggle anything for this.
+
+## Writing for the site
+
+- Show the observation, not the process: the date, the university, what
+  changed, the wording, the source. Who found and wrote it is said once per
+  page (the footer does this), never on each entry.
+- Mark only the exception. An entry carries a note when it was corrected or
+  checked by Charlie, not when nothing special happened.
+- No badges or pills for information. A label that repeats its heading, its
+  group or its neighbour goes. Pills are for filter buttons only.
+- Headlines state the fact, in under 90 characters, with no institution name
+  ("Turnitin's AI detector goes off on January 1, 2027").

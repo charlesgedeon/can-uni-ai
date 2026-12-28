@@ -1,7 +1,7 @@
 URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
 Final URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
 Title: À savoir - Intelligence artificielle générative - La boîte à outils at Université de Montréal
-Fetched: 2026-12-21
+Fetched: 2026-12-28
 
 À savoir - Intelligence artificielle générative - La boîte à outils at Université de Montréal
 Aller au contenu principal
@@ -23,9 +23,12 @@ Contact: Courriel
 Nouveaux outils IAg spécialisés en recherche documentaire
 L’arrivée de nouveaux outils d’IAg spécialisés en recherche documentaire , sous licence institutionnelle, ouvre la voie à des usages responsables, à la fois performants et sécurisés. Ces environnements encadrés favorisent l’exploration et l’analyse de l’information tout en respectant la confidentialité des usagers et les droits d’auteur.
 Nouvelles formations autoguidées :
-Consensus : développer ses réflexes de recherche avec l'IAg
-LeapSpace : explorer la littérature avec l'IAg
-Undermind : la recherche documentaire approfondie avec l'IAg
+Pour Consensus
+Développer ses réflexes de recherche avec l'IAg dans Consensus
+Pour LeapSpace
+Explorer la littérature avec l'IAg dans LeapSpace
+Pour Undermind
+La recherche documentaire approfondie avec l'IAg dans Undermind
 Rediffusion de l'événement Vers une recherche documentaire augmentée : nouveaux outils et services IAg de pointe aux bibliothèques UdeM (21 mai 2026).
 Pour accéder à ces outils et vous y familiariser, vous pouvez consulter la section « Explorer les outils » ou la liste A-Z .
 Utiliser ce guide
@@ -122,7 +125,7 @@ Observatoire international sur les impacts sociétaux de l'IA et du numérique (
 Office québécois de la langue française, Une intelligence artificielle bien réelle : Les termes de l’IA
 Organisation des Nations unies pour l'éducation, la science et la culture (UNESCO), Glossaire de l'intelligence artificielle
 Réseau de compétences en intelligence artificielle (Suisse), Terminologie
-Dernière mise à jour: Dec 21, 2026 9:22 AM
+Dernière mise à jour: Dec 22, 2026 2:09 PM
 URL: https://boite-outils.bib.umontreal.ca/trouver-evaluer/iag
 Imprimer la page
 Se connecter à LibApps

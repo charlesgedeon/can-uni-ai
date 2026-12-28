@@ -23,6 +23,9 @@ The task runs Mondays at about 13:10 UTC, two hours after the check.
      mention it in the pull request.
    - Copy every quote character for character from the brief's page text.
      The import step drops any quote it cannot find on the page.
+   - The headline is what visitors see first. State the fact in under 90
+     characters. `line_removed` and `line_added` are shown under it as the
+     evidence; the import step drops either one if it isn't in the diff.
    - Do not open the URLs; judge only the saved text in the briefs.
 4. Write all answers to `/tmp/review/answers.json` as one JSON list, one object
    per brief, with `change_id` plus the fields in INSTRUCTIONS.md.

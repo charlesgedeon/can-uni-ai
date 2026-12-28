@@ -185,22 +185,22 @@ Not found.) `Tag` must be one of the 16 names listed in
 instructors to adapt (a course outline statement, for example) rather than the
 institution speaking in its own voice. `Sample from` says who published it, such
 as `the Centre for Teaching & Learning` or `an instructor's course outline,
-shared by the Teaching Centre`. The site shows a "From a sample only" label above
+shared by the Teaching Centre`. The site says so in a line under
 these quotes. Leave both blank for everything else. When the tagging is re-run,
 these come from `SAMPLE` in `taxonomy/decisions.py`.
 
 ## The pages
 
-`assets/app.js` draws every page. `index.html` holds Home, Browse all
+`assets/app.js` draws every page. `index.html` holds Home, Universities
 (`index.html#browse`) and one page per institution (`index.html#queens-university`,
 the same links the old directory used). Old search links such as
-`index.html?q=toronto` open Browse all with that search.
+`index.html?q=toronto` open Universities with that search.
 
 `resources.html` lists every published document in `data/resources.csv` in one
 place, grouped by what it is (the `Document Type` column) and filterable by
 audience, province and language. Filters live in the link, so
-`resources.html#?need=reuse&for=instructors` can be shared. Small badges come
-from `data/tags.csv`, matched by `Page ID`. A blank title shows as "Untitled",
+`resources.html#?need=reuse&for=instructors` can be shared. The "Has syllabus
+wording…" filter uses `data/tags.csv`, matched by `Page ID`. A blank title shows as "Untitled",
 and a title that is just a file name is tidied up for display, so fixing the
 `Resource Title` in the CSV is the real fix.
 
