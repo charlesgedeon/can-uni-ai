@@ -230,7 +230,7 @@ details summary{cursor:pointer;color:var(--maroon);padding:6px 0}
 .check summary::marker{color:var(--maroon);font-size:13px}
 .check summary:hover{color:var(--maroon)}
 .check__body{padding:2px 0 18px 18px}
-.check__body .small > * + *,.ev .small > * + *{margin-left:16px}
+.check__body .small a + a{margin-left:16px}
 .missing{padding:11px 0;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
 .missing:first-child{border-top:0}
 

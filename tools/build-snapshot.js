@@ -72,15 +72,6 @@ for (const [key, [rel, keep]] of Object.entries(HISTORY)) {
   console.log(`  ${key.padEnd(13)} ${String(rows.length).padStart(4)} rows`);
 }
 
-/* Quotes that sit in a closed tab or accordion on their page, so the site can say
-   where to look. Worked out from the weekly check's saved pages (tools/sections.js). */
-const yesTags = parseCsv(fs.readFileSync(path.join(ROOT, "data", "tags.csv"), "utf8"))
-  .filter(t => t.Value === "Yes" && t["Page ID"] && t["Evidence (quote)"]);
-snapshot.places = require("./sections").places(yesTags.map(t => ({ id: t["Page ID"], quote: t["Evidence (quote)"] })))
-  .map((w, i) => ({ Institution: yesTags[i].Institution, Tag: yesTags[i].Tag, URL: yesTags[i].URL, Where: w.hidden }))
-  .filter(p => p.Where);
-console.log(`  places        ${String(snapshot.places.length).padStart(4)} quotes in a closed tab or accordion`);
-
 /* Sanity check the join before writing anything. */
 const fold = s => String(s ?? "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
   .replace(/[’‘]/g, "'").toLowerCase().trim();
