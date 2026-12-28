@@ -1,7 +1,7 @@
 URL: https://etsmtl.libguides.com/espaceIA/enseignement
 Final URL: https://etsmtl.libguides.com/espaceIA/enseignement
 Title: Enseignement - Espace IA - LibGuides at École de Technologie Supérieure
-Fetched: 2026-12-21
+Fetched: 2026-12-28
 
 Enseignement - Espace IA - LibGuides at École de Technologie Supérieure
 Skip to Main Content
@@ -34,7 +34,8 @@ Consultez les calendriers de l’ÉTS et de la Bibliothèque pour participer à 
 Activités de l’ÉTS
 Consulter les activités sur l’IA
 Repérez les activités, conférences et événements consacrés à l’intelligence artificielle.
-Voir les événements Bibliothèque de l’ÉTS
+Voir les événements
+Bibliothèque de l’ÉTS
 Consulter les formations
 Découvrez les formations offertes par la Bibliothèque pour développer vos compétences informationnelles, numériques et méthodologiques.
 Voir les formations
@@ -46,12 +47,14 @@ Parcourez des scénarios pour réfléchir à l’utilisation de l’intelligence
 IA générative
 Études universitaires
 Mises en situation
-Bibliothèque de l’Université Concordia Explorer les modules Parcours de formation
+Bibliothèque de l’Université Concordia Explorer les modules
+Parcours de formation
 AI Skills Navigator
 Explorez des parcours et des ressources de formation adaptés à vos objectifs d’apprentissage en intelligence artificielle.
 Compétences en IA
 Parcours guidés
-Microsoft Explorer les parcours Exemples de requêtes
+Microsoft Explorer les parcours
+Exemples de requêtes
 Requêtes Microsoft Copilot
 Découvrez différentes façons d’interagir avec Microsoft Copilot et de structurer plus clairement vos demandes.
 Rédaction de requêtes
@@ -68,16 +71,16 @@ Consultez des ressources pour soutenir vos travaux, chercher des sources fiables
 Cycles supérieurs
 L’IA dans les mémoires et les thèses
 Consultez le passage consacré aux systèmes d’intelligence artificielle générative dans le guide de rédaction de l’ÉTS.
-Consulter le passage Bibliothèque de l’ÉTS
+Consulter le passage
+Bibliothèque de l’ÉTS
 Bases de données et collections
 Explorez les bases de données et les collections de la Bibliothèque pour repérer des sources pertinentes.
-Explorer les ressources Services à la vie étudiante
+Explorer les ressources
+Services à la vie étudiante
 Programme NeuroFOCUS
 Découvrez un programme qui combine stratégies d’apprentissage, habitudes de vie et soutien à la réussite.
 Découvrir NeuroFOCUS
-<< Previous: Travail
-Next: Recherche >>
-Last Updated: Dec 10, 2026 1:01 PM
+Last Updated: Dec 22, 2026 3:19 PM
 URL: https://etsmtl.libguides.com/espaceia
 Print Page
 Login to LibApps

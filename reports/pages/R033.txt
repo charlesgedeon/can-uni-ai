@@ -1,7 +1,7 @@
 URL: https://mi.mcmaster.ca/generative-artificial-intelligence-in-teaching-and-learning/
 Final URL: https://mi.mcmaster.ca/generative-artificial-intelligence-in-teaching-and-learning/
 Title: Generative Artificial Intelligence in Teaching and Learning – MacPherson Institute
-Fetched: 2026-12-21
+Fetched: 2026-12-28
 
 Active Text
 Overview
@@ -83,6 +83,18 @@ Submit your article idea through the Teaching in the Age of AI Submission Form ,
 Request a meeting with Sam Stewart , Educational Developer ( stewas32@mcmaster.ca ) to discuss your idea.
 Please note that some examples may not be considered for publication in the catalogue if they overlap closely with existing content. Our aim for this project is to create a catalogue of broad examples across all faculties. We welcome you to continue to submit additional examples and please contact us if you would like to discuss an example directly.
 Information Box Group
+Integrating AI Across the Entire Physiotherapy Program: a Primer on Building a Multi-Unit Framework Learn more
+Mark Welsh and Sarah Gregman
+School of Rehabilitation Sciences
+Faculty of Health Sciences
+This example explores the complex task of integrating AI concepts across all terms of a professional program.
+Learn more
+Beyond Beakers: Data literacy lab skills in Life Sciences Learn more
+Dr. Heather O’Reilly
+Life Science
+School of Interdisciplinary Science
+This example explores thinking creatively about using GenAI to help students focus on the key concepts of data literacy without needing to spend energy and time learning to code.
+Learn more
 From Chatbot to CFO: Using AI Simulations to Teach Financial Decision-Making Learn more
 Dr. Yingnan Zhao
 Finance and Business Economics
