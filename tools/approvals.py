@@ -87,6 +87,7 @@ GROUPS = {  # group in the changes file: what ticking its box does
     "detectors": "Update the AI detector tag: add {add yes} universities, remove {remove yes}, and replace {new quote} quotes",
     "remove": "Remove {remove yes} other yeses that their page does not support",
     "requote": "Replace {new quote} quotes that are gone or weak; the yeses stay",
+    "tags": "Add {add yes} new yeses, found by reading the new pages against all 16 tags",
 }
 
 

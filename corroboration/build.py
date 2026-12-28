@@ -13,6 +13,8 @@ Groups (one checkbox each on the approval checklist):
   detectors   the "Detectors discouraged" tag
   remove      yeses whose wording is gone, or never supported the tag
   requote     yeses that stay, with wording that is on the page today
+  tags        new yeses found on December 28 by reading every new page against all
+              16 tags (the full record, page by page, is tag-check-2026-12-28.csv)
 """
 import csv, os, re, sys, unicodedata
 
@@ -173,7 +175,7 @@ for inst, pid, quote, why in [
   ("University of Waterloo", "C097", "AI detection functionality in Turnitin will no longer be available . We recommend that instructors focus on evidence of learning rather than focusing on finding misuse of artificial intelligence.", "Adds the advice that follows the notice."),
   ("York University", "C044", "York does not currently recommend the use of any GenAI detection tools.", "York reworded the page the old quote came from."),
   ("Dalhousie University", "R024", "do not allow you to submit or upload students’ work to any tool, whether driven by AI or not, for AI detection", "A clearer sentence from the same page.")]:
-    add("detectors", "new quote", inst, DET, pid, quote, why)
+    add("detectors", "new quote", inst, DET, pid, quote, why, **({"via": TRACKER, "on": "2026-12-24"} if "C001" <= pid <= "C058" else {}))
 
 # ---- remove ----
 DIS, ASM, SYL, PRG, POL, COM, DEF, LIT, CON, LIC, TRA, ENV, IND = (
@@ -189,14 +191,12 @@ for inst, tag, why in [
   ("University of New Brunswick", DEF, "About handing in original work, not about whether AI is allowed."),
   ("University of Northern British Columbia", DEF, "The page contradicts itself: it also says students might assume AI use “is not restricted”."),
   ("Carleton University", PRG, "Offers to host a conversation in a department. No rules by program."),
-  ("Queen’s University", PRG, "About assessing learning across a program, not about programs setting AI rules."),
   ("Nipissing University", COM, "A general teaching committee wrote one guide. Charlie accepted this tag on December 16."),
   ("University of Waterloo", COM, "A standing committee was consulted. No AI committee is named."),
   ("Royal Roads University", LIC, "Its sources carry a Creative Commons licence. The document names none of its own."),
   ("Bishop’s University", DIS, "The quote is a menu link. The page does not tell students to say when they used AI."),
   ("Mount Allison University", DIS, "Links to citation styles only."),
-  ("Memorial University of Newfoundland", ASM, "Offers a consultation, already counted under training."),
-  ("Memorial University of Newfoundland", POL, "The statement was “presented to Senate for approval”. No public record of the vote was found.")]:
+  ("Memorial University of Newfoundland", ASM, "Offers a consultation, already counted under training.")]:
     add("remove", "remove yes", inst, tag, "", "", why)
 
 # ---- the new institution's own tags, approved together with its pages ----
@@ -210,8 +210,14 @@ for tag, pid, quote in [
   (TRA, "C162", "une communauté de pratique, coordonnée par le Bureau d'appui et d'innovation pédagogique (BAIP) a été mise sur pied.")]:
     add("pages", "add yes", POLY, tag, pid, quote, "First tags for this institution.", OURS, "2026-12-27")
 
+# "Student-facing guidance" is decided from a document's audience, as in taxonomy/build.py, so it has no quote to check.
+add("pages", "add yes", POLY, "Student-facing guidance", "C161", "", "The page is addressed to students as well as instructors.", OURS, "2026-12-27")
+out[-1]["New Quote"] = "Written for students: Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques"
+
 # ---- requote ----
 for inst, tag, pid, quote, why in [
+  ("Queen’s University", PRG, "C049", "Graduate units may issue additional guidance outlining discipline- specific uses of AI in research and coursework.", "weak"),
+  ("Memorial University of Newfoundland", POL, "C015", "Memorial University's Information Management policy states that users shall not use AI technology with University Records unless it has been approved by the OCIO", "vote"),
   ("McGill University", SYL, "C010", "Instructors must be explicit in course outlines about the expectations for use of generative AI tools", "gone"),
   ("McGill University", DIS, "C010", "acknowledging the use of generative AI tools, if applicable.", "gone"),
   ("McGill University", ASM, "R052", "Any use or non-use of gen AI should align with course learning outcomes.", "gone"),
@@ -260,7 +266,52 @@ for inst, tag, pid, quote, why in [
     if (inst, tag) not in TAG or TAG[inst, tag]["Value"] != "Yes": problems.append(f"no yes to requote: {inst} / {tag}"); continue
     add("requote", "new quote", inst, tag, pid, quote, {"gone": "The old wording is no longer on the page.",
         "weak": "The old quote did not show the point.", "menu": "The old quote was a menu link.",
-        "label": "The old quote was a title or a paraphrase, not the page’s own words."}[why])
+        "vote": "The old quote was a statement sent to Senate, with no public record of the vote. This one names a policy in force.",
+        "label": "The old quote was a title or a paraphrase, not the page’s own words."}[why],
+        **({"via": TRACKER, "on": "2026-12-24"} if "C001" <= pid <= "C058" else {}))
+
+# ---- tags: every new page read against all 16 tags, December 28 ----
+# Only pages that speak for the whole university, or all its graduate students, count here.
+# "Backed by formal policy" is counted the way the site already counts it (Toronto Metropolitan, York, TELUQ):
+# the page says a named university policy or regulation, or a senate decision, applies to AI use.
+REV = "Review cycle"
+for inst, tag, pid, quote in [
+  ("McGill University", POL, "C010", "the recommendations were endorsed by McGill’s Senate on 15 November 2023."),
+  ("McMaster University", POL, "C058", "Students must complete academic work honestly, acknowledge the contributions of others, and follow requirements for collaboration, research, and the use of generative artificial intelligence."),
+  ("Brock University", POL, "C005", "students who engage in unauthorized use of AI will be in clear violation of the Academic Integrity Policy"),
+  ("Carleton University", POL, "C006", "are both considered to be in violation of academic integrity. See Carleton’s policy on academic integrity for more information."),
+  ("University of Saskatchewan", POL, "C029", "Below are two relevant sections of the USask Academic Misconduct Regulations that may apply to academic misconduct involving GenAI use."),
+  ("University of Toronto", POL, "C032", "the University would typically consider a student’s use of generative AI to be use of an “unauthorized aid” under the Code of Behaviour on Academic Matters"),
+  ("University of Ottawa", POL, "C053", "This includes, for example, failure to identify content generated by any technological means, including artificial intelligence."),
+  ("Université Laval", POL, "C039", "le Règlement des études stipule que le plan de formation (communément appelé plan de cours) doit contenir une mention relative aux modalités d’utilisation d’outils d’intelligence artificielle."),
+  ("Université du Québec à Trois-Rivières", POL, "C046", "le Règlement sur les délits relatifs aux études prévoit qu’obtenir une aide non autorisée pour une évaluation constitue un délit et que, lorsque l’utilisation de l’IA générative n’a pas été explicitement autorisée par la personne enseignante, elle peut constituer une aide non autorisée"),
+  ("McMaster University", DET, "C014", "Automatic AI detection systems are not reliable and are therefore not recommended for separating student- from AI-produced work."),
+  (POLY, DET, "C102", "Vous ne pouvez donc pas compter sur l’utilisation d’outils de type “Turnitin” pour assurer la détection de textes générés."),
+  ("Memorial University of Newfoundland", REV, "C015", "This guidance will be reviewed and updated regularly to reflect the evolving landscape of AI and its implications for the university."),
+  ("McMaster University", REV, "C013", "As “provisional”, these Guidelines will need to evolve with changes to technology, application in practice and feedback from the McMaster community."),
+  ("McGill University", REV, "C009", "these guidelines are under review at the institutional level. Revised updates to the guidelines will be posted"),
+  ("University of Saskatchewan", REV, "C028", "We evolve these principles and guidelines and our use based on the outcomes."),
+  ("University of Waterloo", REV, "C036", "the University of Waterloo remains committed to regularly updating its resources to stay aligned with these changes."),
+  ("University of Guelph", REV, "C023", "adjust expectations as required. Please check for updates to this resource"),
+  ("Queen’s University", DEF, "C048", "When a syllabus is silent, assume AI use is not authorized and ask your instructor before proceeding."),
+  ("University of Toronto", DEF, "C032", "The University expects students to complete assignments on their own, without any outside assistance, unless otherwise specified."),
+  ("University of Toronto", COM, "C032", "In May 2024, a U of T Artificial Intelligence Task Force was established"),
+  ("University of Guelph", COM, "C023", "critical initial contributions from a working group consisting of: Karl Cottenie, Associate Dean (Graduate Studies)"),
+  ("University of British Columbia", CON, "C004", "with input and feedback from Lucas Wright, CTLT, and members of the UBC Student AI Council"),
+  ("University of Victoria", CON, "C034", "UVic’s guidelines for the use of generative AI in research were developed in consultation with researchers and technology experts across campus."),
+  ("University of Saskatchewan", PRG, "C026", "Each unit at USask should adapt these guidelines to provide discipline-specific guidance for researchers, staff, and students, as needed."),
+  ("University of Toronto", PRG, "C031", "Individual graduate units may therefore issue additional guidance outlining field-specific appropriate uses"),
+  ("Memorial University of Newfoundland", PRG, "C016", "Some academic units or programs may encourage a consistent statement about GAI."),
+  ("University of Toronto", SYL, "C032", "We have created sample statements for instructors to include in course syllabi"),
+  ("Université de Montréal", SYL, "C040", "Les plans de cours doivent indiquer explicitement dans quelles situations l’utilisation de tels outils est permise"),
+  ("University of Toronto", ENV, "C032", "There are also concerns about the environmental impacts of these technologies"),
+  ("Université Laval", ENV, "C038", "Tenir compte des enjeux environnementaux"),
+  (POLY, ENV, "C102", "avoir des inquiétudes par rapport à la confidentialité, à la sécurité, l’empreinte écologique, le coût, etc."),
+  ("Université de Montréal", ASM, "C040", "il convient de concevoir des activités d’évaluation qui exigent un travail que ces outils ne peuvent accomplir à eux seuls."),
+  ("Simon Fraser University", LIT, "C021", "Strengthen your AI literacy by actively engaging with SFU-provided resources, workshops, and training"),
+  ("Queen’s University", LIT, "C048", "Queen’s AI literacy modules describe the same three risks"),
+  ("Université Laval", TRA, "C039", "profiter des activités de formation offertes à l'Université Laval")]:
+    add("tags", "add yes", inst, tag, pid, quote, "", TRACKER if int(pid[1:]) < 59 else OURS, "2026-12-24" if int(pid[1:]) < 59 else "")
 
 for r in out:
     t = TAG.get((r["Institution"], r["Tag"]))
