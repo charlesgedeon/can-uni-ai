@@ -5,7 +5,7 @@ name: Validate data
 
 on:
   pull_request:
-    paths: ["data/**", "history/**", "datapackage.json", "tools/validate-data.js"]
+    paths: ["data/**", "history/**", "datapackage.json", "tools/validate-data.js", "tools/sections*.js", "tools/lib.js"]
   push:
     paths: ["data/**", "history/**", "datapackage.json", "tools/validate-data.js"]
   workflow_dispatch:
@@ -25,3 +25,4 @@ jobs:
         with:
           node-version: 22
       - run: node tools/validate-data.js
+      - run: node --test tools/sections.test.js
