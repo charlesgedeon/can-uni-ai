@@ -17,6 +17,7 @@
      reports/link-state.json    per URL: hash, length, ETag, failures in a row
      reports/runs.csv           one row per run: when, how long, counts
      reports/pages/R001.txt     the page text as last read
+     reports/page-sections.json per page: its headings, closed tabs and accordions (see sections.js)
      history/changes.csv        one row per detected change (append-only)
      history/diffs/<date>/R001.diff   the lines removed and added
      data/source-terms.csv      per resource: the source's own licence, copyright
@@ -56,6 +57,7 @@
 const fs = require("fs");
 const path = require("path");
 const L = require("./lib");
+const S = require("./sections");
 
 const OUT = path.join(L.ROOT, "reports");
 const PAGES = path.join(OUT, "pages");
@@ -155,6 +157,7 @@ function missingQuotes(tags, pageId, text) {
   const terms = Object.fromEntries((fs.existsSync(TERMS) ? L.parseCsv(fs.readFileSync(TERMS, "utf8")) : []).map(t => [t["Resource ID"], t]));
   const usedIds = new Set(fs.existsSync(CHANGES) ? L.parseCsv(fs.readFileSync(CHANGES, "utf8")).map(c => c["Change ID"]) : []);
   const changeId = id => { let c = `${today}-${id}`, n = 1; while (usedIds.has(c)) c = `${today}-${id}-${++n}`; usedIds.add(c); return c; };
+  const sections = S.readSections();
   let retried = 0;
 
   const results = await L.politePool(rows, r => r.URL, 6, 1500, async row => {
@@ -176,9 +179,11 @@ function missingQuotes(tags, pageId, text) {
     // Conditional request: if the server says "not modified", reuse the saved text.
     const savedText = readSaved(file);
     const headers = {};
-    // (Skipped when we haven't yet recorded the source's terms, which need the full page.)
-    if (savedText != null && terms[id] && before.etag) headers["If-None-Match"] = before.etag;
-    if (savedText != null && terms[id] && before.lastModified) headers["If-Modified-Since"] = before.lastModified;
+    // (Skipped when we haven't yet recorded the source's terms or the page's tabs and
+    // accordions, which need the full page.)
+    const known = savedText != null && terms[id] && sections[id];
+    if (known && before.etag) headers["If-None-Match"] = before.etag;
+    if (known && before.lastModified) headers["If-Modified-Since"] = before.lastModified;
     let p = await L.fetchPage(row.URL, { headers, retries: 2 });
     if (p.attempts > 1) retried++;
     if (p.status === 304) p = { ...p, ok: true, text: savedText, title: before.title || "", finalUrl: before.finalUrl || row.URL };
@@ -255,6 +260,9 @@ function missingQuotes(tags, pageId, text) {
     if (usable && p.status !== 304) terms[id] = { "Resource ID": id, Institution: row.Institution, URL: row.URL,
       ...sourceTerms(p), "Robots.txt": "Allowed", "Terms Checked": today };
 
+    // Which parts of the page are closed when it loads, so a quote in one can be found.
+    if (usable && p.status !== 304) sections[id] = (p.html && S.findSections(p.html)) || [];
+
     // Only a good read moves the baseline. Failures just count up.
     const fails = usable ? 0 : (before.fails || 0) + 1;
     if (usable) {
@@ -309,6 +317,7 @@ function missingQuotes(tags, pageId, text) {
     fs.writeFileSync(path.join(OUT, "link-check.md"), md);
   }
   fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + "\n");
+  S.writeSections(sections);
   appendCsv(CHANGES, loggable, CHANGE_COLS);
   if (!partial) appendCsv(RUNS, [run], RUN_COLS);
   const known = new Set(L.readCsv("data/resources.csv").map(r => r["Resource ID"]));

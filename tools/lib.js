@@ -67,9 +67,10 @@ function htmlTitle(html) {
 }
 
 /* Main-content text: drop scripts, nav, header, footer; prefer <main>. */
+const stripUnread = html => html.replace(/<(script|style|noscript|svg|template)[\s\S]*?<\/\1>/gi, " ")
+                                .replace(/<!--[\s\S]*?-->/g, " ");
 function htmlToText(html) {
-  let h = html.replace(/<(script|style|noscript|svg|template)[\s\S]*?<\/\1>/gi, " ")
-              .replace(/<!--[\s\S]*?-->/g, " ");
+  let h = stripUnread(html);
   const main = h.match(/<main[\s\S]*?<\/main>/i) || h.match(/<article[\s\S]*?<\/article>/i);
   if (main && main[0].length > 1500) h = main[0];
   else h = h.replace(/<(nav|header|footer)[\s\S]*?<\/\1>/gi, " ");
@@ -320,6 +321,6 @@ function arg(name, def) {
   return v === undefined || v.startsWith("--") ? true : v;
 }
 
-module.exports = { ROOT, UA, parseCsv, toCsv, readCsv, fold, slug, decode, htmlTitle, htmlToText, links, hash,
+module.exports = { ROOT, UA, parseCsv, toCsv, readCsv, fold, slug, decode, htmlTitle, stripUnread, htmlToText, links, hash,
   normUrl, rootDomain, sleep, get, maybeGunzip, fetchPage, pool, politePool, robotsAllows, parseRobots,
   comparable, lineDiff, arg };
