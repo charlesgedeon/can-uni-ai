@@ -1,20 +1,30 @@
-# AI review of changed pages, 2026-12-21
+# AI review of changed pages, 2026-12-28
 
-5 changes reviewed (3 substantive), 3 tags proposed, Reviewed by claude (scheduled session).
+6 changes reviewed (1 substantive), 9 tags proposed, Reviewed by claude (scheduled session).
 
 ## Changes that matter
 
-- **McMaster University** (R103, new guidance or advice, other): McMaster now says revised AI guidelines were drafted in December 2026 and are being shared with the community for input, with more engagement in January and a feedback form. Instructors and students can comment on the draft; the boxes linking to tools, the AI Advisory Committee, academic integrity and privacy pages were removed from this page.
-- **University of Guelph** (R160, content removed, other): The tracked address no longer shows Guelph's provisional recommendations memo for instructors (September 2026); it now shows the Office of Teaching and Learning's new homepage, which says detailed resources moved to a SharePoint hub that needs a University of Guelph sign-on. The AI guidance is no longer publicly readable at this address, so the link likely needs updating.
-- **York University** (R196, reorganized or reworded, official guidance or principles): York rewrote its student page on AI and academic integrity, adding sections on using AI to support learning, keeping ownership of one's work, group work, privacy and research or placement settings. The line telling students not to assume AI is allowed when instructions are silent was replaced by advice to ask the instructor, and the list of campus supports was shortened to a link.
+- **McMaster University** (R033, new resources or links, resource list or library guide): McMaster added two instructor examples to its Teaching in the Age of AI collection: one on building AI concepts into every term of the physiotherapy program, and one on using generative AI in life sciences labs so students can focus on data literacy without learning to code. Instructors get two more models to adapt; the guidance itself is unchanged.
 
 ## Tags to consider
 
 Suggested by the AI reviewer; not checked by a person. Charlie approves or declines each one by ticking its box in the checklist comment on the Weekly check issue (`tools/approvals.py`).
 
-1. **British Columbia Institute of Technology**, suggested tag *Training or consultations*. Page: https://www.bcit.ca/learning-teaching-centre/generative-ai/  
-   Quote: “Here, you will find a curated collection of tools and links, teaching practice tips and advice from educators who are using GenAI in their classrooms, and links to relevant courses and upcoming workshops.”
-2. **McMaster University**, suggested tag *Students or community consulted*. Page: https://provost.mcmaster.ca/generative-artificial-intelligence-2/  
-   Quote: “were drafted in December 2026 and are being shared with McMaster community for input. More formal communication and opportunities for engagement will follow throughout January.”
-3. **York University**, suggested tag *AI literacy support for students*. Page: https://www.yorku.ca/unit/vpacad/academic-integrity/ai-use-academic-integrity/  
-   Quote: “Artificial Intelligence: Citing & Academic Integrity – Explore resources, guidance and workshops on AI use and academic integrity.”
+1. **University of the Fraser Valley**, suggested tag *Students or community consulted*. Page: https://www.ufv.ca/teaching-and-learning/artificial-intelligence/  
+   Quote: “UFV created the Artificial Intelligence Task Force (AITF) to gather input from all university stakeholders”
+2. **University of the Fraser Valley**, suggested tag *Backed by formal policy*. Page: https://www.ufv.ca/teaching-and-learning/artificial-intelligence/  
+   Quote: “Policy 70 has guidance as to what is considered academic misconduct at UFV and addresses the use of AI, referring to it as 'unauthorized technologies’.”
+3. **University of the Fraser Valley**, suggested tag *Review cycle*. Page: https://www.ufv.ca/teaching-and-learning/artificial-intelligence/  
+   Quote: “As the field of generative AI is evolving rapidly, this page will continue to be updated with additional guidance and resources for instructors”
+4. **McMaster University**, suggested tag *Training or consultations*. Page: https://mi.mcmaster.ca/generative-artificial-intelligence-in-teaching-and-learning/  
+   Quote: “Educational developers from the MacPherson Institute can design and deliver program and department specific workshops and training related to generative AI.”
+5. **École de technologie supérieure**, suggested tag *Review cycle*. Page: https://etsmtl.libguides.com/IAgenerative  
+   Quote: “Nous tentons de maintenir activement ce guide à jour, mais n'hésitez pas à nous contacter si vous constatez qu'une information s'avère désuète.”
+6. **École de technologie supérieure**, suggested tag *Backed by formal policy*. Page: https://etsmtl.libguides.com/IAG  
+   Quote: “le Règlement sur les infractions de nature académique de l'ÉTS interdit leur usage sans autorisation explicite de l'enseignant ou de l'enseignante.”
+7. **École de technologie supérieure**, suggested tag *Default rule*. Page: https://etsmtl.libguides.com/IAG  
+   Quote: “le Règlement sur les infractions de nature académique de l'ÉTS interdit leur usage sans autorisation explicite de l'enseignant ou de l'enseignante.”
+8. **École de technologie supérieure**, suggested tag *Assessment or outcomes rethought*. Page: https://etsmtl.libguides.com/IAG  
+   Quote: “Les niveaux d'autorisation des usages en vigueur à l'ÉTS”
+9. **École de technologie supérieure**, suggested tag *Training or consultations*. Page: https://etsmtl.libguides.com/espaceIA/enseignement  
+   Quote: “Suivez des modules et des parcours à votre rythme pour développer vos compétences en intelligence artificielle.”
