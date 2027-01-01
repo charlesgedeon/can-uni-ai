@@ -1,0 +1,74 @@
+URL: https://etsmtl.libguides.com/IAG/declarer_citer
+Final URL: https://etsmtl.libguides.com/IAG/declarer_citer
+Title: Déclarer et citer les outils d'IAG - Guide sur l'intelligence artificielle générative pour les étudiant(e)s - LibGuides at École de Technologie Supérieure
+Fetched: 2026-12-28
+
+Déclarer et citer les outils d'IAG - Guide sur l'intelligence artificielle générative pour les étudiant(e)s - LibGuides at École de Technologie Supérieure
+Aller au contenu principal
+Chercher ce guide
+Rechercher
+Guide sur l'intelligence artificielle générative pour les étudiant(e)s: Déclarer et citer les outils d'IAG
+Utiliser les outils d'IAG à l'ÉTS
+Déclarer et citer les outils d'IAG
+Générateur de déclaration
+Déclarer, citer... c'est la même chose? Non!
+Déclarer, c'est...
+Citer, c'est...
+Expliquer quel outil d’IAG a été utilisé, quel était l’ objectif spécifique de cette utilisation et de quelle manière les résultats ont été obtenus.
+Mentionner la source des idées ou des informations produites par les outils d'IAG dans le corps du travail et dans la liste de références bibliographiques .
+Déclarer : comment faire?
+Consignes générales
+Priorisez la manière de déclarer l'utilisation des outils d'IAG recommandée par votre enseignante ou votre enseignant.
+S'il n'y a pas de consignes précises, l'ÉTS recommande de déclarer l'utilisation des outils d'IAG selon ces consignes :
+Ajouter une déclaration à la fin du travail.
+Utiliser un tableau en remplissant les champs selon votre utilisation.
+Exemple produit à l'aide du générateur de déclaration
+Déclaration de l'utilisation de l'IAG
+Outil
+Type d'utilisation
+Précisions
+Scopus AI
+Trouver des documents sur un sujet
+Repérer des articles scientifiques sur les innovations dans le domaine des vêtements intelligents pour éviter les chutes chez les personnes âgées
+Copilot
+Traduire un texte
+Traduire le résumé des articles pour mieux les sélectionner
+Copilot
+Explorer un sujet pour mieux le comprendre
+J’ai employé les requêtes suivantes : &laquo; Analyse le marché québécois du vêtement intelligent utilisé par les personnes âgées. Je veux avoir la référence de chaque source utilisée pour recueillir les informations présentées &raquo;, &laquo; Aborde les enjeux éthiques et de confidentialité en regard de la &laquo; Loi sur la protection des renseignements personnels publiée par le gouvernement du Canada à cette adresse : https://laws-lois.justice.gc.ca/FRA/LOIS/P-21/index.html &raquo;
+Transparence et prudence
+Dans certains cas, il peut vous être demandé de respecter des consignes supplémentaires qui ne sont pas indiquées dans ce guide, par exemple mettre en annexe le texte intégral des échanges avec l’outil d'IAG ou fournir un lien vers la conversation. Il est recommandé de conserver ces échanges.
+La déclaration, est-ce toujours nécessaire?
+Certains usages ne nécessitent généralement pas de déclaration, comme les usages du niveau 1. En cas de doute, parlez-en à votre enseignante ou votre enseignant.
+Consultez la Cartographie de l'utilisation des outils d'IAG pour plus de détails.
+Citer du contenu produit par un outil d'IAG, est-ce la meilleure option?
+Dans un contexte de recherche documentaire, les meilleurs outils d'IAG vont citer les sources qu'ils ont utilisées pour produire le contenu qu'il vous propose.
+Consulter ces sources permet d'évaluer la qualité du contenu et de citer des sources fiables.
+Lorsque vous rédigez votre travail, deux options s’offrent à vous :
+Vous utilisez du contenu trouvé dans une source citée par l’outil d'IAG (article, page web, etc.).
+Vous utilisez directement le contenu généré par l’outil d’IAG.
+Citation
+Citez cette source (article, page web, etc.) dans le texte et incluez une référence bibliographique. Consultez la page Citer en APA-ETS pour plus de détails.
+Citez l’ outil d’IAG qui a produit le contenu dans le texte et incluez une référence bibliographique. Utilisez la procédure Citer : comment faire? sur cette page.
+Déclaration
+Vous pourriez devoir déclarer l'utilisation de l'IAG. Cela dépend du niveau d’utilisation et des consignes du travail. Consultez la Cartographie de l'utilisation des outils d'IAG pour plus de détails.
+Déclarez l’utilisation de l’IAG.
+Citer : comment faire?
+En tout temps, prioriser la manière de citer du contenu (image et texte) produit par les outils d'IAG recommandée par votre enseignante ou votre enseignant. S'il n'y a pas de consignes précises, utilisez le style bibliographique APA-ETS .
+Lorsqu'elle ou il vous permet d'utiliser un outil d'IAG et que vous devez citer cette source, voici comment procéder :
+Contenu textuel généré par les outils d'IAG
+Dans le texte
+Ceci est une paraphrase avec du contenu tiré de ChatGPT (OpenAI, 2023).
+Dans la liste de références
+OpenAI. (2023). ChatGPT (Version du 14 mars). [Grand modèle de langage]. Repéré à https://chat.openai.com/chat
+Images générées par les outils d'IAG
+Dans le texte
+Figure 1.1 Tempête sur mars
+Note : Image générée par l'utilisation de l'invite &laquo; tempête sur Mars &raquo;. Microsoft Bing, Créateur d'image par DALL-E 3 , 2023, (https://www.bing.com/images/create).
+Dans la liste de références
+Microsoft Bing. (2023). Créateur d'image DALL-E (Version 3) [Grand modèle de langage]. Repéré à https://www.bing.com/images/create
+Dernière mise à jour: Oct 29, 2026 12:40 PM
+URL: https://etsmtl.libguides.com/IAG
+Imprimer la page
+Se connecter à LibApps
+Signaler un problème

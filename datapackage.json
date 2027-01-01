@@ -457,9 +457,9 @@
           {
             "name": "Page ID",
             "type": "string",
-            "description": "The page the quote comes from: a Resource ID (R...) or a taxonomy page (T...).",
+            "description": "The page the quote comes from: a Resource ID (R...), a taxonomy page (T...) or a data review page (C..., in corroboration/pages).",
             "constraints": {
-              "pattern": "^([RT]\\d{3,})?$"
+              "pattern": "^([RTC]\\d{3,})?$"
             }
           },
           {
@@ -505,6 +505,117 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8"
+    },
+    {
+      "name": "provenance",
+      "path": "data/provenance.csv",
+      "title": "Where each item came from and when it was confirmed",
+      "description": "One row per document and per tag: who found it, when this project last read the university's page, and when the quote was last found there. Written by tools/provenance.py.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Item",
+            "type": "string",
+            "description": "Document (a row of resources.csv) or Tag (a Yes or Undecided in tags.csv).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Document",
+                "Tag"
+              ]
+            }
+          },
+          {
+            "name": "Resource ID",
+            "type": "string",
+            "description": "For a tag, the page its quote comes from."
+          },
+          {
+            "name": "Institution",
+            "type": "string",
+            "description": "Must match institutions.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Tag",
+            "type": "string",
+            "description": "Empty for a document."
+          },
+          {
+            "name": "Title or Quote",
+            "type": "string",
+            "description": "The document's title, or the tag's quote."
+          },
+          {
+            "name": "URL",
+            "type": "string",
+            "description": "The university's own page.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "Found Via",
+            "type": "string",
+            "description": "Who found it first. University AI Policy Tracker (eduaipolicy.org, CC BY 4.0) is only ever a lead: nothing is added until this project's reader has opened the university's page.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Campus AI Monitor",
+                "University AI Policy Tracker"
+              ]
+            }
+          },
+          {
+            "name": "Found On",
+            "type": "string",
+            "description": "When it was found. Empty for anything found before December 27, 2026.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Last Scanned",
+            "type": "string",
+            "description": "Last day this project's reader opened the page and got its text. Empty when the site refuses automated readers.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Confirmed On",
+            "type": "string",
+            "description": "Tags only: last day the quote was found word for word in that text.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Checked By",
+            "type": "string",
+            "description": "A person who opened the document by hand. Copied from resources.csv."
+          },
+          {
+            "name": "Checked On",
+            "type": "string",
+            "description": "When that hand check happened.",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "Note",
+            "type": "string",
+            "description": "Why a date is missing."
+          }
+        ]
+      }
     },
     {
       "name": "insights",

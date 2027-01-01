@@ -1,0 +1,124 @@
+URL: https://www.kpu.ca/sites/default/files/Syllabus%20Statements%20for%20Artificial%20Intelligence.pdf
+Final URL: https://www.kpu.ca/sites/default/files/Syllabus%20Statements%20for%20Artificial%20Intelligence.pdf
+Title: Syllabus Statements for Artificial Intelligence.pdf
+Fetched: 2026-12-28
+
+Generative Artificial Intelligence (GenAI) and Academic Integrity –
+Syllabus Statements Resource for Faculty
+Context
+As things are constantly shifting, providing clear expectations to students is especially important.
+Different instructors might have differing approaches to GenAI tools and it can be confusing for students
+to determine what is acceptable if it is not explicitly stated. The course syllabus is a great place to start
+communicating your expectations. It can also be helpful to go over the course syllabus in the first class in
+case any students have additional questions.
+Although ChatGPT is often the first GenAI tool that comes to mind, there are other GenAI tools out there
+(e.g. Microsoft CoPilot, Dall-E, Midjourney). Many platforms are also adding built in features that use
+GenAI that you may need to consider (e.g. Grammarly).
+Additionally, it is important for us to consider how these tools are being used in various disciplines and
+industries so we can provide our graduates with the learning they need to be competent upon
+graduation. While determining what use makes sense, how to use the relevant tools and navigating
+unforeseen challenges may be uncomfortable, we are here to support you in this endeavor.
+At KPU
+The decisions to use or not use generative artificial intelligence in a course lies with individual
+instructors except in cases where the learning outcomes specify the use of GenAI. As KPU strives to
+support innovation and creativity, and as interest in GenAI tools grows, it is crucial users are well
+prepared to teach with GenAI and to choose these tools responsibly, minimizing risks to KPU and our
+students. Required use in a particular course is acceptable provided the technology is selected from the
+list of reviewed and approved tools and the Notice of Use document is included in the syllabus. Students
+may be required to secure their own paid version of these tools.
+Ideas for what to include in your syllabus statement on GenAI tools
+ 1. Is the use of GenAI tools considered academic misconduct in your class?
+ a. The information in the points below can give students a better idea of what is
+ acceptable and what isn’t, however it is still helpful to directly address whether
+ something would be considered academic misconduct. This is also a good opportunity to
+ have a discussion around academic integrity and how it shows up in your class.
+ Encourage students to ask questions if they are unsure if something is acceptable or not.
+ Page 1 of 4
+ b. If students have questions around academic integrity, they can visit the Academic
+ Integrity website or contact the academic integrity unit at academic.integrity@kpu.ca.
+2. Rationale
+ a. Students can benefit from understanding why something is permitted or not (e.g. in a
+ writing course, use of ChatGPT to write an essay response for you is not helping one to
+ learn and develop the skill of writing, which is a core learning outcome of the course)
+3. Parameters
+ a. If you are planning to require/permit certain use cases, consider providing specific
+ parameters around when the use of GenAI tools is appropriate. It is recommended to
+ also include this information in each assignment/project’s instructions.
+ b. Some considerations are:
+ i. Which assignments can a student use GenAI tools to help with? Which GenAI
+ tools (e.g. text-based like ChatGPT or text-to-image like Dall-E)? Also consider
+ what your stance is on Grammarly and Translation Tools.
+ ii. Within an assignment, which portions of the assignment can GenAI tools be
+ used for?
+ iii. In those portions, what types of uses are acceptable? Can they use GenAI tools
+ to help them brainstorm, to revise their grammar, or to help them generate
+ arguments, to explore literature or multiple perspectives? Explore the Teaching
+ & Learning Commons resource site for teaching and learning with AI for ideas.
+ iv. When determining the above, you may want to consider your specific
+ faculty/discipline context as well as the types of assignments in your class. An
+ appropriate use in one Faculty might not be as effective in another.
+ v. If you would like support with determining what uses of GenAI tools might be
+ appropriate in your classes, contact the Teaching & Learning Commons. If you
+ are interested in exploring alternative assessment formats, such as authentic
+ assessments, to help reduce academic misconduct, the Teaching & Learning
+ Commons can also assist with this.
+4. How to Cite
+ a. If you are permitting or requiring the use of GenAI tools, consider how you would like
+ students to cite it. The KPU Library has guides for APA and MLA. If you prefer a different
+ citation style, reach out to the KPU Library for suggestions.
+ • How do I cite Artificial Intelligence in APA?
+ • How do I cite Artificial Intelligence in MLA?
+ b. Do you have any specific requirements when students cite it? (e.g. including an
+ appendix of the prompt and output, or an explanation of how they used the GenAI tool)
+ i. Having the GenAI output submitted with a student’s assignment can work well if
+ they are evaluating what GenAI created and then making revisions to it for a
+ final submission or if they are providing a critique of the issues they are noticing
+ in the GenAI output.
+5. Data and Privacy
+ a. Like many online tools, data is being collected and stored when one uses GenAI tools
+ like ChatGPT. Examples of this are your chat history and the information that you
+ provided when creating an account. It is helpful to remind students about this if you are
+ Page 2 of 4
+ encouraging or requiring the use of GenAI tools. It can be a good idea to encourage
+ students to avoid entering any private or personal information into the tool when using
+ it.
+ b. Below is wording that you can use:
+To protect your privacy and intellectual property:
+1. Provide only the minimum personal information (e.g., email address) when registering.
+2. Never input personal information about yourself or others into the GenAI tool’s prompt including
+facial or other identifying images.
+3. Many GenAI tools use your inputs to train their models and for other purposes. As KPU has no control
+over the ways these GenAI tools collect, use, disclose, or store your data, your inputs could be disclosed
+to other users of the GenAI tool or publicly. We recommend that you do not input any information or
+content into theGenAI tool that you wish to keep confidential or for which you wish to keep confidential
+or for which you wish to maintain intellectual property rights.
+ 6. Ethical Use
+ a. GenAI tools can provide biased and discriminatory output. If you are including or
+ encouraging the use of GenAI in some way in your classroom, consider discussing this
+ with your students and reinforcing that they need to evaluate the output that is being
+ provided. Building in critical reflection and decision-making opportunities can also be
+ valuable for students and an essential skill in today’s digital world.
+ 7. Information for Students
+ a. GenAI tools, like ChatGPT, are still new for students and faculty alike. Below are some
+ resources that can be shared with students. They highlight some key considerations to
+ be aware of, including privacy and limitations of the tools.
+ ▪ KPU's ChatGPT and Other AI Tools FAQ for Students
+ ▪ KPU Library’s Artificial Intelligence LibGuide
+ 8. For additional syllabus wording ideas, visit the GenAI WordPress site: Syllabus Language –
+ Generative AI
+FAQ:
+Q: Can I make GenAI use mandatory in my class?
+A: Yes. If mandatory, you may require learners to use an AI tool reviewed and permitted by KPU and you
+include the Notice of Use. See here for a list of available tools.
+If optional, or if learners want to use a different tool, you may want to caution them that GenAI collects
+personal data impacting privacy and IP. You may also want to recommend they select from KPU
+reviewed and permitted AI tools. To limit issues of digital divide, you may choose to request that they
+only use free versions of tools.
+ Page 3 of 4
+Q: How do I get support to evaluate a particular tool and determine if it can be used at KPU?
+A: Please reach out to the Teaching and Learning Commons for support with GenAI.
+Q: Can I use AI detection tools to detect academic integrity breaches?
+A: No. Current detection tools are not reliable and place the learners’ privacy and IP at risk. For more
+information on what to do if you suspect a student has used GenAI without your permission, visit the
+Faculty FAQ.
+ Page 4 of 4

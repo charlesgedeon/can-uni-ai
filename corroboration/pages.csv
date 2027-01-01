@@ -1,0 +1,222 @@
+Page ID,Institution,URL,Why Read
+C001,University of Alberta,https://www.ualberta.ca/en/artificial-intelligence/artificial-intelligence-data-safety-guidelines.html,candidate
+C002,University of Alberta,https://www.ualberta.ca/en/research/services/using-gen-ai-in-research-grant-development/ethical-considerations-guidelines-development.html,candidate
+C003,University of British Columbia,https://www.grad.ubc.ca/current-students/student-responsibilities/use-generative-ai,candidate
+C004,University of British Columbia,https://academic.ubc.ca/teaching-learning/10-things-ubc-students-should-know/generative-ai,candidate
+C005,Brock University,https://brocku.ca/pedagogical-innovation/wp-content/uploads/sites/53/Guidance-to-Instructors-concerning-Agentic-AI-and-Summative-Assessment.pdf,candidate
+C006,Carleton University,https://carleton.ca/ai/instructors/academic-integrity/,candidate; detector
+C007,Concordia University,https://www.concordia.ca/ctl/resources/assessment-grading/using-generative-ai.html,candidate; detector
+C008,Concordia University,https://www.concordia.ca/artsci/history/student-life/undergraduate-advising/ai-and-the-study-of-history.html,candidate
+C009,McGill University,https://www.mcgill.ca/gps/files/gps/generative_ai_statement_for_thesis_students_may_1_2026.pdf,candidate
+C010,McGill University,https://www.mcgill.ca/provost/files/provost/principles_on_generative_ai_in_teaching_and_learning_at_mcgill.pdf,candidate
+C011,McGill University,https://www.mcgill.ca/linguistic-services/language-resources/ai-translation-guide,candidate
+C012,McMaster University,https://provost.mcmaster.ca/generative-artificial-intelligence-2/provisional-guidelines-on-the-use-of-generative-ai-in-research/,candidate
+C013,McMaster University,https://provost.mcmaster.ca/generative-artificial-intelligence-2/generative-ai-for-staff/provisional-guidelines-on-the-use-of-generative-ai-in-operational-excellence/,candidate
+C014,McMaster University,https://provost.mcmaster.ca/generative-artificial-intelligence-2/task-force-on-generative-ai-in-teaching-and-learning/provisional-guidelines-on-the-use-of-generative-ai-in-teaching-and-learning/,candidate
+C015,Memorial University of Newfoundland,https://www.mun.ca/cio/it-services/artificial-intelligence/guidance-for-genai-usage-/,candidate
+C016,Memorial University of Newfoundland,https://blog.citl.mun.ca/instructionalresources/generative-artificial-intelligence-syllabus-statements/,candidate
+C017,Queen’s University,https://www.queensu.ca/provost/teaching-and-learning/course-policies,candidate
+C018,Queen’s University,https://www.queensu.ca/ctl/resources/ai-teaching-and-learning/guidelines-your-course-outline,candidate
+C019,Queen’s University,https://www.queensu.ca/politics/about/policy-use-artificial-intelligence,candidate
+C020,Simon Fraser University,https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/work-with-ai.html,candidate
+C021,Simon Fraser University,https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/learn-with-ai.html,candidate
+C022,University of Guelph,https://ithelp.uoguelph.ca/ai-acceptable-use-guideline,candidate
+C023,University of Guelph,https://graduatestudies.uoguelph.ca/generative-ai,candidate
+C024,University of Manitoba,https://umanitoba.ca/centre-on-aging/research/guidance-artificial-intelligence-ai-use-centre-aging-activities,candidate
+C025,University of Saskatchewan,https://ai.usask.ca/responsible-use/student-guidelines-for-ai.php,candidate
+C026,University of Saskatchewan,https://ai.usask.ca/responsible-use/research-guidelines-for-ai.php,candidate
+C027,University of Saskatchewan,https://ai.usask.ca/responsible-use/administrative-guidelines-for-ai.php,candidate
+C028,University of Saskatchewan,https://ai.usask.ca/responsible-use/principles.php,candidate
+C029,University of Saskatchewan,https://academic-integrity.usask.ca/gen-ai.php,candidate; detector; tag T231
+C030,University of Saskatchewan,https://www.cs.usask.ca/students/graduate/graduate-programs/generative-ai-policy.php,candidate
+C031,University of Toronto,https://www.sgs.utoronto.ca/about/guidance-on-the-use-of-generative-artificial-intelligence/,candidate
+C032,University of Toronto,https://www.vptl.utoronto.ca/teaching-initiatives/generative-artificial-intelligence-faq/,candidate; detector
+C033,University of Victoria,https://www.uvic.ca/systems/about/ai-guidelines/index.php,candidate
+C034,University of Victoria,https://www.uvic.ca/research-innovation/strategic-initiatives/gen-ai-in-research/index.php,candidate
+C035,University of Victoria,https://www.uvic.ca/humanities/atwp/current-students/ai-guidelines/index.php,candidate
+C036,University of Waterloo,https://uwaterloo.ca/current-graduate-students/academics/governing-rules-and-regulations/generative-artificial-intelligence-genai-guidance-graduate,candidate
+C037,University of Waterloo,https://uwaterloo.ca/information-systems-technology/about/policies-standards-and-guidelines/artificial-intelligence-ai/responsible-use-ai-tools-university-data,candidate
+C038,Université Laval,https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative,candidate
+C039,Université Laval,https://www.enseigner.ulaval.ca/numerique-et-ia/intelligence-artificielle/ia-ressources-et-outils/modalites-dutilisation-de-lia-dans-les-evaluations,candidate
+C040,Université de Montréal,https://integrite.umontreal.ca/personnel-enseignant/intelligence-artificielle/,candidate; detector
+C041,York University,https://www.yorku.ca/uit/cio/wp-content/uploads/sites/936/2025/07/Generative-AI-Guidelines_r2.1_July_2_2025.pdf,candidate
+C042,York University,https://www.yorku.ca/uit/cio/wp-content/uploads/sites/936/2026/02/Guidelines-AI-Chatbots-Assistants.pdf,candidate
+C043,York University,https://www.yorku.ca/laps/decisions-petitions/academic-honesty/gen-ai/,candidate
+C044,York University,https://www.yorku.ca/teachingandlearning/gen-ai/for-faculty/,candidate; detector
+C045,Université du Québec (network),https://docutheque.uquebec.ca/id/eprint/559/1/enonce-principes-intelligence-artificielle-generative-universite-du-quebec-20250528.pdf,candidate
+C046,Université du Québec à Trois-Rivières,https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC7759/O0006012376_principes_utilisation_IA_communaute_etudiante_UQTR.pdf,candidate; tag T358
+C047,Université du Québec à Trois-Rivières,https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC7759/O0006785254_principes_utilisation_IA_personnel_adm_UQTR_vf.pdf,candidate
+C048,Queen’s University,https://www.queensu.ca/ai/ai-literacy/student-guideline-responsible-ai-use,candidate
+C049,Queen’s University,https://www.queensu.ca/grad-postdoc/sites/sgswww/files/uploaded_files/Guidelines%20for%20AI%20use%20in%20Graduate%20Research.pdf,candidate
+C050,Queen’s University,https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/guidelines,candidate
+C051,University of Calgary,https://taylorinstitute.ucalgary.ca/resources/beyond-ai-detection,candidate
+C052,University of Calgary,https://www.ucalgary.ca/legal-services/access-information-privacy/protection-privacy/use-ai-and-automated-systems,candidate
+C053,University of Ottawa,https://www.uottawa.ca/about-us/leadership-governance/policies-regulations/a-4-academic-integrity-academic-misconduct,candidate
+C054,University of Ottawa,https://www.uottawa.ca/about-us/information-technology/it-artificial-intelligence/copilot-guidelines,candidate
+C055,University of Ottawa,https://www.uottawa.ca/about-us/information-technology/it-artificial-intelligence/Cybersecurity-AI-guidelines,candidate
+C056,University of Ottawa,https://www.uottawa.ca/faculty-health-sciences/academic-office/academic-integrity/artificial-intelligence,candidate
+C057,University of Ottawa,https://www.uottawa.ca/faculty-social-sciences/sites/g/files/bhrskd371/files/2025-06/Policy%20on%20use%20of%20generative%20artificial%20intelligence%20%28AI%29%20in%20Major%20Research%20Papers%20%28MRP%29.pdf,candidate
+C058,McMaster University,https://secretariat.mcmaster.ca/university-policies-procedures-guidelines/academic-integrity-policy/,candidate
+C059,University of Regina,https://ctl.uregina.ca/assets/generativeai-for-assessment-guidelines.pdf,candidate
+C060,University of Guelph,https://www.uoguelph.ca/arts/teaching-resources/generative-ai,candidate
+C061,University of Manitoba,https://umtoday-wordpress.ad.umanitoba.ca/community-guidelines-for-using-ai-at-um/,candidate
+C062,MacEwan University,https://www.macewan.ca/c/documents/teaching-generative-ai-in-class.pdf,detector
+C063,Mount Royal University,https://www.mtroyal.ca/AboutMountRoyal/TeachingLearning/AcademicDevelopmentCentre/ClassroomAndCurriculum/artificial-intelligence.htm,detector
+C064,Southern Alberta Institute of Technology,https://www.sait.ca/assets/documents/about-sait/policies-and-procedures/academic-student/ac-3-4-3-schedule-e-use-of-text-matching-software-guiding-principles.pdf,detector
+C065,University of Alberta,https://www.ualberta.ca/en/provost/policies-and-procedures/taskforce-on-artificial-intelligence-and-the-learning-environment.html,detector
+C066,University of Calgary,https://grad.ucalgary.ca/current-students/important-resources-and-supports/graduate-ai-guidelines,detector
+C067,University of Lethbridge,https://www.ulethbridge.ca/teachingcentre/ai-ulethbridge,detector; tag T203
+C068,British Columbia Institute of Technology,https://libguides.bcit.ca/AI-learning,detector
+C069,Capilano University,https://cte.capilanou.ca/generative-ai/guidelines-for-faculty/,detector
+C070,Kwantlen Polytechnic University,https://www.kpu.ca/sites/default/files/Syllabus%20Statements%20for%20Artificial%20Intelligence.pdf,detector
+C071,Royal Roads University,https://www.royalroads.ca/sites/default/files/2026-12/rru_ai_guidance_document_2026-12.pdf,detector; tag R198
+C072,Simon Fraser University,https://www.sfu.ca/main/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/learn-with-ai.html,detector
+C073,Trinity Western University,https://www.twu.ca/sites/default/files/2025-01/Series%20A%202-31%20Guidelines%20for%20the%20Use%20of%20Generative%20AI%20in%20Teaching%20and%20Learning.pdf,detector
+C074,University of British Columbia,https://academicintegrity.ubc.ca/genai/,detector
+C075,University of Northern British Columbia,https://www.unbc.ca/provost/guidance-acceptability-using-generative-ai-coursework,detector
+C076,University of the Fraser Valley,https://www.ufv.ca/teaching-and-learning/artificial-intelligence/,detector
+C077,University of Victoria,https://www.uvic.ca/students/academics/academic-integrity/policy-faqs.php,detector
+C078,Vancouver Island University,https://wordpress.viu.ca/ciel/2023/09/01/what-does-ai-mean-in-your-classroom/,detector
+C079,Brandon University,https://www.brandonu.ca/senate-office/files/2026/09/BU-Guiding-Principles-for-the-Responsible-Use-of-Artificial-Intelligence.pdf,detector
+C080,University of Manitoba,https://umanitoba.ca/centre-advancement-teaching-learning/integrity/artificial-intelligence,detector
+C081,University of Winnipeg,https://www.uwinnipeg.ca/provost/docs/misconduct-instructor-guide-2026.pdf,detector
+C082,Université de Moncton,https://www.umoncton.ca/integrite/faq_chatgpt,detector
+C083,Memorial University of Newfoundland,https://mun.ca/senate/media/production/memorial/administrative/senate/media-library/reports/Statement%20on%20Generative%20AI.pdf,detector
+C084,Dalhousie University,https://cdn.dal.ca/content/dam/dalhousie/pdf/dept/clt/AI/FoS%20LLM%20Handout.pdf,detector
+C085,Saint Mary’s University,https://studio.smu.ca/ai-in-teaching-and-learning,detector
+C086,Algoma University,https://library.algomau.ca/wp-content/uploads/2026/04/Algoma_University_-Guidelines_for_the_Responsible_Use_of_Generative_AI_by_-Students.pdf,detector; tag T340
+C087,Brock University,https://brocku.ca/teaching-learning/wp-content/uploads/sites/30/TLPC-Oct-2023-AI-detection-tools.pdf?x59734,detector; tag T014
+C088,Lakehead University,https://www.lakeheadu.ca/sites/default/files/uploads/39/PowerPoint%20Presentation%20-%20AI%20and%20Academic%20Integrity.pdf,detector
+C089,McMaster University,https://provost.mcmaster.ca/generative-artificial-intelligence-2/generative-ai-and-academic-integrity/,detector
+C090,Nipissing University,https://www.nipissingu.ca/sites/default/files/2023-07/Generative%20AI%20Guide%20for%20Instructors%20-%20July%207%2C%202023.pdf,detector
+C091,OCAD University,https://www.ocadu.ca/sites/default/files/WLC/Generative%20AI%20-%20Teaching%20and%20Learning%20Strategies.pdf,detector
+C092,Queen’s University,https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements,detector
+C093,Toronto Metropolitan University,https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/,detector
+C094,Trent University,https://www.trentu.ca/teaching/teaching-resources/artificial-intelligence-higher-education/investigating-unauthorized-ai-use,detector; tag T150
+C095,University of Guelph,https://otl.uoguelph.ca/teaching-assessment-resources/teaching-context-ai/provisional-recommendations-use-generative-ai,detector
+C096,University of Ottawa,https://saea-tlss.uottawa.ca/en/course-design/artificial-intelligence-ai,detector
+C097,University of Waterloo,https://uwaterloo.ca/academic-integrity/artificial-intelligence-and-chatgpt,detector
+C098,University of Windsor,https://www.uwindsor.ca/ai/303/generative-ai-faculty,detector
+C099,Western University,https://teaching.uwo.ca/resources/generative-ai/ai-aware-assessment-strategies.html,detector; tag T309
+C100,Wilfrid Laurier University,https://researchcentres.wlu.ca/teaching-and-learning/gen-ai/understanding-generative-ai-tools.html,detector
+C101,University of Prince Edward Island,https://sites.google.com/view/instructional-resources/spotlights/guidance-on-gen-ai,detector
+C102,École Polytechnique de Montréal,https://www.polymtl.ca/siag/ajuster-les-evaluations-pour-tenir-compte-des-siag,detector
+C103,HEC Montréal,https://enseigner.hec.ca/ia-pour-integrite-academique/,detector
+C104,McGill University,https://www.mcgill.ca/secretariat/files/secretariat/code_of_student_conduct_and_disciplinary_procedures.pdf,detector
+C105,Université de Sherbrooke,https://www.usherbrooke.ca/ssf/fileadmin/sites/ssf/Enseignement/ia/Evaluer_ere_IA-V1-3.pdf,detector
+C106,Université du Québec à Chicoutimi,https://www.uqac.ca/ia/faq/,detector; tag T288
+C107,Université du Québec à Montréal,https://enseigner.uqam.ca/ia-enseignement/conseils-ressources/,detector
+C108,Université du Québec à Rimouski,https://www.uqar.ca/luniversite/intelligence-artificielle/,detector
+C109,Université du Québec en Abitibi-Témiscamingue,https://www.uqat.ca/resources/pdf/uqat/ia/balises-utilisation-ia.pdf,detector
+C110,Université Laval,https://www.enseigner.ulaval.ca/numerique-et-ia/outils-detection-plagiat,detector
+C111,University of Regina,https://www.uregina.ca/generative-ai-hub/instructor-resources.html,detector
+C112,St. Francis Xavier University,https://www.stfx.ca/student-services/academic-services/academic-success-centre/academic-integrity/faculty-syllabus,tag R028
+C113,University of Winnipeg,https://library.uwinnipeg.ca/borrowing-and-services/help-with-research/chatgpt-and-genai.html,tag R018
+C114,Brock University,https://brocku.ca/teaching-learning/wp-content/uploads/sites/30/GSC-November-2026-principles-for-assessment-in-the-era-of-AI-final.pdf?x59734,tag T012
+C115,McGill University,https://www.mcgill.ca/apc/files/apc/stl_genai_recommendations_2023.pdf,tag T078
+C116,Trent University,https://www.trentu.ca/ai-trent/artificial-intelligence-trent/provosts-ai-working-group,tag T156
+C117,York University,https://www.yorku.ca/unit/vpacad/academic-integrity/ai-technology-and-academic-integrity/,tag T324
+C118,Concordia University,https://library.concordia.ca/help/ai/index.php,tag T038
+C119,Saint Mary’s University,https://studio.smu.ca/external-resources-ai,tag T125
+C120,University of Toronto,https://www.utsc.utoronto.ca/ctl/generative-ai-utsc,tag T237
+C121,University of Victoria,https://libguides.uvic.ca/AI_Tools/resources_on_ai,tag T242
+C122,Université de Montréal,https://www.umontreal.ca/intelligenceartificielle/ressources-communaute-etudiante/,tag T277
+C123,Vancouver Island University,https://library.viu.ca/services/library-instruction,tag T307
+C124,Wilfrid Laurier University,https://library.wlu.ca/research/subject-guides/anthropology/ai-anthropology,tag T316
+C125,British Columbia Institute of Technology,https://www.bcit.ca/learning-teaching-centre/generative-ai/generative-ai-to-help-instructors-teach/,tag T004
+C126,Capilano University,https://cte.capilanou.ca/generative-ai/making-decisions-around-ai-use/,tag T023
+C127,Concordia University,https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html,tag T036
+C128,Emily Carr University of Art + Design,https://ecuad.ca/university-policies/generative-artificial-intelligence/,tag R007
+C129,Simon Fraser University,https://www.sfu.ca/cee/teaching-resources/generative-ai-in-teaching.html,tag T131
+C130,University of Alberta,https://www.ualberta.ca/en/centre-for-teaching-and-learning/resources/generative-ai/ai-and-course-design.html,tag T173
+C131,Athabasca University,https://www.athabascau.ca/news/university-news/student-life-and-support/what-students-need-to-know-about-generative-ai-tools-like-chatgpt.html,tag T342
+C132,Southern Alberta Institute of Technology,https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software/microsoft-copilot-chat,tag T140
+C133,Télé-université (TELUQ),https://bibliotheque.teluq.ca/c.php?g=742145,tag T166
+C134,University of Alberta,https://www.ualberta.ca/en/centre-for-teaching-and-learning/resources/generative-ai/setting-expectations.html,tag T169
+C135,University of Lethbridge,https://www.ulethbridge.ca/teachingcentre/building-and-communicating-ai-expectations-and-instructions-your-course-why-it,tag T198
+C136,University of Toronto,https://guides.library.utoronto.ca/c.php?g=251103&p=5296636,tag T236
+C137,Simon Fraser University,https://www.sfu.ca/about/leadership-governance-strategy/pan-university-initiatives/ai-at-sfu/teach-with-ai.html,tag T132
+C138,University of Saskatchewan,https://libguides.usask.ca/gen_ai/using,tag T228
+C139,Carleton University,https://carleton.ca/tls/2025/ai-in-teaching-and-learning-developing-an-ai-strategy/,tag T030
+C140,Université de Montréal,https://recherche.umontreal.ca/ressources/intelligence-artificielle/,tag T275
+C141,McMaster University,https://mi.mcmaster.ca/introduction-to-generative-ai-for-educators/,tag T086
+C142,University of Lethbridge,https://www.ulethbridge.ca/teachingcentre/navigating-ai-classroom,tag T197
+C143,University of the Fraser Valley,https://www.ufv.ca/ai-at-ufv/frequently-asked-questions/,tag T259
+C144,Saint Mary’s University,https://www.smu.ca/ainexus/,tag T130
+C145,Trent University,https://www.trentu.ca/ai-trent/,tag T153
+C146,University of British Columbia,https://genai.ubc.ca/resources/,tag T177
+C147,Université de Sherbrooke,https://www.usherbrooke.ca/ssf/enseignement/intelligence-artificielle-ia/vue-ensemble,tag T285
+C148,McMaster University,https://libguides.mcmaster.ca/acknowledge-gen-ai,tag T089
+C149,University of Regina,https://www.uregina.ca/generative-ai-hub/student-resources.html,tag T222
+C150,British Columbia Institute of Technology,https://libguides.bcit.ca/AI-Teaching,tag T003
+C151,Thompson Rivers University,https://www.tru.ca/ai.html,tag T345
+C152,University of Alberta,https://guides.library.ualberta.ca/generative-ai/ethics,tag T171
+C153,University of Regina,https://www.uregina.ca/generative-ai-hub/ethics-risks-limitations.html,tag T221
+C154,University of Saskatchewan,https://libguides.usask.ca/gen_ai/ethical,tag T229
+C155,Memorial University of Newfoundland,https://guides.library.mun.ca/c.php?g=746056&p=5403147,tag T094
+C156,University of Alberta,https://www.ualberta.ca/en/artificial-intelligence/ai-literacy-framework.html,tag T168
+C157,Brock University,https://brocku.ca/pedagogical-innovation/resources/bias-in-generative-ai-and-its-implications-in-education/,tag T011
+C158,Concordia University,https://library.concordia.ca/help/ai/acknowledging-ai.php,tag T037
+C159,McMaster University,https://mi.mcmaster.ca/humans-vs-generative-ai/,tag T092
+C160,University of Manitoba,https://umanitoba.ca/centre-advancement-teaching-learning/um-academic-integrity-and-artificial-intelligence,tag T207
+C161,École Polytechnique de Montréal,https://www.polymtl.ca/siag/,missing institution
+C162,École Polytechnique de Montréal,https://www.polymtl.ca/siag/personnes-enseignantes,missing institution
+C163,École Polytechnique de Montréal,https://www.polymtl.ca/siag/personnes-etudiantes,missing institution
+C164,École Polytechnique de Montréal,https://www.polymtl.ca/siag/les-siag-polytechnique,missing institution
+C165,École Polytechnique de Montréal,https://www.polymtl.ca/siag/ressources,missing institution
+C166,École Polytechnique de Montréal,https://share.polymtl.ca/alfresco/service/api/path/content;cm:content/workspace/SpacesStore/Company%20Home/Sites/avis-diffusion/documentLibrary/DAAEE/Utilisation%20de%20syst%C3%A8mes%20d%E2%80%99intelligence%20artificielle%20g%C3%A9n%C3%A9rative%20dans%20les%20activit%C3%A9s%20acad%C3%A9miques.pdf?a=false&guest=true,missing institution
+C167,École Polytechnique de Montréal,https://guides.biblio.polymtl.ca/ia/base,missing institution
+C168,Université du Québec en Outaouais,https://pupp.uqo.ca/wp-content/uploads/2024/11/Lignes_directrices_Utilisation_IA_Memoire_et_these_Octobre2024.pdf,missing institution
+C169,MacEwan University,https://libguides.macewan.ca/ai/ethical/enviro_impact,doubtful yes
+C170,MacEwan University,https://libguides.macewan.ca/ai/ethical/Indigenous_Knowledge,doubtful yes
+C171,Royal Roads University,https://libguides.royalroads.ca/chatgpt/environment,doubtful yes
+C172,Royal Roads University,https://libguides.royalroads.ca/chatgpt/cite,doubtful yes
+C173,École de technologie supérieure,https://etsmtl.libguides.com/IAgenerative/MilieuAcademique,doubtful yes
+C174,Bishop’s University,https://ubishops.libguides.com/AI-Research,doubtful yes
+C175,McGill University,https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning,doubtful yes
+C176,British Columbia Institute of Technology,https://libguides.bcit.ca/AI-learning/Citing,doubtful yes
+C177,École de technologie supérieure,https://etsmtl.libguides.com/IAG/declarer_citer,doubtful yes
+C178,University of Ottawa,https://www.uottawa.ca/about-us/artificial-intelligence/environmental-impact,doubtful yes
+C179,Memorial University of Newfoundland,https://www.mun.ca/senate/about-senate/senate-reports/,doubtful yes
+C180,Thompson Rivers University,https://aieducation.trubox.ca/guidance/,doubtful yes
+C181,Thompson Rivers University,https://aieducation.trubox.ca/determine-genai-use/,doubtful yes
+C182,University of Calgary,https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources,doubtful yes
+C183,University of Guelph,https://www.uoguelph.ca/vpacademic/avpa/generative-ai-teaching-and-learning/,doubtful yes
+C184,University of Toronto,https://guides.library.utoronto.ca/c.php?g=251103&p=5296636,doubtful yes
+C185,Mount Allison University,https://libraryguides.mta.ca/genai,doubtful yes
+C186,University of Guelph,https://ithelp.uoguelph.ca/ai-guidelines,doubtful yes
+R013,University of Northern British Columbia,https://www.unbc.ca/provost/guidance-acceptability-using-generative-ai-coursework,a proposed change rests on this page
+R014,University of the Fraser Valley,https://www.ufv.ca/teaching-and-learning/artificial-intelligence/,a proposed change rests on this page
+R017,University of Manitoba,https://umanitoba.ca/centre-advancement-teaching-learning/integrity/artificial-intelligence,a proposed change rests on this page
+R019,Mount Allison University,https://libraryguides.mta.ca/genai,a proposed change rests on this page
+R022,University of New Brunswick,https://lib.unb.ca/guides/artificial-intelligence-ai-undergraduate-students,a proposed change rests on this page
+R023,Memorial University of Newfoundland,https://www.mun.ca/citl/explore/generative-ai/,a proposed change rests on this page
+R024,Dalhousie University,https://dal.ca.libguides.com/genai/teaching,a proposed change rests on this page
+R031,Carleton University,https://carleton.ca/ai/instructors/recommendations-and-guidelines/,a proposed change rests on this page
+R034,Nipissing University,https://www.nipissingu.ca/sites/default/files/2023-07/Generative%20AI%20Guide%20for%20Instructors%20-%20July%207%2C%202023.pdf,a proposed change rests on this page
+R035,OCAD University,https://www.ocadu.ca/sites/default/files/WLC/Generative%20AI%20-%20Teaching%20and%20Learning%20Strategies.pdf,a proposed change rests on this page
+R037,Queen’s University,https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/statements,a proposed change rests on this page
+R038,Toronto Metropolitan University,https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/teaching-resources1/generative-artificial-intelligence/,a proposed change rests on this page
+R044,University of Windsor,https://www.uwindsor.ca/ai/303/generative-ai-faculty,a proposed change rests on this page
+R048,University of Prince Edward Island,https://sites.google.com/view/instructional-resources/guidance-on-using-generative-ai-in-teaching-and-learning,a proposed change rests on this page
+R049,Bishop’s University,https://ubishops.libguides.com/AI-Research,a proposed change rests on this page
+R050,Concordia University,https://www.concordia.ca/ctl/digital-teaching/guidelines/gen-ai.html,a proposed change rests on this page
+R052,McGill University,https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning,a proposed change rests on this page
+R059,Université Laval,https://www.ti.ulaval.ca/intelligence-artificielle/ia-et-etudes,a proposed change rests on this page
+R067,Brandon University,https://brandonu.ca/senate-office/files/2024/12/Academic-Integrity-Policy-20241217.pdf,a proposed change rests on this page
+R076,Capilano University,https://cte.capilanou.ca/student-resources/generative-ai-faq-for-students/,a proposed change rests on this page
+R104,Memorial University of Newfoundland,https://mun.ca/senate/media/production/memorial/administrative/senate/media-library/reports/Statement%20on%20Generative%20AI.pdf,a proposed change rests on this page
+R108,Mount Royal University,https://library.mtroyal.ca/ai,a proposed change rests on this page
+R121,Simon Fraser University,https://www.sfu.ca/content/dam/sfu/main/SFU-Learning-and-Teaching-with-AI-Guidelines-Nov2025.pdf,a proposed change rests on this page
+R126,Télé-université (TELUQ),https://plagiat-integrite.teluq.ca/etudier-ere-ia/,a proposed change rests on this page
+R138,Université de Montréal,https://secretariatgeneral.umontreal.ca/public/secretariatgeneral/documents/doc_officiels/reglements/administration/adm10_70-Directive_utilisation_IA_generative.pdf,a proposed change rests on this page
+R158,University of Calgary,https://ucalgary.ca/student-services/student-success/writing/gen-ai-resources,a proposed change rests on this page
+R160,University of Guelph,https://otl.uoguelph.ca/teaching-assessment-resources/teaching-context-ai/provisional-recommendations-use-generative-ai,a proposed change rests on this page
+R162,University of Guelph,https://guides.lib.uoguelph.ca/GenAIStudents,a proposed change rests on this page
+R185,University of Waterloo,https://uwaterloo.ca/associate-vice-president-academic/uw-course-outline-suggestions-generative-artificial,a proposed change rests on this page
+R194,Wilfrid Laurier University,https://wlu.ca/about/governance/assets/resources/9.6-use-procurement-and-developmnt-of-generative-artificial-intelligence.html,a proposed change rests on this page
+R196,York University,https://www.yorku.ca/unit/vpacad/academic-integrity/ai-technology-academic-integrity/,a proposed change rests on this page
+R198,Royal Roads University,https://www.royalroads.ca/sites/default/files/2026-12/rru_ai_guidance_document_2026-12.pdf,a proposed change rests on this page
+T309,Western University,https://teaching.uwo.ca/resources/generative-ai/ai-aware-assessment-strategies.html,a proposed change rests on this page
+T324,York University,https://www.yorku.ca/unit/vpacad/academic-integrity/ai-technology-and-academic-integrity/,a proposed change rests on this page
+T342,Athabasca University,https://www.athabascau.ca/news/university-news/student-life-and-support/what-students-need-to-know-about-generative-ai-tools-like-chatgpt.html,a proposed change rests on this page

@@ -1,0 +1,449 @@
+URL: https://www.twu.ca/sites/default/files/2025-01/Series%20A%202-31%20Guidelines%20for%20the%20Use%20of%20Generative%20AI%20in%20Teaching%20and%20Learning.pdf
+Final URL: https://www.twu.ca/sites/default/files/2025-01/Series%20A%202-31%20Guidelines%20for%20the%20Use%20of%20Generative%20AI%20in%20Teaching%20and%20Learning.pdf
+Title: Series A 2-31 Guidelines for the Use of Generative AI in Teaching and Learning.pdf
+Fetched: 2026-12-28
+
+GUIDELINES
+For Use of Generative AI
+in Teaching and Learning
+A resource created by the AI Task Force, 2024
+ 1
+ Members of the AI Task Force 2024
+ Bill Badke, Associate Librarian
+ Jason Burtt, Sessional Assistant Professor Sociology
+ Emily Keery, Assistant Director of LC, Learning Centre
+ Colin Madland, Manager Online and Instructional Technologies
+ Laurie Matthias, Associate Provost, Teaching + Learning
+ Gordon Reisdorf, Sessional Assistant Professor of Global Education
+ Kevin Schut, Professor of Media + Communication
+ Teresa Federici, Executive Assistant, Teaching + Learning
+GUIDELINES
+ 2
+Contents
+INTRODUCTION ............................................................................................... 4
+ESSENTIAL INFORMATION ................................................................................... 4
+ Canadian Context ......................................................................................... 4
+ Ethical and Legal Issues .................................................................................. 4
+ Educational Issues ......................................................................................... 5
+ For Students ............................................................................................... 5
+ For Faculty ................................................................................................. 6
+PRINCIPLES .................................................................................................... 6
+PARAMETERS .................................................................................................. 7
+PRACTICAL SUGGESTIONS ................................................................................... 8
+ Choosing an Approach .................................................................................... 8
+ Syllabus Statements ...................................................................................... 9
+ LIMITED USE OF AI ...................................................................................... 9
+ PARTIAL USE OF AI ..................................................................................... 10
+ FULL USE OF AI ......................................................................................... 12
+ Citing AI Bots ............................................................................................. 13
+ Advice on Assignment Design........................................................................... 13
+Resources .................................................................................................... 15
+Select Bibliography ......................................................................................... 16
+ 3
+INTRODUCTION
+This guide serves as support for the Use of Generative AI in Teaching + Learning
+policy. All TWU faculty, students, and academic staff must familiarize themselves
+with its content to comply with the policy. As AI technology rapidly changes, these
+guidelines will be updated to remain as current as possible.
+The current proliferation of generative AI is a disruptive moment in our society, but it
+is a particularly disruptive moment for education, as its capacity to rapidly generate
+coherently meaningful material (e.g., text, image, sound) challenges widely used
+educational practices, especially the assignment of assessments intended to be
+completed outside the classroom setting.
+ESSENTIAL INFORMATION
+Canadian Context
+Please familiarize yourself with the Government of Canada’s Guide on the Use of
+Generative AI available here. While this TWU guide draws from its content, it is
+incumbent on all of us to know and understand the broader context in Canada.
+Ethical and Legal Issues
+There are ethical and legal issues related to the use of generative AI about which we
+all need to be informed.
+ 1. Inaccuracy and Misinformation: Generative AI tools draw on human content,
+ which is often inaccurate and debatable. They do not know how to argue and
+ defend a position using recent citations from peer-reviewed sources.
+ 2. Bias: Because AI data sets come from the real world with its inherent biases,
+ generative AI tools can also generate discriminatory outcomes.
+ 3. Privacy and Security: Because generative AI evolves through its interactions
+ with humans, even if users delete their accounts, OpenAI retains all the
+ prompts they have added.
+ 4
+ 4. Copyright and Intellectual Property: The materials used to create the data
+ sets are largely taken without permission or informed consent, and it has not
+ yet been determined who owns its outputs. The legal status of generative AI
+ services specifically related to intellectual property and copyright laws is
+ currently unsettled in Canada.
+ 5. Exploitation of Labour: Like many technological tools that we use, AI Bots are
+ made usable on a large scale because of underpaid and traumatic labour in the
+ global South. We need to acknowledge this fact and consider how using these
+ tools conflicts with our Christian values and ethical principles.
+ 6. Environment: The race to develop increasingly sophisticated generative AI is
+ not carbon neutral. Given our commitment to sustainability, this issue must
+ also be considered.
+Educational Issues
+ 1. More post-secondary students use generative AI tools to complete course
+ assignments than we may think.
+ 2. At the same time, most post-secondary students want their educational
+ experiences to be meaningful and transformative.
+ 3. There are no generative AI detection tools that are 100% accurate. As quickly
+ as they are improving, the AI Bots themselves are improving, and so on.
+ 4. AI tools are rapidly adapting to mimic human generated content.
+ 5. Because of this rapid development of generative AI, preventative solutions that
+ work now may soon be ineffective.
+For Students
+It is vitally important that you understand the purpose of your Christian liberal arts
+university education at TWU. In order to equip you to think truthfully, act justly, and
+live faithfully for the good of the world and the glory of God, we know that you must
+grow in your ability to engage in genuine critical thinking, generate original work, and
+express your own ideas in an organized and clear manner. Quite simply, generative AI
+tools can shortcut that process. We urge you to avoid thinking of your education as
+transactional (produce something, get a grade, get a degree) and instead consider it
+as transformational (helping you to become a better human being).
+ 5
+At the same time, we also understand that we are preparing you for a life and career
+after graduation wherein the use of generative AI tools will become more
+commonplace. To that end, we hope to guide you toward its use in ethical ways that
+do not shortcut the overall purpose of your education but rather enhance it.
+Your responsibility is to ensure that you understand the ethical and legal issues
+inherent in the use of these tools, avoid the use of any tool that shortcuts the
+learning process, and pay close attention to the expectations that each of your
+professors has based on the learning outcomes for each course that you take at TWU.
+If anything is unclear, please ask.
+For Faculty
+There are at least three dimensions of the impact of AI that post-secondary educators
+need to consider seriously in terms of how it challenges us to:
+ 1. reconsider our notions of academic misconduct and the ways in which we
+ uphold our policy and procedures;
+ 2. re-imagine our pedagogy (course design, instructional practices, and
+ assessment creation); and
+ 3. prepare our students for a workplace in which AI technologies are and/or will
+ be deployed, understanding that the adoption of these technologies will vary
+ from industry to industry, from workplace to workplace, and from task to task,
+ and that future developments of the technology are hard to predict.
+In considering these dimensions, we encourage faculty to allow this question to guide
+their decision-making: What is uniquely human about learning in this course?
+The remainder of this guide will provide principles, parameters, and practical
+suggestions to assist decision-making for the use of generative AI in the teaching and
+learning environment at TWU.
+PRINCIPLES
+ 1. We acknowledge that there is a spectrum of appropriate responses to the use
+ of generative AI within our community.
+ 2. We view a non-response as outside that spectrum. In other words, pretending
+ that education can continue as it has in the past will not make the challenges
+ disappear. Faculty in particular have a moral responsibility to reconsider their
+ 6
+ teaching and assessment practices in light of the current reality of generative
+ AI.
+ 3. We support faculty members’ desire to fulfill their calling to the professoriate
+ rather than policing for academic misconduct.
+ 4. We renew our commitment to focusing on instruction and assessment choices
+ that support and measure the TWU Student Learning Outcomes.
+ 5. We renew our commitment to exploring the role of new technology in our
+ pedagogy, specifically related to the improvement of student learning and
+ equipping students for life and career post-graduation.
+ 6. We believe that TWU students have the right to expect clear communication
+ regarding the use of generative AI in their coursework.
+PARAMETERS
+ 1. In an effort to honour faculty choice while also providing clarity across the
+ university, we offer three options for the use of generative AI in TWU courses:
+ limited, partial, and full (see chart below).
+ 2. Banning the use of generative AI for an entire course is not an option (although
+ choosing “limited” can come close, and banning for particular assignments is
+ permitted).
+ 3. Allowing the use of generative AI without guidelines that honour the
+ development of critical thinking and personal involvement in generating
+ content is equally unacceptable.
+ 4. TWU does not support tools designed to detect generative AI. These tools have
+ been widely proven to be unreliable, and they disproportionately generate
+ false positives for those writing in an additional language.
+ 5. We discourage attempts to switch lengthy writing assignments from home to
+ class. Doing so disadvantages those with learning disabilities and language
+ barriers.
+ 6. By policy, faculty shall include a generative AI policy in course syllabi.
+ However, this form of communication is a baseline; faculty should also actively
+ 7
+ communicate, both in person and in writing, when possible, the policy's
+ implications for specific assignments. It is especially important to highlight
+ what AI cannot reliably do, such as provide factually accurate information or
+ demonstrate what is uniquely human about learning. This is also an opportunity
+ to emphasize the purpose of a liberal arts education, specifically, that the
+ ability to think critically in an organized and effective fashion and to express
+ ideas effectively still matters.
+PRACTICAL SUGGESTIONS
+Choosing an Approach
+We offer three different approaches to the use of generative AI in TWU courses:
+limited use, partial use, and full use. Faculty should make informed decisions about
+their approaches based on: 1) the unique aspects of their academic discipline; 2)
+program and course learning outcomes; and 3) course level and academic level of
+students. The chart below offers clarification regarding definition, rationale for its
+choice, and challenges associated with that approach. We also acknowledge there
+may be nuances within each of the three approaches.
+ Approach Definition Rationale Challenges
+ Limited Discouraging use Honours all ethical, legal, Must be attentive to
+ Use without permission of and educational concerns. violations without
+ the instructor and/or Reinforces academic relying on detection
+ allowing exceptions expectations for critical tools. Consistent
+ under unique thinking, originality, reporting on incidents of
+ circumstances personal responsibility. academic misconduct.
+ Especially important for Does not prepare
+ courses focused on teaching students for use of
+ writing such as WRTG 100, generative AI post-
+ WRTG 101. graduation.
+ Partial Permits some use Recognizes the difficulty of Requires preparation to
+ Use with guidance and/or policing use while also guide students. Extra
+ with citations and holding students time to process citations
+ supplemental accountable for their and supplemental
+ material. choices. Honours ethical, material. More attention
+ legal, and educational to communicating
+ concerns while also detailed instructions for
+ acknowledging the every assignment.
+ ubiquitous nature of
+ generative AI and the need
+ to reinforce the purpose of
+ a Christian liberal arts
+ university education.
+ 8
+ Full Use Focuses on allowing Highlights the preparation Implementing major
+ and encouraging use of students for their revisions to course and
+ to demonstrate to futures. Positions instructor assignment design.
+ students both as co-learner/guide.
+ limitations and
+ possibilities.
+Syllabus Statements
+All syllabus statements about the use of generative AI must refer directly to the TWU
+policy. Additionally, each syllabus statement must include content from each of the
+categories in the chart below. We have offered some possible wording for adoption,
+but faculty are welcome to merge, revise, add, and/or clarify based on the unique
+characteristics of their course design and content.
+LIMITED USE OF AI
+ The columns are not meant to convey any category. Rather faculty may
+ choose to use these statements as they wish.
+ Providing TWU places a high AI tools may provide The use of generative
+ information value on academic inaccurate or biased AI can undermine the
+ about integrity. Using an AI information, and overall purpose of your
+ generative AI tool can shortcut the generally they do not
+ Christian liberal arts
+ process of critical serve your academic
+ thinking, academic development. university education,
+ originality, and particularly related to
+ personal responsibility the TWU Student
+ for content. Learning Outcome,
+ Cognitive Complexity.
+ Intersection Since this is a writing One of the primary The use of generative
+ of AI and course, writing is how purposes of this course AI is strongly
+ Course we expect you to is to deepen your discouraged in this
+ Learning course. You must
+ demonstrate your ability to think
+ Outcomes demonstrate your
+ ability to think critically, create critical thinking and
+ critically, create original content, and learning process to
+ original content, and take personal meet the course
+ take personal responsibility for your learning outcomes, and
+ responsibility for your work (see Course the assumption of your
+ 9
+ work. Therefore, you Learning Outcomes #). instructor is that
+ should avoid the use of Therefore, you should writing is the best way
+ AI. Exceptions would be assume that using AI to do that.
+ extremely rare and will shortcut those
+ only with prior goals unless otherwise
+ permission from the instructed.
+ instructor.
+Expectations The use of generative As your instructor, I As your instructor, I
+for Students AI for any assignments have designed the understand that
+ in this course without assignments of this meeting the course
+ securing prior course in ways that learning outcomes
+ permission will be discourage the use of might be challenging
+ considered academic AI. Therefore, I will for various reasons. I
+ misconduct. Please assume that should you would much rather you
+ familiarize yourself use an AI tool to approach me to discuss
+ with the procedures complete assignments, these challenges than
+ and potential you are deliberately for you to shortcut your
+ consequences. choosing to shortcut education by using an
+ the learning process. I AI tool to complete
+ consider this to be assignments. Please
+ academic misconduct communicate with me
+ and will process such instead.
+ incidents in accordance
+ with TWU’s policy and
+ procedures.
+PARTIAL USE OF AI
+ The columns are not meant to convey any category. Rather
+ faculty may choose to use these statements as they wish.
+Providing TWU places a high The demonstration of Learning to use
+information value on academic information literacy generative AI tools is
+about integrity. Using an AI requires us to an emerging skill. As
+generative AI tool can shortcut the effectively access, with any new tool, it is
+ process of critical evaluate, and use important to
+ thinking, academic information. understand how it
+ originality, and Generative AI tools works and, more
+ personal responsibility may provide inaccurate importantly, how to
+ for content. Allowing or biased information, use it responsibly and
+ 10
+ partial use of AI in this improper citations, or ethically in the
+ course should not be unethical access to academic context.
+ viewed as resources or research.
+ circumventing this
+ process.
+Intersection of Use of AI tools is Assignments in this Because assignments in
+AI and Course permitted in this course were designed this course require you
+Learning course but only as a to assess the course to demonstrate a high
+Outcomes level of critical and
+ tool to assist you in learning outcomes, and
+ original thought, the
+ meeting the course each one is unique. use of AI tools for
+ learning outcomes, not Therefore, the use of producing initial
+ as a way of AI tools may be content is permitted in
+ circumventing them. It permitted for some but some cases, but only as
+ is essential that you not all assignments. a starting point.
+ attend to specific
+ instructions here and
+ for each assignment.
+Expectations Considering all that we If you use an AI tool to If you use an AI tool to
+for Students know about generative complete assignment, complete an
+ AI, please be you must: assignment, you must
+ also explain your
+ thoughtful and
+ learning process to
+ purposeful about Fact check with
+ demonstrate that you
+ choosing to use an AI original sources. You
+ met the course
+ tool. What are your will be responsible for
+ learning outcomes the
+ any errors or omissions
+ reasons for doing so? assessment is intended
+ provided by the tool.
+ How will it help rather to measure. Specific
+ than hinder your instructions of how to
+ Cite all AI tools used do this will be provided
+ learning? Ask your and submit the for each major
+ instructor if you are prompts and outputs. assignment.
+ unsure. Failure to do so is in
+ violation of the Policy
+ for Academic
+ Misconduct and Fraud.
+ 11
+FULL USE OF AI
+ The columns are not meant to convey any category. Rather faculty may
+ choose to use these statements as they wish.
+Providing TWU places a high Since AI tools may It is possible to honour
+information value on academic provide inaccurate or the TWU Student
+about integrity. Using an AI biased information, Learning Outcome
+generative AI tool irresponsibly can they provide an
+ Cognitive Complexity
+ shortcut the process of opportunity for us to
+ critical thinking, explore what is by using generative AI
+ academic originality, uniquely human about responsibly. AI tools
+ and personal learning. can enhance your
+ responsibility for learning and help you
+ content. be aware of your own
+ learning process.
+Intersection One overall purpose of This course and its Every attempt has
+of AI and this course is to learning outcomes are been made to design
+Course prepare you for a intended to contribute this course and its
+Learning to your transformative
+ future where the use assessments with the
+ education at TWU. To
+Outcomes of generative AI will be assumption that full
+ that end, there will be
+ commonplace. an emphasis on the use of AI tools is
+ Therefore, the use of learning process, not permitted. However,
+ generative AI tools is simply the product. since the use of these
+ encouraged. tools is relatively new
+ Assignments were in educational settings,
+ designed to assess please consider this an
+ course learning academic journey that
+ outcomes with this we are taking
+ assumption. together.
+Expectations Ethical use of AI tools When you use an AI You should be prepared
+for Students will be demonstrated tool for producing an at any time to explain,
+ in class. Parameters assignment, it is your either orally or in
+ may vary for each responsibility as a writing, how the use of
+ assignment. Please scholar to clearly an AI tool contributed
+ ensure that you communicate how you to your meeting the
+ understand these used the tool in your course learning
+ parameters and ask work. Specific outcomes.
+ questions for instructions will be
+ clarification if needed. provided for each
+ 12
+ assignment throughout
+ the course.
+Citing AI Bots
+If you choose to require your students to cite the use of AI Bots, here are some helpful
+resources.
+APA
+Chicago
+MLA
+Advice on Assignment Design
+Drawing upon time-honoured best pedagogical practices and adding current
+information in light of the challenges presented by generative AI, we offer faculty the
+following advice for (re)designing assignments.
+ 1. Clarify the purpose of each assignment. Tell students why you are assigning it,
+ what you hope that they gain from the learning process, why it matters.
+ 2. Break larger assessments into smaller steps. While there is recent evidence
+ that AI bots are catching on to this approach, it is still the best advice that we
+ can offer. Here is where moving some of the work to an in-class approach can
+ be especially effective. For example, if the major assignment is a research
+ paper or longer essay, asking students to draft and hone a thesis statement in
+ class and receive feedback from peers and from you as the instructor sets the
+ stage for the entire assignment. Setting aside class time for exploration of
+ resources from the library also helps them avoid creating a (usually false)
+ bibliography via an AI bot. These are, of course, simply examples.
+ 3. Ask students to reflect, either in writing or verbally, on the learning process.
+ How did they reach the conclusions that they reached? What were the
+ challenges or barriers that they encountered? Were there any moments of
+ clarity, and if so, what happened? Focusing on process reinforces the overall
+ transformational purpose of their educational experiences.
+ 4. Use a generative AI tool to demonstrate to students how it works and what it
+ cannot do. For example, factual inaccuracies can provide an excellent
+ opportunity for deeper learning. Ask them to explore the key question “What is
+ 13
+ uniquely human about learning?” as it relates to your course assignment.
+ Change your expectations to acknowledge the use of the tool as a starting point
+ and then require your students to do more critical thinking, organization of
+ thoughts, analysis, synthesis, and evaluation at higher levels.
+5. In preparing your students for their lives post-graduation, keep in mind that it
+ is likely that in many industries, workers will use AI to generate a great deal of
+ low-stakes material (e.g., text for a newsletter or segments of a research
+ report or imagery for a promotional campaign, etc.). In such work contexts,
+ the skill that will be of particular importance to employers is something like
+ curation: the ability to effectively commission work (writing prompts for AI
+ generation engines), edit and arrange the material produced, and possibly
+ build upon it. Consider how your course assignments might prepare your
+ students to think like curators.
+ 14
+Resources
+AI Observatory
+A collection of Canadian post-secondary policies and guidelines.
+The AI Pedagogy Project – metaLAB (at) Harvard
+Created by humanities professors at Harvard University, this gem offers valuable resources on everything
+from helping faculty understand how AI Bots function to the nitty gritty of sample assignments.
+Artificial intelligence in education
+Quick FAQ guide.
+Azusa Pacific University
+Resource for APU faculty that includes sample syllabus statements, strategies, and samples for assignment
+make-overs.
+Faculty Help: ChatGPT Comprehensive Resource Guide: ChatGPT 101
+From the library at Sante Fe Community College. Comprehensive guide, including general information,
+syllabus statements, assignment guides, ethics, etc.
+Collection of Sample Syllabi Policies
+Created by Lance Eaton, this offers a plethora of possible policies from which you may draw if you want to
+use something other than what this guide offers.
+Generative AI tools and assessment: Guidelines of the world’s top-ranking universities
+Synthesis of guidelines from post-secondary institutions worldwide.
+Government of Canada, Guide on the Use of Generative AI
+Important information from the Government of Canada.
+MLA-CCCC Joint Task Force on Writing and AI
+Helpful guide specifically addressing challenges inherent with writing assignments and generative AI.
+Office of the Privacy Commissioner of Canada
+Principles for responsible use of generative AI.
+Sample Assignment on ChatGPT
+If you want your students to explore the various dimensions of generative AI, here is an excellent group
+project assignment that they can work on in class.
+Sample Writing Assignment using ChatGPT
+Senior writer for The Chronicle of Higher Education Beth McMurtrie shares one English professor’s
+experiment with the use of ChatGPT and how his students became skeptical about generative AI.
+University of Waterloo
+One of the best post-secondary guidelines we found.
+University of Wisconsin Madison
+More sample syllabus statements.
+ 15

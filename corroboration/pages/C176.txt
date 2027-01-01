@@ -1,0 +1,89 @@
+URL: https://libguides.bcit.ca/AI-learning/Citing
+Final URL: https://libguides.bcit.ca/AI-learning/Citing
+Title: Citing GenAI - Learning with Generative AI - LibGuides at BCIT
+Fetched: 2026-12-28
+
+Citing GenAI - Learning with Generative AI - LibGuides at BCIT
+Skip to Main Content
+Search this Guide
+Search
+Learning with Generative AI: Citing GenAI
+BCIT Librarian-approved tips, resources & more!
+Learning with GenAI
+Privacy and Your Student Rights
+Citing GenAI
+Citing GenAI in Different Styles
+Disclosing GenAI Use
+Copyright and GenAI
+About GenAI
+Further Reading
+Review Quiz
+Credit
+This page includes citation guidance from UBC , UC San Diego , and Victoria University , available under Creative Commons Attribution licenses.
+Creative Commons License
+Teaching with Generative AI LibGuide by BCIT Library Services is licensed CC BY-NC , meaning it can be used for non-commercial purposes if attribution is provided. Learn more about Creative Commons licenses on the BCIT Open Education LibGuide .
+.
+Citing GenAI in Different Styles
+Overview
+Citing GenAI in APA Style
+Citing GenAI in MLA Style
+Citing GenAI in IEEE Style
+Citing GenAI in Vancouver Style
+Some citing and referencing styles have published direction on how AI generated materials should be cited - but many do not have specific guidelines. In general, you should treat AI-generated materials as a non-recoverable source and/or akin to personal communication , and follow guidelines for how to cite those resource types with your chosen reference style.
+Select your style from the tabs above to view specific guidance.
+As of 2025, APA recommends citing and referencing the specific AI chat used.
+In-Text Citation:
+(AI Company Name, year)
+Reference:
+AI Company Name. (year, month day). Title of chat in italics [Description, such as Generative AI chat]. Tool Name/Model. URL of the chat
+Further Resources:
+APA (2025): Citing generative AI in APA Style
+BCIT Library: APA Citing & Referencing Guide
+As of 2025, MLA recommends citing and referencing the specific AI chat used (where possible), and that the model name or number be included in the Version element.
+In-Text Citation:
+In Mansfield Park, physical locations like Mansfield Park and Sotherton reflect the morality and choices of the people who live in them (“Describe the theme”)
+Reference List/Works Cited List:
+“Describe the theme of nature in Jane Austen’s Mansfield Park” prompt. ChatGPT, model GPT-4o, OpenAI, 23 Sept. 2024, chatgpt.com/share/66f1b0a0-d704-8000-be9a-85f53c850607.
+Further Resources:
+MLA (2025): How do I cite generative AI in MLA style?
+BCIT Library: MLA Citing & Referencing Guide
+As of 2025, IEEE provides no formal recommendations for citing and referencing AI-generated content; but asserts its use should be acknowledged. Until formal advice is provided by IEEE, BCIT Library recommends using the same format as for Unpublished Material/Private Communications, incorporating the URL of the specific AI chat used (where possible).
+In-Text Citation:
+Modern research tools lead to better results [1].
+Reference List:
+[1] Open AI, chatgpt.com/share/66f1b0a0-d704-8000-be9a-85f53c850607, ChatGPT. July 2026.
+Further Resources:
+IEEE (2025): Reference Style Guide for Authors
+BCIT Library: IEEE Citing & Referencing Guide
+As of 2026, the ICMJE (International Committee of Medical Journal Editors, who oversee development of the Vancouver Style) asserts the use of GenAI should be acknowledged, but not cited or referenced in published journal articles:
+ICMJE (2026) : "Humans must ensure there is appropriate attribution of all quoted material, including full citations. Referencing AI generated material as the primary source is not acceptable."
+For work submitted at BCIT, check with your Instructor whether you should use GenAI as part of your work. If this is permitted, until formal advice is provided by ICMJE, BCIT Library recommends using the same format as for Unpublished Material/Private Communications, incorporating the URL of the specific AI chat used (where possible). However, you should confirm with your Instructor prior to assignment submission:
+In-Text Citation:
+Where it is possible to incorporate the URL of the specific AI chat used:
+Modern research tools lead to better results (1).
+Where it is not possible to incorporate the URL of the specific AI chat used:
+Modern research tools lead to better results (OpenAI, ChatGPT, April 1 2026).
+Reference List:
+Where it is possible to incorporate the URL of the specific AI chat used:
+1. OpenAI. ChatGPT. Accessed April 1, 2026. chatgpt.com/share/66f1b0a0-d704-8000-be9a-85f53c850607
+Where it is not possible to incorporate the URL of the specific AI chat used:
+Do not include a reference list entry
+Further Resources:
+ICMJE (2026): Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals
+BCIT Library: Medical Laboratory Citing Guide
+Disclosing GenAI Use
+Weaver (2024) argues conventional citation practices are inadequate for capturing the use of GenAI in education and research, because:
+They presume the use of information sources that are fixed and tangible -- unlike the output of GenAI tools, and
+These practices do not easily capture the various possible uses of GenAI, from developing research questions to extracting data
+Weaver encourages educators and researchers to include a statement at the end of their paper / work under headings that communicate the nature of the use. For example: " Data Collection Methods: ChatGPT was used to create the first draft of the survey instrument. "
+<< Previous: Privacy and Your Student Rights
+Next: Copyright and GenAI >>
+Last Updated: Nov 9, 2026 10:35 AM
+URL: https://libguides.bcit.ca/AI-learning
+Print Page
+Login to LibApps
+Subjects: General
+Learning + Teaching
+Writing + Citing
+Tags: academic
+ai

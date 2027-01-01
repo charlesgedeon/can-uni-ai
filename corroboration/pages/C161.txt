@@ -1,0 +1,141 @@
+URL: https://www.polymtl.ca/siag/
+Final URL: https://www.polymtl.ca/siag/
+Title: Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques |
+Fetched: 2026-12-28
+
+Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques |
+Aller au contenu principal
+Retour au menu principal
+Futur étudiant
+Programmes
+Recherche
+Médias
+Entreprises
+À propos
+Fondation et Alumni
+Accueil
+Personnes enseignantes
+Personnes étudiantes
+Ressources
+Les SIAG à Polytechnique
+Zone étudiante
+Zone employé
+Admission
+Visitez-nous!
+Faire un don
+&copy; Polytechnique Montréal 2026.
+Poly
+Bottin
+Cours
+Retour au menu principal
+Futur étudiant
+Programmes
+Recherche
+Médias
+Entreprises
+À propos
+Fondation et Alumni
+Accueil
+Personnes enseignantes
+Personnes étudiantes
+Ressources
+Les SIAG à Polytechnique
+Zone étudiante
+Zone employé
+Admission
+&copy; Polytechnique Montréal 2026.
+Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques
+Avis à la communauté
+Le but de ce site est d’informer la communauté de Polytechnique des travaux en cours sur l’utilisation de systèmes d’intelligence artificielle (IA) générative (SIAG) à Polytechnique (ChatGPT notamment) dans les activités académiques, d’apporter des précisions aux directives sur son utilisation et de fournir des éléments de réponse aux questions que vous pourriez vous poser, et des ressources sur le sujet.
+Voir l'avis
+Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques
+Avis à la communauté
+Le but de ce site est d’informer la communauté de Polytechnique des travaux en cours sur l’utilisation de systèmes d’intelligence artificielle (IA) générative (SIAG) à Polytechnique (ChatGPT notamment) dans les activités académiques, d’apporter des précisions aux directives sur son utilisation et de fournir des éléments de réponse aux questions que vous pourriez vous poser, et des ressources sur le sujet.
+Voir l'avis
+Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques
+Guide sur l'utilisation de outils d'intelligence artificielle générative
+Comment utiliser les IAG en enseignement et en recherche à Polytechnique? Quelles sont les utilisations autorisées et les restrictions? Suivez le guide!
+Voir le guide
+Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques
+Guide sur l'utilisation de outils d'intelligence artificielle générative
+Comment utiliser les IAG en enseignement et en recherche à Polytechnique? Quelles sont les utilisations autorisées et les restrictions? Suivez le guide!
+Voir le guide
+Poly
+Bottin
+Cours
+Guide intelligence artificielle en milieu universitaire
+Le guide Intelligence artificielle en milieu universitaire sur les systèmes d'intelligence artificielle générative (SIAG) a été réalisé en partenariat avec le Service de la bibliothèque, le Bureau d'appui et d'innovation pédagogique de Polytechnique Montréal (BAIP) ainsi que le Comité du CONSAC (Conseil académique).
+Ne manquez pas la vidéo d'introduction pour tout savoir, ou presque, sur les SIAG! Le guide vous propose de nombreuses ressources sur leurs différentes facettes et principaux enjeux, principalement en milieu universitaire.
+Avis à la communauté sur l'utilisation des SIAG dans les activités académiques
+La Direction des affaires académique et de l’expérience étudiante (DAAEE) a émis un avis concernant les directives pour l’utilisation des SIAG .
+L'AVIS EN BREF
+L’utilisation d’un SIAG est permise, sous réserve du respect de l’alinéa c) des différents règlements des études . Nonobstant cette permission, les membres du corps enseignant peuvent limiter ou interdire l’utilisation des SIAG pour toute évaluation en l’indiquant dans le plan de cours ou dans les directives particulières à une activité évaluée , conformément à l’alinéa i) des règlements cités plus haut. Ils conservent aussi toute la latitude nécessaire pour spécifier les barèmes d’évaluation pour des examens, des travaux ou autres activités qui auraient été préparés à l’aide d’un SIAG tout en respectant l’alinéa c) cité plus haut, c’est-à-dire en indiquant explicitement son utilisation .
+Le gabarit de plan de cours a été modifié pour encourager le corps enseignant à spécifier les paramètres d'utilisation des SIAG dans leur cours.
+LES SIAG EN BREF
+Les SIAG génèrent des textes, du logiciel, des images ou d'autres informations à l’aide de commandes textuelles en langage naturel (et non en code informatique) dites invites (prompt en anglais). Les SIAG incluent des outils tels que ChatGPT , Copilot et Google Gemini , Perplexity pour la génération de textes; OpenAI Codex , AlphaCode et GitHub Copilot pour la génération de code informatique; DALL-E , Canva , Midjourney et Stable Diffusion pour la génération d'images; Synthesia pour la génération de vidéos.
+> Vocabulaire de l’intelligence artificielle (.pdf)
+L'intégration des SIAG à Polytechnique
+L’intégration de SIAG en enseignement supérieur présente de grands défis, suscite des inquiétudes, mais offre aussi des opportunités. Le consensus préliminaire est que ces systèmes pourraient avoir des effets transformateurs sur la pratique de l'ingénierie, sur l’enseignement, la recherche et l’évaluation des apprentissages en génie. Notre communauté doit s’y préparer adéquatement.
+Le corps enseignant est encouragé à expérimenter l'utilisation prudente des SIAG dans leurs cours.
+SIAG, intégrité académique et réglement des études
+L’utilisation des SIAG est couverte par l’article 8.1 des règlements des études du baccalauréat , de l’article 9.1 des règlements pédagogiques des certificats , et de l’article 11.1 des règlements des études supérieures , en particulier par les alinéas c) et i) :
+[…] Constituent notamment une fraude :
+c) L’utilisation totale ou partielle, littérale ou déguisée, d’une œuvre d’autrui, y compris tout extrait provenant d’un support électronique, en le faisant passer pour sien ou sans indication de référence à l’occasion d’un examen, d’un travail ou de toute autre activité faisant l’objet d’une évaluation ;
+i) Le recours à toute aide non autorisée, qu’elle soit collective ou individuelle, à l’occasion d’un examen, d’un travail ou de toute autre activité faisant l’objet d’une évaluation;
+Avis à la communauté
+Le but de ce site est d’informer la communauté de Polytechnique des travaux en cours sur l’utilisation de systèmes d’intelligence artificielle (IA) générative (SIAG) à Polytechnique (ChatGPT notamment) dans les activités académiques, d’apporter des précisions aux directives sur son utilisation et de fournir des éléments de réponse aux questions que vous pourriez vous poser, et des ressources sur le sujet.
+Guide sur l'utilisation de outils d'intelligence artificielle générative
+Comment utiliser les IAG en enseignement et en recherche à Polytechnique? Quelles sont les utilisations autorisées et les restrictions? Suivez le guide!
+Utilisation des systèmes d’intelligence artificielle à Polytechnique dans les activités académiques
+Publications
+Futur étudiant
+Zone étudiante
+Zone employé
+Médias
+Fondation et Alumni
+Retraités
+Urgence
+Offres d'emploi
+Études
+Études (Registrariat)
+Programmes d'études offerts
+Répertoire des cours et horaires
+Bibliothèque
+Départements
+Aide financière et bourses
+Sociétés techniques
+Stages et emplois
+Services aux étudiants
+Go-Poly
+Recherche
+Informations générales
+Répertoire des expertises
+Chaires, laboratoires et groupes
+Projets de recherche pour étudiants aux études supérieures
+Soutien aux chercheurs
+Projets de recherche en partenariat
+Stagiaires postdoctoraux
+Entreprises
+Embaucher un stagiaire ou recruter un étudiant
+Faire de la recherche en partenariat
+Acquisition d'une technologie
+Accéder à notre infrastructure de recherche
+Formation continue
+À propos
+Renseignements généraux
+Documents officiels
+International
+Femmes et génie
+Développement durable
+Propolys (soutien à l'entrepreneuriat)
+Direction et gouvernance
+Services
+Avis de confidentialité et conditions d’utilisation
+Accessibilité
+Nous joindre
+2500, chemin de Polytechnique
+Montréal (Québec)
+H3T 1J4
+(514) 340-4711
+Suivez-nous!
+Faire un don

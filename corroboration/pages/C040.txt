@@ -1,0 +1,82 @@
+URL: https://integrite.umontreal.ca/personnel-enseignant/intelligence-artificielle/
+Final URL: https://integrite.umontreal.ca/personnel-enseignant/intelligence-artificielle/
+Title: Intelligence artificielle - Intégrité - Université de Montréal
+Fetched: 2026-12-28
+
+Intelligence artificielle - Intégrité - Université de Montréal
+Passer au contenu
+Accueil
+Personnel enseignant
+Intelligence artificielle
+Intelligence artificielle
+Depuis novembre 2022, l’accès aux outils d’intelligence artificielle générative (IAg) engendre une véritable révolution, y compris en enseignement supérieur. Dans ce nouveau contexte, outre les enjeux d’intégrité liés à la prévention et à la détection du plagiat, deux autres grands défis se sont rapidement imposés :
+Intégrer de manière responsable les systèmes d’IAg comme outils pédagogiques, là où cela peut être pertinent;
+Préparer les personnes étudiantes à agir de manière compétente et responsable dans des milieux de pratique où l’IAg est grandement utilisée.
+Plus largement, la nécessité de cultiver une littératie en matière d’IA amène, indépendamment de la discipline et du programme, à réfléchir à la pertinence des différentes activités d’enseignement et, au besoin, à adapter celles-ci au nouveau contexte d’apprentissage.
+Balises pour l'utilisation de l'IA générative dans les activités d'enseignement
+Le Vice-rectorat aux affaires étudiantes et aux études propose des balises pour permettre au personnel enseignant de l'UdeM de prendre des décisions éclairées concernant les outils d’IAg qui évoluent de manière vertigineuse. Elles sont basées sur des démarches menées dans plusieurs unités de l'UdeM et dans d'autres établissements.
+Explorez-les ci-dessous.
+1. Relever d’un choix pédagogique
+L’enseignement, sous toutes ses formes, est une activité fondamentale de l’UdeM. La réflexion sur la place que peut y occuper l’IAg comporte deux volets : son utilisation comme ressource pédagogique à l’échelle du cours et son intégration éventuelle aux contenus de formation à l’échelle du programme.
+a. L’utilisation à l’échelle du cours
+La décision d’utiliser ou non les outils d’IAg ou d’en permettre l’utilisation en tant que ressource pédagogique doit être prise par chaque personne enseignante en fonction des objectifs des activités d’apprentissage dont elle est responsable. L’utilisation de ce type de ressource doit contribuer au développement de l’esprit critique et de l’autonomie des personnes étudiantes.
+b. La place au sein du programme
+Il revient aux unités de décider d’intégrer l’IAg comme élément de contenu dans chaque programme de formation. Cette décision collégiale doit tenir compte des transformations numériques qui affectent les différents domaines afin de préparer les personnes étudiantes à agir de manière compétente et responsable dans leur milieu. Quelles connaissances et quelles compétences permettront aux personnes diplômées de s’émanciper dans un contexte marqué par la prolifération de l’IAg? Quelles nouvelles activités dans le programme ou quelles adaptations aux activités existantes permettront aux personnes étudiantes d’acquérir de telles connaissances et compétences? Voilà deux questions générales pour alimenter la réflexion et orienter les actions.
+2. Proposer un usage adapté
+L'une des grandes forces de l’UdeM est la diversité de sa communauté, de ses disciplines et de ses approches pédagogiques. Compte tenu de cette diversité, la place des outils d’IAg en enseignement peut être très variée. Le Centre de pédagogie universitaire (CPU) offre au personnel enseignant plusieurs ressources pour favoriser une utilisation judicieuse et créative de ces outils. Parmi ces ressources, on retrouve notamment des formations, une communauté de pratique et un guide pour l’usage de l’IAg dans l’enseignement, de la planification d’un cours jusqu’à l’évaluation des apprentissages. L’achat d’outils d’IAg, nécessaire pour certains types d’utilisation, peut être une dépense admissible dans le cadre du programme d’allocation pour des dépenses professionnelles des professeures et professeurs.
+3. Donner des consignes explicites
+Les règlements disciplinaires sur le plagiat et la fraude, au premier cycle comme aux cycles supérieurs, prévoient la disposition suivante :
+« 1.2. Constitue notamment un plagiat ou une fraude : […] o) l’utilisation totale ou partielle, littérale ou déguisée d’un texte, d’un tableau, d’une image, d’un exposé, d’un enregistrement ou de toute autre création, généré[s] par un système d’intelligence artificielle, à moins d’autorisation explicite à l’occasion d’une évaluation ».
+Règlement disciplinaire sur le plagiat ou la fraude concernant les étudiants du premier cycle
+Règlement disciplinaire sur le plagiat et la fraude concernant les étudiants des cycles supérieurs
+Il est important de préciser dans quelles activités les étudiantes et étudiants peuvent utiliser ces outils, notamment lors des évaluations. Les plans de cours doivent indiquer explicitement dans quelles situations l’utilisation de tels outils est permise; sans autorisation explicite, ces outils sont réputés interdits. Des exemples de formulations pour indiquer différents niveaux d’autorisation sont disponibles dans la section « Encadrement de l’utilisation de l’IA générative en enseignement » du site Web du CPU.
+4. Favoriser un cadre propice à l’intégrité
+Pour prévenir le plagiat et la fraude lorsque l’usage de l’IAg est interdit, il convient de concevoir des activités d’évaluation qui exigent un travail que ces outils ne peuvent accomplir à eux seuls. La fiabilité des outils de détection de contenus générés par l’IAg varie, ce qui invite à interpréter leurs résultats avec prudence. Le CPU offre du soutien au personnel enseignant pour concevoir des stratégies d’évaluation variées et alignées avec les objectifs d’apprentissage, en s’appuyant sur les meilleures pratiques.
+De plus, l’utilisation des outils de détection nécessite généralement le téléversement du matériel à analyser sur des plateformes qui peuvent ne pas être conformes à nos politiques et compromettre la sécurité des données (voir balise 6). Ces outils doivent être utilisés avec prudence, entre autres en raison des enjeux liés à la manière dont le matériel téléversé sera traité : lieu et durée d’entreposage des données, utilisation potentielle du matériel par des tiers, etc.
+5. Miser sur la transparence
+Pour une adoption légitime et créative des outils d’IA générative dans les activités de formation, les enseignantes et enseignants doivent détailler leur propre utilisation de ces outils dans leur cours. Il convient d’indiquer, par exemple, comment l’IA générative a été utilisée pour produire du matériel pédagogique ou comment elle sera utilisée dans le cadre du cours.
+Dans les travaux étudiants, lorsqu’elle est permise, l’utilisation des outils d’IA générative doit également être clairement référencée. La boîte à outils des Bibliothèques de l’UdeM propose un guide très complet, qui inclut des balises pour citer des sources comme ChatGPT, ainsi que pour déclarer et pour documenter la manière dont des outils d’IAg sont employés dans le cadre d’un travail universitaire.
+6. Protéger les données
+Avant d’utiliser un outil d’IAg, il convient de se renseigner sur ses modalités de confidentialité et de protection des données. Les Technologies de l’information de l’UdeM publient et mettent régulièrement à jour une liste d’ outils proscrits , notamment en raison des risques pour la protection des données. Le Secrétariat général met aussi à disposition des ressources sur la protection des renseignements personnels.
+Avant de téléverser dans un outil d’IAg des textes, des images ou tout autre contenu produit par des étudiantes et étudiants, il est nécessaire d’obtenir leur consentement. De façon générale, assurez-vous d’obtenir les autorisations nécessaires pour utiliser tout matériel, en respectant les droits d’auteur et la propriété intellectuelle, y compris lors de l’utilisation d’outils de détection de contenu produit par l’IAg (voir balise 4).
+7. Collaborer pour s’adapter à un défi collectif
+L’évolution rapide de l'IA générative et l’accès de plus en plus large à ces outils nous invitent à rester vigilants, à exercer notre esprit critique et à partager nos apprentissages au sujet de la place de ces outils en enseignement. La collaboration est de mise entre les communautés étudiante et enseignante, les responsables de programme, les cadres académiques, etc., tant au sein de notre université qu’avec d’autres établissements. Les ressources proposées au personnel enseignant par le CPU et par les Bibliothèques de l’UdeM sont complémentaires à celles offertes par les facultés, départements, groupes et organismes externes.
+8. Développer ensemble notre littératie en IA
+Le développement de notre littératie numérique, et en particulier notre littératie à l’égard de l’IAg, est fondamental pour continuer à offrir des formations pertinentes. À cette fin, plusieurs cours et ateliers , ainsi qu’un miniparcours de formation sont offerts par le CPU à l’ensemble du personnel enseignant.
+Dans un contexte de transformations rapides et d’enjeux complexes (environnementaux, éthiques, politiques, économiques, etc.), notre effort collectif est indispensable pour permettre à nos étudiantes et étudiants de s’affirmer comme acteurs d’influence dans leur milieu.
+Mise à jour : novembre 2026.
+Ressources et documents de référence
+Les bibliothèques de l’UdeM
+Guide : Intelligence artificielle générative
+Ce guide préparé à l’intention de l’ensemble de la communauté universitaire offre des repères organisés selon cinq grands thèmes :
+Utilisation responsable ;
+Explorer les outils ;
+Interroger l'IAg ;
+Évaluer les contenus générés ;
+Citer, déclarer, documenter .
+Centre de pédagogie universitaire
+Site Web: Enseigner et apprendre avec l’IA
+Cette section du site Web du CPU constitue un excellent point de départ pour se familiariser avec les outils d’IAg et leurs divers usages en enseignement supérieur.
+Communauté de pratique: Intelligence artificielle et pédagogie
+Joignez-vous aux centaines de membres de ce groupe de l’UdeM qui se rencontrent mensuellement sur la plateforme Teams pour partager des ressources et trouver réponse à des questions variées sur l’usage de l’IAg en enseignement.
+Guide d’usages de l'intelligence artificielle générative (IAg) pour des tâches pédagogiques en enseignement supérieur
+Ce document offre une trentaine d’exemples d’usage de l’IAg dans les différentes facettes du travail d’enseignement, y compris dans la planification de cours, la préparation de matériel pédagogique, l’intervention auprès des personnes étudiantes et l’évaluation des apprentissages.
+Formation : Débuter avec l'intelligence artificielle générative dans ses activités d'enseignement (16 octobre 2025)
+Formation: Utiliser l'intelligence artificielle générative dans ses activités d'enseignement (27 novembre 2025)
+Cours en ligne : GPT 101 : ChatGPT pour tous !
+Suivez à votre propre rythme ce cours en ligne ouvert et massif (CLOM ou MOOC) préparé par le CPU pour vous initier à l’utilisation de l’un de outils les plus populaires d’intelligence artificielle générative.
+Consultez les détails sur ces formations et d’autres activités régulières sur le site Web du CPU .
+Études supérieures et postdoctorales
+Lignes directrices pour une utilisation appropriée de l’intelligence artificielle générative (IAg) aux études supérieures à l’Université de Montréal
+Ce document offre des balises pour l’utilisation de l’IAg dans la rédaction des travaux dirigés, des mémoires de maitrise, des essais doctoraux et des thèses de doctorat.
+Calendriers des formations en IA
+Catalogue CPU
+Calendrier des bibliothèques de l'UdeM
+Catalogue EDUlib
+StudiUM formation continue
+IVADO
+Communautés de pratique
+Lieu de partage et de discussion sur l'IA en enseignement.
+Communauté de pratique : Intelligence artificielle et pédagogie
+Pour animer la réflexion collective sur le rôle raisonné et raisonnable de l'IA dans nos pratiques, la Faculté des arts et des sciences a créé un groupe d'experts en IA et plateformes conversationnelles ainsi qu'une communauté de pratique pour l'intégration de l'IA dans le cours.
+IA en enseignement

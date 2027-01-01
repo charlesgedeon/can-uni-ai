@@ -1,0 +1,15 @@
+URL: https://uwaterloo.ca/information-systems-technology/about/policies-standards-and-guidelines/artificial-intelligence-ai/responsible-use-ai-tools-university-data
+Final URL: https://uwaterloo.ca/information-systems-technology/about/policies-standards-and-guidelines/artificial-intelligence-ai/responsible-use-ai-tools-university-data
+Title: Responsible Use of AI Tools with University Data | Information Systems & Technology | University of Waterloo
+Fetched: 2026-12-28
+
+Responsible Use of AI Tools with University Data
+The University of Waterloo encourages innovation and experimentation with AI tools. However, to protect University data, it is essential that members of the University community use AI services responsibly.
+AI tools
+See Approved and Problematic AI tools and learn about the use of AI tools with University data.
+AI system deployment
+Learn about developing or deploying an AI-enabled system .
+Approval & Support
+These review processes ensure that any AI tool used with University data is assessed for security, privacy, and contractual risks, whether the tool is standalone, embedded, or part of an AI-enabled system.
+AI safeguards
+See the safeguards when working with AI .
