@@ -8,7 +8,9 @@ name: Weekly approvals
 #   2. adds the accepted tags to data/tags.csv and applies ticked link fixes
 #      to data/resources.csv,
 #   3. checks the data, commits to the review's pull request and merges it,
-#   4. replies on the issue with what it changed.
+#   4. replies on the issue with what it changed,
+#   5. emails the week's changes to subscribers (tools/weekly-email.js), if the
+#      WEEKLY_EMAIL_MODE repository variable is "draft" or "send".
 # It runs only when the person who ticked the box is the repository owner.
 # Ticking means Charlie approved the item, not that Charlie checked the source,
 # so "Checked By" is never filled here.
@@ -138,4 +140,19 @@ jobs:
             } > "$RUNNER_TEMP/release.md"
             gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name="week-$date" -f target_commitish="$sha" \
               -f name="Weekly check, $date" -F body=@"$RUNNER_TEMP/release.md" >/dev/null
+          fi
+      - name: Weekly email
+        # Last, so a problem at Kit can't hold up the data. Off unless the
+        # WEEKLY_EMAIL_MODE repository variable is "draft" or "send".
+        if: steps.pr.outputs.skip != '1' && (vars.WEEKLY_EMAIL_MODE == 'draft' || vars.WEEKLY_EMAIL_MODE == 'send')
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+          WEEKLY_EMAIL_MODE: ${{ vars.WEEKLY_EMAIL_MODE }}
+        run: |
+          node tools/weekly-email.js
+          git add history/emails.csv
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Record the weekly email (automatic)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q origin main && exit 0; sleep 5; done
+            exit 1
           fi

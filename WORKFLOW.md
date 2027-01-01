@@ -14,8 +14,9 @@ flowchart TD
     E{"5. Charlie ticks boxes,<br/>then Done"}
     F["6. Apply and publish<br/>(weekly-approvals workflow)<br/>records every yes and no, updates the data, merges the review"]
     H["7. Weekly release<br/>(bot account, labelled automatic)"]
+    I["8. Weekly email<br/>(code, labelled automatic)<br/>off until it is switched on"]
     A --> B --> C --> D --> E
-    E -- "Done ticked" --> F --> H
+    E -- "Done ticked" --> F --> H --> I
     E -- "box left unticked" --> X["Declined: recorded as Reject,<br/>never reaches the site"]
 ```
 
@@ -30,6 +31,7 @@ flowchart TD
 | 5. Approval | Charlie | Ticks a box to approve an item; leaves it unticked to decline. Nothing happens until **Done** is ticked, so a box ticked by mistake can be unticked first. | Who ticked is checked by the workflow (it runs only for the repository owner) |
 | 6. Apply and publish | `.github/workflows/weekly-approvals.yml` | Records each decision (`Accept` or `Reject`, with a link to the comment) in `history/tag-proposals.csv`, adds accepted tags to `data/tags.csv`, applies ticked link fixes to `data/resources.csv`, validates the data, merges the review pull request and replies on the issue with what changed. A tick is recorded as approval, never as "Checked By". | `history/tag-proposals.csv` (Decision, Decision Note), git history, the reply comment |
 | 7. Weekly release | The same workflow, as `github-actions[bot]` | Rebuilds the data snapshot, then publishes a GitHub release named "Weekly check, <date>" whose first line says it is automatic, listing what was applied and the changes that matter. | Releases page, tag `week-<date>` |
+| 8. Weekly email | The same workflow, `tools/weekly-email.js` (code, no AI) | Sends the reviewed changes, and corrections to earlier emails, to subscribers through Kit. The first line says it is automatic. Nothing is sent in a week without a change. It is off unless the repository variable `WEEKLY_EMAIL_MODE` is `draft` (saved in Kit for Charlie to send) or `send` (goes out 15 minutes later). | `history/emails.csv` (no subscriber data; addresses stay in Kit) |
 
 ## Mistakes and corrections
 
@@ -37,7 +39,8 @@ flowchart TD
 - After **Done**: the reverse change is offered as a box in the next week's
   checklist (for example, pointing a link back), and published summaries
   later found wrong go into `history/corrections.csv` with what was wrong,
-  how it was checked and who corrected it.
+  how it was checked and who corrected it. A sent email can't be recalled, so
+  the correction goes in the next one.
 
 ## Known limits
 
